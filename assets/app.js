@@ -62,17 +62,11 @@
     header.className = "site-header";
     header.innerHTML =
       '<div class="wrap">' +
-        '<h1 class="site-title">' +
+        '<div class="site-title">' +
           '<a class="brand" href="index.html" aria-label="センザテーラ応援サイト（非公式ファンサイト）トップページへ">' +
-            // オリジナルのエンブレム（白の横長バッジに赤の「SENZA」）
-            '<svg class="brand-emblem" viewBox="0 0 96 40" aria-hidden="true" focusable="false">' +
-              '<rect x="0.5" y="0.5" width="95" height="39" rx="8" fill="#ffc52f"/>' +
-              '<text x="48" y="30.5" text-anchor="middle" fill="#0a1a33" font-family="\'Barlow Condensed\', Oswald, \'Arial Narrow\', sans-serif" ' +
-                'font-weight="800" font-size="28" textLength="76" lengthAdjust="spacingAndGlyphs">SENZA</text>' +
-            "</svg>" +
             '<span class="brand-name">センザテーラ応援サイト</span>' +
-            '<span class="brand-tag">UNOFFICIAL FAN SITE / JAPAN</span>' +
-          "</a></h1>" +
+            '<span class="brand-tag">Unofficial fan site</span>' +
+          "</a></div>" +
         '<nav aria-label="メインメニュー"><ul class="nav">' +
           NAV.map(function (n) {
             return '<li><a href="' + n.href + '"' + (n.id === page ? ' aria-current="page"' : "") + ">" + n.label + "</a></li>";
@@ -121,8 +115,8 @@
     $("hero").innerHTML =
       '<div class="wrap player-hero-inner">' +
         '<div class="player-id">' +
-          '<p class="player-team">' + esc(p.team) + "</p>" +
-          '<h2 class="player-name"><span class="en">' + esc(p.nameEn) + '</span><span class="ja">' + esc(p.nameJa) + "</span></h2>" +
+          '<p class="player-team"><b>#49</b> ' + esc(p.team) + "</p>" +
+          '<h1 class="player-name"><span class="en">' + esc(p.nameEn) + '</span><span class="ja">' + esc(p.nameJa) + "</span></h1>" +
           '<p class="player-meta">' + esc(p.position) + "</p>" +
         "</div>" + photo +
       "</div>" +
@@ -215,34 +209,67 @@
         }).join("") + "</tbody></table>"
       : '<p style="padding:16px">まだ登板記録がありません。</p>';
 
-    var post = (D.postseason || []).slice().sort(byDateDesc);
-    var postEl = $("postseason-table");
-    if (postEl) {
-      var pcols = ["IP", "H", "R", "ER", "HR", "BB", "SO", "pitches"];
-      var phead = ["日付", "試合", "相手", "結果", "投球回", "被安打", "失点", "自責点", "被本塁打", "与四球", "奪三振", "球数"];
-      var ncol = phead.length;
-      postEl.innerHTML = '<table class="stats-table games-table post-table"><thead><tr>' + phead.map(function (h) { return '<th scope="col">' + h + "</th>"; }).join("") + "</tr></thead>" +
-        post.map(function (g) {
-          var memo = (g.memo || g.sources) ?
-            '<tr class="memo-row"><td colspan="' + ncol + '"><div class="memo-inner">' + esc(g.memo || "") +
-              (g.sources ? '<span class="note memo-src">出典：' + g.sources.map(function (x) { return ext(x.url, x.label); }).join("、") + "</span>" : "") +
-            "</div></td></tr>" : "";
-          return "<tbody><tr>" +
-            '<th scope="row">' + shortDate(g.date) + "</th>" +
-            "<td>" + esc(g.round) + "</td>" +
-            "<td>" + (g.home === false ? "@" : "") + esc(g.opponent) + "</td>" +
-            "<td>" + resultCell(g.result) + "</td>" +
-            pcols.map(function (c) { return "<td>" + val(g[c]) + "</td>"; }).join("") +
-            "</tr>" + memo + "</tbody>";
-        }).join("") + "</table>";
-      var sum = D.postseasonSummary;
-      if (sum) $("postseason-summary").innerHTML = "<p>" + esc(sum.text) + "</p>" + sourceList(sum.sources);
+    // 注目の登板・ポストシーズン：1試合ずつ「日付｜内容｜数字」の行で見せる
+    var TEAM = { SD: "パドレス", TB: "レイズ", MIA: "マーリンズ", HOU: "アストロズ", LAD: "ドジャース",
+      NYM: "メッツ", ARI: "ダイヤモンドバックス", PIT: "パイレーツ", STL: "カージナルス", PHI: "フィリーズ",
+      BAL: "オリオールズ", CIN: "レッズ", CHC: "カブス" };
+    function jaDate(d) {
+      var p = String(d).split("-");
+      return p.length === 3 ? Number(p[1]) + "月" + Number(p[2]) + "日" : esc(d);
+    }
+    function gameItem(g, round) {
+      var line = [["投球回", val(g.IP)], ["被安打", val(g.H)], ["失点", val(g.R)]];
+      if ("ER" in g) line.push(["自責", val(g.ER)]);
+      if ("BB" in g) line.push(["四球", val(g.BB)]);
+      line.push(["三振", val(g.SO)]);
+      if ("pitches" in g) line.push(["球数", val(g.pitches)]);
+      return '<li class="game">' +
+        '<p class="game-when"><span class="game-date">' + jaDate(g.date) + "</span>" +
+          (round ? '<span class="game-round">' + esc(round) + "</span>" : "") + "</p>" +
+        '<div class="game-main"><p class="game-head">対' + esc(TEAM[g.opponent] || g.opponent) +
+          '<small class="game-venue">（' + (g.home === false ? "敵地" : "本拠地") + "）</small>" +
+          (g.result ? resultCell(g.result) : "") +
+          (g.decision ? '<span class="rec">' + esc(g.decision) + "</span>" : "") + "</p>" +
+          (g.memo ? '<p class="game-memo">' + esc(g.memo) + "</p>" : "") + "</div>" +
+        '<dl class="game-line" style="--n:' + line.length + '">' + line.map(function (x) {
+          return "<div><dt>" + x[0] + "</dt><dd>" + x[1] + "</dd></div>";
+        }).join("") + "</dl></li>";
+    }
+
+    var notable = D.notableGames || [];
+    if ($("notable-list")) $("notable-list").innerHTML = notable.map(function (g) { return gameItem(g); }).join("");
+
+    var post = (D.postseason || []).slice().sort(function (a, b) { return String(a.date).localeCompare(String(b.date)); });
+    if ($("postseason-list")) {
+      $("postseason-list").innerHTML = post.map(function (g) { return gameItem(g, g.round); }).join("");
+      // 合計（各試合の数字から計算）
+      function outs(ip) { var p = String(ip).split("."); return Number(p[0]) * 3 + Number(p[1] || 0); }
+      var o = 0, sum = { H: 0, R: 0, ER: 0, BB: 0, SO: 0, pitches: 0 };
+      post.forEach(function (g) { o += outs(g.IP); for (var k in sum) sum[k] += Number(g[k] || 0); });
+      var tot = [["登板", post.length], ["投球回", Math.floor(o / 3) + (o % 3 ? "." + (o % 3) : ".0")], ["被安打", sum.H],
+        ["失点", sum.R], ["自責点", sum.ER], ["与四球", sum.BB], ["奪三振", sum.SO], ["球数", sum.pitches]];
+      var sm = D.postseasonSummary;
+      $("postseason-summary").innerHTML =
+        '<dl class="totals">' + tot.map(function (x) { return "<div><dt>" + x[0] + "</dt><dd>" + x[1] + "</dd></div>"; }).join("") + "</dl>" +
+        (sm ? '<p class="prose">' + esc(sm.text) + "</p>" : "");
     }
 
     var src = D.gameLogSource;
-    $("gamelog-links").innerHTML =
-      (src ? '<p class="note" style="margin-top:0">出典：' + ext(src.url, src.label) + "</p>" : "") +
-      sourceList(D.gameLogLinks, "全試合の記録はこちら");
+    $("gamelog-links").innerHTML = src ? "出典：" + ext(src.url, src.label) + "（全登板の記録もこちら）" : "";
+
+    // 出典はページ末にまとめる（同じURLは1回だけ）
+    var seen = {};
+    function group(title, list) {
+      var items = (list || []).filter(function (x) { if (!x || seen[x.url]) return false; seen[x.url] = 1; return true; });
+      return items.length ? "<h3>" + esc(title) + "</h3><ul>" + items.map(function (x) { return "<li>" + ext(x.url, x.label) + "</li>"; }).join("") + "</ul>" : "";
+    }
+    function flat(arr) { var out = []; arr.forEach(function (g) { out = out.concat(g.sources || []); }); return out; }
+    if ($("games-sources")) {
+      $("games-sources").innerHTML =
+        group("直近10試合・全登板の記録", [src].concat(D.gameLogLinks || [])) +
+        group("注目の登板", flat(notable)) +
+        group("ポストシーズン", ((D.postseasonSummary || {}).sources || []).concat(flat(post)));
+    }
   }
 
   // ---------- ニュース ----------
