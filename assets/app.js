@@ -325,6 +325,9 @@
           '<div class="links">' + ext(url, "MLB.com で見る ↗") + "</div>" +
         "</div></article>";
     }).join("");
+    Array.prototype.forEach.call(document.querySelectorAll("#official-grid img"), function (img) {
+      img.addEventListener("error", function () { img.remove(); });
+    });
     $("channels").innerHTML = (D.videoChannels || []).map(function (c) {
       var initial = '<span class="channel-initial" aria-hidden="true">' + esc(c.initial || String(c.name).charAt(0)) + "</span>";
       var icon = c.icon
