@@ -44,7 +44,12 @@ TEAM = {
     "San Diego Padres": "パドレス", "San Francisco Giants": "ジャイアンツ", "Seattle Mariners": "マリナーズ",
     "St. Louis Cardinals": "カージナルス", "Tampa Bay Rays": "レイズ", "Texas Rangers": "レンジャーズ",
     "Toronto Blue Jays": "ブルージェイズ", "Washington Nationals": "ナショナルズ",
+    "Venezuela": "ベネズエラ代表", "Dominican Republic": "ドミニカ共和国", "Japan": "日本", "United States": "アメリカ",
+    "Israel": "イスラエル", "Netherlands": "オランダ", "Nicaragua": "ニカラグア",
 }
+WBC_ROUND = {"Exhibition Game": "強化試合（公式戦ではない）", "World Baseball Classic Pool Play": "1次ラウンド",
+             "World Baseball Classic Quarterfinals": "準々決勝", "World Baseball Classic Semifinals": "準決勝",
+             "World Baseball Classic Championship": "決勝"}
 ROUND = {"Wild Card": "ワイルドカード", "Wild Card Game": "ワイルドカード", "Division Series": "地区シリーズ",
          "League Championship Series": "リーグ優勝決定シリーズ", "World Series": "ワールドシリーズ"}
 PT = OrderedDict([("FF", "4シーム"), ("SI", "シンカー"), ("FC", "カッター"), ("SL", "スライダー"),
@@ -85,8 +90,11 @@ def ref(n):
 # ------------------------------------------------------------------ fetch
 def fetch():
     yby = get("%s/people/%d/stats?stats=yearByYear&group=pitching&sportId=1" % (API, PID))["stats"][0]["splits"]
-    logs, pks = {}, set()
+    logs, wbc, pks = {}, {}, set()
     for y in YEARS:
+        d = get("%s/people/%d/stats?stats=gameLog&group=pitching&season=%d&sportId=51&gameType=R,F,D,L,W,E,S" % (API, PID, y))
+        wbc[y] = d["stats"][0]["splits"] if d["stats"] else []
+        pks.update(s["game"]["gamePk"] for s in wbc[y])
         d = get("%s/people/%d/stats?stats=gameLog&group=pitching&season=%d&gameType=R,F,D,L,W" % (API, PID, y))
         sp = d["stats"][0]["splits"] if d["stats"] else []
         logs[y] = sp
@@ -98,7 +106,7 @@ def fetch():
         for dt in d["dates"]:
             for g in dt["games"]:
                 sched[g["gamePk"]] = g
-    return yby, logs, sched
+    return yby, logs, sched, wbc
 
 
 # ------------------------------------------------------------------ timeline excerpts
@@ -134,7 +142,7 @@ def excerpts(page):
 
 
 # ------------------------------------------------------------------ games
-def build_games(y, splits, sched):
+def build_games(y, splits, sched, wbc_mode=False):
     reg, post = [], []
     w = l = sv = 0
     for s in sorted(splits, key=lambda s: (s["date"], s["game"]["gamePk"])):
@@ -150,7 +158,7 @@ def build_games(y, splits, sched):
             if inn > sched_inn:
                 res += "（延長%d回）" % inn
         dec = []
-        regular = s.get("gameType") == "R"
+        regular = s.get("gameType") == "R" and not wbc_mode
         if st.get("wins"):
             w += regular
             dec.append("勝" + ("（%d-%d）" % (w, l) if regular else ""))
@@ -169,7 +177,10 @@ def build_games(y, splits, sched):
                    res=res, dec="・".join(dec), o=outs(st["inningsPitched"]), H=st["hits"], R=st["runs"],
                    ER=st["earnedRuns"], HR=st["homeRuns"], BB=st["baseOnBalls"], SO=st["strikeOuts"],
                    P=st.get("numberOfPitches"), S=st.get("strikes"), ERA=st.get("era"), pk=s["game"]["gamePk"])
-        if regular:
+        if wbc_mode:
+            row["round"] = WBC_ROUND.get(g.get("seriesDescription"), g.get("seriesDescription"))
+            post.append(row)
+        elif regular:
             reg.append(row)
         else:
             row["round"] = "%s 第%s戦" % (ROUND.get(g.get("seriesDescription"), g.get("seriesDescription")), g.get("seriesGameNumber"))
@@ -373,6 +384,11 @@ def page(y, ctx):
     if post:
         body.append('<h3 class="sub-title" id="postseason">ポストシーズン（%d試合）</h3>' % len(post))
         body.append(game_table(post, post=True))
+    wb = ctx["wbc"].get(y) or []
+    if wb:
+        body.append('<h3 class="sub-title" id="wbc">ワールド・ベースボール・クラシック（ベネズエラ代表、%d試合）</h3>' % len(wb))
+        body.append(game_table(wb, post=True).replace(">シリーズ<", ">区分<"))
+        body.append('<p class="note table-note">シーズンの成績には含まれません。大会の様子は<a href="biography.html#wbc">経歴ページ</a>にまとめています。%s</p>' % ref(6))
     body.append('<h2 class="section" id="monthly">月別成績</h2>')
     body.append(monthly(reg))
     # pitch data
@@ -398,6 +414,8 @@ def page(y, ctx):
         ("Baseball-Reference（%d年の登板記録）" % y, "https://www.baseball-reference.com/players/gl.fcgi?id=senzaan01&t=p&year=%d" % y),
         ("Baseball Prospectus", "https://www.baseballprospectus.com/player/101060/antonio-senzatela/"),
     ]
+    if ctx["wbc"].get(y):
+        refs.append(("MLB Stats API（WBC・強化試合の記録）", "https://statsapi.mlb.com/api/v1/people/%d/stats?stats=gameLog&group=pitching&season=%d&sportId=51&gameType=E,F,D,L,W" % (PID, y)))
     body.append('<section class="refs" id="refs" aria-label="出典"><h2 class="section">出典</h2><ol class="ref-list">' + "".join(
         '<li id="ref-%d"><span class="ref-num">※%d</span><span class="ref-body"><a href="%s">%s</a><span class="ref-url">%s</span></span></li>' % (
             i + 1, i + 1, esc(u), esc(l), esc(re.sub(r"^https?://(www\.)?", "", u))) for i, (l, u) in enumerate(refs)) + "</ol></section>")
@@ -417,7 +435,7 @@ def head_template(ver):
 
 def main():
     ver = load_version()
-    yby, logs, sched = fetch()
+    yby, logs, sched, wbc = fetch()
     lines = {}
     for s in yby:
         y = int(s["season"])
@@ -429,8 +447,9 @@ def main():
         else:  # 合計を最後に
             lines[y].sort(key=lambda x: x[0] == "合計")
     games = {y: build_games(y, logs[y], sched) for y in YEARS}
+    wbcg = {y: build_games(y, wbc[y], sched, True)[1] for y in YEARS}
     metrics_ = json.load(open(os.path.join(ROOT, "data", "season-metrics.json"), encoding="utf-8"))
-    ctx = dict(ver=ver, head=head_template(ver), lines=lines, games=games, metrics=metrics_,
+    ctx = dict(wbc=wbcg, ver=ver, head=head_template(ver), lines=lines, games=games, metrics=metrics_,
                ex_p=excerpts("pitching.html"), ex_b=excerpts("biography.html"))
     update_index(ctx)
     for y in YEARS:
