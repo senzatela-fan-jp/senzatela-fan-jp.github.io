@@ -13,6 +13,30 @@ window.SITE_DATA = window.SITE_DATA || {};
 
 window.SITE_DATA.news = [
   {
+    date: "2026-07-09",
+    lang: "ja",
+    source: "Full-Count",
+    title: "「いつか絶対に日本で」 センザテーラが魅了される理由…心に響いた菅野智之からの言葉、オリ助っ人との交流",
+    summary: "菅野投手への尊敬や、いつか日本でプレーしたいという夢を語ったインタビュー。",
+    url: "https://full-count.jp/2026/07/09/post1987467/"
+  },
+  {
+    date: "2026-07-08",
+    lang: "ja",
+    source: "Full-Count",
+    title: "弱小球団に「残りたいか？」…日本で話題のセンザテーラに直撃 迷いなかった5年契約、“育ての親”への思いと本音",
+    summary: "16歳から育ったロッキーズへの思いと、5年契約を迷わず結んだ理由。",
+    url: "https://full-count.jp/2026/07/08/post1987071/"
+  },
+  {
+    date: "2026-05-26",
+    lang: "ja",
+    source: "Full-Count",
+    title: "日本での“狂気的な人気”は「ああ、知ってるよ！」 15敗＆防御率6.65から“別人覚醒”…センザテーラが異国に送る感謝",
+    summary: "日本での人気を本人も知っていた。菅野投手から教わったという、日本のファンへの感謝。",
+    url: "https://full-count.jp/2026/05/26/post1967415/"
+  },
+  {
     date: "2026-12-03",
     lang: "en",
     source: "Yahoo Sports／Purple Row",
