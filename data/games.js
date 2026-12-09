@@ -124,7 +124,8 @@ window.SITE_DATA.games = [
  *   round  : "NLDS第1戦" "ワールドシリーズ第3戦" など
  *   memo   : ひとこと
  *   sources: 出典 [{ label, url }, ...]
- * 報道で確認できなかった数字は null（→「—」）にしています。分かったら書き足してください。
+ * 各試合の数字は ESPN・FOX Sports のゲームログ（検索結果で確認）によります。
+ * 確認できなかった数字は null（→「—」）にしています。
  */
 window.SITE_DATA.postseason = [
   {
@@ -132,13 +133,14 @@ window.SITE_DATA.postseason = [
     round: "NLDS第1戦",
     opponent: "SD",
     home: true,
-    result: "○",
+    result: "○3-2",
     decision: null,
-    IP: null, H: null, R: 0, ER: 0, HR: null, BB: null, SO: null,
-    pitches: null,
-    memo: "先発ミジオロウスキーの後を継いだ救援5人で計5回無失点。チームは勝利。",
+    IP: "0.2", H: 2, R: 0, ER: 0, HR: 0, BB: 1, SO: 0,
+    pitches: 11,
+    memo: "先発ミジオロウスキーの後を継いだ救援5人で計5回無失点。7回にW.コントレラスの勝ち越し弾が出て勝利。",
     sources: [
       { label: "MLB.com", url: "https://www.mlb.com/news/brewers-win-nlds-game-1-2026" },
+      { label: "FOX6", url: "https://fox6now.com/sports/brewers-score-nlds-saturday-100326" },
       { label: "Reviewing the Brew", url: "https://reviewingthebrew.com/winners-and-losers-from-games-1-and-2-of-brewers-padres-nlds-matchup-01m469axm0cj" }
     ]
   },
@@ -149,8 +151,8 @@ window.SITE_DATA.postseason = [
     home: false,
     result: "●3-4",
     decision: null,
-    IP: null, H: null, R: 1, ER: 0, HR: null, BB: null, SO: null,
-    pitches: null,
+    IP: "1.0", H: 1, R: 1, ER: 0, HR: null, BB: 0, SO: 1,
+    pitches: 14,
     memo: "自責点のつかない1失点。NLDSは2登板で計1回2/3。リーグ優勝決定シリーズ（NLCS）では登板なし。",
     sources: [
       { label: "Yahoo Sports", url: "https://sports.yahoo.com/articles/brewers-vs-padres-live-updates-230056911.html" },
@@ -164,9 +166,9 @@ window.SITE_DATA.postseason = [
     home: false,
     result: "○10-1",
     decision: null,
-    IP: "2.0", H: null, R: 0, ER: 0, HR: null, BB: null, SO: null,
-    pitches: null,
-    memo: "2イニングを無失点。チームは3連勝で王手。",
+    IP: "2.0", H: 0, R: 0, ER: 0, HR: 0, BB: 0, SO: 1,
+    pitches: 26,
+    memo: "2イニングを無安打無失点。チームは3連勝で王手。",
     sources: [
       { label: "Baseball Almanac（ボックススコア）", url: "https://www.baseball-almanac.com/box-scores/boxscore.php?boxid=202610260TBR" },
       { label: "Yahoo Sports", url: "https://sports.yahoo.com/articles/antonio-senzatelas-stunning-turnaround-since-140005639.html" }
@@ -179,11 +181,12 @@ window.SITE_DATA.postseason = [
     home: false,
     result: "●3-4(延長12回)",
     decision: null,
-    IP: null, H: null, R: null, ER: 0, HR: null, BB: null, SO: null,
-    pitches: null,
-    memo: "延長戦で救援。12回裏は先頭打者が失策で出塁したところで交代し、チームはサヨナラ負け。",
+    IP: "0.2", H: 0, R: 1, ER: 0, HR: 0, BB: 1, SO: 1,
+    pitches: 18,
+    memo: "11回途中から登板し、ウォールズを三振、ディアスに四球でこの回を締める。12回裏は先頭カミネロが遊撃手の送球エラーで出塁したところで交代。その走者が還り、自責点のつかない1失点に。チームはサヨナラ負け。",
     sources: [
       { label: "Yahoo Sports", url: "https://sports.yahoo.com/articles/brewers-t-close-world-series-044236926.html" },
+      { label: "Brewer Fanatic", url: "https://brewerfanatic.com/news-rumors/milwaukee-brewers/this-time-it-was-the-brewers-with-the-rare-miscues-costing-a-chance-to-sweep-the-world-series-r5192/" },
       { label: "MLB.com", url: "https://www.mlb.com/news/rays-win-world-series-game-4-2026" }
     ]
   }
@@ -191,8 +194,10 @@ window.SITE_DATA.postseason = [
 
 // ポストシーズン通算（報道ベース）
 window.SITE_DATA.postseasonSummary = {
-  text: "ポストシーズンは4試合に登板し、計4回1/3を自責点0。ブルワーズは第5戦でレイズを下し、球団史上初のワールドシリーズ制覇（4勝1敗）を果たしました。",
+  text: "ポストシーズンは4試合に登板し、計4回1/3、被安打3、失点2（自責点0）、与四球2、奪三振3、球数69。ブルワーズは第5戦でレイズを下し、球団史上初のワールドシリーズ制覇（4勝1敗）を果たしました。",
   sources: [
+    { label: "ESPN 2026年ゲームログ（ポストシーズンの各試合の数字）", url: "https://www.espn.com/mlb/player/gamelog/_/id/33750/antonio-senzatela" },
+    { label: "FOX Sports ゲームログ", url: "https://www.foxsports.com/mlb/antonio-senzatela-player-game-log" },
     { label: "Yahoo Sports（SI）", url: "https://sports.yahoo.com/articles/antonio-senzatelas-stunning-turnaround-since-140005639.html" },
     { label: "MiLB.com", url: "https://www.milb.com/spokane/news/antonio-senzatela-wins-world-series-with-brewers" },
     { label: "Last Word on Sports", url: "https://lastwordonsports.com/baseball/2026/10/30/antonio-senzatela-title/" }
