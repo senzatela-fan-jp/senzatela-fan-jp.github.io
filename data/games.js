@@ -223,70 +223,91 @@ window.SITE_DATA.gameLogLinks = [
 // date は表示用の文字列（日付が特定できないものもあるため）
 window.SITE_DATA.notableGames = [
   {
-    "date": "3月下旬",
+    "date": "2026-03-29",
     "opponent": "MIA",
-    "home": true,
+    "home": false,
     "result": "●3-4",
-    "decision": null,
+    "decision": "ホールド",
     "IP": "2.2",
-    "H": "1",
-    "R": "0",
-    "SO": "3",
-    "memo": "今季初登板。リリーフで3イニング近いロングリリーフ。",
+    "H": 1,
+    "R": 0,
+    "SO": 3,
+    "memo": "今季初登板。敵地マイアミで3イニング近いロングリリーフ。",
     "sources": [
       {
         "label": "MLB.com",
         "url": "https://www.mlb.com/news/antonio-senzatela-rockies-lose-opening-series-vs-marlins"
+      },
+      {
+        "label": "MLB Stats API（試合別投球記録）",
+        "url": "https://statsapi.mlb.com/api/v1/people/622608/stats?stats=gameLog&group=pitching&season=2026"
       }
-    ]
+    ],
+    "ER": 0,
+    "BB": 1,
+    "pitches": 43
   },
   {
-    "date": "4月7日",
+    "date": "2026-04-07",
     "opponent": "HOU",
     "home": true,
-    "result": "○",
-    "decision": "初セーブ",
+    "result": "○5-1",
+    "decision": "セーブ(1)",
     "IP": "2.2",
-    "H": "0",
-    "R": "0",
-    "SO": "3",
+    "H": 0,
+    "R": 0,
+    "SO": 3,
     "memo": "打者8人を完全に抑え、メジャー10年目で初セーブ。",
     "sources": [
       {
         "label": "CBS Sports",
         "url": "https://sportsfly.cbsistatic.com/fantasy/baseball/news/rockies-antonio-senzatela-records-first-career-save"
+      },
+      {
+        "label": "MLB Stats API（試合別投球記録）",
+        "url": "https://statsapi.mlb.com/api/v1/people/622608/stats?stats=gameLog&group=pitching&season=2026"
       }
-    ]
+    ],
+    "ER": 0,
+    "BB": 0,
+    "pitches": 26
   },
   {
-    "date": "4月中旬（日曜）",
+    "date": "2026-04-19",
     "opponent": "LAD",
     "home": true,
     "result": "○9-6",
-    "decision": "今季初勝利",
-    "IP": null,
-    "H": null,
-    "R": "1",
-    "SO": null,
+    "decision": "勝(1-0)",
+    "IP": "2.0",
+    "H": 3,
+    "R": 1,
+    "SO": 2,
     "memo": "今季初失点を喫したが初勝利。試合後の時点で14回1/3・防御率0.63。",
     "sources": [
       {
         "label": "FantasyPros",
         "url": "https://www.fantasypros.com/mlb/news/581585/antonio-senzatela-picks-up-win-sunday-despite-allowing-first-run.php"
+      },
+      {
+        "label": "MLB Stats API（試合別投球記録）",
+        "url": "https://statsapi.mlb.com/api/v1/people/622608/stats?stats=gameLog&group=pitching&season=2026"
       }
-    ]
+    ],
+    "ER": 1,
+    "BB": 0,
+    "pitches": 31
   },
   {
-    "date": "4月24日",
+    "date": "2026-04-24",
     "opponent": "NYM",
     "home": false,
     "result": "○4-3",
     "decision": "セーブ(2)",
     "IP": "1.2",
-    "H": null,
-    "R": "0",
-    "SO": "1",
-    "memo": "最後の5アウト。最後は98マイルで空振り三振。※日付は資料によって25日。",
+    "H": 0,
+    "R": 0,
+    "SO": 1,
+    "memo": "最後の5アウト。最後は98マイルで空振り三振。日本時間では25日の試合です。",
     "sources": [
       {
         "label": "MLB.com",
@@ -295,37 +316,51 @@ window.SITE_DATA.notableGames = [
       {
         "label": "FantasyPros",
         "url": "https://www.fantasypros.com/mlb/news/582452/antonio-senzatela-picks-up-second-save-season.php"
+      },
+      {
+        "label": "MLB Stats API（試合別投球記録）",
+        "url": "https://statsapi.mlb.com/api/v1/people/622608/stats?stats=gameLog&group=pitching&season=2026"
       }
-    ]
+    ],
+    "ER": 0,
+    "BB": 0,
+    "pitches": 10
   },
   {
-    "date": "5月16日",
+    "date": "2026-05-16",
     "opponent": "ARI",
     "home": true,
     "result": "○4-2",
     "decision": "セーブ(3)",
     "IP": "1.0",
-    "H": "1",
-    "R": "0",
-    "SO": "1",
+    "H": 1,
+    "R": 0,
+    "SO": 1,
     "memo": "3度目のセーブ機会もすべて成功。この時点で28回1/3・防御率1.27。",
     "sources": [
       {
         "label": "CBS Sports",
         "url": "https://scoutfly.cbsistatic.com/fantasy/baseball/news/rockies-antonio-senzatela-notches-third-save/"
+      },
+      {
+        "label": "MLB Stats API（試合別投球記録）",
+        "url": "https://statsapi.mlb.com/api/v1/people/622608/stats?stats=gameLog&group=pitching&season=2026"
       }
-    ]
+    ],
+    "ER": 0,
+    "BB": 1,
+    "pitches": 27
   },
   {
-    "date": "8月4日",
+    "date": "2026-08-04",
     "opponent": "PIT",
     "home": true,
     "result": "○4-2",
-    "decision": null,
+    "decision": "ホールド",
     "IP": "1.0",
-    "H": null,
-    "R": "0",
-    "SO": null,
+    "H": 0,
+    "R": 0,
+    "SO": 0,
     "memo": "ブルワーズ移籍後の初登板。シンカー中心で無失点。",
     "sources": [
       {
@@ -335,7 +370,14 @@ window.SITE_DATA.notableGames = [
       {
         "label": "CBS Sports",
         "url": "https://www.cbssports.com/mlb/gametracker/recap/MLB_20260804_PIT@MIL/"
+      },
+      {
+        "label": "MLB Stats API（試合別投球記録）",
+        "url": "https://statsapi.mlb.com/api/v1/people/622608/stats?stats=gameLog&group=pitching&season=2026"
       }
-    ]
+    ],
+    "ER": 0,
+    "BB": 1,
+    "pitches": 16
   }
 ];

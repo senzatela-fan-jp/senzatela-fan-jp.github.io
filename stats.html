@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Shippori+Mincho+B1:wght@700;800&display=swap">
-<link rel="stylesheet" href="assets/style.css?v=20261209k">
+<link rel="stylesheet" href="assets/style.css?v=20261209l">
 </head>
 <body data-page="stats">
 <main class="wrap bio">
@@ -30,7 +30,7 @@
 <header class="page-head">
 <p class="page-kicker"><b>04</b>Year by Year</p>
 <h1 class="page-title">年度別成績</h1>
-<p class="page-lead">メジャーとマイナーの年度別成績です。「—」は出典で確認できなかった項目です。スマホでは表を横にスクロールできます（年と球団の列は固定表示）。</p>
+<p class="page-lead">メジャーとマイナーの年度別成績です。スマホでは表を横にスクロールできます（年と球団の列は固定表示）。</p>
 </header>
 
 <h2 class="section" id="mlb">メジャー</h2>
@@ -74,20 +74,49 @@
 </div>
 
 <h2 class="section" id="minors">マイナー</h2>
-<p class="note">分かっている範囲で載せています。</p>
+<p class="note">MLB公式の記録（MLB Stats API）による年度別成績です<sup class="ref"><a href="#ref-6">※6</a></sup>。当時の評価やリーグでの順位は、Purple Row<sup class="ref"><a href="#ref-2">※2</a></sup>やMinor League Ball<sup class="ref"><a href="#ref-3">※3</a></sup>などを参考にしています。2013年はドミニカ共和国のサマーリーグ（DSL）とトライシティの2チームで投げています。</p>
+<h3 class="table-title">メジャー昇格まで（2012〜2016年）</h3>
 <div class="table-scroll">
 <table class="col2-left">
-<thead><tr><th>年</th><th>所属（クラス）</th><th>勝敗</th><th>防御率</th><th>先発</th><th>投球回</th><th>奪三振</th><th>出典</th></tr></thead>
+<thead><tr><th>年</th><th>所属（クラス）</th><th>登板</th><th>先発</th><th>勝敗</th><th>防御率</th><th>投球回</th><th>被安打</th><th>与四球</th><th>奪三振</th><th>WHIP</th></tr></thead>
 <tbody>
-<tr><td>2012</td><td>DSLロッキーズ</td><td>—</td><td>0.72</td><td>—</td><td>62.2</td><td>—</td><td class="wrap-cell"><sup class="ref"><a href="#ref-2">※2</a></sup></td></tr>
-<tr><td>2013</td><td>トライシティ（A-）</td><td>—</td><td>3.83</td><td>8</td><td>—</td><td>—</td><td class="wrap-cell"><sup class="ref"><a href="#ref-2">※2</a></sup><sup class="ref"><a href="#ref-3">※3</a></sup></td></tr>
-<tr><td>2014</td><td>アッシュビル（A）</td><td>15-2</td><td>3.12<sup>注2</sup></td><td>26</td><td>144.1</td><td>—</td><td class="wrap-cell"><sup class="ref"><a href="#ref-3">※3</a></sup></td></tr>
-<tr><td>2015</td><td>モデスト（A+）</td><td>9-9</td><td>2.51<sup>注3</sup></td><td>—</td><td>154</td><td>143</td><td class="wrap-cell"><sup class="ref"><a href="#ref-4">※4</a></sup></td></tr>
-<tr><td>2016</td><td>ハートフォード（AA）</td><td>4-1</td><td>1.82</td><td>7</td><td>—</td><td>—</td><td class="wrap-cell"><sup class="ref"><a href="#ref-5">※5</a></sup></td></tr>
+<tr><td>2012</td><td>DSLロッキーズ（ルーキー）</td><td>13</td><td>12</td><td>5-2</td><td>0.72</td><td>62.2</td><td>40</td><td>14</td><td>35</td><td>0.86</td></tr>
+<tr><td>2013</td><td>DSLロッキーズ（ルーキー）</td><td>8</td><td>8</td><td>6-1</td><td>1.76</td><td>51.0</td><td>32</td><td>3</td><td>46</td><td>0.69</td></tr>
+<tr><td>2013</td><td>トライシティ（A-）</td><td>8</td><td>8</td><td>2-4</td><td>3.83</td><td>42.1</td><td>48</td><td>13</td><td>20</td><td>1.44</td></tr>
+<tr><td>2014</td><td>アッシュビル（A）</td><td>26</td><td>26</td><td>15-2</td><td>3.11</td><td>144.2</td><td>134</td><td>36</td><td>89</td><td>1.18</td></tr>
+<tr><td>2015</td><td>モデスト（A+）</td><td>26</td><td>26</td><td>9-9</td><td>2.51</td><td>154.0</td><td>131</td><td>33</td><td>143</td><td>1.06</td></tr>
+<tr><td>2016</td><td>ハートフォード（AA）</td><td>7</td><td>7</td><td>4-1</td><td>1.82</td><td>34.2</td><td>27</td><td>9</td><td>27</td><td>1.04</td></tr>
 </tbody>
 </table>
 </div>
-<p class="note table-note">注2：2014年の防御率は、資料によっては3.11としているものもあります。<br>注3：2015年の防御率2.51はリーグ1位でした。</p>
+<p class="note table-note">2012〜2016年の合計は41勝19敗。注2：2014年は投球回を144回1/3、防御率を3.12とする資料もあります。注3：2015年の防御率2.51はカリフォルニアリーグ1位でした<sup class="ref"><a href="#ref-4">※4</a></sup>。</p>
+<h3 class="table-title">メジャー昇格後のマイナー登板（調整・リハビリ）</h3>
+<div class="table-scroll">
+<table class="col2-left">
+<thead><tr><th>年</th><th>所属（クラス）</th><th>登板</th><th>先発</th><th>勝敗</th><th>防御率</th><th>投球回</th><th>被安打</th><th>与四球</th><th>奪三振</th><th>WHIP</th></tr></thead>
+<tbody>
+<tr><td>2017</td><td>アルバカーキ（AAA）</td><td>1</td><td>1</td><td>0-0</td><td>2.70</td><td>3.1</td><td>4</td><td>1</td><td>2</td><td>1.50</td></tr>
+<tr><td>2018</td><td>アルバカーキ（AAA）</td><td>8</td><td>8</td><td>3-1</td><td>2.15</td><td>37.2</td><td>29</td><td>12</td><td>42</td><td>1.09</td></tr>
+<tr><td>2019</td><td>アルバカーキ（AAA）</td><td>7</td><td>7</td><td>1-1</td><td>5.77</td><td>34.1</td><td>45</td><td>10</td><td>12</td><td>1.60</td></tr>
+<tr><td>2021</td><td>ACLロッキーズ（ルーキー）</td><td>1</td><td>1</td><td>0-0</td><td>0.00</td><td>4.0</td><td>3</td><td>0</td><td>3</td><td>0.75</td></tr>
+<tr><td>2022</td><td>アルバカーキ（AAA）</td><td>2</td><td>2</td><td>1-0</td><td>5.00</td><td>9.0</td><td>12</td><td>2</td><td>0</td><td>1.56</td></tr>
+<tr><td>2023</td><td>アルバカーキ（AAA）</td><td>2</td><td>2</td><td>0-1</td><td>9.95</td><td>6.1</td><td>13</td><td>3</td><td>7</td><td>2.53</td></tr>
+<tr><td>2024</td><td>スポケーン（A+）</td><td>2</td><td>2</td><td>0-0</td><td>3.38</td><td>5.1</td><td>4</td><td>2</td><td>5</td><td>1.13</td></tr>
+<tr><td>2024</td><td>ハートフォード（AA）</td><td>3</td><td>3</td><td>0-1</td><td>6.17</td><td>11.2</td><td>12</td><td>2</td><td>13</td><td>1.20</td></tr>
+</tbody>
+</table>
+</div>
+<p class="note table-note">2017〜2019年は主に調整のための登板、2021年以降は主にけがからのリハビリ登板です。</p>
+<h3 class="table-title">ベネズエラ・ウィンターリーグ（LVBP）</h3>
+<div class="table-scroll">
+<table class="col2-left">
+<thead><tr><th>年</th><th>所属（クラス）</th><th>登板</th><th>先発</th><th>勝敗</th><th>防御率</th><th>投球回</th><th>被安打</th><th>与四球</th><th>奪三振</th><th>WHIP</th></tr></thead>
+<tbody>
+<tr><td>2015</td><td>マガジャネス</td><td>5</td><td>5</td><td>1-0</td><td>2.82</td><td>22.1</td><td>27</td><td>2</td><td>8</td><td>1.30</td></tr>
+</tbody>
+</table>
+</div>
+<p class="note table-note">地元バレンシアのナベガンテス・デル・マガジャネスで投げた唯一のシーズン（2015-16年）です<sup class="ref"><a href="#ref-7">※7</a></sup>。</p>
 
 <div class="card">
 <p style="margin:0">数字は公式記録と異なる場合があります。最新はBaseball-Reference<sup class="ref"><a href="#ref-1">※1</a></sup>で確認してください。</p>
@@ -102,8 +131,10 @@
 <li id="ref-3"><span class="ref-num">※3</span><span class="ref-body"><a href="https://www.minorleagueball.com/2017/5/4/15542438/mlb-rookie-profile-antonio-senzatela-rhp-colorado-rockies">Minor League Ball</a><span class="ref-url">minorleagueball.com/2017/5/4/15542438/mlb-rookie-profile-antonio-senzatela-rhp-colorado-rockies</span></span></li>
 <li id="ref-4"><span class="ref-num">※4</span><span class="ref-body"><a href="https://www.mlb.com/press-release/rockies-name-winners-of-2015-minor-league-player-development-awards-169643254">ロッキーズ球団発表</a><span class="ref-url">mlb.com/press-release/rockies-name-winners-of-2015-minor-league-player-development-awards-169643254</span></span></li>
 <li id="ref-5"><span class="ref-num">※5</span><span class="ref-body"><a href="https://www.baseball-reference.com/bullpen/Antonio_Senzatela">BR Bullpen</a><span class="ref-url">baseball-reference.com/bullpen/Antonio_Senzatela</span></span></li>
+<li id="ref-6"><span class="ref-num">※6</span><span class="ref-body"><a href="https://statsapi.mlb.com/api/v1/people/622608/stats?stats=yearByYear&amp;group=pitching&amp;sportId=11,12,13,14,15,16,17">MLB Stats API（マイナー・ウィンターリーグ年度別成績）</a><span class="ref-url">statsapi.mlb.com/api/v1/people/622608/stats</span></span></li>
+<li id="ref-7"><span class="ref-num">※7</span><span class="ref-body"><a href="https://elemergente.com/2025/03/antonio-senzatela-se-alista-en-el-magallanes-soy-magallanero-muerte.html">El Emergente（2025年3月、スペイン語）</a><span class="ref-url">elemergente.com/2025/03/antonio-senzatela-se-alista-en-el-magallanes-soy-magallanero-muerte.html</span></span></li>
 </ol>
 </section>
 </main>
-<script src="assets/app.js?v=20261209k"></script>
+<script src="assets/app.js?v=20261209l"></script>
 </body></html>
