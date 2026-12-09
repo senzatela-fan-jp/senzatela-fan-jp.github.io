@@ -722,3 +722,46 @@ sup.ref a:hover { text-decoration: underline; }
 .callout a:hover { background: #efece4; }
 .callout b { display: block; font-family: var(--font-head); font-size: 1.1rem; }
 .chart .leader { stroke: var(--muted); stroke-width: 1; }
+
+/* ============================================================
+   人柄（personality.html）・ゆかりの地（places.html）
+   ============================================================ */
+.traits { list-style: none; margin: 24px 0 8px; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 2px solid var(--ink); }
+.traits li { padding: 14px 16px 14px 0; border-bottom: 1px solid var(--rule); }
+.traits li:not(:nth-child(3n+1)) { padding-left: 16px; border-left: 1px solid var(--rule); }
+.traits b { display: block; font-family: var(--font-head); font-size: 1.15rem; }
+.traits span { font-size: .84rem; color: var(--muted); }
+.nicknames { margin: 14px 0 0; border-top: 1px solid var(--ink); }
+.nicknames div { display: grid; grid-template-columns: 11rem 1fr; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+.nicknames dt { font-family: var(--font-head); font-weight: 800; font-size: 1.12rem; }
+.nicknames dd { margin: 0; line-height: 1.85; font-size: .95rem; }
+.quote { margin: 18px 0 22px; padding: 4px 0 4px 22px; border-left: 3px solid var(--accent); max-width: 44em; }
+.quote p { margin: 0; font-family: var(--font-head); font-weight: 700; font-size: 1.32rem; line-height: 1.6; }
+.quote p::before { content: "「"; margin-left: -.5em; }
+.quote p::after { content: "」"; }
+.quote-orig { display: block; margin-top: 6px; font-size: .84rem; font-style: italic; color: var(--muted); }
+.quote footer { margin-top: 6px; font-size: .8rem; color: var(--muted); }
+.quote footer::before { content: "— "; }
+.route { list-style: none; margin: 28px 0 0; padding: 0; display: flex; flex-wrap: wrap; border-top: 2px solid var(--ink); border-bottom: 1px solid var(--ink); }
+.route li { flex: 1 1 8.5em; border-right: 1px solid var(--rule); }
+.route li:last-child { border-right: 0; }
+.route a { display: block; padding: 10px 10px 10px 12px; text-decoration: none; color: var(--muted); font-family: var(--font-num); font-weight: 600; font-size: .95rem; position: relative; }
+.route a::before { content: ""; position: absolute; left: 0; top: 16px; width: 6px; height: 6px; background: var(--accent); }
+.route b { display: block; font-family: var(--font-body); font-size: .88rem; color: var(--ink); }
+.places { border-top: 1px solid var(--ink); }
+.place { display: grid; grid-template-columns: 9.5em minmax(0, 1fr); gap: 0 24px; padding: 22px 0; border-bottom: 1px solid var(--rule); }
+.place-years { margin: 2px 0 0; font-family: var(--font-num); font-weight: 700; font-size: 1.15rem; color: var(--accent); }
+.place h3 { margin: 0 0 6px; font-family: var(--font-head); font-size: 1.4rem; }
+.place h3 span { margin-left: 12px; font-family: var(--font-body); font-size: .8rem; font-weight: 700; color: var(--muted); letter-spacing: .04em; }
+.place p { margin: 0 0 10px; line-height: 1.9; max-width: 42em; }
+.place .photo { margin-top: 12px; max-width: 640px; }
+@media (max-width: 760px) {
+  .traits { grid-template-columns: 1fr 1fr; }
+  .traits li:not(:nth-child(3n+1)) { padding-left: 0; border-left: 0; }
+  .traits li:nth-child(even) { padding-left: 14px; border-left: 1px solid var(--rule); }
+  .nicknames div { grid-template-columns: 1fr; gap: 4px; }
+  .place { grid-template-columns: 1fr; }
+  .quote p { font-size: 1.15rem; }
+}
+.callout-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+@media (max-width: 640px) { .callout-pair { grid-template-columns: 1fr; } }
