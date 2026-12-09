@@ -196,7 +196,7 @@ window.SITE_DATA.postseason = [
 
 // ポストシーズン通算（報道ベース）
 window.SITE_DATA.postseasonSummary = {
-  text: "ポストシーズンは4試合に登板し、計4回1/3、被安打3、失点2（自責点0）、与四球2、奪三振3、球数69。ブルワーズは第5戦でレイズを下し、球団史上初のワールドシリーズ制覇（4勝1敗）を果たしました。",
+  text: "4試合で自責点0。リーグ優勝決定シリーズ（NLCS）では登板がありませんでした。ブルワーズは第5戦でレイズを下し、球団史上初のワールドシリーズ制覇（4勝1敗）を果たしました。",
   sources: [
     { label: "ESPN 2026年ゲームログ（ポストシーズンの各試合の数字）", url: "https://www.espn.com/mlb/player/gamelog/_/id/33750/antonio-senzatela" },
     { label: "FOX Sports ゲームログ", url: "https://www.foxsports.com/mlb/antonio-senzatela-player-game-log" },
@@ -217,4 +217,125 @@ window.SITE_DATA.gameLogLinks = [
   { label: "Baseball-Reference 2026年ゲームログ（全登板）", url: "https://www.baseball-reference.com/players/gl.fcgi?id=senzaan01&t=p&year=2026" },
   { label: "MLB.com 選手ページ（Game Log）", url: "https://www.mlb.com/player/antonio-senzatela-622608" },
   { label: "スポーツナビ 選手ページ（日本語）", url: "https://baseball.yahoo.co.jp/mlb/player/2100072/top" }
+];
+
+// 2026年の注目の登板（直近10試合より前。報道で確認できた項目のみ。null は未確認）
+// date は表示用の文字列（日付が特定できないものもあるため）
+window.SITE_DATA.notableGames = [
+  {
+    "date": "3月下旬",
+    "opponent": "MIA",
+    "home": true,
+    "result": "●3-4",
+    "decision": null,
+    "IP": "2.2",
+    "H": "1",
+    "R": "0",
+    "SO": "3",
+    "memo": "今季初登板。リリーフで3イニング近いロングリリーフ。",
+    "sources": [
+      {
+        "label": "MLB.com",
+        "url": "https://www.mlb.com/news/antonio-senzatela-rockies-lose-opening-series-vs-marlins"
+      }
+    ]
+  },
+  {
+    "date": "4月7日",
+    "opponent": "HOU",
+    "home": true,
+    "result": "○",
+    "decision": "初セーブ",
+    "IP": "2.2",
+    "H": "0",
+    "R": "0",
+    "SO": "3",
+    "memo": "打者8人を完全に抑え、メジャー10年目で初セーブ。",
+    "sources": [
+      {
+        "label": "CBS Sports",
+        "url": "https://sportsfly.cbsistatic.com/fantasy/baseball/news/rockies-antonio-senzatela-records-first-career-save"
+      }
+    ]
+  },
+  {
+    "date": "4月中旬（日曜）",
+    "opponent": "LAD",
+    "home": true,
+    "result": "○9-6",
+    "decision": "今季初勝利",
+    "IP": null,
+    "H": null,
+    "R": "1",
+    "SO": null,
+    "memo": "今季初失点を喫したが初勝利。試合後の時点で14回1/3・防御率0.63。",
+    "sources": [
+      {
+        "label": "FantasyPros",
+        "url": "https://www.fantasypros.com/mlb/news/581585/antonio-senzatela-picks-up-win-sunday-despite-allowing-first-run.php"
+      }
+    ]
+  },
+  {
+    "date": "4月24日",
+    "opponent": "NYM",
+    "home": false,
+    "result": "○4-3",
+    "decision": "セーブ(2)",
+    "IP": "1.2",
+    "H": null,
+    "R": "0",
+    "SO": "1",
+    "memo": "最後の5アウト。最後は98マイルで空振り三振。※日付は資料によって25日。",
+    "sources": [
+      {
+        "label": "MLB.com",
+        "url": "https://www.mlb.com/rockies/news/michael-lorenzen-goes-7-innings-in-rockies-win-over-mets"
+      },
+      {
+        "label": "FantasyPros",
+        "url": "https://www.fantasypros.com/mlb/news/582452/antonio-senzatela-picks-up-second-save-season.php"
+      }
+    ]
+  },
+  {
+    "date": "5月16日",
+    "opponent": "ARI",
+    "home": true,
+    "result": "○4-2",
+    "decision": "セーブ(3)",
+    "IP": "1.0",
+    "H": "1",
+    "R": "0",
+    "SO": "1",
+    "memo": "3度目のセーブ機会もすべて成功。この時点で28回1/3・防御率1.27。",
+    "sources": [
+      {
+        "label": "CBS Sports",
+        "url": "https://scoutfly.cbsistatic.com/fantasy/baseball/news/rockies-antonio-senzatela-notches-third-save/"
+      }
+    ]
+  },
+  {
+    "date": "8月4日",
+    "opponent": "PIT",
+    "home": true,
+    "result": "○4-2",
+    "decision": null,
+    "IP": "1.0",
+    "H": null,
+    "R": "0",
+    "SO": null,
+    "memo": "ブルワーズ移籍後の初登板。シンカー中心で無失点。",
+    "sources": [
+      {
+        "label": "MLB.com",
+        "url": "https://www.mlb.com/brewers/news/dustin-may-joins-brewers-rotation-after-trade-deadline-move"
+      },
+      {
+        "label": "CBS Sports",
+        "url": "https://www.cbssports.com/mlb/gametracker/recap/MLB_20260804_PIT@MIL/"
+      }
+    ]
+  }
 ];
