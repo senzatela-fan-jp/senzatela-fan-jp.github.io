@@ -66,9 +66,9 @@
           '<a class="brand" href="index.html" aria-label="センザテーラ応援サイト（非公式ファンサイト）トップページへ">' +
             // オリジナルのエンブレム（白の横長バッジに赤の「SENZA」）
             '<svg class="brand-emblem" viewBox="0 0 96 40" aria-hidden="true" focusable="false">' +
-              '<rect x="0.5" y="0.5" width="95" height="39" rx="7" fill="#fff"/>' +
-              '<text x="48" y="30" text-anchor="middle" fill="#bf0d3e" font-family="Oswald, \'Barlow Condensed\', \'Arial Narrow\', sans-serif" ' +
-                'font-weight="700" font-size="26" textLength="74" lengthAdjust="spacingAndGlyphs">SENZA</text>' +
+              '<rect x="0.5" y="0.5" width="95" height="39" rx="8" fill="#ffc52f"/>' +
+              '<text x="48" y="30.5" text-anchor="middle" fill="#0a1a33" font-family="\'Barlow Condensed\', Oswald, \'Arial Narrow\', sans-serif" ' +
+                'font-weight="800" font-size="28" textLength="76" lengthAdjust="spacingAndGlyphs">SENZA</text>' +
             "</svg>" +
             '<span class="brand-name">センザテーラ応援サイト</span>' +
             '<span class="brand-tag">UNOFFICIAL FAN SITE / JAPAN</span>' +
