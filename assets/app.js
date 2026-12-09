@@ -46,6 +46,15 @@
     return out;
   }
   function byDateDesc(a, b) { return String(b.date).localeCompare(String(a.date)); }
+  function newsCard(n) {
+    return '<li class="news-item lang-' + esc(n.lang) + '">' +
+      '<div class="news-meta"><span class="badge lang">' + (n.lang === "ja" ? "日本語" : "英語") + "</span>" +
+        "<time>" + formatDate(n.date) + "</time>" +
+        '<span class="news-source">' + esc(n.source) + "</span></div>" +
+      '<h3><a class="news-link" href="' + esc(n.url) + '" target="_blank" rel="noopener">' + esc(n.title) + "</a></h3>" +
+      "<p>" + esc(n.summary) + "</p>" +
+      '<span class="news-go" aria-hidden="true">記事を読む ↗</span></li>';
+  }
 
   // ---------- 共通レイアウト ----------
   function renderLayout() {
@@ -132,6 +141,11 @@
         "</figure>";
     }
 
+    var latest = $("latest-news");
+    if (latest && D.news) {
+      latest.innerHTML = '<ul class="news-list">' + D.news.slice().sort(byDateDesc).slice(0, 3).map(newsCard).join("") + "</ul>";
+    }
+
     $("profile").innerHTML =
       '<div class="profile-top">' + headshot +
       '<dl class="profile-list">' +
@@ -202,19 +216,22 @@
     var postEl = $("postseason-table");
     if (postEl) {
       var pcols = ["IP", "H", "R", "ER", "HR", "BB", "SO", "pitches"];
-      var phead = ["日付", "試合", "相手", "結果", "投球回", "被安打", "失点", "自責点", "被本塁打", "与四球", "奪三振", "球数", "メモ・出典"];
-      postEl.innerHTML = '<table class="stats-table games-table sticky1"><thead><tr>' + phead.map(function (h) { return '<th scope="col">' + h + "</th>"; }).join("") + "</tr></thead><tbody>" +
+      var phead = ["日付", "試合", "相手", "結果", "投球回", "被安打", "失点", "自責点", "被本塁打", "与四球", "奪三振", "球数"];
+      var ncol = phead.length;
+      postEl.innerHTML = '<table class="stats-table games-table post-table"><thead><tr>' + phead.map(function (h) { return '<th scope="col">' + h + "</th>"; }).join("") + "</tr></thead>" +
         post.map(function (g) {
-          return "<tr>" +
+          var memo = (g.memo || g.sources) ?
+            '<tr class="memo-row"><td colspan="' + ncol + '"><div class="memo-inner">' + esc(g.memo || "") +
+              (g.sources ? '<span class="note memo-src">出典：' + g.sources.map(function (x) { return ext(x.url, x.label); }).join("、") + "</span>" : "") +
+            "</div></td></tr>" : "";
+          return "<tbody><tr>" +
             '<th scope="row">' + shortDate(g.date) + "</th>" +
             "<td>" + esc(g.round) + "</td>" +
             "<td>" + (g.home === false ? "@" : "") + esc(g.opponent) + "</td>" +
             "<td>" + resultCell(g.result) + "</td>" +
             pcols.map(function (c) { return "<td>" + val(g[c]) + "</td>"; }).join("") +
-            '<td class="wrap-cell">' + esc(g.memo || "") +
-              (g.sources ? '<br><span class="note">出典：' + g.sources.map(function (x) { return ext(x.url, x.label); }).join("、") + "</span>" : "") +
-            "</td></tr>";
-        }).join("") + "</tbody></table>";
+            "</tr>" + memo + "</tbody>";
+        }).join("") + "</table>";
       var sum = D.postseasonSummary;
       if (sum) $("postseason-summary").innerHTML = "<p>" + esc(sum.text) + "</p>" + sourceList(sum.sources);
     }
@@ -232,14 +249,18 @@
 
     function draw() {
       var list = items.filter(function (n) { return current === "all" || n.lang === current; });
-      $("news-list").innerHTML = list.map(function (n) {
-        return '<li class="news-item">' +
-          '<div class="news-meta"><time>' + formatDate(n.date) + "</time>" +
-            "<span>" + esc(n.source) + "</span>" +
-            '<span class="badge">' + (n.lang === "ja" ? "日本語" : "英語") + "</span></div>" +
-          "<h3>" + ext(n.url, n.title) + "</h3>" +
-          "<p>" + esc(n.summary) + "</p></li>";
-      }).join("");
+      var html = "", lastMonth = null;
+      list.forEach(function (n) {
+        var m = String(n.date).slice(0, 7);
+        if (m !== lastMonth) {
+          if (lastMonth !== null) html += "</ul>";
+          html += '<h3 class="news-month">' + formatDate(m) + '</h3><ul class="news-list">';
+          lastMonth = m;
+        }
+        html += newsCard(n);
+      });
+      if (lastMonth !== null) html += "</ul>";
+      $("news-list").innerHTML = html || '<p class="note">記事はありません。</p>';
     }
 
     var buttons = document.querySelectorAll("#news-filters button");
