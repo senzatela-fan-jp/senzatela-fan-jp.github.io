@@ -363,7 +363,7 @@
   renderLayout();
   enhanceToc();
   backToTop();
-  if (page === "bio" || page === "pitching" || page === "stats") externalLinksInNewTab();
+  if (page === "bio" || page === "pitching" || page === "stats" || page === "games") externalLinksInNewTab();
   if (page === "home") renderHome();
   if (page === "games") renderGames();
   if (page === "news") renderNews();

@@ -50,6 +50,86 @@ window.SITE_DATA.videos = [
     verified: "2026-12-09"
   },
   {
+    id: "jXR2J_pa98I",
+    title: "【MLB】アントニオ・センザテーラ ワールドシリーズ第2陣",
+    channel: null,
+    channelUrl: null,
+    comment: "ワールドシリーズでの登板を紹介する動画の第2弾。",
+    verified: "2026-12-09"
+  },
+  {
+    id: "NeUGnfWOcTk",
+    title: "センザテーラ 2026連覇達成記念MV",
+    channel: null,
+    channelUrl: null,
+    comment: "WBCとワールドシリーズ、2026年の“二冠”を記念したファンメイドのMV。",
+    verified: "2026-12-09"
+  },
+  {
+    id: "GKXaMjuifEc",
+    title: "【MLB】センザテーラ劇場 ノーカット",
+    channel: null,
+    channelUrl: null,
+    comment: "2026年6月19日の登板をノーカットで紹介。",
+    verified: "2026-12-09"
+  },
+  {
+    id: "XWY0h8mWVu4",
+    title: "【MLB】謎に覚醒している2026年のAntonio Senzatela（アントニオ・センザテーラ）集 #rockies #mlbb",
+    channel: null,
+    channelUrl: null,
+    comment: "リリーフで“覚醒”した2026年の好投シーンをまとめた動画。",
+    verified: "2026-12-09"
+  },
+  {
+    id: "toLPV5iqKTc",
+    title: "【MLB】センザテーラは誰と入れ替わったのか？",
+    channel: null,
+    channelUrl: null,
+    comment: "2025年から別人のように変わった2026年の投球をネタにした動画。",
+    verified: "2026-12-09"
+  },
+  {
+    id: "3CqypC_mVlU",
+    title: "【MLB】センザテーラが今年狙えそうなナ・リーグ個人タイトルまとめ",
+    channel: null,
+    channelUrl: null,
+    comment: "好調だった2026年前半に、狙えそうな個人タイトルを紹介。",
+    verified: "2026-12-09"
+  },
+  {
+    id: "g4iiu6ZLbjk",
+    title: "【MLB】今年もこの男が帰ってきた アントニオ・センザテーラ ピッチングハイライト 2026/2/20 ロッキーズ対Dバックス",
+    channel: null,
+    channelUrl: null,
+    comment: "2026年オープン戦初登板（2月20日・Dバックス戦）のハイライト。",
+    verified: "2026-12-09"
+  },
+  {
+    id: "JXJ4WNSBUmo",
+    title: "【MLB】センザテーラ、103年ぶりの記録を達成",
+    channel: null,
+    channelUrl: null,
+    comment: "2025年3月30日、9安打を浴びながら無失点だった“103年ぶり”の登板を紹介。",
+    verified: "2026-12-09"
+  },
+  {
+    id: "0xJtQwcCmxc",
+    title: "センザテーラ『特大弾2本による2点のみに抑える好リリーフ！チームの全奪三振を記録する活躍で、難なく敗戦処理をこなした！』《THE FEATURE PLAYER》",
+    channel: "センザテーラ（@A.Senzatela）",
+    channelUrl: "https://www.youtube.com/@A.Senzatela",
+    comment: "リリーフ転向後の登板を、皮肉まじりのタイトルで紹介するシリーズ。",
+    verified: "2026-12-09"
+  },
+  {
+    id: "0vbW7wFMLic",
+    title: "センザテーラ『味方打線に火をつける0.2回8失点のピッチング！劇的逆転勝利を呼び込んだ！』《THE FEATURE PLAYER》",
+    channel: "センザテーラ（@A.Senzatela）",
+    channelUrl: "https://www.youtube.com/@A.Senzatela",
+    comment: "大量失点の登板を、あえて前向きなタイトルで紹介するシリーズの1本。",
+    verified: "2026-12-09"
+  },
+  {
     id: "5PJRQbK-rVc",
     title: "センザテーラ『WBCに向け準備万端！3回4奪三振無失点の好リリーフ！』《THE FEATURE PLAYER》",
     channel: "センザテーラ（@A.Senzatela）",
