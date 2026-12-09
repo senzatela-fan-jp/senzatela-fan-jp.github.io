@@ -13,6 +13,46 @@ window.SITE_DATA = window.SITE_DATA || {};
 
 window.SITE_DATA.news = [
   {
+    date: "2026-11-25",
+    lang: "en",
+    source: "Yahoo Sports（AP）",
+    title: "Veteran pitcher Antonio Senzatela staying with the Brewers on a one-year deal",
+    summary: "AP通信による再契約の第一報。1年475万ドル、タイラー・ブラック選手がDFAに。",
+    url: "https://sports.yahoo.com/mlb/articles/veteran-pitcher-antonio-senzatela-staying-194750718.html"
+  },
+  {
+    date: "2026-11-25",
+    lang: "en",
+    source: "Yahoo Sports",
+    title: "Brewers bring back right-hander Antonio Senzatela, cut Tyler Black",
+    summary: "再契約と、40人枠を空けるためのタイラー・ブラック選手のDFAを報道。",
+    url: "https://sports.yahoo.com/mlb/articles/brewers-bring-back-hander-antonio-201027082.html"
+  },
+  {
+    date: "2026-11-25",
+    lang: "en",
+    source: "NBC Sports",
+    title: "Brewers bring back Antonio Senzatela",
+    summary: "再契約を伝える選手ニュース。",
+    url: "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-25/brewers-bring-back-antonio-senzatela"
+  },
+  {
+    date: "2026-11",
+    lang: "en",
+    source: "Yahoo Sports",
+    title: "Brewers' Antonio Senzatela Deal Could Have Interesting Twist for 2027",
+    summary: "出来高が先発登板数に連動している点から、2027年の先発起用の可能性を考察。",
+    url: "https://sports.yahoo.com/mlb/articles/brewers-antonio-senzatela-deal-could-140005360.html"
+  },
+  {
+    date: "2026-11",
+    lang: "ja",
+    source: "ベースボールキング（Yahoo!ニュース）",
+    title: "ブリュワーズ、WS制覇貢献の右腕センザテーラと単年再契約 救援転向で自己最多11勝＆11ホールド",
+    summary: "日本語で読める再契約のニュース。救援転向1年目で自己最多の11勝・11ホールド。",
+    url: "https://news.yahoo.co.jp/articles/40e01310a93d9b9d0805dcff0227c900209cd5db"
+  },
+  {
     date: "2026-07-09",
     lang: "ja",
     source: "Full-Count",
