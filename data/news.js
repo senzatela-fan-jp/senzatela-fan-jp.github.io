@@ -13,6 +13,54 @@ window.SITE_DATA = window.SITE_DATA || {};
 
 window.SITE_DATA.news = [
   {
+    date: "2026-12-03",
+    lang: "en",
+    source: "Yahoo Sports／Purple Row",
+    title: "Ranking the Rockies, 2026: No. 7, Antonio Senzatela",
+    summary: "古巣ロッキーズのファンサイトによる2026年の選手ランキングで7位に。",
+    url: "https://sports.yahoo.com/mlb/articles/ranking-rockies-2026-no-7-190000887.html"
+  },
+  {
+    date: "2026-11",
+    lang: "en",
+    source: "Reviewing the Brew",
+    title: "Antonio Senzatela's free agent contract comes with intriguing wrinkle that hints at Brewers' plans",
+    summary: "春季キャンプで先発として調整させる方針と、先発数に連動した出来高の意味を解説。",
+    url: "https://reviewingthebrew.com/antonio-senzatela-s-free-agent-contract-comes-with-intriguing-wrinkle-that-hints-at-brewers-plans-01m8g8qp186x"
+  },
+  {
+    date: "2026-11-02",
+    lang: "en",
+    source: "NBC Sports",
+    title: "Brewers turn down Antonio Senzatela's option",
+    summary: "ブルワーズが2027年の球団オプション（1400万ドル）を行使せず、FAに。",
+    url: "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-02/brewers-turn-down-antonio-senztelas-option"
+  },
+  {
+    date: "2026-10-29",
+    lang: "en",
+    source: "BVM Sports",
+    title: "Brewers Trio Wins WBC and World Series in Historic 2026 Season",
+    summary: "チョウリオ、コントレラスとともに、同じ年にWBCとワールドシリーズを制覇。",
+    url: "https://bvmsports.com/2026/10/29/brewers-trio-wins-wbc-and-world-series-in-historic-2026-season/"
+  },
+  {
+    date: "2026-10",
+    lang: "en",
+    source: "Purple Row",
+    title: "Scaling the Rocks: It's Senza time",
+    summary: "ワールドシリーズ前日会見で「ずっと夢だった」と語った様子を、古巣のファンサイトが紹介。",
+    url: "https://www.purplerow.com/colorado-rockies-news/109476/scaling-the-rocks-its-senza-time"
+  },
+  {
+    date: "2026-07",
+    lang: "en",
+    source: "Purple Row",
+    title: "Making an All-Star case for Antonio Senzatela",
+    summary: "bWARでチームトップだったセンザテーラ投手をオールスターに推す記事（選出はならず）。",
+    url: "https://www.purplerow.com/colorado-rockies-news/90160/making-an-all-star-case-for-antonio-senzatela"
+  },
+  {
     date: "2026-11-25",
     lang: "en",
     source: "MLB Trade Rumors",
