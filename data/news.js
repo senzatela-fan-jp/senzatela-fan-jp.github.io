@@ -13,6 +13,46 @@ window.SITE_DATA = window.SITE_DATA || {};
 
 window.SITE_DATA.news = [
   {
+    date: "2026-11-25",
+    lang: "en",
+    source: "Brew Crew Ball",
+    title: "Brewers re-sign Antonio Senzatela in first free agent addition of offseason",
+    summary: "ブルワーズが1年契約で再契約。今オフ最初のFA補強。40人枠を空けるためタイラー・ブラックがDFAに。",
+    url: "https://www.brewcrewball.com/milwaukee-brewers-news/93134/brewers-re-sign-one-of-their-trade-deadline-additions-in-first-free-agent-sign-of-offseason"
+  },
+  {
+    date: "2026-11",
+    lang: "en",
+    source: "Reviewing the Brew",
+    title: "Brewers re-sign veteran right-hander Antonio Senzatela after strong showing in World Series run",
+    summary: "ワールドシリーズまでの好投を評価しての再契約を伝える記事。",
+    url: "https://reviewingthebrew.com/brewers-re-sign-veteran-right-hander-antonio-senzatela-after-strong-showing-in-world-series-run-01m8a0x2cxde"
+  },
+  {
+    date: "2026-10-30",
+    lang: "en",
+    source: "Last Word on Sports",
+    title: "Antonio Senzatela Ends Remarkable Season With World Series",
+    summary: "4勝15敗からリリーフで復活し、ワールドシリーズ制覇で締めくくった1年を振り返る。",
+    url: "https://lastwordonsports.com/baseball/2026/10/30/antonio-senzatela-title/"
+  },
+  {
+    date: "2026-10",
+    lang: "en",
+    source: "MiLB.com",
+    title: "Antonio Senzatela Wins World Series with Brewers",
+    summary: "ブルワーズの一員として世界一に。",
+    url: "https://www.milb.com/spokane/news/antonio-senzatela-wins-world-series-with-brewers"
+  },
+  {
+    date: "2026-10",
+    lang: "en",
+    source: "Yahoo Sports（SI）",
+    title: "Antonio Senzatela's Stunning Turnaround Since Leaving Rockies Gets Perfect Ending",
+    summary: "ポストシーズン4登板で計4回1/3を無失点。古巣ロッキーズ側から見た「完璧な結末」。",
+    url: "https://sports.yahoo.com/articles/antonio-senzatelas-stunning-turnaround-since-140005639.html"
+  },
+  {
     date: "2026-09",
     lang: "en",
     source: "ClutchPoints",

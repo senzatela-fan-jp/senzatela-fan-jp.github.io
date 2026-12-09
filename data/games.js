@@ -117,6 +117,88 @@ window.SITE_DATA.games = [
   }
 ];
 
+/*
+ * ポストシーズンの登板（2026年）
+ * ------------------------------------------------------------
+ * レギュラーシーズンと同じ書き方に加えて、
+ *   round  : "NLDS第1戦" "ワールドシリーズ第3戦" など
+ *   memo   : ひとこと
+ *   sources: 出典 [{ label, url }, ...]
+ * 報道で確認できなかった数字は null（→「—」）にしています。分かったら書き足してください。
+ */
+window.SITE_DATA.postseason = [
+  {
+    date: "2026-10-03",
+    round: "NLDS第1戦",
+    opponent: "SD",
+    home: true,
+    result: "○",
+    decision: null,
+    IP: null, H: null, R: 0, ER: 0, HR: null, BB: null, SO: null,
+    pitches: null,
+    memo: "先発ミジオロウスキーの後を継いだ救援5人で計5回無失点。チームは勝利。",
+    sources: [
+      { label: "MLB.com", url: "https://www.mlb.com/news/brewers-win-nlds-game-1-2026" },
+      { label: "Reviewing the Brew", url: "https://reviewingthebrew.com/winners-and-losers-from-games-1-and-2-of-brewers-padres-nlds-matchup-01m469axm0cj" }
+    ]
+  },
+  {
+    date: "2026-10-06",
+    round: "NLDS第3戦",
+    opponent: "SD",
+    home: false,
+    result: "●3-4",
+    decision: null,
+    IP: null, H: null, R: 1, ER: 0, HR: null, BB: null, SO: null,
+    pitches: null,
+    memo: "自責点のつかない1失点。NLDSは2登板で計1回2/3。リーグ優勝決定シリーズ（NLCS）では登板なし。",
+    sources: [
+      { label: "Yahoo Sports", url: "https://sports.yahoo.com/articles/brewers-vs-padres-live-updates-230056911.html" },
+      { label: "Reviewing the Brew", url: "https://reviewingthebrew.com/3-underrated-brewers-who-could-emerge-as-x-factors-of-the-2026-world-series-01m5g3ry9wma" }
+    ]
+  },
+  {
+    date: "2026-10-26",
+    round: "ワールドシリーズ第3戦",
+    opponent: "TB",
+    home: false,
+    result: "○10-1",
+    decision: null,
+    IP: "2.0", H: null, R: 0, ER: 0, HR: null, BB: null, SO: null,
+    pitches: null,
+    memo: "2イニングを無失点。チームは3連勝で王手。",
+    sources: [
+      { label: "Baseball Almanac（ボックススコア）", url: "https://www.baseball-almanac.com/box-scores/boxscore.php?boxid=202610260TBR" },
+      { label: "Yahoo Sports", url: "https://sports.yahoo.com/articles/antonio-senzatelas-stunning-turnaround-since-140005639.html" }
+    ]
+  },
+  {
+    date: "2026-10-27",
+    round: "ワールドシリーズ第4戦",
+    opponent: "TB",
+    home: false,
+    result: "●3-4(延長12回)",
+    decision: null,
+    IP: null, H: null, R: null, ER: 0, HR: null, BB: null, SO: null,
+    pitches: null,
+    memo: "延長戦で救援。12回裏は先頭打者が失策で出塁したところで交代し、チームはサヨナラ負け。",
+    sources: [
+      { label: "Yahoo Sports", url: "https://sports.yahoo.com/articles/brewers-t-close-world-series-044236926.html" },
+      { label: "MLB.com", url: "https://www.mlb.com/news/rays-win-world-series-game-4-2026" }
+    ]
+  }
+];
+
+// ポストシーズン通算（報道ベース）
+window.SITE_DATA.postseasonSummary = {
+  text: "ポストシーズンは4試合に登板し、計4回1/3を自責点0。ブルワーズは第5戦でレイズを下し、球団史上初のワールドシリーズ制覇（4勝1敗）を果たしました。",
+  sources: [
+    { label: "Yahoo Sports（SI）", url: "https://sports.yahoo.com/articles/antonio-senzatelas-stunning-turnaround-since-140005639.html" },
+    { label: "MiLB.com", url: "https://www.milb.com/spokane/news/antonio-senzatela-wins-world-series-with-brewers" },
+    { label: "Last Word on Sports", url: "https://lastwordonsports.com/baseball/2026/10/30/antonio-senzatela-title/" }
+  ]
+};
+
 // 出典（このページの数字はすべてここから）
 window.SITE_DATA.gameLogSource = {
   label: "Baseball-Reference 2026年ゲームログ",
