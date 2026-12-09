@@ -212,21 +212,103 @@ window.SITE_DATA.videos = [
 ];
 
 /*
- * MLB公式のハイライト動画（MLB.com）
+ * MLB公式のハイライト映像
  * ------------------------------------------------------------
- * MLB公式の動画ページ（https://www.mlb.com/video/【slug】）へのリンクです。
- * MLB Stats API の試合コンテンツ（/api/v1/game/{gamePk}/content）から
- * センザテーラ投手（選手ID 622608）が含まれる動画を探し、
- * 動画ページが実在することを確認したものだけを載せています。
- *   slug     : MLB.com の動画URLの末尾
- *   date     : 試合日（現地）
+ * 2種類の映像を、試合日の順に並べています。
+ *   slug があるもの    : MLB.com の動画ページ（https://www.mlb.com/video/【slug】）
+ *                        MLB Stats API の試合コンテンツから、センザテーラ投手
+ *                        （選手ID 622608）が含まれる映像を探したもの。
+ *   youtube があるもの : YouTube の MLB 公式チャンネル（@MLB）の動画ID。
+ *                        投稿元が MLB であることを YouTube の oEmbed で確認済み。
+ *   date     : 試合日（現地）。日にちが分からないものは "2018-10" のように月まで
  *   title    : このサイトでの見出し
- *   original : MLB.com 上の英語タイトル
- *   thumb    : MLB公式のサムネイル画像
+ *   original : MLB 側の英語タイトル
+ *   thumb    : MLB.com の映像だけ。MLB公式のサムネイル画像
  *   duration : 長さ（分:秒）
+ * officialTeamMoments は、所属チームの節目の映像（本人が映っているとは限りません）。
  */
 window.SITE_DATA.officialVideosVerified = "2026-12-09";
 window.SITE_DATA.officialVideos = [
+  {
+    "youtube": "wT4saXgNXDw",
+    "date": "2017-04-06",
+    "title": "メジャーデビュー：5回無失点・6奪三振",
+    "original": "COL@MIL: Senzatela fans six in strong MLB debut",
+    "comment": "ミルウォーキーでのデビュー戦。5回を無失点、6つの三振を奪いました。",
+    "duration": "0:30"
+  },
+  {
+    "youtube": "U4a166Bo1_A",
+    "date": "2017-04-11",
+    "title": "メジャー初勝利",
+    "original": "SD@COL: Senzatela goes seven strong for first win",
+    "comment": "本拠地クアーズ・フィールドでのパドレス戦、7回2失点で初勝利。",
+    "duration": "0:30"
+  },
+  {
+    "youtube": "qwxH9SrcjL0",
+    "date": "2017-04-27",
+    "title": "グラウンドで母を思う",
+    "original": "WSH@COL: Senzatela remembers mother on the field",
+    "comment": "前年に亡くしたお母さまへの思いを伝えるMLB公式の映像（英語）。",
+    "duration": "1:07"
+  },
+  {
+    "youtube": "RK6G_tR6rW4",
+    "date": "2017-05-03",
+    "title": "メジャー初ヒット",
+    "original": "COL@SD: Senzatela collects his first Major League hit",
+    "comment": "パドレス戦で記録したメジャー初安打。",
+    "duration": "0:28"
+  },
+  {
+    "youtube": "Ott__7uSh1Q",
+    "date": "2017-05-20",
+    "title": "メジャー初打点（2打点）",
+    "original": "COL@CIN: Senzatela drives in first two career runs",
+    "comment": "レッズ戦のタイムリーで、初めての打点を2つ挙げました。",
+    "duration": "0:30"
+  },
+  {
+    "youtube": "BLSCmPJKXAY",
+    "date": "2017-05-26",
+    "title": "カージナルス相手に8回無失点",
+    "original": "STL@COL: Senzatela tosses eight scoreless innings",
+    "comment": "ルーキーイヤーの快投。8回を無失点に抑えました。",
+    "duration": "0:31"
+  },
+  {
+    "youtube": "hubRcBOwZyA",
+    "date": "2018-04-27",
+    "title": "投げて打って1-0の勝利",
+    "original": "Senzatela does it all for Rockies in 1-0 win: 4/27/18",
+    "comment": "マーリンズ戦、投げては無失点、打っては決勝のタイムリー二塁打。",
+    "duration": "2:12"
+  },
+  {
+    "youtube": "PTF3mEdz43I",
+    "date": "2018-09-22",
+    "title": "優勝争いの9月に7回1失点",
+    "original": "Senzatela's stellar outing lifts Rox to win: 9/22/18",
+    "comment": "ポストシーズン進出を争った2018年9月、Dバックス戦の好投。",
+    "duration": "2:04"
+  },
+  {
+    "youtube": "v3tQVo9LfXk",
+    "date": "2018-10",
+    "title": "ポストシーズン初先発を前にした会見",
+    "original": "Black, Senzatela on preparing for NLDS vs. Brewers",
+    "comment": "2018年の地区シリーズ（相手はブルワーズ）での先発を前に、ブラック監督と臨んだ記者会見（英語）。",
+    "duration": "20:03"
+  },
+  {
+    "youtube": "qyeDF57BF54",
+    "date": "2019-09-11",
+    "title": "カージナルス戦 試合ハイライト",
+    "original": "Desmond, Senzatela lift Rockies to 2-1 win | Cardinals-Rockies Game Highlights 9/11/19",
+    "comment": "6回1失点・5奪三振で勝利投手に。試合全体のハイライト。",
+    "duration": "5:19"
+  },
   {
     "slug": "steven-matz-in-play-run-s-to-antonio-senzatela",
     "date": "2019-09-16",
@@ -234,7 +316,7 @@ window.SITE_DATA.officialVideos = [
     "original": "Senzatela's 2-run single",
     "comment": "メッツ戦の4回、37打数連続ノーヒットを止める同点の2点タイムリー。",
     "thumb": "https://img.mlbstatic.com/mlb-images/image/private/w_640,h_360,f_jpg,c_fill,g_auto/mlb/uvm1vz7915jlqvco7aey.jpg",
-    "duration": "00:20"
+    "duration": "0:20"
   },
   {
     "slug": "senzatela-s-11th-win-of-19",
@@ -255,15 +337,6 @@ window.SITE_DATA.officialVideos = [
     "duration": "01:03"
   },
   {
-    "slug": "antonio-senzatela-s-complete-game",
-    "date": "2020-09-15",
-    "title": "メジャー初の完投勝利",
-    "original": "Antonio Senzatela's complete game",
-    "comment": "アスレチックス戦で9回1失点。キャリア初の完投勝利。",
-    "thumb": "https://img.mlbstatic.com/mlb-images/image/private/w_640,h_360,f_jpg,c_fill,g_auto/mlb/pwd7lbtbvwqvz4i07nq3.jpg",
-    "duration": "01:13"
-  },
-  {
     "slug": "senzatela-diaz-on-rockies-win",
     "date": "2020-09-15",
     "title": "完投後のインタビュー",
@@ -273,13 +346,29 @@ window.SITE_DATA.officialVideos = [
     "duration": "01:13"
   },
   {
+    "youtube": "Y8BlrLPhLAw",
+    "date": "2020-09-15",
+    "title": "メジャー初の完投勝利 試合ハイライト",
+    "original": "Antonio Senzatela twirls complete game in 3-1 win | A's-Rockies Game Highlights 9/15/20",
+    "comment": "アスレチックス戦、9回1失点でキャリア初の完投勝利。",
+    "duration": "5:37"
+  },
+  {
+    "youtube": "JkKoLs6Mt6o",
+    "date": "2020-09-20",
+    "title": "ドジャース戦 試合ハイライト",
+    "original": "Fuentes, Senzatela lead Rockies to 6-3 win | Dodgers-Rockies Game Highlights 9/20/20",
+    "comment": "完投の次の登板、強豪ドジャースに勝利。",
+    "duration": "6:04"
+  },
+  {
     "slug": "senzatela-s-8-scoreless-innings",
     "date": "2021-04-07",
     "title": "クアーズ・フィールドで8回無失点",
     "original": "Senzatela's 8 scoreless innings",
     "comment": "Dバックス戦で4安打2四球、8回を無失点。",
     "thumb": "https://img.mlbstatic.com/mlb-images/image/private/w_640,h_360,f_jpg,c_fill,g_auto/mlb/a11znbyqkx4w1ziljds8.jpg",
-    "duration": "00:58"
+    "duration": "0:58"
   },
   {
     "slug": "antonio-senzatela-s-amazing-start",
@@ -288,16 +377,15 @@ window.SITE_DATA.officialVideos = [
     "original": "Antonio Senzatela's amazing start",
     "comment": "強力ドジャース打線を2安打に封じた好投。",
     "thumb": "https://img.mlbstatic.com/mlb-images/image/private/w_640,h_360,f_jpg,c_fill,g_auto/mlb/fch9nwx0hz5uxhfukq9r.jpg",
-    "duration": "00:53"
+    "duration": "0:53"
   },
   {
-    "slug": "cabrera-reaches-3-000th-hit",
+    "youtube": "1v2BhTjENUw",
     "date": "2022-04-23",
     "title": "ミゲル・カブレラの通算3000安打",
-    "original": "Cabrera reaches 3,000 hits",
+    "original": "3,000 HITS! Miguel Cabrera joins the 3,000-hit club!",
     "comment": "カブレラ（タイガース）が史上33人目の3000安打を達成した場面。打たれたのはセンザテーラでした。",
-    "thumb": "https://img.mlbstatic.com/mlb-images/image/private/w_640,h_360,f_jpg,c_fill,g_auto/mlb/fh6mhat5nj85iwy7uouw.jpg",
-    "duration": "02:13"
+    "duration": "4:00"
   },
   {
     "slug": "antonio-senzatela-s-outing-against-the-dodgers",
@@ -306,7 +394,7 @@ window.SITE_DATA.officialVideos = [
     "original": "Antonio Senzatela's outing against the Dodgers",
     "comment": "トミー・ジョン手術から戻った2024年9月のドジャース戦。投球データつきの映像。",
     "thumb": "https://img.mlbstatic.com/mlb-images/image/upload/w_640,h_360,f_jpg,c_fill,g_auto/mlb/pplrvowdf8bo0xy6qifq.jpg",
-    "duration": "00:23"
+    "duration": "0:23"
   },
   {
     "slug": "rhys-hoskins-called-out-on-strikes-mjyknq",
@@ -315,7 +403,7 @@ window.SITE_DATA.officialVideos = [
     "original": "Antonio Senzatela records 500th career strikeout",
     "comment": "ブルワーズ戦の5回、ホスキンスを見逃し三振に取って通算500奪三振。",
     "thumb": "https://img.mlbstatic.com/mlb-images/image/upload/w_640,h_360,f_jpg,c_fill,g_auto/mlb/hvyan783dqrvijmmylit.jpg",
-    "duration": "00:10"
+    "duration": "0:10"
   },
   {
     "slug": "antonio-senzatela-in-play-out-s-to-christian-walker-x2667",
@@ -324,7 +412,7 @@ window.SITE_DATA.officialVideos = [
     "original": "Antonio Senzatela seals the Rockies' 5-1 win",
     "comment": "リリーフに転向した2026年、アストロズ戦で2回2/3を投げてメジャー初セーブ。最後のアウトの場面。",
     "thumb": "https://img.mlbstatic.com/mlb-images/image/upload/w_640,h_360,f_jpg,c_fill,g_auto/mlb/xwugwwemflq8zhdllmip.jpg",
-    "duration": "00:12"
+    "duration": "0:12"
   },
   {
     "slug": "antonio-senzatela-s-great-jumping-throw",
@@ -333,7 +421,7 @@ window.SITE_DATA.officialVideos = [
     "original": "Antonio Senzatela's great jumping throw",
     "comment": "投手としての守備の見せ場。",
     "thumb": "https://img.mlbstatic.com/mlb-images/image/upload/w_640,h_360,f_jpg,c_fill,g_auto/mlb/hmlnrmtxqklxmevswhpq.jpg",
-    "duration": "00:20"
+    "duration": "0:20"
   },
   {
     "slug": "brandon-marsh-grounds-out-pitcher-antonio-senzatela-to-first-baseman-jake",
@@ -342,7 +430,7 @@ window.SITE_DATA.officialVideos = [
     "original": "Brewers secure first 100-win regular season",
     "comment": "最後のアウトをセンザテーラが自ら処理して、球団史上初の100勝目。",
     "thumb": "https://img.mlbstatic.com/mlb-images/image/upload/w_640,h_360,f_jpg,c_fill,g_auto/mlb/ktcllnkmxspwbnscootu.jpg",
-    "duration": "00:13"
+    "duration": "0:13"
   },
   {
     "slug": "jonny-deluca-strikes-out-swinging-nrvvma",
@@ -351,7 +439,7 @@ window.SITE_DATA.officialVideos = [
     "original": "Antonio Senzatela strikes out Jonny DeLuca",
     "comment": "8回裏を三振で締めた場面。",
     "thumb": "https://img.mlbstatic.com/mlb-images/image/upload/w_640,h_360,f_jpg,c_fill,g_auto/mlb/gosgwprbth7a2b4yr8ot.jpg",
-    "duration": "00:07"
+    "duration": "0:07"
   },
   {
     "slug": "antonio-senzatela-sends-game-4-to-the-12th",
@@ -360,6 +448,40 @@ window.SITE_DATA.officialVideos = [
     "original": "Antonio Senzatela sends Game 4 to the 12th",
     "comment": "アランダを打ち取って第4戦を延長12回へ。",
     "thumb": "https://img.mlbstatic.com/mlb-images/image/upload/w_640,h_360,f_jpg,c_fill,g_auto/mlb/dfrsrgoywt9sj8tay2ao.jpg",
-    "duration": "00:08"
+    "duration": "0:08"
+  }
+];
+window.SITE_DATA.officialTeamMoments = [
+  {
+    "youtube": "zOD5awigIHo",
+    "date": "2026-03",
+    "title": "WBC 2026：ベネズエラ代表が優勝",
+    "original": "FINAL 3 OUTS: Team Venezuela is the 2026 World Baseball Classic CHAMPION! 🏆",
+    "comment": "センザテーラも名を連ねたベネズエラ代表が世界一に。決勝の最後の3アウト。",
+    "duration": "9:39"
+  },
+  {
+    "youtube": "CGqnaMVxyI8",
+    "date": "2026-10-03",
+    "title": "地区シリーズ第1戦 試合ハイライト",
+    "original": "PADRES vs. BREWERS: NLDS Full Game 1 Highlights (October 3)",
+    "comment": "ブルワーズでの初めてのポストシーズン登板があった試合。",
+    "duration": "22:06"
+  },
+  {
+    "youtube": "_7zaliemWbg",
+    "date": "2026-10-27",
+    "title": "ワールドシリーズ第4戦 試合ハイライト",
+    "original": "BREWERS vs. RAYS: World Series Full Game 4 Highlights (October 27)",
+    "comment": "センザテーラがアウトを取って延長12回へつないだ試合（試合はレイズのサヨナラ勝ち）。",
+    "duration": "33:08"
+  },
+  {
+    "youtube": "FhS6HMboU-c",
+    "date": "2026-10",
+    "title": "ブルワーズ、ワールドシリーズ制覇の瞬間",
+    "original": "FINAL OUT: The Brewers are 2026 World Series champions! 🏆 | MLB Highlights",
+    "comment": "第5戦、球団史上初のワールドシリーズ制覇が決まった最後のアウト。",
+    "duration": "6:07"
   }
 ];
