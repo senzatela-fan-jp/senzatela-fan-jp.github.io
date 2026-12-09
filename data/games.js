@@ -151,11 +151,13 @@ window.SITE_DATA.postseason = [
     home: false,
     result: "●3-4",
     decision: null,
-    IP: "1.0", H: 1, R: 1, ER: 0, HR: null, BB: 0, SO: 1,
+    IP: "1.0", H: 1, R: 1, ER: 0, HR: 0, BB: 0, SO: 1,
     pitches: 14,
-    memo: "自責点のつかない1失点。NLDSは2登板で計1回2/3。リーグ優勝決定シリーズ（NLCS）では登板なし。",
+    memo: "6回、ボガーツの生還が遊撃手プラットの送球エラーによるもので、自責点のつかない1失点。5回のクローネンワースの勝ち越しソロはロメロの被弾。NLDSは2登板で計1回2/3。リーグ優勝決定シリーズ（NLCS）では登板なし。",
     sources: [
       { label: "Yahoo Sports", url: "https://sports.yahoo.com/articles/brewers-vs-padres-live-updates-230056911.html" },
+      { label: "MLB.com", url: "https://www.mlb.com/news/brewers-lose-game-3-of-2026-nlds" },
+      { label: "FOX6", url: "https://www.fox6now.com/sports/brewers-padres-score-nlds-tuesday-100626" },
       { label: "Reviewing the Brew", url: "https://reviewingthebrew.com/3-underrated-brewers-who-could-emerge-as-x-factors-of-the-2026-world-series-01m5g3ry9wma" }
     ]
   },
