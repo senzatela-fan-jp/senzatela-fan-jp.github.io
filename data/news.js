@@ -13,6 +13,30 @@ window.SITE_DATA = window.SITE_DATA || {};
 
 window.SITE_DATA.news = [
   {
+    date: "2026-11",
+    lang: "ja",
+    source: "日刊スポーツ（Yahoo!ニュース）",
+    title: "ブルワーズ、救援右腕センサテーラと１年7.6億円で再契約 今年８月にロッキーズから加入",
+    summary: "日刊スポーツによる再契約のニュース（円換算で約7.6億円）。",
+    url: "https://news.yahoo.co.jp/articles/ff4c350df3029dc1aeb54f4daae3e2753e690465"
+  },
+  {
+    date: "2026-10-30",
+    lang: "ja",
+    source: "Full-Count",
+    title: "大谷翔平ですら達成できず…判明した「歴史的」快挙 センザテーラら達成…米識者「君臨している」",
+    summary: "同じ年にWBCとワールドシリーズを制した“歴史的快挙”を伝える記事。",
+    url: "https://full-count.jp/2026/10/30/post2038354/"
+  },
+  {
+    date: "2026-10",
+    lang: "ja",
+    source: "ベースボールキング",
+    title: "ブリュワーズのベネズエラ代表トリオが今年2度目の“世界一” WBC＆ワールドシリーズ制覇は2017年以来",
+    summary: "チョウリオ、コントレラスとともに、WBCに続く今年2度目の世界一に。",
+    url: "https://baseballking.jp/ns/711351/"
+  },
+  {
     date: "2026-11-25",
     lang: "en",
     source: "Yahoo Sports（AP）",

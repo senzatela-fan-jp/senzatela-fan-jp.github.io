@@ -783,3 +783,66 @@ sup.ref a:hover { color: var(--link); text-decoration: underline; }
 }
 .memo-inner { position: sticky; left: 10px; display: block; max-width: min(860px, calc(100vw - 64px)); }
 .memo-src { display: block; margin-top: 4px; }
+
+/* ---------- 全ページ共通の改善 ---------- */
+html { scroll-behavior: smooth; }
+:target { scroll-margin-top: 16px; }
+
+/* フッターメニュー */
+.footer-nav {
+  list-style: none; margin: 0 0 18px; padding: 0 0 16px;
+  display: flex; flex-wrap: wrap; gap: 6px 18px;
+  border-bottom: 1px solid rgba(255,255,255,.15);
+}
+.footer-nav a { color: #fff; text-decoration: none; font-weight: 700; font-size: .9rem; }
+.footer-nav a:hover { text-decoration: underline; }
+
+/* 上へ戻るボタン */
+.to-top {
+  position: fixed; right: 16px; bottom: 16px; z-index: 50;
+  width: 44px; height: 44px; border-radius: 50%;
+  display: grid; place-items: center;
+  background: var(--red); color: #fff; text-decoration: none;
+  font-size: 1.2rem; font-weight: 700;
+  box-shadow: 0 4px 14px rgba(4,30,66,.3);
+  opacity: 0; transform: translateY(12px); pointer-events: none;
+  transition: opacity .2s, transform .2s;
+}
+.to-top.show { opacity: 1; transform: none; pointer-events: auto; }
+.to-top:hover { background: #a00a33; }
+
+/* 目次をカード状に */
+.toc ol {
+  list-style: none; padding: 0; margin: 10px 0 0;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 8px;
+  counter-reset: toc;
+}
+.toc li { margin: 0; counter-increment: toc; }
+.toc a {
+  display: flex; flex-direction: column; gap: 2px; height: 100%;
+  padding: 10px 12px 10px 14px; border: 1px solid var(--line); border-left: 3px solid var(--navy);
+  border-radius: var(--radius); background: var(--surface-2);
+  color: var(--text); text-decoration: none; line-height: 1.5;
+  transition: border-color .15s, background .15s;
+}
+.toc a:hover { background: var(--red-soft); border-left-color: var(--red); }
+.toc-year { font-family: var(--font-head); font-size: .78rem; font-weight: 700; letter-spacing: .05em; color: var(--red); }
+.toc-year::before { content: counter(toc, decimal-leading-zero) "  "; color: var(--muted); }
+.toc-text { font-weight: 700; font-size: .92rem; }
+
+/* 投球スタイル：セクション間の余白 */
+.era:not(:has(.era-years)) > h2.section:first-child { margin-top: 44px; }
+
+/* 年度別成績：防御率グラフ */
+.chart-card { margin-top: 18px; }
+.hbar-row.is-best .hbar-fill { background: var(--red); }
+
+/* スマホ：ページ見出しを少し小さく */
+@media (max-width: 560px) {
+  .hero h2, .bio .hero h2 { font-size: 1.3rem; line-height: 1.4; }
+  .hero .en { font-size: .78rem; }
+  .toc ol { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+  .toc a { padding: 8px 10px; }
+  .toc-text { font-size: .84rem; }
+  .to-top { right: 12px; bottom: 12px; }
+}

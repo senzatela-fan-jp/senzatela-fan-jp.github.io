@@ -84,6 +84,9 @@
     footer.className = "site-footer";
     footer.innerHTML =
       '<div class="wrap">' +
+        '<nav aria-label="フッターメニュー"><ul class="footer-nav">' +
+          NAV.map(function (n) { return '<li><a href="' + n.href + '">' + n.label + "</a></li>"; }).join("") +
+        "</ul></nav>" +
         "<p>球団名・選手名は説明のために使用しています。球団ロゴは掲載していません。" +
         "成績・記事・動画・写真の権利はそれぞれの出典元・撮影者に帰属します。</p>" +
         "<p>成績は各ページに記載した出典をもとに手作業でまとめています。最新・正確な数字は" +
@@ -333,7 +336,33 @@
     });
   }
 
+  // 目次：「年代　見出し」を年代チップ＋見出しに分けてカード表示
+  function enhanceToc() {
+    Array.prototype.forEach.call(document.querySelectorAll(".toc a"), function (a) {
+      var t = a.textContent, i = t.indexOf("　");
+      if (i < 0) i = t.indexOf("：");
+      if (i > 0) a.innerHTML = '<span class="toc-year">' + esc(t.slice(0, i)) + '</span><span class="toc-text">' + esc(t.slice(i + 1)) + "</span>";
+      else a.innerHTML = '<span class="toc-text">' + esc(t) + "</span>";
+    });
+  }
+
+  // ページ上部へ戻るボタン
+  function backToTop() {
+    var b = document.createElement("a");
+    b.href = "#top";
+    b.className = "to-top";
+    b.setAttribute("aria-label", "ページの先頭へ戻る");
+    b.textContent = "↑";
+    b.addEventListener("click", function (e) { e.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); });
+    document.body.appendChild(b);
+    function onScroll() { b.classList.toggle("show", window.scrollY > 800); }
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
+  }
+
   renderLayout();
+  enhanceToc();
+  backToTop();
   if (page === "bio" || page === "pitching" || page === "stats") externalLinksInNewTab();
   if (page === "home") renderHome();
   if (page === "games") renderGames();
