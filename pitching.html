@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Shippori+Mincho+B1:wght@700;800&display=swap">
-<link rel="stylesheet" href="assets/style.css?v=20261209l">
+<link rel="stylesheet" href="assets/style.css?v=20261209m">
 </head>
 <body data-page="pitching">
 <main class="wrap bio">
@@ -39,7 +39,7 @@
 <ol>
 <li><a href="#starter">2017〜2025年　先発時代</a></li>
 <li><a href="#reliever">2025年9月〜2026年　リリーフ転向後</a></li>
-<li><a href="#data">データで見る投球（Statcast）</a></li>
+<li><a href="#data">データで見る投球（Statcast・Stuff+ ほか）</a></li>
 </ol>
 </nav>
 
@@ -182,9 +182,9 @@
 </section>
 
 <section class="era" id="data">
-<p class="era-years">Statcast / Baseball-Reference</p>
+<p class="era-years">Statcast / Baseball-Reference / FanGraphs / Baseball Prospectus</p>
 <h2 class="section">データで見る投球</h2>
-<p class="prose">Baseball Savant（MLBのStatcast）と Baseball-Reference の数字を、球種・年度ごとに整理しました。球速・回転数・変化量・リリースなどの物理データと球種別の成績はSavant、球数・ストライク率などの基本記録と bWAR・ERA+ はBaseball-Referenceによります。2023・2024年は故障明けで投球数が少ない（120球・218球）ため、表では薄い色にしています。<sup class="ref"><a href="#ref-22">※22</a></sup><sup class="ref"><a href="#ref-25">※25</a></sup></p>
+<p class="prose">Baseball Savant（MLBのStatcast）と Baseball-Reference の数字を、球種・年度ごとに整理しました。球速・回転数・変化量・リリースなどの物理データと球種別の成績はSavant、球数・ストライク率などの基本記録と bWAR・ERA+ はBaseball-Reference、Stuff+などの評価指標はFanGraphs、DRA-などはBaseball Prospectusによります。2023・2024年は故障明けで投球数が少ない（120球・218球）ため、表では薄い色にしています。<sup class="ref"><a href="#ref-22">※22</a></sup><sup class="ref"><a href="#ref-25">※25</a></sup></p>
 
 <h3 class="sub-title" id="data-2026">2026年の球種別データ</h3>
 <div class="table-scroll">
@@ -333,7 +333,44 @@
 </div>
 <p class="note table-note">FIP＝奪三振・四死球・被本塁打だけで計算した防御率、xERA＝打球の質から見込まれる防御率、ERA+＝球場とリーグの平均を100とした評価（高いほど良い）。打者有利のクアーズ・フィールドが本拠地だったため、防御率4点台でもERA+は100を超える年があります。<sup class="ref"><a href="#ref-22">※22</a></sup><sup class="ref"><a href="#ref-26">※26</a></sup></p>
 
-<p class="note">FanGraphs（Stuff+などの評価指標）とBaseball Prospectusは、このサイトの作成環境から自動で読み込めなかったため掲載していません。最新の数字は各サイトでご確認ください：<a href="https://www.fangraphs.com/players/antonio-senzatela/16258/stats?position=P">FanGraphs</a>／<a href="https://baseballsavant.mlb.com/savant-player/antonio-senzatela-622608">Baseball Savant</a>／<a href="https://www.baseball-reference.com/players/s/senzaan01.shtml">Baseball-Reference</a></p>
+<h3 class="sub-title" id="data-fg">FanGraphs と Baseball Prospectus の評価指標</h3>
+<div class="table-scroll">
+<table class="data-table split-table">
+<thead><tr><th scope="col" rowspan="2">年</th><th scope="colgroup" colspan="5" class="grp">FanGraphs</th><th scope="colgroup" colspan="4" class="grp">Baseball Prospectus</th></tr>
+<tr><th scope="col">Stuff+</th><th scope="col">Location+</th><th scope="col">Pitching+</th><th scope="col">xFIP</th><th scope="col">fWAR</th><th scope="col">DRA</th><th scope="col">DRA-</th><th scope="col">cFIP</th><th scope="col">WARP</th></tr></thead>
+<tbody>
+<tr><th scope="row">2017</th><td>—</td><td>—</td><td>—</td><td>4.28</td><td>1.4</td><td>4.63</td><td>99</td><td>99</td><td>2.0</td></tr>
+<tr><th scope="row">2018</th><td>—</td><td>—</td><td>—</td><td>4.43</td><td>1.1</td><td>5.04</td><td>113</td><td>110</td><td>0.6</td></tr>
+<tr><th scope="row">2019</th><td>—</td><td>—</td><td>—</td><td>5.12</td><td>0.6</td><td>5.37</td><td>110</td><td>109</td><td>1.1</td></tr>
+<tr><th scope="row">2020</th><td>91</td><td>105</td><td>96</td><td>4.81</td><td>1.1</td><td>5.22</td><td>108</td><td>108</td><td>0.2</td></tr>
+<tr><th scope="row">2021</th><td>93</td><td>107</td><td>99</td><td>4.17</td><td>3.5</td><td>4.47</td><td>96</td><td>101</td><td>2.7</td></tr>
+<tr><th scope="row">2022</th><td>88</td><td>108</td><td>97</td><td>4.07</td><td>1.4</td><td>6.70</td><td>154</td><td>105</td><td>0.8</td></tr>
+<tr class="split"><th scope="row">2023</th><td>82</td><td>118</td><td>104</td><td>4.50</td><td>-0.2</td><td>5.04</td><td>108</td><td>111</td><td>0.1</td></tr>
+<tr class="split"><th scope="row">2024</th><td>86</td><td>105</td><td>92</td><td>5.82</td><td>-0.1</td><td>5.46</td><td>123</td><td>115</td><td>0.0</td></tr>
+<tr><th scope="row">2025</th><td>85</td><td>106</td><td>93</td><td>5.19</td><td>-0.2</td><td>6.64</td><td>147</td><td>121</td><td>-1.6</td></tr>
+<tr><th scope="row">2026</th><td>104</td><td>105</td><td>106</td><td>4.09</td><td>1.1</td><td>4.14</td><td>91</td><td>98</td><td>0.6</td></tr>
+<tr class="total"><th scope="row">通算</th><td>91</td><td>106</td><td>98</td><td>4.56</td><td>9.8</td><td>—</td><td>—</td><td>—</td><td>6.5</td></tr>
+</tbody>
+</table>
+</div>
+<p class="note table-note">Stuff+＝球速・変化・リリースなど「球そのものの質」、Location+＝コースの良さ、Pitching+＝両方を合わせた評価。いずれも100がMLB平均で、高いほど良い数字です（FanGraphsでは2020年以降のみ）。xFIP＝被本塁打をリーグ平均の割合に置き換えたFIP。DRA-とcFIPは100が平均で、<strong>低いほど良い</strong>数字です。fWAR・WARPはそれぞれのサイトによる勝利貢献度です。2026年のStuff+はロッキーズで103、ブルワーズで108でした。<sup class="ref"><a href="#ref-27">※27</a></sup><sup class="ref"><a href="#ref-28">※28</a></sup></p>
+<p class="prose">FanGraphsの数字で見ると、<strong>Stuff+は2020〜2025年に82〜93と平均を下回り続けていましたが、2026年は104で初めて100を超えました</strong>。一方、Location+は毎年100を超えていて、制球力の高さは以前から変わっていません。Baseball ProspectusのDRA-も2025年の147から2026年は91へと大きく改善し、指標の上でも「球の質が上がった」ことが表れています。<sup class="ref"><a href="#ref-27">※27</a></sup><sup class="ref"><a href="#ref-28">※28</a></sup></p>
+
+<h3 class="sub-title" id="data-fg-pitch">2026年の球種別 Stuff+（FanGraphs）</h3>
+<div class="table-scroll">
+<table class="stats-table data-table sticky1">
+<thead><tr><th scope="col">球種</th><th scope="col">Stuff+</th><th scope="col">Location+</th><th scope="col">Pitching+</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="pt pt-fc" aria-hidden="true"></span>カッター</th><td>110</td><td>91</td><td>99</td></tr>
+<tr><th scope="row"><span class="pt pt-ff" aria-hidden="true"></span>4シーム</th><td>97</td><td>118</td><td>112</td></tr>
+<tr><th scope="row"><span class="pt pt-si" aria-hidden="true"></span>シンカー</th><td>104</td><td>116</td><td>122</td></tr>
+<tr><th scope="row"><span class="pt pt-cu" aria-hidden="true"></span>カーブ</th><td>108</td><td>96</td><td>88</td></tr>
+<tr><th scope="row"><span class="pt pt-ch" aria-hidden="true"></span>チェンジアップ</th><td>90</td><td>101</td><td>86</td></tr>
+<tr><th scope="row"><span class="pt pt-sl" aria-hidden="true"></span>スライダー</th><td>119</td><td>73</td><td>82</td></tr>
+</tbody>
+</table>
+</div>
+<p class="note table-note">レギュラーシーズン（2球団合計）。100がMLB平均。スライダーとチェンジアップは投球数が少ないため参考値です。<sup class="ref"><a href="#ref-27">※27</a></sup></p>
 </section>
 
 <section class="refs" id="refs" aria-label="出典">
@@ -365,8 +402,10 @@
 <li id="ref-24"><span class="ref-num">※24</span><span class="ref-body"><a href="https://baseballsavant.mlb.com/statcast_search?hfSea=2026%7C&amp;player_type=pitcher&amp;pitchers_lookup%5B%5D=622608&amp;type=details">Baseball Savant Statcast Search（1球ごとのデータ）</a><span class="ref-url">baseballsavant.mlb.com/statcast_search</span></span></li>
 <li id="ref-25"><span class="ref-num">※25</span><span class="ref-body"><a href="https://www.baseball-reference.com/players/s/senzaan01-pitch.shtml">Baseball-Reference Pitching Summary（球数・ストライク率など）</a><span class="ref-url">www.baseball-reference.com/players/s/senzaan01-pitch.shtml</span></span></li>
 <li id="ref-26"><span class="ref-num">※26</span><span class="ref-body"><a href="https://www.baseball-reference.com/players/s/senzaan01.shtml">Baseball-Reference 選手ページ（bWAR・ERA+・FIP）</a><span class="ref-url">www.baseball-reference.com/players/s/senzaan01.shtml</span></span></li>
+<li id="ref-27"><span class="ref-num">※27</span><span class="ref-body"><a href="https://www.fangraphs.com/players/antonio-senzatela/15488/stats/pitching">FanGraphs 選手ページ（Stuff+・Location+・Pitching+・xFIP・fWAR）</a><span class="ref-url">fangraphs.com/players/antonio-senzatela/15488/stats/pitching</span></span></li>
+<li id="ref-28"><span class="ref-num">※28</span><span class="ref-body"><a href="https://www.baseballprospectus.com/player/101060/antonio-senzatela/">Baseball Prospectus 選手ページ（DRA・DRA-・cFIP・WARP）</a><span class="ref-url">baseballprospectus.com/player/101060/antonio-senzatela/</span></span></li>
 </ol>
 </section>
 </main>
-<script src="assets/app.js?v=20261209l"></script>
+<script src="assets/app.js?v=20261209m"></script>
 </body></html>
