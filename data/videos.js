@@ -210,3 +210,156 @@ window.SITE_DATA.videos = [
     verified: "2026-10-03"
   }
 ];
+
+/*
+ * MLB公式のハイライト動画（MLB.com）
+ * ------------------------------------------------------------
+ * MLB公式の動画ページ（https://www.mlb.com/video/【slug】）へのリンクです。
+ * MLB Stats API の試合コンテンツ（/api/v1/game/{gamePk}/content）から
+ * センザテーラ投手（選手ID 622608）が含まれる動画を探し、
+ * 動画ページが実在することを確認したものだけを載せています。
+ *   slug     : MLB.com の動画URLの末尾
+ *   date     : 試合日（現地）
+ *   title    : このサイトでの見出し
+ *   original : MLB.com 上の英語タイトル
+ *   thumb    : MLB公式のサムネイル画像
+ *   duration : 長さ（分:秒）
+ */
+window.SITE_DATA.officialVideosVerified = "2026-12-09";
+window.SITE_DATA.officialVideos = [
+  {
+    "slug": "steven-matz-in-play-run-s-to-antonio-senzatela",
+    "date": "2019-09-16",
+    "title": "打者センザテーラ、同点の2点タイムリー",
+    "original": "Senzatela's 2-run single",
+    "comment": "メッツ戦の4回、37打数連続ノーヒットを止める同点の2点タイムリー。",
+    "thumb": "https://img.mlbstatic.com/mlb-images/image/private/w_640,h_360,f_jpg,c_fill,g_auto/mlb/uvm1vz7915jlqvco7aey.jpg",
+    "duration": "00:20"
+  },
+  {
+    "slug": "senzatela-s-11th-win-of-19",
+    "date": "2019-09-27",
+    "title": "2019年の11勝目",
+    "original": "Senzatela's 11th win of '19",
+    "comment": "ブルワーズ戦で6回2失点・6奪三振、この年の11勝目。",
+    "thumb": "https://img.mlbstatic.com/mlb-images/image/private/w_640,h_360,f_jpg,c_fill,g_auto/mlb/ui1a1vbhwhntbem5ze8g.jpg",
+    "duration": "01:13"
+  },
+  {
+    "slug": "antonio-senzatela-s-shutout-start",
+    "date": "2020-08-29",
+    "title": "7回無失点のパドレス戦",
+    "original": "Antonio Senzatela's shutout start",
+    "comment": "短縮シーズンの2020年、パドレス打線を7回無失点に抑えた先発。",
+    "thumb": "https://img.mlbstatic.com/mlb-images/image/private/w_640,h_360,f_jpg,c_fill,g_auto/mlb/abrfh98ft4ycd8zr43b1.jpg",
+    "duration": "01:03"
+  },
+  {
+    "slug": "antonio-senzatela-s-complete-game",
+    "date": "2020-09-15",
+    "title": "メジャー初の完投勝利",
+    "original": "Antonio Senzatela's complete game",
+    "comment": "アスレチックス戦で9回1失点。キャリア初の完投勝利。",
+    "thumb": "https://img.mlbstatic.com/mlb-images/image/private/w_640,h_360,f_jpg,c_fill,g_auto/mlb/pwd7lbtbvwqvz4i07nq3.jpg",
+    "duration": "01:13"
+  },
+  {
+    "slug": "senzatela-diaz-on-rockies-win",
+    "date": "2020-09-15",
+    "title": "完投後のインタビュー",
+    "original": "Senzatela, Díaz on Rockies' win",
+    "comment": "完投勝利の試合後、投球の手応えを語る本人の映像（英語）。",
+    "thumb": "https://img.mlbstatic.com/mlb-images/image/private/w_640,h_360,f_jpg,c_fill,g_auto/mlb/ex1ekq7hlkpem8gdorkk.jpg",
+    "duration": "01:13"
+  },
+  {
+    "slug": "senzatela-s-8-scoreless-innings",
+    "date": "2021-04-07",
+    "title": "クアーズ・フィールドで8回無失点",
+    "original": "Senzatela's 8 scoreless innings",
+    "comment": "Dバックス戦で4安打2四球、8回を無失点。",
+    "thumb": "https://img.mlbstatic.com/mlb-images/image/private/w_640,h_360,f_jpg,c_fill,g_auto/mlb/a11znbyqkx4w1ziljds8.jpg",
+    "duration": "00:58"
+  },
+  {
+    "slug": "antonio-senzatela-s-amazing-start",
+    "date": "2021-08-29",
+    "title": "ドジャース相手に7回2安打無失点",
+    "original": "Antonio Senzatela's amazing start",
+    "comment": "強力ドジャース打線を2安打に封じた好投。",
+    "thumb": "https://img.mlbstatic.com/mlb-images/image/private/w_640,h_360,f_jpg,c_fill,g_auto/mlb/fch9nwx0hz5uxhfukq9r.jpg",
+    "duration": "00:53"
+  },
+  {
+    "slug": "cabrera-reaches-3-000th-hit",
+    "date": "2022-04-23",
+    "title": "ミゲル・カブレラの通算3000安打",
+    "original": "Cabrera reaches 3,000 hits",
+    "comment": "カブレラ（タイガース）が史上33人目の3000安打を達成した場面。打たれたのはセンザテーラでした。",
+    "thumb": "https://img.mlbstatic.com/mlb-images/image/private/w_640,h_360,f_jpg,c_fill,g_auto/mlb/fh6mhat5nj85iwy7uouw.jpg",
+    "duration": "02:13"
+  },
+  {
+    "slug": "antonio-senzatela-s-outing-against-the-dodgers",
+    "date": "2024-09-22",
+    "title": "トミー・ジョン手術からの復帰後の登板",
+    "original": "Antonio Senzatela's outing against the Dodgers",
+    "comment": "トミー・ジョン手術から戻った2024年9月のドジャース戦。投球データつきの映像。",
+    "thumb": "https://img.mlbstatic.com/mlb-images/image/upload/w_640,h_360,f_jpg,c_fill,g_auto/mlb/pplrvowdf8bo0xy6qifq.jpg",
+    "duration": "00:23"
+  },
+  {
+    "slug": "rhys-hoskins-called-out-on-strikes-mjyknq",
+    "date": "2025-06-28",
+    "title": "通算500奪三振",
+    "original": "Antonio Senzatela records 500th career strikeout",
+    "comment": "ブルワーズ戦の5回、ホスキンスを見逃し三振に取って通算500奪三振。",
+    "thumb": "https://img.mlbstatic.com/mlb-images/image/upload/w_640,h_360,f_jpg,c_fill,g_auto/mlb/hvyan783dqrvijmmylit.jpg",
+    "duration": "00:10"
+  },
+  {
+    "slug": "antonio-senzatela-in-play-out-s-to-christian-walker-x2667",
+    "date": "2026-04-07",
+    "title": "メジャー初セーブ",
+    "original": "Antonio Senzatela seals the Rockies' 5-1 win",
+    "comment": "リリーフに転向した2026年、アストロズ戦で2回2/3を投げてメジャー初セーブ。最後のアウトの場面。",
+    "thumb": "https://img.mlbstatic.com/mlb-images/image/upload/w_640,h_360,f_jpg,c_fill,g_auto/mlb/xwugwwemflq8zhdllmip.jpg",
+    "duration": "00:12"
+  },
+  {
+    "slug": "antonio-senzatela-s-great-jumping-throw",
+    "date": "2026-05-13",
+    "title": "ジャンピングスローの好守備",
+    "original": "Antonio Senzatela's great jumping throw",
+    "comment": "投手としての守備の見せ場。",
+    "thumb": "https://img.mlbstatic.com/mlb-images/image/upload/w_640,h_360,f_jpg,c_fill,g_auto/mlb/hmlnrmtxqklxmevswhpq.jpg",
+    "duration": "00:20"
+  },
+  {
+    "slug": "brandon-marsh-grounds-out-pitcher-antonio-senzatela-to-first-baseman-jake",
+    "date": "2026-09-24",
+    "title": "ブルワーズ球団初のシーズン100勝",
+    "original": "Brewers secure first 100-win regular season",
+    "comment": "最後のアウトをセンザテーラが自ら処理して、球団史上初の100勝目。",
+    "thumb": "https://img.mlbstatic.com/mlb-images/image/upload/w_640,h_360,f_jpg,c_fill,g_auto/mlb/ktcllnkmxspwbnscootu.jpg",
+    "duration": "00:13"
+  },
+  {
+    "slug": "jonny-deluca-strikes-out-swinging-nrvvma",
+    "date": "2026-10-26",
+    "title": "ワールドシリーズ第3戦：デルーカから三振",
+    "original": "Antonio Senzatela strikes out Jonny DeLuca",
+    "comment": "8回裏を三振で締めた場面。",
+    "thumb": "https://img.mlbstatic.com/mlb-images/image/upload/w_640,h_360,f_jpg,c_fill,g_auto/mlb/gosgwprbth7a2b4yr8ot.jpg",
+    "duration": "00:07"
+  },
+  {
+    "slug": "antonio-senzatela-sends-game-4-to-the-12th",
+    "date": "2026-10-27",
+    "title": "ワールドシリーズ第4戦：延長12回へつなぐ",
+    "original": "Antonio Senzatela sends Game 4 to the 12th",
+    "comment": "アランダを打ち取って第4戦を延長12回へ。",
+    "thumb": "https://img.mlbstatic.com/mlb-images/image/upload/w_640,h_360,f_jpg,c_fill,g_auto/mlb/dfrsrgoywt9sj8tay2ao.jpg",
+    "duration": "00:08"
+  }
+];

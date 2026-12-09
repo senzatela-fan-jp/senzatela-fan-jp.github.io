@@ -306,6 +306,25 @@
 
   // ---------- 動画 ----------
   function renderVideos() {
+    var ov = D.officialVideos || [];
+    if ($("official-verified")) $("official-verified").textContent = formatDate(D.officialVideosVerified);
+    if ($("official-grid")) $("official-grid").innerHTML = ov.map(function (v) {
+      var url = "https://www.mlb.com/video/" + encodeURIComponent(v.slug);
+      return '<article class="video-card official-card">' +
+        '<div class="video-frame">' +
+          '<a class="video-thumb" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer" aria-label="' + esc(v.title) + '（MLB.com で開く）">' +
+            '<img src="' + esc(v.thumb) + '" alt="" width="640" height="360" loading="lazy" decoding="async" referrerpolicy="no-referrer">' +
+            '<span class="icon" aria-hidden="true">▶</span>' +
+            (v.duration ? '<span class="video-dur">' + esc(v.duration) + "</span>" : "") +
+          "</a></div>" +
+        '<div class="video-body">' +
+          '<p class="video-date">' + formatDate(v.date) + "</p>" +
+          "<h3>" + esc(v.title) + "</h3>" +
+          '<p class="note" lang="en">（' + esc(v.original) + "）</p>" +
+          "<p>" + esc(v.comment) + "</p>" +
+          '<div class="links">' + ext(url, "MLB.com で見る ↗") + "</div>" +
+        "</div></article>";
+    }).join("");
     $("channels").innerHTML = (D.videoChannels || []).map(function (c) {
       var initial = '<span class="channel-initial" aria-hidden="true">' + esc(c.initial || String(c.name).charAt(0)) + "</span>";
       var icon = c.icon

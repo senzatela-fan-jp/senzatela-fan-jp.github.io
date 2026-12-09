@@ -765,3 +765,13 @@ sup.ref a:hover { text-decoration: underline; }
 }
 .callout-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 @media (max-width: 640px) { .callout-pair { grid-template-columns: 1fr; } }
+
+/* MLB公式ハイライト（videos.html） */
+.official-note { max-width: 46em; margin: -4px 0 22px; }
+.video-thumb .video-dur {
+  position: absolute; right: 0; bottom: 0;
+  padding: 6px 10px; background: rgba(20,18,16,.82); color: var(--paper);
+  font-size: .72rem; font-variant-numeric: tabular-nums; letter-spacing: .04em; line-height: 1.4;
+}
+.video-date { font-size: .78rem !important; font-weight: 700; letter-spacing: .08em; color: var(--accent); font-variant-numeric: tabular-nums; }
+.official-grid + h2 { margin-top: 56px; }
