@@ -499,7 +499,7 @@ tbody tr.is-hl td, tbody tr.is-hl th { background: var(--accent-soft); }
 .pt { display: inline-block; width: .7em; height: .7em; margin-right: .5em; vertical-align: .02em; }
 .pt-ff { background: #c23b2e; }
 .pt-si { background: #e0932b; }
-.pt-fc { background: #7b4a2c; }
+.pt-fc { background: #9a4f16; }
 .pt-sl { background: #c9b53c; }
 .pt-cu { background: #3b8fb8; }
 .pt-ch { background: #4c9a58; }
@@ -677,3 +677,48 @@ sup.ref a:hover { text-decoration: underline; }
   .season-index li:not(:nth-child(5n+1)) { border-left: 0; }
   .season-index li:nth-child(even) { border-left: 1px solid var(--rule); }
 }
+
+/* ============================================================
+   投球の科学（pitching-science.html）
+   ============================================================ */
+.findings { margin: 18px 0 10px; padding: 0; list-style: none; counter-reset: fd; border-top: 2px solid var(--ink); }
+.findings li { counter-increment: fd; position: relative; padding: 14px 0 14px 2.8rem; border-bottom: 1px solid var(--rule); line-height: 1.85; }
+.findings li::before { content: counter(fd, decimal-leading-zero); position: absolute; left: 0; top: 14px; font-family: var(--font-num); font-weight: 700; font-size: 1.3rem; line-height: 1.4; color: var(--accent); }
+.findings strong { display: block; font-family: var(--font-head); font-size: 1.08rem; }
+.clips { list-style: none; margin: 12px 0 6px; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-top: 2px solid var(--ink); }
+.clip { border-bottom: 1px solid var(--rule); }
+.clip:nth-child(even) { border-left: 1px solid var(--rule); }
+.clip a { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; padding: 12px 14px 12px 0; text-decoration: none; color: var(--ink); }
+.clip:nth-child(even) a { padding-left: 14px; }
+.clip a:hover .clip-pitch { text-decoration: underline; }
+.clip-pitch { font-weight: 700; }
+.clip-pitch::after { content: " ▶"; font-size: .7rem; color: var(--accent); }
+.clip-speed { font-family: var(--font-num); font-weight: 700; font-size: 1.4rem; line-height: 1; text-align: right; }
+.clip-speed small { font-size: .7rem; margin-left: 2px; color: var(--muted); }
+.clip-meta { grid-column: 1 / -1; font-size: .8rem; color: var(--muted); }
+.chart-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; margin: 16px 0 6px; }
+.chart-fig { margin: 0; }
+.chart { display: block; width: 100%; height: auto; overflow: visible; }
+.chart .grid { stroke: var(--rule); stroke-width: 1; }
+.chart .grid.zero { stroke: #a9a395; }
+.chart .tick { font-family: var(--font-num); font-size: 12px; fill: var(--muted); }
+.chart .axis { font-size: 11px; fill: var(--muted); }
+.chart .line { fill: none; stroke: var(--accent); stroke-width: 2; stroke-linejoin: round; }
+.chart .dot { fill: var(--accent); stroke: var(--paper); stroke-width: 2; }
+.chart .mean { stroke: var(--paper); stroke-width: 2; }
+.chart .hit { fill: transparent; cursor: default; }
+.chart .pt-hit:hover .dot, .chart .pt-hit:hover .mean { stroke: var(--ink); }
+.chart .dlabel { font-size: 12px; font-weight: 700; fill: var(--ink); paint-order: stroke; stroke: var(--paper); stroke-width: 3px; }
+.chart-move { max-width: 440px; }
+.method { margin: 12px 0; padding-left: 1.2em; line-height: 1.85; font-size: .92rem; }
+.method li { margin: 4px 0; }
+@media (max-width: 760px) {
+  .clips, .chart-pair { grid-template-columns: 1fr; }
+  .clip:nth-child(even) { border-left: 0; }
+  .clip:nth-child(even) a { padding-left: 0; }
+}
+.callout { margin: 8px 0 0; }
+.callout a { display: block; padding: 14px 16px; border: 1px solid var(--ink); border-left-width: 4px; color: var(--ink); text-decoration: none; font-size: .9rem; line-height: 1.7; }
+.callout a:hover { background: #efece4; }
+.callout b { display: block; font-family: var(--font-head); font-size: 1.1rem; }
+.chart .leader { stroke: var(--muted); stroke-width: 1; }
