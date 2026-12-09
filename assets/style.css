@@ -775,3 +775,4 @@ sup.ref a:hover { text-decoration: underline; }
 }
 .video-date { font-size: .78rem !important; font-weight: 700; letter-spacing: .08em; color: var(--accent); font-variant-numeric: tabular-nums; }
 .official-grid + h2 { margin-top: 56px; }
+.video-src { margin-left: 10px; padding-left: 10px; border-left: 1px solid var(--line, #c9c3b8); color: var(--muted, #6b655c); font-weight: 500; letter-spacing: .04em; }

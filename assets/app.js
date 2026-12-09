@@ -306,28 +306,36 @@
 
   // ---------- 動画 ----------
   function renderVideos() {
-    var ov = D.officialVideos || [];
-    if ($("official-verified")) $("official-verified").textContent = formatDate(D.officialVideosVerified);
-    if ($("official-grid")) $("official-grid").innerHTML = ov.map(function (v) {
-      var url = "https://www.mlb.com/video/" + encodeURIComponent(v.slug);
+    function officialCard(v) {
+      var isYt = !!v.youtube;
+      var url = isYt ? "https://www.youtube.com/watch?v=" + encodeURIComponent(v.youtube)
+                     : "https://www.mlb.com/video/" + encodeURIComponent(v.slug);
+      var thumb = isYt ? "https://i.ytimg.com/vi/" + encodeURIComponent(v.youtube) + "/hqdefault.jpg" : v.thumb;
+      var where = isYt ? "YouTube（MLB公式チャンネル）" : "MLB.com";
       return '<article class="video-card official-card">' +
         '<div class="video-frame">' +
-          '<a class="video-thumb" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer" aria-label="' + esc(v.title) + '（MLB.com で開く）">' +
-            '<img src="' + esc(v.thumb) + '" alt="" width="640" height="360" loading="lazy" decoding="async" referrerpolicy="no-referrer">' +
+          '<a class="video-thumb" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer" aria-label="' + esc(v.title) + "（" + where + ' で開く）">' +
+            '<img src="' + esc(thumb) + '" alt="" width="640" height="360" loading="lazy" decoding="async" referrerpolicy="no-referrer">' +
             '<span class="icon" aria-hidden="true">▶</span>' +
             (v.duration ? '<span class="video-dur">' + esc(v.duration) + "</span>" : "") +
           "</a></div>" +
         '<div class="video-body">' +
-          '<p class="video-date">' + formatDate(v.date) + "</p>" +
+          '<p class="video-date">' + formatDate(v.date) + '<span class="video-src">' + (isYt ? "YouTube · MLB" : "MLB.com") + "</span></p>" +
           "<h3>" + esc(v.title) + "</h3>" +
           '<p class="note" lang="en">（' + esc(v.original) + "）</p>" +
           "<p>" + esc(v.comment) + "</p>" +
-          '<div class="links">' + ext(url, "MLB.com で見る ↗") + "</div>" +
+          '<div class="links">' + ext(url, where + " で見る ↗") +
+            (isYt ? '<button type="button" class="video-play" data-id="' + esc(v.youtube) + '" data-title="' + esc(v.title) + '">ここで再生</button>' : "") +
+          "</div>" +
         "</div></article>";
-    }).join("");
-    Array.prototype.forEach.call(document.querySelectorAll("#official-grid img"), function (img) {
+    }
+    if ($("official-verified")) $("official-verified").textContent = formatDate(D.officialVideosVerified);
+    if ($("official-grid")) $("official-grid").innerHTML = (D.officialVideos || []).map(officialCard).join("");
+    if ($("team-grid")) $("team-grid").innerHTML = (D.officialTeamMoments || []).map(officialCard).join("");
+    Array.prototype.forEach.call(document.querySelectorAll("#official-grid img, #team-grid img"), function (img) {
       img.addEventListener("error", function () { img.remove(); });
     });
+
     $("channels").innerHTML = (D.videoChannels || []).map(function (c) {
       var initial = '<span class="channel-initial" aria-hidden="true">' + esc(c.initial || String(c.name).charAt(0)) + "</span>";
       var icon = c.icon
@@ -361,7 +369,7 @@
     }).join("");
 
     // 再生ボタンを押したときだけ埋め込みプレーヤーを読み込む
-    $("video-grid").addEventListener("click", function (e) {
+    document.querySelector("main").addEventListener("click", function (e) {
       var btn = e.target.closest(".video-play");
       if (!btn) return;
       var iframe = document.createElement("iframe");

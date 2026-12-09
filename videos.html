@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Shippori+Mincho+B1:wght@700;800&display=swap">
-<link rel="stylesheet" href="assets/style.css?v=20261209r">
+<link rel="stylesheet" href="assets/style.css?v=20261209s">
 </head>
 <body data-page="videos">
 <main class="wrap">
@@ -30,13 +30,17 @@
 <header class="page-head">
 <p class="page-kicker"><b>07</b>Videos</p>
 <h1 class="page-title">おすすめ動画</h1>
-<p class="page-lead">MLB公式（MLB.com）が公開している、センザテーラ投手のキャリアのハイライト映像と、日本のYouTuberによる紹介動画です。実在を確認できた動画だけを載せています。MLB公式の映像は MLB.com の動画ページが開きます。YouTube の動画はサムネイルをクリックすると YouTube の動画ページが開きます。「ここで再生」を押すと、このページで YouTube 公式の埋め込みプレーヤーが読み込まれます。動画の権利は各投稿者に帰属します。</p>
+<p class="page-lead">MLB公式（YouTube の MLB 公式チャンネルと MLB.com）が公開している、センザテーラ投手のキャリアのハイライト映像と、日本のYouTuberによる紹介動画です。実在を確認できた動画だけを載せています。サムネイルをクリックすると、YouTube または MLB.com の動画ページが開きます。「ここで再生」を押すと、このページで YouTube 公式の埋め込みプレーヤーが読み込まれます。動画の権利は各投稿者に帰属します。</p>
 </header>
 <p class="callout"><a href="pitching-science.html#video"><b>投球フォームの映像</b>球種ごとの「典型的な1球」をMLB公式の映像（Baseball Savant）で見られるようにまとめています。2021年と2026年のフォームの比較も →</a></p>
 
 <h2 class="section" id="official">MLB公式のハイライト映像でたどるキャリア</h2>
-<p class="note official-note">MLB公式サイト（MLB.com）の動画ページへのリンクです。MLB Stats API の試合データから、センザテーラ投手が映っている公式映像を探しました。動画ページがあることは <span id="official-verified"></span> に確かめています。見出しと説明はこのサイトで付けたもので、カッコ内は MLB.com の英語タイトルです。映像の権利は MLB に帰属します。</p>
+<p class="note official-note">MLB公式の映像を、試合日の順に並べました。YouTube の MLB 公式チャンネル（@MLB）の動画と、MLB公式サイト（MLB.com）の動画ページの2種類があります。どちらも投稿元が MLB であること、動画があることを <span id="official-verified"></span> に確かめています。見出しと説明はこのサイトで付けたもので、カッコ内は MLB 側の英語タイトルです。映像の権利は MLB に帰属します。</p>
 <div class="video-grid official-grid" id="official-grid"></div>
+
+<h2 class="section" id="team">チームの歴史的瞬間（MLB公式）</h2>
+<p class="note official-note">センザテーラ投手が一員だったチームの節目の映像です。試合全体やチームのハイライトなので、本人の登板場面が入っているとは限りません。</p>
+<div class="video-grid official-grid" id="team-grid"></div>
 
 <h2 class="section">紹介しているチャンネル</h2>
 <div id="channels"></div>
@@ -44,6 +48,6 @@
 <h2 class="section">日本のYouTuberによる動画</h2>
 <div class="video-grid" id="video-grid"></div>
 </main>
-<script src="data/videos.js?v=20261209r"></script>
-<script src="assets/app.js?v=20261209r"></script>
+<script src="data/videos.js?v=20261209s"></script>
+<script src="assets/app.js?v=20261209s"></script>
 </body></html>
