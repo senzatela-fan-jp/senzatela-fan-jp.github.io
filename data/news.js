@@ -2,7 +2,7 @@
  * ニュース・記事一覧
  * ------------------------------------------------------------
  *   date    : "YYYY-MM-DD"。日まで分からないときは "YYYY-MM" でも可
- *   lang    : "ja" または "en"
+ *   lang    : "ja"（日本語）・"en"（英語）・"es"（スペイン語）
  *   source  : 掲載メディア名
  *   title   : 記事タイトル（原題のまま）
  *   summary : このサイトでのひとこと紹介（日本語）
@@ -12,6 +12,62 @@
 window.SITE_DATA = window.SITE_DATA || {};
 
 window.SITE_DATA.news = [
+  {
+    date: "2026-10-29",
+    lang: "es",
+    source: "CNN en Español",
+    title: "“El poder de la arepa”: los tres venezolanos que coronaron un año histórico con los Brewers de Milwaukee y su selección",
+    summary: "WBCとワールドシリーズを両方制したベネズエラ出身の3人（チョウリオ、コントレラス、センザテーラ）を紹介。",
+    url: "https://cnnespanol.cnn.com/2026/10/29/deportes/venezolanos-campeones-brewers-serie-mundial-mlb-orix"
+  },
+  {
+    date: "2026-08-18",
+    lang: "es",
+    source: "MLB.com スペイン語版",
+    title: "Cerveceros buscan su primera Serie Mundial inspirados en… ¡Venezuela en el Clásico!",
+    summary: "移籍直後の「勝てるチームに行くんだ」という一言と、WBC優勝メンバーが集まったブルワーズのベネズエラ勢を紹介。",
+    url: "https://www.mlb.com/es/news/cerveceros-serie-mundial-inspirados-venezuela-clasico"
+  },
+  {
+    date: "2026-05-24",
+    lang: "es",
+    source: "MLB.com スペイン語版",
+    title: "Antonio Senzatela goza su giro de 180 grados. ¿Habrá un cambio a la vista?",
+    summary: "前年の不振から一転、リリーフで好投。オフに取り組んだ球種と配球の変化を本人の言葉とともに解説。",
+    url: "https://www.mlb.com/es/news/antonio-senzatela-goza-su-giro-de-180-grados-habra-un-cambio-a-la-vista"
+  },
+  {
+    date: "2025-12-04",
+    lang: "es",
+    source: "El Emergente",
+    title: "El Magallanes avanza para sumar al grandeliga Antonio Senzatela a su rotación",
+    summary: "地元バレンシアのマガジャネスが、ウィンターリーグ終盤の先発として直接交渉に入ったと伝える。",
+    url: "https://elemergente.com/2025/12/el-magallanes-avanza-para-sumar-al-grandeliga-antonio-senzatela-a-su-rotacion.html"
+  },
+  {
+    date: "2025-03-14",
+    lang: "es",
+    source: "El Emergente",
+    title: "Antonio Senzatela se alista en el Magallanes: “Soy magallanero a muerte”",
+    summary: "「死ぬまでマガジャネスの男」。ベネズエラで再び投げたいという思いを語ったインタビュー。",
+    url: "https://elemergente.com/2025/03/antonio-senzatela-se-alista-en-el-magallanes-soy-magallanero-muerte.html"
+  },
+  {
+    date: "2025-02-25",
+    lang: "es",
+    source: "MLB.com スペイン語版",
+    title: "Por fin en salud, Senzatela disfruta de una preparación normal para 2025",
+    summary: "膝とひじの手術を経て「2021年以来初めての普通のオフ」を過ごした様子を伝える。",
+    url: "https://www.mlb.com/es/news/por-fin-en-salud-senzatela-disfruta-de-una-preparacion-normal-para-2025"
+  },
+  {
+    date: "2015-12-05",
+    lang: "es",
+    source: "LVBP.com",
+    title: "Senzatela sacó buena nota en su primer Caracas-Magallanes",
+    summary: "20歳でのベネズエラ冬季リーグ。宿敵カラカス戦で5回1失点、無四球の好投。",
+    url: "https://lvbp.com/jugador-mas-valioso/jugador-de-la-semana/senzatela-saco-buena-nota-en-su-primer-caracas-magallanes/"
+  },
   {
     date: "2026-11",
     lang: "ja",
