@@ -48,7 +48,7 @@
   function byDateDesc(a, b) { return String(b.date).localeCompare(String(a.date)); }
   function newsCard(n) {
     return '<li class="news-item lang-' + esc(n.lang) + '">' +
-      '<div class="news-meta"><span class="badge lang">' + (n.lang === "ja" ? "日本語" : "英語") + "</span>" +
+      '<div class="news-meta"><span class="badge lang">' + ({ ja: "日本語", en: "英語", es: "スペイン語" }[n.lang] || n.lang) + "</span>" +
         "<time>" + formatDate(n.date) + "</time>" +
         '<span class="news-source">' + esc(n.source) + "</span></div>" +
       '<h3><a class="news-link" href="' + esc(n.url) + '" target="_blank" rel="noopener">' + esc(n.title) + "</a></h3>" +
