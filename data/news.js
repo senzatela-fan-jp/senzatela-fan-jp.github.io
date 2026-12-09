@@ -15,9 +15,25 @@ window.SITE_DATA.news = [
   {
     date: "2026-11-25",
     lang: "en",
+    source: "MLB Trade Rumors",
+    title: "Brewers Sign Antonio Senzatela",
+    summary: "1年475万ドル＋出来高最大300万ドル。出来高は先発登板数に連動する内容。",
+    url: "https://www.mlbtraderumors.com/2026/11/brewers-sign-antonio-senzatela.html"
+  },
+  {
+    date: "2026-11",
+    lang: "en",
+    source: "Yahoo Sports",
+    title: "Milwaukee Brewers: Antonio Senzatela contract indicates team may be eyeing him for 2027 starting rotation",
+    summary: "先発数に連動した出来高から、2027年の先発起用の可能性を読み解く記事。",
+    url: "https://sports.yahoo.com/mlb/articles/milwaukee-brewers-antonio-senzatela-contract-194248609.html"
+  },
+  {
+    date: "2026-11-25",
+    lang: "en",
     source: "Brew Crew Ball",
     title: "Brewers re-sign Antonio Senzatela in first free agent addition of offseason",
-    summary: "ブルワーズが1年契約で再契約。今オフ最初のFA補強。40人枠を空けるためタイラー・ブラックがDFAに。",
+    summary: "ブルワーズが1年契約で再契約（年俸475万ドル）。今オフ最初のFA補強。40人枠を空けるためタイラー・ブラックがDFAに。",
     url: "https://www.brewcrewball.com/milwaukee-brewers-news/93134/brewers-re-sign-one-of-their-trade-deadline-additions-in-first-free-agent-sign-of-offseason"
   },
   {
