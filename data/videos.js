@@ -42,6 +42,14 @@ window.SITE_DATA.videoChannels = [
 
 window.SITE_DATA.videos = [
   {
+    id: "wPTzIoy39w0",
+    title: "【MLB】アントニオ・センザテーラ はじめてのワールドシリーズ",
+    channel: null,
+    channelUrl: null,
+    comment: "ブルワーズで迎えた初めてのワールドシリーズを紹介する動画。",
+    verified: "2026-12-09"
+  },
+  {
     id: "5PJRQbK-rVc",
     title: "センザテーラ『WBCに向け準備万端！3回4奪三振無失点の好リリーフ！』《THE FEATURE PLAYER》",
     channel: "センザテーラ（@A.Senzatela）",
