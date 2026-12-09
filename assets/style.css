@@ -631,3 +631,49 @@ sup.ref a:hover { text-decoration: underline; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* ============================================================
+   シーズン別ページ（season-YYYY.html）
+   ============================================================ */
+.season-nav { display: flex; align-items: baseline; gap: 18px; flex-wrap: wrap; margin: 4px 0 28px; padding: 10px 0; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--rule); }
+.season-nav > a { font-size: .78rem; font-weight: 700; color: var(--muted); text-decoration: none; letter-spacing: .08em; }
+.season-nav > a::before { content: "← "; }
+.season-nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 2px 14px; }
+.season-nav li a { font-family: var(--font-num); font-weight: 600; font-size: 1.15rem; color: var(--ink); text-decoration: none; padding: 2px 0; border-bottom: 3px solid transparent; }
+.season-nav li a:hover { border-bottom-color: var(--rule); }
+.season-nav li a[aria-current="page"] { border-bottom-color: var(--ink); color: var(--accent); }
+.season-facts, .season-metrics { margin: 18px 0 8px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-top: 1px solid var(--ink); }
+.season-facts div, .season-metrics div { display: flex; justify-content: space-between; gap: 12px; padding: 9px 0; border-bottom: 1px solid var(--rule); }
+.season-facts div:nth-child(odd), .season-metrics div:nth-child(odd) { padding-right: 18px; }
+.season-facts div:nth-child(even), .season-metrics div:nth-child(even) { padding-left: 18px; border-left: 1px solid var(--rule); }
+.season-facts dt, .season-metrics dt { font-size: .84rem; color: var(--muted); font-weight: 700; }
+.season-facts dd, .season-metrics dd { margin: 0; text-align: right; font-size: .92rem; }
+.season-metrics { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.season-metrics div:nth-child(odd), .season-metrics div:nth-child(even) { padding: 9px 14px; border-left: 1px solid var(--rule); }
+.season-metrics div:nth-child(4n+1) { padding-left: 0; border-left: 0; }
+.season-metrics dd { font-family: var(--font-num); font-weight: 600; font-size: 1.15rem; }
+.season-story { padding: 16px 0 6px; border-bottom: 1px solid var(--rule); }
+.season-story h4 { margin: 0 0 6px; font-family: var(--font-head); font-size: 1.12rem; }
+.season-story-src { margin: 0 0 4px; font-size: .74rem; font-weight: 700; letter-spacing: .06em; color: var(--muted); }
+.season-story-src a { color: var(--accent); }
+.season-games td:nth-child(2), .season-games td:nth-child(4), .season-games td:nth-child(5) { text-align: left; white-space: nowrap; font-family: var(--font-body); font-size: .86rem; }
+.season-games tr.team-change td { text-align: left; font-family: var(--font-body); font-size: .8rem; font-weight: 700; color: var(--accent); background: var(--paper); letter-spacing: .04em; }
+.season-pager { display: flex; justify-content: space-between; margin: 40px 0 0; padding-top: 14px; border-top: 2px solid var(--ink); font-family: var(--font-num); font-weight: 600; font-size: 1.1rem; }
+.season-pager a { color: var(--ink); text-decoration: none; }
+.season-pager .season-next { margin-left: auto; }
+.season-index { list-style: none; margin: 14px 0 6px; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); border-top: 2px solid var(--ink); }
+.season-index li { border-bottom: 1px solid var(--rule); }
+.season-index li:not(:nth-child(5n+1)) { border-left: 1px solid var(--rule); }
+.season-index a { display: block; padding: 10px 12px; text-decoration: none; color: var(--ink); }
+.season-index b { display: block; font-family: var(--font-num); font-size: 1.5rem; line-height: 1.1; }
+.season-index span { font-size: .76rem; color: var(--muted); }
+@media (max-width: 760px) {
+  .season-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .season-metrics div:nth-child(4n+1) { padding-left: 14px; border-left: 1px solid var(--rule); }
+  .season-metrics div:nth-child(odd) { padding-left: 0; border-left: 0; }
+  .season-facts { grid-template-columns: 1fr; }
+  .season-facts div:nth-child(even) { padding-left: 0; border-left: 0; }
+  .season-index { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .season-index li:not(:nth-child(5n+1)) { border-left: 0; }
+  .season-index li:nth-child(even) { border-left: 1px solid var(--rule); }
+}
