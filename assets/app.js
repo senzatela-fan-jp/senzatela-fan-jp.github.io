@@ -198,6 +198,27 @@
         }).join("") + "</tbody></table>"
       : '<p style="padding:16px">まだ登板記録がありません。</p>';
 
+    var post = (D.postseason || []).slice().sort(byDateDesc);
+    var postEl = $("postseason-table");
+    if (postEl) {
+      var pcols = ["IP", "H", "R", "ER", "HR", "BB", "SO", "pitches"];
+      var phead = ["日付", "試合", "相手", "結果", "投球回", "被安打", "失点", "自責点", "被本塁打", "与四球", "奪三振", "球数", "メモ・出典"];
+      postEl.innerHTML = '<table class="stats-table games-table sticky1"><thead><tr>' + phead.map(function (h) { return '<th scope="col">' + h + "</th>"; }).join("") + "</tr></thead><tbody>" +
+        post.map(function (g) {
+          return "<tr>" +
+            '<th scope="row">' + shortDate(g.date) + "</th>" +
+            "<td>" + esc(g.round) + "</td>" +
+            "<td>" + (g.home === false ? "@" : "") + esc(g.opponent) + "</td>" +
+            "<td>" + resultCell(g.result) + "</td>" +
+            pcols.map(function (c) { return "<td>" + val(g[c]) + "</td>"; }).join("") +
+            '<td class="wrap-cell">' + esc(g.memo || "") +
+              (g.sources ? '<br><span class="note">出典：' + g.sources.map(function (x) { return ext(x.url, x.label); }).join("、") + "</span>" : "") +
+            "</td></tr>";
+        }).join("") + "</tbody></table>";
+      var sum = D.postseasonSummary;
+      if (sum) $("postseason-summary").innerHTML = "<p>" + esc(sum.text) + "</p>" + sourceList(sum.sources);
+    }
+
     var src = D.gameLogSource;
     $("gamelog-links").innerHTML =
       (src ? '<p class="note" style="margin-top:0">出典：' + ext(src.url, src.label) + "</p>" : "") +
