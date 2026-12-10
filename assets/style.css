@@ -722,6 +722,23 @@ sup.ref a:hover { text-decoration: underline; }
 .callout a:hover { background: #efece4; }
 .callout b { display: block; font-family: var(--font-head); font-size: 1.1rem; }
 .chart .leader { stroke: var(--muted); stroke-width: 1; }
+.chart .pt-hit { cursor: pointer; outline: none; }
+.chart .pt-hit.on .dot, .chart .pt-hit.on .mean { stroke: var(--ink); stroke-width: 2.5; }
+.chart .pt-hit:focus-visible .hit { stroke: var(--ink); stroke-width: 1.5; stroke-dasharray: 3 3; }
+.chart-tip {
+  position: absolute; z-index: 50; max-width: min(320px, calc(100vw - 16px));
+  padding: 6px 10px; background: var(--ink); color: var(--paper);
+  font-size: .8rem; line-height: 1.5; font-weight: 600; pointer-events: none;
+}
+.chart-data { margin: 6px 0 0; font-size: .84rem; }
+.chart-data summary { -webkit-tap-highlight-color: transparent; cursor: pointer; color: var(--muted); min-height: 32px; display: flex; align-items: center; }
+.chart-data table { width: auto; min-width: 200px; border-collapse: collapse; margin: 4px 0 0; font-family: var(--font-num); }
+.chart-data th, .chart-data td { padding: 3px 14px 3px 0; border-bottom: 1px solid var(--rule); text-align: left; font-weight: 400; }
+.chart-data td { text-align: right; font-weight: 600; font-size: .95rem; }
+@media (max-width: 760px) {
+  /* 横長グラフは縮小されるので、SVG内の文字を大きくして実寸約11pxを保つ */
+  .chart:not(.chart-move) .tick, .chart:not(.chart-move) .dlabel { font-size: 18px; }
+}
 
 /* ============================================================
    人柄（personality.html）・ゆかりの地（places.html）
