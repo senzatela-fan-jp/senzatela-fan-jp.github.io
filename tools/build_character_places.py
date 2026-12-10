@@ -36,7 +36,7 @@ EXTRA = {
     'giro': ('https://www.mlb.com/es/news/antonio-senzatela-goza-su-giro-de-180-grados-habra-un-cambio-a-la-vista', 'MLB.com スペイン語版（2026年5月24日）'),
     'chourio': ('https://www.mlb.com/news/antonio-senzatela-joins-teammates-from-team-venezuela-on-brewers', 'MLB.com（2026年8月18日）'),
     'statsapi': ('https://statsapi.mlb.com/api/v1/people/622608/stats?stats=gameLog&group=pitching&season=2017', 'MLB Stats API（2017年の登板記録）'),
-    'milb': ('https://statsapi.mlb.com/api/v1/people/622608/stats?stats=yearByYear&group=pitching&sportId=11,12,13,14,15,16,17', 'MLB Stats API（マイナー・ウィンターリーグ年度別成績）'),
+    'milb': ('https://statsapi.mlb.com/api/v1/people/622608/stats?stats=yearByYear&group=pitching&leagueListId=milb_all', 'MLB Stats API（マイナー・ウィンターリーグ年度別成績）'),
     'fc0708': ('https://full-count.jp/2026/07/08/post1987071/', 'Full-Count（2026年7月8日）'),
     'wbc': ('https://statsapi.mlb.com/api/v1/people/622608/stats?stats=gameLog&group=pitching&season=2026&sportId=51&gameType=E,F,D,L,W', 'MLB Stats API（WBC 2026の登板記録）'),
 }
