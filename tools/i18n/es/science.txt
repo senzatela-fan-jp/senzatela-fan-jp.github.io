@@ -1,0 +1,227 @@
+# スペイン語：投球の科学（pitching-science.html）
+=== e25ae293ab
+La ciencia del pitcheo | Sitio de fans de Senzatela (no oficial)
+=== 4535a80258
+La ciencia del pitcheo
+=== 9c0c9872aa
+Este sitio recalculó unos 15,000 lanzamientos de los datos lanzamiento por lanzamiento del sistema de seguimiento de MLB (Statcast) para analizar su mecánica y el movimiento de sus lanzamientos desde la física. Los videos enlazan a clips oficiales de MLB.
+=== 57d233d68e
+{t1}Lo que encontramos{/t1}
+=== 8b5e8763e5
+{t1}Su mecánica en video{/t1}
+=== 1dce4296b2
+{t1}Ángulo del brazo y punto de soltura{/t1}
+=== b1be508463
+{t1}En movimiento: su mecánica en 360°{/t1}
+=== 89eafc233e
+{t1}El ángulo de llegada de la recta{/t1}
+=== f1faf9f8cd
+{t1}Eficiencia de giro y efecto de las costuras{/t1}
+=== 65d2c5b211
+{t1}Mapas de movimiento: 2021 y 2026{/t1}
+=== cf7e3d6336
+{t1}¿El cansancio le baja la velocidad?{/t1}
+=== c5e6d3087c
+{t1}Datos y métodos{/t1}
+=== 6e5359ff1d
+Lo que encontramos
+=== b1634a2d40
+{t1}Bajó el brazo.{/t1} Su ángulo del brazo (el “arm angle” de Statcast) pasó de 46.3° en 2024 a 39.5° en 2026, el más bajo desde que hay datos (2020). Tras el cambio a los Brewers bajó todavía más, a 36-37°.
+=== 06240cc021
+{t1}Tras el cambio, su punto de soltura se movió unos 35 cm hacia primera base.{/t1} Se comparan junio-julio de 2026 con los Rockies y septiembre con los Brewers. Solo con los datos no se puede saber si cambió su posición en la goma o la trayectoria de su brazo.
+=== 01d2da24f3
+{t1}El ángulo de llegada de su recta fue el más “plano” de su carrera.{/t1} En 2026 fue de -4.54°, más cerca de la horizontal que sus −5.2 a −5.9° anteriores. Es el resultado de una soltura más baja y más “subida” (movimiento vertical), algo que ayuda a sacar swings fallidos con la recta alta.
+=== acbc41af24
+{t1}Su sinker se mueve de una forma que “el giro no explica”.{/t1} La dirección real de su movimiento se desvía cerca de una hora (30°) de lo que predice su eje de giro, lo que sugiere que las costuras cambian el flujo del aire. Su cutter se desvía 1 hora y 15 minutos en sentido contrario.
+=== 39c1df3f8c
+{t1}La mayor velocidad no se debe solo a salidas más cortas.{/t1} Incluso como abridor en 2025, sus rectas en los lanzamientos 1 a 15 de cada juego promediaron 95.2 mph. En los lanzamientos 1 a 15 de 2026 promediaron 96.9 mph: cerca de 1.8 mph más en las mismas condiciones.
+=== a2c8b72715
+Todo esto son cálculos e interpretaciones de este sitio a partir de los datos, no explicaciones del jugador ni del club. Sus propias palabras y lo publicado en los medios están en la página de {t1}Estilo de pitcheo{/t1}.[^1][^2]
+=== a534e2215c
+Su mecánica en video
+=== 2a7a2ef689
+Enlaces a videos lanzamiento por lanzamiento en Baseball Savant, el sitio oficial de datos de MLB. La cámara del jardín central muestra su mecánica. Para cada lanzamiento elegimos el “lanzamiento típico” cuyo movimiento estuvo más cerca del promedio de ese año.[^2]
+=== 7f370474d5
+2026 (por lanzamiento)
+=== d46613cb89
+{t1}{t2}{t3}{/t3}Recta de cuatro costuras{/t2}{t4}96.5{t5}mph{/t5}{/t4}{t6}12 de julio de 2026 vs. Giants · Bateador: Rafael Devers{/t6}{/t1}
+=== 842fd6f956
+{t1}{t2}{t3}{/t3}Sinker{/t2}{t4}99.2{t5}mph{/t5}{/t4}{t6}3 de octubre de 2026 vs. Padres (Juego 1 de la Serie Divisional) · Bateador: Manny Machado{/t6}{/t1}
+=== 93f1b5b1ac
+{t1}{t2}{t3}{/t3}Cutter{/t2}{t4}90.2{t5}mph{/t5}{/t4}{t6}8 de julio de 2026 vs. Dodgers · Bateador: Shohei Ohtani{/t6}{/t1}
+=== 8db6f9a387
+{t1}{t2}{t3}{/t3}Curva{/t2}{t4}82.7{t5}mph{/t5}{/t4}{t6}29 de junio de 2026 vs. Marlins · Bateador: Kyle Stowers{/t6}{/t1}
+=== e07f46b87c
+{t1}{t2}{t3}{/t3}Cambio{/t2}{t4}90.9{t5}mph{/t5}{/t4}{t6}13 de mayo de 2026 vs. Pirates · Bateador: Oneil Cruz{/t6}{/t1}
+=== a4fbad7ff2
+{t1}{t2}{t3}{/t3}Slider{/t2}{t4}83.1{t5}mph{/t5}{/t4}{t6}22 de abril de 2026 vs. Padres · Bateador: Manny Machado{/t6}{/t1}
+=== feabdfe922
+Para comparar: 2021 (como abridor)
+=== b800846bd9
+{t1}{t2}{t3}{/t3}Recta de cuatro costuras{/t2}{t4}97.8{t5}mph{/t5}{/t4}{t6}18 de abril de 2021 vs. Mets · Bateador: J.D. Davis{/t6}{/t1}
+=== 5f710239fc
+{t1}{t2}{t3}{/t3}Slider{/t2}{t4}85.9{t5}mph{/t5}{/t4}{t6}2 de junio de 2021 vs. Rangers · Bateador: Nate Lowe{/t6}{/t1}
+=== 0c49432a82
+Los enlaces llevan a Baseball Savant, el sitio oficial de MLB. Los derechos de los videos pertenecen a MLB y no están incrustados en este sitio. Si comparas los videos de 2021 y 2026, se nota fácilmente la diferencia en la altura del brazo y el punto de soltura.
+=== 28be38e6a9
+Ángulo del brazo y punto de soltura
+=== e0219f719f
+El “arm angle” de Statcast es el ángulo del brazo en el momento de soltar la pelota, calculado a partir de la posición del hombro y la mano (0° es de lado y 90° completamente por encima). En el receso 2025-26 rehízo su mecánica para usar el tren inferior,[^3] y su ángulo del brazo en 2026 fue de {t1}39.5°, el más bajo desde que hay datos (2020){/t1}.
+=== 8b10794807
+Ángulo del brazo (°)
+=== 1e6abdf39e
+Ángulo del brazo por temporada (2020–2026)
+=== da67fee19f
+Velocidad media de la recta (mph)
+=== ce51482fa2
+Velocidad media de la recta por temporada (2017–2026)
+=== d889a5f235
+Toca un punto (o pasa el cursor en una computadora) para ver la cifra. También puedes verlas todas con “Ver los números”, debajo del gráfico. El ángulo del brazo se registra desde 2020.[^1]
+=== 9570795764
+Punto de soltura por mes, 2026
+=== d9b59879f3
+Mes
+=== d895be8ecd
+Equipo
+=== b48a52f4be
+Lanzamientos
+=== a9356b920e
+Horizontal desde el centro (cm)
+=== 3c960eda06
+Altura (cm)
+=== 265ff7c916
+Ángulo del brazo
+=== 72bbd99a0c
+La posición horizontal es cuánto hacia tercera base, desde el centro de la goma, soltó la pelota (vista del receptor). A partir de agosto, cuando llegó a los Brewers, se redujo unos 35 cm (hacia primera base) y su ángulo del brazo bajó unos 4°. Agosto fue un mes de transición, así que las cifras varían más.[^1]
+=== ba9186d032
+En movimiento: su mecánica en 360°
+=== a5981c7f3d
+Baseball Savant mide la posición del {t1}hombro y la pelota{/t1} en el momento de soltarla en cada lanzamiento. Movimos un esqueleto 3D según los promedios de cada año (y la extensión). {t2}Arrastra la figura (desliza a los lados en el celular) o usa el control y los botones de abajo para verla desde cualquier ángulo.{/t2} Si cambias de año verás que en 2026 bajó el brazo (44.5°→39.4°) y su punto de soltura se abrió hacia el lado de su brazo de lanzar (tercera base).
+=== 21941967f1
+Pausa
+=== b7a4048827
+Lento
+=== 6ad28c35e6
+Vista {t1/}
+=== 538370a1b0
+Cómo leerlo: {t1}brazo azul marino{/t1} = brazo derecho (el de lanzar) / {t2}guante marrón{/t2} = mano izquierda / {t3}la nariz{/t3} = hacia dónde mira / {t4}el número 49{/t4} = la espalda. Las partes más cercanas son más claras y las más lejanas, más oscuras. Las palabras en el suelo indican las direcciones del campo.
+=== ce9ccaf69d
+[Sobre esta figura] La posición del hombro y de la pelota al soltarla (lateral y altura) y la extensión (cuánto por delante de la goma la suelta) son promedios medidos por Baseball Savant. La posición exacta en profundidad, el movimiento de las piernas, el torso y el brazo del guante, la trayectoria del brazo hasta la soltura y el ritmo de cada fase son una ilustración que sigue el orden habitual del pitcheo (levantar la pierna → apoyar → giran las caderas → giran los hombros → latigazo del brazo → soltura). No se filmaron ni midieron del cuerpo del jugador, y no es un video hecho con IA. El ángulo del brazo es el valor del leaderboard de Savant (39.4° en 2026). El gráfico de “Ángulo del brazo y punto de soltura” de arriba usa nuestro propio promedio de los datos lanzamiento por lanzamiento (39.5°), así que difiere en 0.1° por la forma de agregar los datos. Las líneas grises finas muestran su brazo al soltar en los otros dos años (cámbialos con los botones de año). Los datos están en {t1}data/motion.js{/t1}.[^5]
+=== 40a50137ee
+{t1}{t2}La visualización original: “Pitcher Arm Angles” de Baseball Savant{/t2}El sitio oficial de datos de MLB también compara los ángulos del brazo con siluetas de lanzadores (en inglés). Busca a Senzatela y compáralo con otros lanzadores ↗{/t1}
+=== 83f7717c39
+El ángulo de llegada de la recta
+=== c33f3503ab
+El ángulo vertical de llegada (VAA) es el ángulo hacia abajo de la pelota al cruzar el plato. Lanzada a la misma altura, una recta con un ángulo más plano parece “subir” para el bateador y pasa más fácilmente por encima del bate. Cuanto más baja la soltura y mayor la “subida” (movimiento vertical sin la gravedad), más plano el ángulo.
+=== 475ab3395a
+Ángulo de llegada
+=== c70923f6aa
+Altura de soltura (cm)
+=== 7d97a78765
+Mov. vert. (pulg.)
+=== fa17f235d9
+Vel. media (mph)
+=== 1f9e1bb3b3
+Solo rectas de cuatro costuras, temporada regular. Cuanto más cerca de 0°, más plano. Calculado por este sitio a partir de la velocidad y la aceleración iniciales de cada lanzamiento (2023 y 2024 fueron años con pocos lanzamientos).[^1]
+=== 96f48fe985
+Frente a 2025, su altura de soltura bajó de 185 a 180 cm y su movimiento vertical subió de 11.8 a 13.3 pulgadas. Como resultado, {t1}su ángulo de llegada pasó de -5.35° a -4.54°{/t1}. Según Baseball Savant, su tasa de swings fallidos con la recta se duplicó con creces, del 12.9% en 2025 al 28.6% en 2026, y esta “recta plana” probablemente es una de las razones.[^1][^2]
+=== b20220e288
+Eficiencia de giro y efecto de las costuras
+=== e8a28b2451
+Una pelota se mueve sobre todo por la fuerza que genera su giro (el efecto Magnus). Pero no todo el giro produce movimiento: el “giro de bala” (gyro) en la dirección del vuelo no hace quebrar la pelota. El porcentaje del giro que produce movimiento es la {t1}eficiencia de giro (giro activo){/t1}. Statcast también da el eje de giro real (medido) y el deducido a partir del movimiento (inferido), como direcciones de las agujas del reloj. Cuando los dos no coinciden, se cree que es porque la orientación de las costuras cambia el flujo del aire (seam-shifted wake).[^4]
+=== dbfb1854b2
+Lanzamiento
+=== 6b1b97bb08
+Giro{t1/}2026
+=== a269ad78bc
+Eficiencia de giro
+=== 2024192a70
+Eje de giro: medido → inferido
+=== b5c28df2fd
+Diferencia
+=== 63cecb8be9
+0 min
+=== 8dc96e0d5a
++30 min
+=== 82048c6570
+-30 min
+=== 8ca546b4b9
+-60 min
+=== d8c4247341
++75 min
+=== 18f275a8b5
++60 min
+=== c32fd87e52
+-45 min
+=== cbf1feb7c2
+El eje de giro se muestra como la dirección de las agujas del reloj desde la vista del receptor (p. ej., 1:15 es un giro hacia arriba y a la derecha). “Diferencia” es la diferencia entre el medido y el inferido, donde 1 hora = 30°. El slider se lanzó solo 21 veces en 2026, así que es solo orientativo.[^4]
+=== d6333ddd70
+Entre sus tres lanzamientos principales de 2026, {t1}la recta y el sinker tienen una eficiencia de giro de más del 80%{/t1}, y convierten casi todo su giro en movimiento. Pero {t2}el eje inferido del sinker se desvía una hora (30°) del medido{/t2}, así que se hunde y corre hacia el lado de tercera base (hacia adentro a los derechos) más de lo que el giro por sí solo explica. {t3}El cutter tiene 46% de eficiencia de giro{/t3}, con mucho giro de bala: se mueve menos, pero es difícil distinguirlo de la recta.[^4]
+=== fa7a1f4d78
+Mapas de movimiento: 2021 y 2026
+=== b65e7c7358
+El movimiento de cada lanzamiento (el quiebre por el giro y el aire, sin la gravedad), visto desde el receptor. Los puntos grandes son el promedio de cada lanzamiento. En 2021 había dos grupos principales, la recta y el slider; en 2026 {t1}tres lanzamientos rápidos —recta, sinker y cutter— se separan en direcciones distintas{/t1}. Para el bateador, eso significa lanzamientos que se mueven en tres direcciones con el mismo movimiento del brazo.[^1]
+=== 9d8cdaa461
+2021 (abridor)
+=== 419f69f630
+Movimiento en 2021 (vista del receptor)
+=== bfa2ad7f82
+← Lado de 3B
+=== 797a91ba8a
+Lado de 1B →
+=== 2a28a778e5
+2026 (relevista)
+=== ee9bab8df0
+Movimiento en 2026 (vista del receptor)
+=== 4ea2eb639c
+Eje horizontal = movimiento horizontal, eje vertical = movimiento vertical (ambos en pulgadas, vista del receptor). Se muestran hasta 110 lanzamientos al azar de cada tipo. Toca un punto grande (o pasa el cursor en una computadora) para ver los promedios. La tabla de datos está en la {t1}página de Estilo de pitcheo{/t1}.[^1]
+=== 6eeb17b197
+¿El cansancio le baja la velocidad?
+=== 6d61c87ac3
+Se suele decir que la velocidad sube cuando un lanzador pasa al bullpen. Comparamos la velocidad media de sus rectas (de cuatro costuras y sinker) según el número de lanzamiento en el juego.
+=== 9329f5f0dc
+Lanzamiento n.º en el juego
+=== 324feb154b
+2025 (sobre todo abridor)
+=== 030b9a8e0e
+Lanzamientos 1–15
+=== f7f8cefc62
+Lanzamientos 16–30
+=== 3052cfae4c
+Lanzamientos 31–60
+=== c77b18856d
+Lanzamientos 61–90
+=== 716e12ae71
+En mph. Temporada regular. Las casillas con menos de 25 rectas aparecen como “—”.[^1]
+=== 4d09fc707b
+Incluso como abridor, su velocidad bajaba solo unas 0.5 mph hacia el lanzamiento 90: siempre fue un lanzador que mantenía la velocidad. Y en 2026, {t1}aun comparando solo los primeros 15 lanzamientos de cada juego, fue cerca de 1.8 mph más rápido que en 2025{/t1}. Además de poder ir a tope en salidas cortas, parece que la nueva mecánica en sí empujó su velocidad hacia arriba. Como abridor (2017–2025), el wOBA de los rivales según la vuelta al orden al bate fue .368 la primera vez, .358 la segunda y .374 la tercera, así que no le batearon mucho más fuerte a medida que avanzaba el juego.[^1]
+=== 814b9e65ed
+Datos y métodos
+=== 96c63f24a0
+Datos lanzamiento por lanzamiento de Statcast Search de Baseball Savant (2017–2026, temporada regular, 14,823 lanzamientos en total), agregados por este sitio.
+=== f66872defe
+El ángulo de llegada se calcula a partir de la velocidad inicial (vy0, vz0) y la aceleración (ay, az) de cada lanzamiento, en el momento en que cruza el borde delantero del plato (a 17 pulgadas de la punta trasera).
+=== 4e6c7bfae0
+La eficiencia y el eje de giro vienen de los datos de Spin Axis de Baseball Savant (medidos con Hawk-Eye).
+=== 618597235d
+El ángulo del brazo es el “Arm Angle” de Statcast (desde 2020). La posición y la altura de soltura son los promedios de release_pos_x / release_pos_z.
+=== a882bfbe87
+Las relaciones de causa y efecto descritas aquí se deducen de los datos. Un análisis preciso de su mecánica requeriría mediciones como la captura de movimiento que usan los clubes.
+=== d82cd6da8d
+{t1}※1{/t1}{t2}{t3}Baseball Savant Statcast Search (datos lanzamiento por lanzamiento){/t3}{t4}baseballsavant.mlb.com/statcast_search{/t4}{/t2}
+=== a102e95343
+{t1}※2{/t1}{t2}{t3}Página del jugador en Baseball Savant (videos, ángulo del brazo){/t3}{t4}baseballsavant.mlb.com/savant-player/antonio-senzatela-622608{/t4}{/t2}
+=== 80ffcb9738
+{t1}※3{/t1}{t2}{t3}Estilo de pitcheo (el cambio de mecánica del receso 2025-26){/t3}{t4}en este sitio{/t4}{/t2}
+=== 3d33293921
+{t1}※4{/t1}{t2}{t3}Baseball Savant Spin Axis (eficiencia y eje de giro){/t3}{t4}baseballsavant.mlb.com/leaderboard/spin-direction-pitches{/t4}{/t2}
+=== 1b7d0a8e9f
+{t1}※5{/t1}{t2}{t3}Baseball Savant Pitcher Arm Angles (posición de soltura del hombro y la pelota, 2020–2026){/t3}{t4}baseballsavant.mlb.com/leaderboard/pitcher-arm-angles{/t4}{/t2}
+=== 5fc18b1c3a
+El pitcheo de Antonio Senzatela analizado con datos lanzamiento por lanzamiento de Statcast: ángulo del brazo, punto de soltura, ángulo de llegada, eficiencia de giro, movimiento, y velocidad y cansancio. Con enlaces a videos (sitio de fans no oficial).
+=== d41aea5003
+Año que se muestra
+=== f6c309fdb9
+Ángulo de vista (grados)
+=== 3cb8103a94
+Elige un ángulo de vista

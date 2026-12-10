@@ -1,0 +1,227 @@
+# 英語：投球の科学（pitching-science.html）
+=== e25ae293ab
+Pitching Science | Senzatela Fan Site (unofficial)
+=== 4535a80258
+Pitching Science
+=== 9c0c9872aa
+This site recalculated about 15,000 pitches of pitch-by-pitch data recorded by MLB’s pitch-tracking system (Statcast) to read his delivery and pitch movement through the lens of physics. Pitch videos link to official MLB clips.
+=== 57d233d68e
+{t1}Key findings{/t1}
+=== 8b5e8763e5
+{t1}His delivery on video{/t1}
+=== 1dce4296b2
+{t1}Arm angle and release point{/t1}
+=== b1be508463
+{t1}In motion: a 360° view of his delivery{/t1}
+=== 89eafc233e
+{t1}The four-seamer’s approach angle{/t1}
+=== f1faf9f8cd
+{t1}Spin efficiency and seam effects{/t1}
+=== 65d2c5b211
+{t1}Movement maps: 2021 and 2026{/t1}
+=== cf7e3d6336
+{t1}Does fatigue cost him velocity?{/t1}
+=== c5e6d3087c
+{t1}Data and methods{/t1}
+=== 6e5359ff1d
+Key findings
+=== b1634a2d40
+{t1}His arm slot dropped.{/t1} His arm angle (Statcast’s “arm angle”) fell from 46.3° in 2024 to 39.5° in 2026, the lowest since the data began in 2020. After the trade to the Brewers it dropped further, to 36–37°.
+=== 06240cc021
+{t1}After the trade, his release point moved about 35 cm toward first base.{/t1} This compares June–July 2026 with the Rockies and September with the Brewers. The data alone can’t tell whether he changed where he stands on the rubber or whether his arm path changed.
+=== 01d2da24f3
+{t1}His four-seamer’s approach angle became the “flattest” of his career.{/t1} In 2026 it was -4.54°, closer to horizontal than his previous −5.2 to −5.9°. It comes from a lower release combined with more “hop” (vertical break), a trait that helps a high fastball miss bats.
+=== acbc41af24
+{t1}His sinker moves in a way “spin can’t explain.”{/t1} Its actual movement direction is about one hour (30°) off from what its spin axis predicts, which suggests the seams are changing the airflow. His cutter is off by 1 hour 15 minutes in the other direction.
+=== 39c1df3f8c
+{t1}The velocity gain isn’t only because of shorter outings.{/t1} Even as a starter in 2025, his fastballs on pitches 1–15 of a game averaged 95.2 mph. On pitches 1–15 in 2026 they averaged 96.9 mph: about 1.8 mph faster under the same conditions.
+=== a2c8b72715
+All of these are this site’s own calculations and interpretations of the data, not explanations from him or the club. His own words and media reports are collected on the {t1}Pitching Style{/t1} page.[^1][^2]
+=== a534e2215c
+His delivery on video
+=== 2a7a2ef689
+Links to pitch-by-pitch video on Baseball Savant, MLB’s official data site. The center-field camera shows his delivery. For each pitch type we picked the “typical pitch” whose movement was closest to that year’s average.[^2]
+=== 7f370474d5
+2026 (by pitch type)
+=== d46613cb89
+{t1}{t2}{t3}{/t3}Four-seamer{/t2}{t4}96.5{t5}mph{/t5}{/t4}{t6}July 12, 2026 vs. Giants · Batter: Rafael Devers{/t6}{/t1}
+=== 842fd6f956
+{t1}{t2}{t3}{/t3}Sinker{/t2}{t4}99.2{t5}mph{/t5}{/t4}{t6}October 3, 2026 vs. Padres (NLDS Game 1) · Batter: Manny Machado{/t6}{/t1}
+=== 93f1b5b1ac
+{t1}{t2}{t3}{/t3}Cutter{/t2}{t4}90.2{t5}mph{/t5}{/t4}{t6}July 8, 2026 vs. Dodgers · Batter: Shohei Ohtani{/t6}{/t1}
+=== 8db6f9a387
+{t1}{t2}{t3}{/t3}Curveball{/t2}{t4}82.7{t5}mph{/t5}{/t4}{t6}June 29, 2026 vs. Marlins · Batter: Kyle Stowers{/t6}{/t1}
+=== e07f46b87c
+{t1}{t2}{t3}{/t3}Changeup{/t2}{t4}90.9{t5}mph{/t5}{/t4}{t6}May 13, 2026 vs. Pirates · Batter: Oneil Cruz{/t6}{/t1}
+=== a4fbad7ff2
+{t1}{t2}{t3}{/t3}Slider{/t2}{t4}83.1{t5}mph{/t5}{/t4}{t6}April 22, 2026 vs. Padres · Batter: Manny Machado{/t6}{/t1}
+=== feabdfe922
+For comparison: 2021 (as a starter)
+=== b800846bd9
+{t1}{t2}{t3}{/t3}Four-seamer{/t2}{t4}97.8{t5}mph{/t5}{/t4}{t6}April 18, 2021 vs. Mets · Batter: J.D. Davis{/t6}{/t1}
+=== 5f710239fc
+{t1}{t2}{t3}{/t3}Slider{/t2}{t4}85.9{t5}mph{/t5}{/t4}{t6}June 2, 2021 vs. Rangers · Batter: Nate Lowe{/t6}{/t1}
+=== 0c49432a82
+Links go to Baseball Savant, MLB’s official site. The video rights belong to MLB, and the clips are not embedded on this site. Comparing the 2021 and 2026 videos side by side should make the differences in arm height and release point easy to see.
+=== 28be38e6a9
+Arm angle and release point
+=== e0219f719f
+Statcast’s “arm angle” is the angle of the arm at release, calculated from the positions of the shoulder and hand (0° is sidearm, 90° straight overhead). In the 2025–26 offseason he rebuilt his delivery to use his lower body,[^3] and his 2026 arm angle was {t1}39.5°, the lowest since the data began in 2020{/t1}.
+=== 8b10794807
+Arm angle (°)
+=== 1e6abdf39e
+Arm angle by season (2020–2026)
+=== da67fee19f
+Avg. four-seamer velocity (mph)
+=== ce51482fa2
+Average four-seamer velocity by season (2017–2026)
+=== d889a5f235
+Tap a point (or hover on a computer) to see the number. You can also see them all with “Show the numbers” below the chart. Arm angle has been recorded since 2020.[^1]
+=== 9570795764
+Release point by month, 2026
+=== d9b59879f3
+Month
+=== d895be8ecd
+Team
+=== b48a52f4be
+Pitches
+=== a9356b920e
+Horizontal from center (cm)
+=== 3c960eda06
+Height (cm)
+=== 265ff7c916
+Arm angle
+=== 72bbd99a0c
+Horizontal position is how far toward third base from the center of the rubber he released the ball (from the catcher’s view). From August, when he joined the Brewers, it shrank by about 35 cm (toward first base), and his arm angle dropped by about 4°. August was a transition month, so the numbers vary more.[^1]
+=== ba9186d032
+In motion: a 360° view of his delivery
+=== a5981c7f3d
+Baseball Savant measures the position of {t1}the shoulder and the ball{/t1} at the moment of release on every pitch. We moved a 3D skeleton model to match each year’s averages (and extension). {t2}Drag the figure (swipe left or right on a phone), or use the slider and buttons below to view it from any angle.{/t2} Switch years and you can see that in 2026 his arm dropped (44.5°→39.4°) and his release point moved out toward his throwing-arm side (third base).
+=== 21941967f1
+Pause
+=== b7a4048827
+Slow
+=== 6ad28c35e6
+View {t1/}
+=== 538370a1b0
+How to read it: {t1}navy arm{/t1} = right arm (throwing arm) / {t2}brown glove{/t2} = left hand / {t3}the nose{/t3} = where he faces / {t4}No. 49{/t4} = his back. Parts nearer to you are lighter and parts farther away are darker. The words on the ground show directions on the field.
+=== ce9ccaf69d
+[About this figure] The shoulder and ball positions at release (side-to-side and height) and the extension (how far in front of the rubber he lets go) are measured averages from Baseball Savant. The fine front-to-back positions, the movement of the legs, torso and glove arm, the arm path up to release and the timing of each phase are an illustration following the usual order of a pitching motion (leg lift → landing → hips turn → shoulders turn → arm whips → release). They were not filmed or measured from his actual body, and this is not AI-generated video. The arm angle is the value from Savant’s leaderboard (39.4° in 2026). The “Arm angle and release point” chart above uses our own average of pitch-by-pitch data (39.5°), so it differs by 0.1° because of how the values are aggregated. The thin gray lines show his arm at release in the other two years (switch with the year buttons). The data is in {t1}data/motion.js{/t1}.[^5]
+=== 40a50137ee
+{t1}{t2}The original visualization: Baseball Savant “Pitcher Arm Angles”{/t2}MLB’s official data site also compares arm angles with pitcher silhouettes. Search for Senzatela and compare him with other pitchers ↗{/t1}
+=== 83f7717c39
+The four-seamer’s approach angle
+=== c33f3503ab
+Vertical approach angle (VAA) is the downward angle of the ball as it crosses home plate. Thrown to the same height, a fastball with a flatter angle looks to the batter like it “rises” and is more likely to pass over the bat. The lower the release and the more “hop” (vertical break with gravity removed), the flatter the angle.
+=== 475ab3395a
+Approach angle
+=== c70923f6aa
+Release height (cm)
+=== 7d97a78765
+Vert. break (in)
+=== fa17f235d9
+Avg. velo (mph)
+=== 1f9e1bb3b3
+Four-seamers only, regular season. The closer to 0°, the flatter. Calculated by this site from each pitch’s initial velocity and acceleration (2023 and 2024 were years with few pitches).[^1]
+=== 96f48fe985
+Compared with 2025, his release height dropped from 185 cm to 180 cm and his vertical break rose from 11.8 to 13.3 inches. As a result, {t1}his approach angle went from -5.35° to -4.54°{/t1}. According to Baseball Savant, his four-seamer whiff rate more than doubled, from 12.9% in 2025 to 28.6% in 2026, and this “flat fastball” is likely one of the reasons.[^1][^2]
+=== b20220e288
+Spin efficiency and seam effects
+=== e8a28b2451
+A pitch moves mainly because of the force created by its spin (the Magnus effect). But not all spin produces movement: “gyro spin” along the direction of travel does not make the ball break. The share of spin that produces movement is {t1}spin efficiency (active spin){/t1}. Statcast also gives the actual spin axis (measured) and the axis inferred from movement (inferred) as clock-hand directions. When the two differ, it is thought to be because the orientation of the seams changes the airflow (seam-shifted wake).[^4]
+=== dbfb1854b2
+Pitch
+=== 6b1b97bb08
+Spin{t1/}2026
+=== a269ad78bc
+Spin efficiency
+=== 2024192a70
+Spin axis: measured → inferred
+=== b5c28df2fd
+Gap
+=== 63cecb8be9
+0 min
+=== 8dc96e0d5a
++30 min
+=== 82048c6570
+-30 min
+=== 8ca546b4b9
+-60 min
+=== d8c4247341
++75 min
+=== 18f275a8b5
++60 min
+=== c32fd87e52
+-45 min
+=== cbf1feb7c2
+The spin axis is shown as a clock-hand direction from the catcher’s view (e.g. 1:15 is spin heading up and to the right). “Gap” is the difference between measured and inferred, where 1 hour = 30°. The slider was thrown only 21 times in 2026, so treat it as rough.[^4]
+=== d6333ddd70
+Among his three main pitches in 2026, {t1}the four-seamer and sinker have spin efficiency in the 80s (%){/t1}, turning almost all of their spin into movement. But {t2}the sinker’s inferred axis is one hour (30°) off from its measured axis{/t2}, so it sinks and runs in toward the third-base side (in on right-handed batters) more than spin alone can explain. {t3}The cutter has 46% spin efficiency{/t3}, with a lot of gyro spin: it moves less, but it is hard to tell apart from his fastball.[^4]
+=== fa7a1f4d78
+Movement maps: 2021 and 2026
+=== b65e7c7358
+Each pitch’s movement (the break from spin and air, with gravity removed), plotted from the catcher’s view. The large dots are each pitch type’s average. In 2021 there were two main clusters, the four-seamer and the slider; in 2026 {t1}three hard pitches — four-seamer, sinker and cutter — split off in different directions{/t1}. For the batter, that means pitches moving three ways out of the same arm action.[^1]
+=== 9d8cdaa461
+2021 (starter)
+=== 419f69f630
+2021 movement (catcher’s view)
+=== bfa2ad7f82
+← 3B side
+=== 797a91ba8a
+1B side →
+=== 2a28a778e5
+2026 (reliever)
+=== ee9bab8df0
+2026 movement (catcher’s view)
+=== 4ea2eb639c
+Horizontal axis = horizontal break, vertical axis = vertical break (both in inches, catcher’s view). Up to 110 random pitches of each type are shown. Tap a large dot (or hover on a computer) to see the averages. The data table is on the {t1}Pitching Style page{/t1}.[^1]
+=== 6eeb17b197
+Does fatigue cost him velocity?
+=== 6d61c87ac3
+It’s often said that velocity goes up when a pitcher moves to the bullpen. We compared his average fastball (four-seamer and sinker) velocity by pitch number within a game.
+=== 9329f5f0dc
+Pitch number in game
+=== 324feb154b
+2025 (mostly starting)
+=== 030b9a8e0e
+Pitches 1–15
+=== f7f8cefc62
+Pitches 16–30
+=== 3052cfae4c
+Pitches 31–60
+=== c77b18856d
+Pitches 61–90
+=== 716e12ae71
+In mph. Regular season. Cells with fewer than 25 fastballs are shown as “—”.[^1]
+=== 4d09fc707b
+Even as a starter, his velocity dropped only about 0.5 mph by around pitch 90: he was always a pitcher whose velocity held up. And in 2026, {t1}even comparing just the first 15 pitches of a game, he was about 1.8 mph faster than in 2025{/t1}. Besides being able to go all out in short outings, the rebuilt delivery itself seems to have pushed his velocity up. As a starter (2017–2025), opponents’ wOBA by time through the order was .368 the first time, .358 the second and .374 the third, so he did not get hit dramatically harder later in games.[^1]
+=== 814b9e65ed
+Data and methods
+=== 96c63f24a0
+Pitch-by-pitch data from Baseball Savant’s Statcast Search (2017–2026, regular season, 14,823 pitches in all), aggregated by this site.
+=== f66872defe
+The approach angle is calculated from each pitch’s initial velocity (vy0, vz0) and acceleration (ay, az) at the moment it crosses the front edge of home plate (17 inches from the back point).
+=== 4e6c7bfae0
+Spin efficiency and spin axis come from Baseball Savant’s Spin Axis data (measured by Hawk-Eye).
+=== 618597235d
+Arm angle is Statcast’s “Arm Angle” (2020 onward). Release position and height are the averages of release_pos_x / release_pos_z.
+=== a882bfbe87
+The cause-and-effect described here is inferred from the data. An accurate analysis of his delivery would need measurements such as the motion capture that clubs use.
+=== d82cd6da8d
+{t1}※1{/t1}{t2}{t3}Baseball Savant Statcast Search (pitch-by-pitch data){/t3}{t4}baseballsavant.mlb.com/statcast_search{/t4}{/t2}
+=== a102e95343
+{t1}※2{/t1}{t2}{t3}Baseball Savant player page (pitch video, arm angle){/t3}{t4}baseballsavant.mlb.com/savant-player/antonio-senzatela-622608{/t4}{/t2}
+=== 80ffcb9738
+{t1}※3{/t1}{t2}{t3}Pitching Style (the 2025–26 offseason delivery rebuild){/t3}{t4}on this site{/t4}{/t2}
+=== 3d33293921
+{t1}※4{/t1}{t2}{t3}Baseball Savant Spin Axis (spin efficiency, spin axis){/t3}{t4}baseballsavant.mlb.com/leaderboard/spin-direction-pitches{/t4}{/t2}
+=== 1b7d0a8e9f
+{t1}※5{/t1}{t2}{t3}Baseball Savant Pitcher Arm Angles (shoulder and ball release positions, 2020–2026){/t3}{t4}baseballsavant.mlb.com/leaderboard/pitcher-arm-angles{/t4}{/t2}
+=== 5fc18b1c3a
+Antonio Senzatela’s pitching analyzed with Statcast pitch-by-pitch data: arm angle, release point, approach angle, spin efficiency, movement, and velocity and fatigue. With links to pitch video (unofficial fan site).
+=== d41aea5003
+Year to show
+=== f6c309fdb9
+Viewing angle (degrees)
+=== 3cb8103a94
+Choose a viewing angle

@@ -210,6 +210,16 @@ def rule(lang, key, lookup):
         g = r.groups() if r else None
         return r is not None
 
+    # 球種名だけ（表やグラフの凡例）
+    def cap(x):
+        return x[0].upper() + x[1:]
+    if m(r"^((?:\{t\d+\}\{/t\d+\})?)(\S+)$") and g[1] in PITCHES[lang]:
+        return g[0] + cap(PITCHES[lang][g[1]])
+    # 変化量マップの点: カッター（2026年・投球の34%）：横2.7インチ、縦7.0インチ
+    if m(r"^(\S+)（(\d{4})年・投球の(\d+)%）：横(-?[\d.]+)インチ、縦(-?[\d.]+)インチ$") and g[0] in PITCHES[lang]:
+        f = "%s (%s, %s%% of pitches): horizontal %s in, vertical %s in" if en else \
+            "%s (%s, %s%% de los lanzamientos): horizontal %s pulg., vertical %s pulg."
+        return f % (cap(PITCHES[lang][g[0]]), g[1], g[2], g[3], g[4])
     # 球種と割合（グラフの説明）: 4シーム 72.1%
     if m(r"^(\S+) ([\d.]+%)$") and g[0] in PITCHES[lang]:
         n = PITCHES[lang][g[0]]

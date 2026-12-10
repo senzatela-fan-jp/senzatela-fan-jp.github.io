@@ -277,6 +277,7 @@ window.SITE_I18N = { lang: "es", t: {
 "投手としての守備の見せ場。": "Un momento destacado de su defensa como lanzador.",
 "投手（リリーフ）": "Lanzador (relevista)",
 "投打": "Batea/Lanza",
+"投球の科学": "La ciencia del pitcheo",
 "投球スタイル": "Estilo de pitcheo",
 "敗(10-5)": "P (10-5)",
 "数字の一覧": "Ver los números",
