@@ -1,0 +1,149 @@
+# スペイン語：年度別成績（stats.html）とシーズン別ページ（season-*.html）の定型でない文
+=== 8f4e19c85a
+Estadísticas por año | Sitio de fans de Senzatela (no oficial)
+=== 6fd6fc1c2a
+Estadísticas por año
+=== a1bafcfa17
+Sus números en MLB y en las menores, año por año. En el teléfono, desliza las tablas hacia los lados (las columnas de año y equipo quedan fijas).
+=== ef9873edb8
+Páginas por temporada
+=== 2bdde90c56
+Elige un año para abrir una página con todas sus salidas, números por mes, datos por lanzamiento y métricas avanzadas de esa temporada.
+=== aa37bbeafb
+Grandes Ligas
+=== 5408a70dd7
+G
+=== dfc2567e32
+P
+=== c282663c04
+Total 2026
+=== 617d56354c
+{t1}2 equipos{/t1}
+=== ba37c781a1
+Carrera (10 años)
+=== 1f293c4f24
+Para 2026 la tabla muestra cada equipo por separado (COL = Rockies, MIL = Brewers) y el total combinado (Total 2026). Los totales de carrera llegan hasta el final de la temporada 2026. Fuente: [^1]{t1/}Abreviaturas: WHIP = boletos más hits por entrada lanzada; K/9 = ponches por cada nueve entradas; K/BB = ponches entre boletos.
+=== 93256468f3
+Efectividad en MLB por año
+=== 3dea96de12
+Cuanto más corta la barra, mejor (el eje va de 0 a 8.00). En rojo, 2020, su mejor efectividad, y 2026, la segunda mejor (ambos equipos, ya como relevista). 2023 y 2024 fueron temporadas con pocas salidas.
+=== 0c0c036150
+Ligas menores
+=== e81c9dc27e
+Números año por año según los registros oficiales de MLB (MLB Stats API)[^5]. Para cómo se le valoraba entonces y su lugar en la liga, consultamos Purple Row[^2], el anuncio del club[^3] y BR Bullpen[^4], entre otros. En 2013 lanzó para dos equipos: el de la Liga Dominicana de Verano (DSL) y Tri-City.
+=== 62abc551ce
+Antes de llegar a las Mayores (2012–2016)
+=== 09be00aed2
+Equipo (nivel)
+=== 2ed23d6f4f
+DSL Rockies (novatos)
+=== 9ba758f073
+Tri-City (A-)
+=== 073a5b8b8c
+Asheville (A)
+=== 01844f57d3
+Modesto (A+)
+=== 8d18fa9ccb
+Hartford (AA)
+=== d77e3a8d9d
+De 2012 a 2016 tuvo marca de 41-19 en total. Nota 2: algunas fuentes dan 144⅓ entradas y 3.12 de efectividad en 2014. Nota 3: su efectividad de 2.51 en 2015 fue la mejor de la Liga de California[^3].
+=== 1bb8e522af
+Salidas en las menores tras llegar a las Mayores (preparación y rehabilitación)
+=== 58943ddcb5
+Albuquerque (AAA)
+=== 6ae8b0ec47
+ACL Rockies (novatos)
+=== 5783967b40
+Spokane (A+)
+=== a76989c618
+De 2017 a 2019 fueron sobre todo salidas de preparación; desde 2021, sobre todo de rehabilitación por lesiones.
+=== 39c0fc9430
+Liga Venezolana de Béisbol Profesional (LVBP)
+=== a61fb186b9
+Magallanes
+=== 5d02f74408
+Su única temporada (2015-16) con los Navegantes del Magallanes de su natal Valencia[^6].
+=== 5f6fc1893c
+Los números pueden diferir de los registros oficiales. Para lo más reciente, consulta Baseball-Reference[^1].
+=== f855d157af
+Para cómo cambió su pitcheo, ve {t1}Estilo de pitcheo{/t1}; para su historia, la {t2}Biografía{/t2}.
+=== 19f605a162
+{t1}※3{/t1}{t2}{t3}Anuncio de los Rockies{/t3}{t4}mlb.com/press-release/rockies-name-winners-of-2015-minor-league-player-development-awards-169643254{/t4}{/t2}
+=== 7b5f7c40d4
+{t1}※5{/t1}{t2}{t3}MLB Stats API (números por año en las menores y la liga invernal){/t3}{t4}statsapi.mlb.com/api/v1/people/622608/stats{/t4}{/t2}
+=== 0140f8377b
+{t1}※6{/t1}{t2}{t3}El Emergente (marzo de 2025, en español){/t3}{t4}elemergente.com/2025/03/antonio-senzatela-se-alista-en-el-magallanes-soy-magallanero-muerte.html{/t4}{/t2}
+=== e1e0ea98b9
+Estadísticas año por año de Antonio Senzatela en MLB y en las menores (sitio de fans no oficial).
+=== 9d26e4a053
+Efectividad por año: 2017 4.68, 2018 4.38, 2019 6.71, 2020 3.44, 2021 4.42, 2022 5.07, 2023 4.70, 2024 6.57, 2025 6.65, 2026 4.05
+=== 2d98a613d0
+{t1}Estadísticas por año{/t1}{t2}{t3}{t4}2017{/t4}{/t3}{t5}{t6}2018{/t6}{/t5}{t7}{t8}2019{/t8}{/t7}{t9}{t10}2020{/t10}{/t9}{t11}{t12}2021{/t12}{/t11}{t13}{t14}2022{/t14}{/t13}{t15}{t16}2023{/t16}{/t15}{t17}{t18}2024{/t18}{/t17}{t19}{t20}2025{/t20}{/t19}{t21}{t22}2026{/t22}{/t21}{/t2}
+=== 7ec48b92e5
+El año en resumen
+=== 1f51ba6fef
+Salida más larga
+=== 0a0dd0a84f
+Más ponches
+=== 72edd89528
+Salidas sin carreras
+=== e95977fc9f
+Aperturas de calidad
+=== 1ccb015248
+Su año y su pitcheo
+=== cb1ec77eca
+En orden de fecha, de la más antigua a la más reciente. “@” indica juegos como visitante; la efectividad es la de la temporada al terminar cada juego.[^1]
+=== d2aee2e6d7
+Fecha
+=== a12f52f255
+Rival
+=== adc81b8761
+Abr/Rel
+=== a77c4c0857
+Resultado
+=== 8b8a8bb611
+Dec.
+=== 68305d8466
+H
+=== c89cada736
+C
+=== 44af8b013b
+CL
+=== 6f32b52ce4
+HR
+=== a22902990e
+BB
+=== c11c41c4af
+Rel
+=== b02a38f72c
+Por mes
+=== 1e4674c6f5
+Datos por lanzamiento
+=== f949586573
+Métricas avanzadas y resultados de sus lanzamientos
+=== 835febbab8
+% de strikes
+=== dbae0c4006
+% de primer lanzamiento strike
+=== f888826441
+% de swing fuera de la zona
+=== 9da9c3b49f
+FIP, xERA, ERA+ y bWAR: Baseball-Reference / Baseball Savant. xFIP, fWAR, Stuff+ y Location+: FanGraphs. DRA- y WARP: Baseball Prospectus (en DRA-, 100 es el promedio y más bajo es mejor). El % de strikes y tasas similares se calculan con los datos de Statcast lanzamiento por lanzamiento.[^4][^2][^3][^5]
+=== 1701c820a2
+Elige una temporada
+=== 593c55136d
+Serie
+=== 45f8cfc27e
+Una temporada con pocas salidas, la de su regreso de una lesión.
+=== 3d3343d9f3
+Rockies: 34 juegos, 9-2, 3 salvamentos, 3.61 de efectividad / Brewers: 23 juegos, 2-3, 1 salvamento, 5.14 de efectividad
+=== abc2eb860b
+Desde aquí, sus salidas con los Brewers
+=== 529ee89d40
+Ronda
+=== 77522b999a
+Exhibición (no es un juego oficial)
+=== 612166823f
+Primera ronda
+=== c432fb3cc2
+No se incluye en sus números de la temporada. El torneo se cuenta en la {t1}página de biografía{/t1}.[^6]

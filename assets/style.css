@@ -890,3 +890,24 @@ main:focus { outline: none; }
 .motion-angle { height: 28px; }
 @media (min-width: 961px) { .brand { flex-direction: column; align-items: flex-start; gap: 3px; } .brand-tag { font-size: .6rem; } }
 @media (min-width: 961px) and (max-width: 1080px) { .nav a { padding: 0 7px; } }
+
+/* =============================================================
+   言語の切り替え・英語版／スペイン語版
+   ============================================================= */
+.site-title { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.lang-switch { display: flex; margin: 0; padding: 0; list-style: none; font-size: .74rem; line-height: 1; white-space: nowrap; }
+.lang-switch li + li::before { content: "/"; color: var(--rule); margin: 0 5px; }
+.lang-switch a, .lang-switch span { display: inline-flex; align-items: center; min-height: 28px; }
+.lang-switch a { color: var(--muted); text-decoration: none; }
+.lang-switch a:hover { color: var(--ink); text-decoration: underline; }
+.lang-switch [aria-current] { color: var(--ink); font-weight: 700; }
+@media (min-width: 961px) {
+  .site-title { flex-direction: column; align-items: flex-start; gap: 0; }
+  .lang-switch a, .lang-switch span { min-height: 22px; }
+}
+html:not([lang="ja"]) {
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-head: "Shippori Mincho B1", Georgia, "Times New Roman", serif;
+}
+html:not([lang="ja"]) .brand-name { letter-spacing: .02em; }
+html:not([lang="ja"]) .nav a { letter-spacing: 0; }

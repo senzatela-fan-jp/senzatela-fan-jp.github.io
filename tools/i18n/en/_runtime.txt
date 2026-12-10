@@ -1,0 +1,601 @@
+# 英語：JavaScript で表示する文（assets/app.js と data/*.js）
+=== 5307be4b4d
+Home
+=== 600af150ee
+Biography
+=== 3ebb966662
+Character
+=== f44be44aca
+Places
+=== 816c2ebd1a
+Pitching style
+=== 68cd1ffec8
+News
+=== ef51bbebf2
+Videos
+=== 94ca797766
+Unofficial fan site (not affiliated with any team, MLB or the player)
+=== 570462fe35
+:
+=== 15917f3b32
+
+=== af022da5ca
+Read the article ↗
+=== 1e36e86cb1
+Team and player names are used for descriptive purposes only. No team logos are shown. Rights to stats, articles, videos and photos belong to their respective sources and photographers.
+=== 0ef45a5e75
+Stats are compiled by hand from the sources listed on each page. For the latest official numbers, please check {link}.
+=== e49fb9e3ce
+his MLB.com player page
+=== 1500ceec79
+Skip to main content
+=== 5170672444
+ (
+=== fa354ca634
+)
+=== ac009bb03b
+{y} season stats
+=== 767227b323
+Postseason record →
+=== c0bdc223e1
+ (cropped)
+=== 56e6568e4c
+Full biography →
+=== b3d39edfb4
+Sources for the profile are listed under “Sources” on the biography page.
+=== e33a7c567d
+{y} season stats
+=== 3250c95cb3
+Postseason
+=== 0be6825450
+BB
+=== 9ae977cab2
+HR
+=== a346e1c846
+ (checked {d}). “—” marks items that could not be confirmed in the sources.
+=== 3a741f11e2
+No appearances recorded yet.
+=== 8119a86e7d
+Rays
+=== e7ad868364
+Orioles
+=== 18681eac07
+ER
+=== c4497a317b
+K
+=== f6af07cb7d
+vs. {t}
+=== 1749012fca
+away
+=== 54250db7d1
+home
+=== 1beb9adc5b
+ (full game log also here)
+=== 28acbcca24
+Last 10 games and full game logs
+=== e10c12a3cb
+Notable outings
+=== a2239597bd
+No articles.
+=== ad250f4da9
+YouTube (official MLB channel)
+=== 6aee0f1b5b
+Watch on {w} ↗
+=== 1f50f04990
+Play here
+=== 87ed4bb5c1
+Channel:
+=== c674e1d48e
+see the YouTube video page
+=== 62b3ad066e
+Watch on YouTube ↗
+=== f71aed2bc7
+Verified {d}
+=== 2a8fcf62de
+Show the numbers
+=== 79da17218b
+Back to top
+=== 135c7ac139
+L (10-5)
+=== 389be9978a
+W 4-3 (10 inn.)
+=== eea9ca99f4
+W (11-5)
+=== 9efd85f2b7
+W 6-5 (10 inn.)
+=== c8baf18319
+SV (4)
+=== b97c5a027a
+NLDS Game 1
+=== bf374a5321
+Five relievers combined for five scoreless innings after starter Misiorowski. W. Contreras hit the go-ahead homer in the 7th for the win.
+=== 99aad48924
+NLDS Game 3
+=== 9b5022cf03
+In the 6th, Bogaerts scored on a throwing error by shortstop Pratt, so the run was unearned. Cronenworth's go-ahead solo homer in the 5th came off Romero. Two NLDS outings, 1⅔ innings in all. He did not pitch in the NLCS.
+=== fda9a92083
+World Series Game 3
+=== 65d4ad1486
+Two hitless, scoreless innings. The team won its third straight to move within one win of the title.
+=== a76bf464ef
+Baseball Almanac (box score)
+=== b016b435c7
+World Series Game 4
+=== 729253c845
+L 3-4 (12 inn.)
+=== 6a94d475cc
+Entered in the middle of the 11th, struck out Walls and walked Díaz to end the inning. In the bottom of the 12th he was lifted after leadoff man Caminero reached on a shortstop's throwing error. That runner scored for one unearned run, and the team lost on a walk-off.
+=== 493dd67d78
+Zero earned runs in four games. He did not pitch in the NLCS. The Brewers beat the Rays in Game 5 to win the first World Series in franchise history (4 games to 1).
+=== e3ea503cf4
+ESPN 2026 game log (numbers for each postseason game)
+=== 001c3a132a
+FOX Sports game log
+=== b366ba77c2
+Yahoo Sports (SI)
+=== afa9d170ad
+Baseball-Reference 2026 game log
+=== c2d8db85eb
+Baseball-Reference 2026 game log (all appearances)
+=== 1e964671ba
+MLB.com player page (Game Log)
+=== d1586cbfe4
+Sportsnavi player page (Japanese)
+=== c8c66ea132
+First outing of the season. Long relief of nearly three innings on the road in Miami.
+=== c08f67df01
+MLB Stats API (pitching by game)
+=== f19ff76a34
+SV (1)
+=== 9a2a533db2
+Retired all eight batters he faced for his first career save, in his tenth season in the majors.
+=== d4e16d6df3
+W (1-0)
+=== 79b9c45aba
+Allowed his first run of the season but got his first win. After the game: 14⅓ innings, 0.63 ERA.
+=== 9f4bae698a
+SV (2)
+=== 8ea3bd9102
+Got the final five outs, ending it with a swinging strikeout at 98 mph. In Japan it was already the 25th.
+=== cd0bf95021
+SV (3)
+=== 181c33f6c0
+Three for three in save chances. At this point: 28⅓ innings, 1.27 ERA.
+=== 5fed0592aa
+First outing after joining the Brewers. Scoreless, mostly with sinkers.
+=== 46df65afcf
+Profiles the three Venezuelans who won both the WBC and the World Series (Chourio, Contreras and Senzatela).
+=== fcda0c6163
+MLB.com in Spanish
+=== 63c5c8673a
+His line right after the trade, “I’m going to a team that can win,” and a look at the Brewers’ Venezuelan group of WBC champions.
+=== dba0ff8fd7
+After a poor previous year, he is thriving in relief. Explains the changes in his pitches and pitch usage from the offseason, in his own words.
+=== e4eeb27989
+Reports that his hometown Valencia club, Magallanes, opened direct talks with him to start late in the winter league season.
+=== 823cd1de73
+“Magallanes until I die.” An interview about his wish to pitch in Venezuela again.
+=== d07f60b329
+After knee and elbow surgeries, he spent “his first normal offseason since 2021.”
+=== 2913720afd
+Venezuelan winter league at age 20: five innings, one run and no walks against archrival Caracas.
+=== 998367a189
+BASEBALL KING
+=== 64e8e74de7
+Brewers exercise club option on starting catcher Contreras, keeping him for one year at $14.5 million; Senzatela and two others become free agents
+=== 8828d88210
+Reports that the Brewers declined his 2027 club option, making him a free agent.
+=== b2f3087797
+From an “8-billion-yen bad contract” to an 8th win, level with Ohtani: after 15 losses last year, a full comeback that wrote him into club history
+=== d32ebe3f25
+Two hitless, scoreless innings against the Red Sox for his 8th win in relief, still unbeaten. On his comeback from 15 losses the year before.
+=== 8ab7896ae7
+Hit again and again, yet… A rare feat early in the MLB season: Rockies righty, lucky and backed by great defense, sets a mark not seen in 103 years
+=== aafbf4b18e
+Nine hits but no runs over 4⅓ innings against the Rays. One of the outings that made him a talking point in Japan.
+=== 2f33104a08
+Yahoo! News Expert (Natsuki Une)
+=== 43d3f31212
+He let 11 of 21 batters reach base, more than half, yet threw 4.1 scoreless innings. How did he get away with it?!
+=== ff6b92c56e
+A data-driven look at his “first in 103 years” outing on March 30, 2025.
+=== 1abc54db7a
+MLB.com’s article on the Brewers re-signing him for one year and $4.75 million.
+=== 440bfeb7d1
+Something even Shohei Ohtani hasn’t done… a “historic” feat by Senzatela and others; U.S. pundit says they “reign”
+=== a068438b33
+On the “historic feat” of winning the WBC and the World Series in the same year.
+=== 0bd2dec849
+Brewers’ Venezuelan trio become world champions for the second time this year; first to win both the WBC and the World Series since 2017
+=== 88f08bd03e
+With Chourio and Contreras, his second world title of the year after the WBC.
+=== 1bebd57d1d
+Yahoo Sports (AP)
+=== 61bf70d987
+The AP’s first report of the re-signing: one year and $4.75 million, with Tyler Black designated for assignment.
+=== b82ac2315a
+Reports the re-signing and the DFA of Tyler Black to open a 40-man roster spot.
+=== 1e60898f6e
+Player news on the re-signing.
+=== 4202728056
+Since the incentives are tied to games started, considers whether he could start in 2027.
+=== 874dde6ac1
+BASEBALL KING (Yahoo! News)
+=== 30d39a3bdd
+Brewers re-sign World Series contributor Senzatela to one-year deal; career-high 11 wins and 11 holds after move to relief
+=== 8304c6227c
+Re-signing news in Japanese. In his first year in relief he set career highs with 11 wins and 11 holds.
+=== dcdd7b2169
+“Someday, definitely in Japan”: why Senzatela is captivated — the words from Tomoyuki Sugano that stayed with him, and his friendship with an Orix import
+=== 6d25eba8db
+An interview about his respect for Sugano and his dream of playing in Japan someday.
+=== eef44a217d
+Asked by a small-market club “Do you want to stay?”… Senzatela, a hot topic in Japan, on the five-year deal he signed without hesitation and his feelings for the club that raised him
+=== eca45cad65
+His feelings for the Rockies, who raised him from age 16, and why he signed a five-year deal without hesitation.
+=== c27ba4803c
+His “crazy popularity” in Japan? “Oh, I know!” From 15 losses and a 6.65 ERA to a “new man” — Senzatela’s thanks to a faraway country
+=== 21c9347ba3
+He knew about his popularity in Japan. His thanks to Japanese fans, in words he says he learned from Sugano.
+=== 262ed84da2
+Yahoo Sports / Purple Row
+=== d772046cb9
+Ranked 7th in the 2026 player rankings of a fan site for his former club, the Rockies.
+=== 84c338fde6
+Explains the plan to have him prepare as a starter in spring training, and what the start-based incentives mean.
+=== d8f129c96a
+The Brewers declined his $14 million club option for 2027, making him a free agent.
+=== 3acf5c3540
+With Chourio and Contreras, he won the WBC and the World Series in the same year — the first since Bregman and Gregerson in 2017.
+=== 7b6f9e5c37
+A fan site for his former club on his words at the pre-World Series press conference: “It’s always been a dream.”
+=== c0803ee382
+An article backing Senzatela, the team leader in bWAR, for the All-Star Game (he was not selected).
+=== 27675876fb
+One year, $4.75 million plus up to $3 million in incentives tied to games started.
+=== 3b8672f89a
+Reads the start-based incentives as a sign he could start in 2027.
+=== 91244df976
+The Brewers re-signed him to a one-year deal ($4.75 million salary), their first free-agent move of the offseason. Tyler Black was designated for assignment to open a 40-man spot.
+=== dcf87a0f61
+On a re-signing that rewards his strong pitching through the World Series.
+=== a14d15cb54
+Looks back on a year that went from 4-15 to a comeback in relief and ended with a World Series title.
+=== 9506dbc8e1
+A world champion as a member of the Brewers.
+=== d7175276fb
+Four postseason outings, 4⅓ scoreless innings. The “perfect ending,” as seen from his former club’s side.
+=== 18c9ec3d1a
+His 10th win of the season against the Cubs on Sept. 2 — ten wins without a single start, and the third double-digit win season of his career.
+=== fb8001cd98
+A Brewers fan site looks back on his struggles in his first few outings after the trade.
+=== f1dd7d3d45
+On the mound about 30 minutes after arriving at the ballpark, he made his Brewers debut with a scoreless inning.
+=== e074fa3ff4
+Game story covering the start by Dustin May, acquired at the same time, and Senzatela’s debut.
+=== 869a8803ce
+From a nightmare 15 losses to a full comeback to a trade — news that arrived during practice… a whirlwind year for the “popular righty”
+=== 3cd4bf9cf4
+A Japanese article on his comeback in relief after 15 losses and the trade, including how he learned of it while playing catch.
+=== 3c5792583b
+MLB.com (Brewers press release)
+=== b6ea3fd0c4
+Official announcement of the trade. The return: Juan Martínez and Mark Manfredi.
+=== c4a7cef46f
+A roundup of the Brewers’ trade-deadline additions.
+=== 67dda947d1
+A Rockies fan site reports the trade — how it was received on his former club’s side.
+=== bb40521976
+An article calling it a winning trade for the Brewers.
+=== fa74515092
+A preseason 2026 article reporting his move from the rotation to the bullpen.
+=== d5e8d57d9b
+Antonio Senzatela
+=== b3d863cd0a
+Milwaukee Brewers
+=== f40a6a5738
+Pitcher (reliever)
+=== d54d12f95c
+Name
+=== 3d7db9ec65
+Antonio Senzatela
+=== bbb6f2f899
+In Japanese his name is written センザテーラ (also センザテラ or センサテーラ)
+=== d069af77ba
+Full name
+=== f4b8340399
+Milwaukee Brewers (since August 2026)
+=== cb8cebe4ed
+Re-signed to a one-year deal on November 25, 2026
+=== deff13211c
+Contract
+=== fc3e6e876c
+2027: one year, $4.75 million plus up to $3 million in incentives
+=== 1ef63bd86f
+Incentives based on games started ($300,000 each at 5 and 10 starts; $600,000 each at 15, 20, 25 and 30)
+=== 1e092278c2
+Position
+=== 354be5b997
+Number
+=== ef44eb64e1
+49 (Brewers)
+=== 02cc03dc50
+Bats/Throws
+=== 48b06e1815
+Right/Right
+=== fa97fbbb0e
+Height
+=== b65fe97918
+6 ft 1 in (185 cm)
+=== ac354d7920
+Born
+=== 774ea90f3e
+January 21, 1995 (age 31)
+=== cd41014c34
+Hometown
+=== de105a9589
+Valencia, Carabobo, Venezuela
+=== cbb40ceb03
+Signed
+=== 5e89673a45
+July 8, 2011, with the Rockies at age 16
+=== eec021994c
+MLB debut
+=== a7a303ea70
+April 6, 2017 (vs. Brewers)
+=== 02313c2be6
+Colorado Rockies (2011–2026) → Milwaukee Brewers (2026–)
+=== d72aa1e685
+Main pitches
+=== 98ac5ccea8
+Four-seamer (avg. about 97 mph), cutter, sinker, changeup, curveball
+=== 7b0a37b156
+Awards
+=== 78252b0033
+California League Pitcher of the Year (2015), NL Rookie of the Month (April 2017)
+=== 41005b0bb5
+Titles
+=== efa6e11cd9
+World Series (2026, Brewers)
+=== fd805144e3
+Also won the WBC the same year (the first since Bregman and Gregerson in 2017)
+=== 9e0346735e
+National team
+=== a04fc8ad0a
+Venezuela (2026 WBC champions)
+=== b573b3769e
+Nickname
+=== e2b3c9630d
+After fellow Valencia native Félix Hernández, “King Félix”
+=== 3e701badd7
+A right-hander from Valencia, Venezuela. A Rockies scout spotted him as a third baseman at 15, and he turned pro at 16. In the minors he was the 2015 California League Pitcher of the Year, and when he reached the majors in 2017 without pitching in Triple-A, he was named NL Rookie of the Month right away. For years he held a spot in the Rockies’ rotation, pitching to contact at hitter-friendly Coors Field.
+=== 0faed932e6
+After coming back from two major injuries — a torn ACL in his knee and Tommy John surgery — he moved to the bullpen late in 2025. An offseason delivery rebuild pushed his average fastball to about 97 mph, and with a new cutter and sinker he became a different pitcher. In March 2026 he won the WBC with Venezuela, and in August he was traded to the Brewers, the team he had faced in his MLB debut. In October he allowed no earned runs over 4⅓ innings in four postseason games, helping the club win its first World Series. In November he re-signed with the Brewers for one year and $4.75 million (up to $7.75 million with incentives). A man of few words but fierce competitiveness, he is a bullpen craftsman who says he simply “loves to pitch.”
+=== 40137e0ee9
+Senzatela with the Rockies (around 2019)
+=== 1a3f099b93
+Headshot of Antonio Senzatela (2017, with the Rockies)
+=== 81c5b8334a
+Stats as of the end of the 2026 regular season (Baseball-Reference).
+=== 57a63a7389
+2026 total (COL + MIL)
+=== e3b5361a48
+Rockies (before the trade)
+=== b672f5655c
+Brewers (after the trade)
+=== a9a2e73688
+No earned runs in four postseason games. He helped the Brewers win the first World Series in franchise history, and he will pitch for the Brewers again in 2027 (one-year deal).
+=== 5e1e938af5
+Baseball-Reference player page
+=== 18d1e484f6
+MLB.com player page (latest official stats)
+=== 4965fd5b7a
+センザテーラ (@A.Senzatela)
+=== 78f2cdb9e4
+A channel run by a Japanese Rockies fan (it states that it has no connection to the player or the team). It posts the “THE FEATURE PLAYER” series, recapping his outings one by one.
+=== 760052d9af
+MLB Park Japan / Sakai (@MLB_Park_Japan)
+=== 2b8e79f15c
+Sakai’s channel covering MLB topics in Japanese, with many affectionate, tongue-in-cheek videos that celebrate Senzatela.
+=== 4431bd79c4
+[MLB] Antonio Senzatela’s first World Series
+=== 603e29ee44
+A video about his first World Series, with the Brewers.
+=== ccb8bc5e72
+[MLB] Antonio Senzatela, World Series part 2
+=== 6b86ef7a76
+The second video covering his World Series outings.
+=== 2735fc5a5a
+Senzatela: 2026 double-title music video
+=== 7f5bbd17d8
+A fan-made music video celebrating his 2026 “double” of the WBC and the World Series.
+=== 79a52aac26
+[MLB] Senzatela Theater, uncut
+=== ef6fdaa339
+His June 19, 2026 outing, uncut.
+=== 9bac649187
+[MLB] The mysteriously awakened 2026 Antonio Senzatela, a compilation #rockies #mlbb
+=== 52344380ab
+A compilation of his best moments from 2026, the year he “awakened” in relief.
+=== 932798e692
+[MLB] Who did Senzatela swap bodies with?
+=== 8e17018382
+A playful video about how different his 2026 pitching looked compared with 2025.
+=== 4ad8b821b5
+[MLB] NL awards Senzatela could win this year
+=== ff95821105
+From his strong first half of 2026, the individual titles he might go for.
+=== bb4ed8ece8
+[MLB] He’s back again this year: Antonio Senzatela pitching highlights, 2/20/2026, Rockies vs. D-backs
+=== 4ff71e5332
+Highlights of his first 2026 spring training outing (Feb. 20 vs. the D-backs).
+=== 718a5bfceb
+[MLB] Senzatela sets a mark not seen in 103 years
+=== 39bdb495cd
+His March 30, 2025 outing — nine hits allowed but no runs, a first in 103 years.
+=== 295c8d2f81
+Senzatela: “Great relief, held to just 2 runs on two monster homers! Recorded all of the team’s strikeouts and handled mop-up duty with ease!” (THE FEATURE PLAYER)
+=== cb9e63f0cf
+A series that recaps his relief outings with tongue-in-cheek titles.
+=== 576f39745a
+Senzatela: “0.2 innings, 8 runs — pitching that lit a fire under his own lineup! Set up a dramatic comeback win!” (THE FEATURE PLAYER)
+=== 8be09dcb1a
+One entry in the series that gives a rough outing a deliberately upbeat title.
+=== e08d85f91a
+Senzatela: “Ready for the WBC! Great relief, 3 scoreless innings with 4 strikeouts!” (THE FEATURE PLAYER)
+=== 879c6b2891
+An outing before the WBC: three scoreless innings of long relief with four strikeouts.
+=== ea58517d66
+Senzatela: “Perfect relief to set up the win! Unbeaten 8th win — all set for his first All-Star Game and the trip down the mountain!” (THE FEATURE PLAYER)
+=== 211fd8ef82
+The outing in which he earned his 8th win in relief, still unbeaten.
+=== f1dca5d1f7
+Senzatela: “Perfect relief that gave the opponent no momentum! Set up the team’s comeback win!!” (THE FEATURE PLAYER)
+=== 0c7fbfe5ac
+A strong relief outing that led to a comeback win.
+=== 4444a751a9
+Senzatela: “A season-long 7 innings, 6 hits, 3 runs! His 4th win, tying P. Skenes!” (THE FEATURE PLAYER)
+=== caf3f287f1
+A start from his rotation days: a gritty seven innings.
+=== f44169a299
+Senzatela: “Only 7 baserunners allowed! A dominant 5 innings, 1 run, 0 strikeouts for his 2nd win, tied for the team lead!” (THE FEATURE PLAYER)
+=== 0d041836b2
+A classic Senzatela start, pitching to contact.
+=== 6148c96edc
+Antonio Senzatela — mysteriously huge in some circles — 2025 strikeout compilation
+=== a3c73b5e0e
+A compilation of his strikeouts from the 2025 season.
+=== 2616148e8f
+Thank you, Antonio Senzatela: a music video of his Rockies years
+=== 411b76d8be
+A fan-made music video looking back on his nine-plus years with the Rockies.
+=== 4a4c218334
+[Unofficial WBC theme song #2] Senzatela
+=== e3cb3e4e77
+The Senzatela episode of an unofficial WBC theme-song series.
+=== dec9738477
+[MLB parody song] Senzatela
+=== b2fd7bf897
+A parody song about Senzatela.
+=== 051efd23d4
+[MLB parody song] Senzatela (“Senzatera”)
+=== 56ddfa4bdf
+MLB debut: 5 scoreless innings, 6 strikeouts
+=== 198b428951
+His debut in Milwaukee: five scoreless innings and six strikeouts.
+=== f9566788a8
+First MLB win
+=== 698839ff57
+His first win: seven innings and two runs against the Padres at Coors Field.
+=== 8a45ab30ff
+Remembering his mother on the field
+=== adf23960ce
+An official MLB video about his feelings for his mother, who had passed away the year before (in English).
+=== b73571ba01
+First MLB hit
+=== bbb4dbc8a3
+His first big-league hit, against the Padres.
+=== d68f8fac5c
+First MLB RBIs (two)
+=== e4605af7df
+A run-scoring hit against the Reds for his first two RBIs.
+=== 68e8154794
+Eight scoreless innings against the Cardinals
+=== 587fc31522
+A gem in his rookie year: eight scoreless innings.
+=== b255b70595
+Pitching and hitting in a 1-0 win
+=== a73df7a464
+Against the Marlins he threw scoreless ball and drove in the winning run with a double.
+=== bb05b3b40e
+Seven innings, one run in a September pennant race
+=== 4ec7c901df
+A strong start against the D-backs in September 2018, with a playoff spot on the line.
+=== c8d12410cd
+Press conference before his first postseason start
+=== 4b8cbde25e
+With manager Bud Black, before his start in the 2018 NLDS (against the Brewers). In English.
+=== ec5f012b01
+Game highlights vs. the Cardinals
+=== e7753d51c5
+Six innings, one run and five strikeouts for the win. Highlights of the whole game.
+=== 144c5d5aa6
+Senzatela at the plate: a game-tying two-run single
+=== eaff5a9cc0
+In the 4th inning against the Mets, a game-tying two-run hit that snapped a 0-for-37 streak.
+=== c1a69c29f5
+His 11th win of 2019
+=== c2fccc18a2
+Six innings, two runs and six strikeouts against the Brewers for his 11th win of the year.
+=== 20c4c6d32e
+Seven scoreless innings against the Padres
+=== 7f5780a737
+In the shortened 2020 season, a start in which he held the Padres scoreless for seven innings.
+=== 25603dd03c
+Interview after his complete game
+=== 8cd4f02f35
+After his complete-game win, Senzatela talks about how he felt on the mound (in English).
+=== b54ce91d42
+First career complete-game win: game highlights
+=== 395d6c6760
+Nine innings and one run against the Athletics for the first complete-game win of his career.
+=== ff0429aa66
+Game highlights vs. the Dodgers
+=== 50e092793a
+In the start after his complete game, a win over the powerhouse Dodgers.
+=== 4e8915aba2
+Eight scoreless innings at Coors Field
+=== 2bc8adeaf4
+Four hits, two walks and eight scoreless innings against the D-backs.
+=== 9bfb262cdd
+Seven innings, two hits, no runs against the Dodgers
+=== 559d8af5ac
+He held the powerful Dodgers lineup to two hits.
+=== 4861568d95
+Miguel Cabrera’s 3,000th hit
+=== c334c42de8
+The moment Cabrera (Tigers) became the 33rd player to reach 3,000 hits. The pitcher was Senzatela.
+=== 5f6e1c0599
+An outing after returning from Tommy John surgery
+=== f1ec74f0f7
+His September 2024 outing against the Dodgers after coming back from Tommy John surgery, with pitch data on screen.
+=== e6264883f2
+500 career strikeouts
+=== fa752ea658
+In the 5th against the Brewers, a called strikeout of Hoskins for career strikeout No. 500.
+=== 8091aeebf8
+First MLB save
+=== df0433745e
+In 2026, after moving to relief, he threw 2⅔ innings against the Astros for his first career save. The final out.
+=== d3b878450f
+A jumping throw on defense
+=== 867d1d26c3
+A highlight of his fielding as a pitcher.
+=== 9d0ed6e07d
+The Brewers’ first 100-win season
+=== 25c998bb05
+Senzatela handled the final out himself for win No. 100 — a first in franchise history.
+=== ae9f5d4e1d
+World Series Game 3: strikeout of DeLuca
+=== f64a1fa98c
+Ending the bottom of the 8th with a strikeout.
+=== e1e632a31f
+World Series Game 4: getting the game to the 12th
+=== 8cce5f386c
+He retired Aranda to send Game 4 to the 12th inning.
+=== 5b48d3665f
+WBC 2026: Venezuela wins it all
+=== 20b9fc0641
+Venezuela, with Senzatela on the roster, wins the world title. The last three outs of the final.
+=== 36f3dc3eb8
+NLDS Game 1 highlights
+=== 68d8b3f11a
+The game with his first postseason outing for the Brewers.
+=== 0ad40a7ba1
+World Series Game 4 highlights
+=== 54bce4b198
+The game in which Senzatela got the outs to carry it into the 12th (the Rays won on a walk-off).
+=== a5abd3ee9e
+The Brewers win the World Series
+=== 20b33eeee8
+Game 5: the final out that clinched the first World Series title in franchise history.
