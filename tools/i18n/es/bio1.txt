@@ -1,0 +1,237 @@
+# スペイン語：経歴（biography.html）前半
+=== 7ef286c3ff
+Biografía | Sitio de fans de Senzatela (no oficial)
+=== ecfa79a3ed
+Nota: este es un sitio de fans no oficial, sin relación con ningún equipo ni con MLB.
+=== 6daea4d12e
+De tercera base flaquito al bullpen de un equipo de 100 victorias
+=== d08e1495f7
+Antonio Senzatela es un derecho {t1}nacido el 21 de enero de 1995 en Valencia, Venezuela{/t1}. {t2}Firmó con los Colorado Rockies el 8 de julio de 2011, a los 16 años{/t2}, pasó 15 años en la organización de los Rockies y {t3}fue cambiado a los Milwaukee Brewers el 3 de agosto de 2026{/t3}[^1][^2][^3]. En las menores fue el Lanzador del Año de la Liga de California en 2015, y en las Mayores fue el Novato del Mes de la Liga Nacional en abril de 2017. Durante años fue un fijo de la rotación como “abridor que saca rodados en vez de ponches”. Luego llegaron lesiones graves —rotura del ligamento cruzado anterior de la rodilla en 2022 y cirugía Tommy John en 2023— y en 2025, el año de su regreso, sufrió mucho como abridor. El punto de inflexión fue su paso al bullpen en agosto de 2025, al final de esa temporada. En 2026 su velocidad subió a unas 97 mph de promedio, rehízo su repertorio y renació como un relevista totalmente distinto. En marzo de ese mismo año también ganó el Clásico Mundial con la selección de Venezuela.
+=== e296af140f
+{t1}{t2}Personalidad (otra página){/t2}Apodos, su madre, su fe, sus lazos con sus compañeros, sus palabras a los fans de Japón →{/t1}{t3}{t4}Lugares de su vida{/t4}De Valencia a Milwaukee, la historia de cada lugar →{/t3}
+=== ce78ea2b43
+{t1}1995–2011: Venezuela y la firma{/t1}
+=== 268367996f
+{t1}2012–2016: Las ligas menores{/t1}
+=== 43516642c7
+{t1}2017–2022: Año por año en las Mayores{/t1}
+=== 29d17a3a46
+{t1}2022–2025: Lesiones graves y regreso{/t1}
+=== 78cb8120c7
+{t1}2025–2026: El paso al relevo y un nuevo pitcheo{/t1}
+=== be58d21dfb
+{t1}Ago. 2026–: Brewers, campeón mundial, nuevo contrato{/t1}
+=== 00d05a93f7
+{t1}Marzo de 2026: Clásico Mundial 2026{/t1}
+=== 0da7d6c9de
+1995–2011
+=== 83340d7750
+Venezuela y la firma: un scout se fija en un “tercera base flaquito” de 15 años
+=== 22da32c96e
+{t1}Valencia (Carabobo, Venezuela): la ciudad natal de Senzatela{/t1}{t2}Foto: {t3}Ricardo Juliao{/t3} / {t4}CC BY-SA 3.0{/t4} ({t5}Wikimedia Commons{/t5}){/t2}
+=== 9415d031de
+21 de enero de 1995
+=== 60f4c0f5a0
+Nace en Valencia, Venezuela
+=== e6818594c5
+Senzatela nació el 21 de enero de 1995 en Valencia, ciudad del estado Carabobo, en el norte de Venezuela[^1][^4]. Valencia también es la tierra natal del lanzador Félix Hernández y del receptor Salvador Pérez[^4].
+=== 1ec3715f9c
+15 años
+=== d90640ccf3
+Un scout lo ve en un campamento de pruebas
+=== 0a71da3bf0
+Hay pocos registros de su infancia. Según The Denver Post (2018), Rolando Fernández, por muchos años jefe de scouting internacional de los Rockies, lo vio por primera vez en un campamento de pruebas. Entonces tenía {t1}15 años y era un muchacho flaco que jugaba tercera base en Valencia{/t1}, y otros clubes profesionales ya se interesaban en él. En el mismo artículo, Fernández recordó que, tras verlo entrenar y escuchar los informes de sus scouts, se reunió con su madre y le dijo: “No sé si podremos firmarlo, pero haremos todo lo posible”. El propio Senzatela dice que Fernández “no ha cambiado nada desde que lo conocí en el campamento a los 15 años”, y les agradece a él y al personal de desarrollo del club su crecimiento[^5]. No encontramos ninguna fuente que diga exactamente cuándo pasó de tercera base a lanzador.
+=== 100cc17d21
+Según MLB.com (2017), su lanzador favorito de niño era Félix Hernández, de su misma ciudad. Cuando lo conoció en persona en mayo de 2017, dijo que fue “como un sueño”. Se cuenta que sus compañeros de los Rockies lo llamaban {t1}“Principito”{/t1} por el “Rey Félix”[^6].
+=== 0a784bb21d
+8 de julio de 2011
+=== 3ff96a7793
+Firma con los Rockies a los 16 años
+=== 4e2241662c
+{t1}El 8 de julio de 2011, a los 16 años, firmó con los Rockies como agente libre internacional{/t1}[^2][^1][^7][^8]. The Denver Post lo menciona junto a Ubaldo Jiménez, Jhoulys Chacín y Carlos Estévez como jugadores latinoamericanos salidos de la misma red de scouting de Fernández[^5].
+=== 0224ee4312
+2012–2016
+=== 7711aa2d33
+Las ligas menores: efectividad de 2 y algo en cuatro años desde la liga de novatos
+=== d65a1fe239
+{t1}McCormick Field: casa de los Asheville Tourists (Clase A), su equipo en 2014{/t1}{t2}Foto: dominio público ({t3}Wikimedia Commons{/t3}){/t2}
+=== fed21556d7
+2012–2014
+=== c1d85e4428
+De la Liga Dominicana de Verano a la South Atlantic League
+=== c36557c5d9
+Debutó como profesional {t1}en 2012 con los Rockies de la Liga Dominicana de Verano (DSL){/t1}[^2][^1]. Según Purple Row, ese año lanzó 62.2 entradas con efectividad de 0.72[^9]. {t2}En 2013 pasó de la DSL a Estados Unidos e hizo 8 aperturas con los Tri-City Dust Devils de la Northwest League (Clase A temporada corta), con efectividad de 3.83{/t2}[^9][^8].
+=== f689b6dc7f
+{t1}En 2014, a los 19 años, lanzó para los Asheville Tourists de Clase A y tuvo marca de 15-2{/t1}[^2][^8][^1]. Las fuentes difieren en su efectividad: 3.12 o 3.11. Según los registros oficiales de MLB, hizo 26 aperturas y lanzó 144.2 entradas[^8]. Según Purple Row, fue elegido Lanzador del Mes de la liga en julio. Según Wikipedia, Asheville ganó el título de la liga ese año[^1]. Purple Row cuenta que sus compañeros lo llamaban “Senze”[^9].
+=== d64ab0d696
+El año de la explosión: Lanzador del Año de la Liga de California
+=== 1071373e4a
+{t1}En 2015, a los 20 años, lanzó para los Modesto Nuts de Clase A avanzada, con marca de 9-9, efectividad de 2.51 (la mejor de la liga) y 143 ponches en 154 entradas{/t1}[^10][^2][^11]. El club dijo que esa efectividad era “la mejor de la Liga de California en más de diez años”. Según Baseball America, también fue el mejor de la liga en WHIP y en promedio de bateo en contra (.229). Su tasa de ponches (por nueve entradas) subió de 5.5 el año anterior a cerca de 8.4[^8].
+=== b679b7b955
+Ese año fue elegido {t1}Lanzador del Año de la Liga de California{/t1}[^10][^2]. Según el club, también ganó el premio al lanzador del año de las menores de la organización (Premio Doug Million) y fue Todo Estrella de la liga (primera y segunda mitad) y Todo Estrella de Clase A avanzada de Baseball America. En sus primeras cuatro temporadas profesionales, hasta 2015, tuvo marca de {t2}37-18 con efectividad de 2.49{/t2}[^10][^11].
+=== a6ca65aea5
+Tras esa temporada, {t1}el 20 de noviembre de 2015 fue incluido en el roster de 40, junto a Trevor Story y otros, para protegerlo del draft de la Regla 5{/t1}[^12][^1]. Según El Emergente, ese invierno lanzó para los Navegantes del Magallanes de la Liga Venezolana, con sede en su natal Valencia, con marca de 1-0 y efectividad de 2.82 en 22.1 entradas. En una entrevista de 2025 habló de su cariño por el Magallanes y de sus ganas de “volver a lanzar” allí[^13]. En diciembre de 2025 se informó que el Magallanes había abierto negociaciones directas para sumarlo a su rotación para el final de la temporada (no pudimos confirmar si llegó a lanzar)[^81].
+=== a85850bfc0
+Según el sitio oficial de la LVBP (la liga invernal venezolana), ese invierno {t1}hizo su primera apertura en un “Caracas-Magallanes” ante el archirrival Leones del Caracas: 1 carrera y 5 hits en 5 entradas, con 3 ponches y sin bases por bolas{/t1}. Lanzó 49 strikes en 71 pitcheos, y hasta ese momento no había dado ninguna base por bolas en 4 juegos y 17.1 entradas. Dijo: “Lanzar en un Caracas-Magallanes era un sueño. Estar ahí con el público gritando fue increíble. Nunca lo olvidaré”. El mánager Carlos García también lo elogió: “Combinó bien la recta y los lanzamientos de quiebre. Esta experiencia lo ayudará a crecer como lanzador”[^102].
+=== 5156418916
+Lo que más destacaban los informes de la época era el control de su recta. MLB.com calificó su control de una recta lanzada con buen ángulo descendente como “el mejor de las menores de la organización”[^14]. Según Baseball America, su coach de pitcheo en Modesto lo llamaba el “Asesino Silencioso” y decía que le encantaba competir[^11]. En cambio, Rox Pile escribió que “muchos no lo veían como un prospecto de primer nivel”, y que algunos lo veían como relevista por las dudas sobre sus lanzamientos de quiebre y su resistencia[^15].
+=== 78f3dfd8bf
+Una lesión en el hombro y la pérdida de su madre
+=== 9cf9488f3f
+{t1}En 2016 lanzó para los Hartford Yard Goats de Doble A, pero los problemas repetidos en el hombro derecho lo limitaron a 7 aperturas{/t1}. No lanzó después de junio[^7][^8][^15]. Según Baseball America, no era una lesión que necesitara cirugía. Según BR Bullpen, tuvo marca de 4-1 y efectividad de 1.82.
+=== ad19ff328b
+Ese verano, {t1}su madre murió de cáncer{/t1}[^16][^17][^18]. Según MLB.com, lanzó poco ese año no solo por el hombro, sino también porque se tomó tiempo para estar con su madre. Al final nunca lanzó en Triple A: pasó directamente de Doble A a las Mayores[^2].
+=== 7a303c62aa
+2017–2022
+=== a5fecf5db4
+Año por año en las Mayores: de Novato del Mes a abridor de rodados
+=== 75fe9dc970
+Estadísticas en MLB por temporada
+=== 65a158e15e
+Equipo
+=== 0c8bd857e4
+G-P
+=== 01b782c61d
+EFE
+=== b8227b5b11
+J
+=== efa430d2ee
+JI
+=== 856660dfa7
+IP
+=== 59154fddbe
+K
+=== f0b6b40f8c
+Fuente: [^22]{t1/}Nota: las cifras pueden diferir de los registros oficiales. Las estadísticas de carrera y de las menores están en {t2}Estadísticas{/t2}; cómo cambió su pitcheo, en {t3}Estilo de pitcheo{/t3}.
+=== c4fd9d98be
+Su primer rival: los Brewers
+=== f57cb7bb51
+{t1}Senzatela en su temporada de novato, 27 de abril de 2017{/t1}{t2}Foto: {t3}Jeff Warrington{/t3} / {t4}CC BY 2.0{/t4} ({t5}Wikimedia Commons{/t5}){/t2}
+=== dc52cd65fb
+{t1}Miller Park (hoy American Family Field): escenario de su debut en MLB el 6 de abril de 2017{/t1}{t2}Foto: {t3}Carol H. Highsmith{/t3} / dominio público ({t4}Wikimedia Commons{/t4}){/t2}
+=== 02468a6ace
+{t1}Su debut en MLB fue el 6 de abril de 2017, ante los Brewers en Milwaukee{/t1}[^1][^2][^19]. Su primer rival fue el club al que sería cambiado nueve años después. Ese día llevaba {t2}un rosario dorado{/t2} en memoria de su madre[^19][^16]. Según Fox News (citando a MLB.com), su primera victoria llegó el 11 de abril ante los Padres: 7 entradas y 2 carreras[^17].
+=== f431d14be2
+En abril tuvo marca de 3-1 y efectividad de 2.81 en 5 aperturas y fue elegido {t1}Novato del Mes de la Liga Nacional{/t1}. El ganador de la Liga Americana ese mes fue Aaron Judge[^20][^21]. Según MLB.com, él y Kyle Freeland fueron los únicos lanzadores en la historia del club con al menos 3 victorias y efectividad por debajo de 3.00 en sus primeros 5 juegos. Terminó la temporada con {t2}10-5{/t2}. Como su lesión del año anterior lo había dejado con pocas entradas, pasó al bullpen en la segunda mitad para limitar su carga[^1].
+=== 1d90689579
+Aprende la curva entre el bullpen y la rotación
+=== 8fbb74e5a4
+En 2018 empezó la temporada como relevista y, tras 10 apariciones, fue enviado a Albuquerque de Triple A. En julio entró a la lista de lesionados por una ampolla, y terminó la temporada con 6-6 y efectividad de 4.38 (23 juegos, 13 aperturas)[^1][^22]. Según Purple Row, en sus últimas tres aperturas de la temporada usó mucho más la curva y el cambio. Ese año los rivales tuvieron un xwOBA de .131 ante su curva, una cifra excelente[^23].
+=== bd1e8d3b11
+Los Rockies ganaron el Juego de Comodines y {t1}él abrió el Juego 1 de la Serie Divisional ante los Brewers el 4 de octubre (en el Miller Park){/t1}. Fue su primera aparición en postemporada[^84]. Según NBC Sports, lanzó 5 entradas con 3 hits, 2 bases por bolas y 1 ponche, y salió tras 73 pitcheos. Los Brewers ganaron 3-2 en 10 entradas con un hit de oro de Mike Moustakas[^82][^83]. La siguiente vez que subió a un montículo de postemporada fue ocho años después, en 2026, esta vez como Brewer.
+=== d41bf09b62
+2019–2021
+=== 6f84489db8
+Un pilar de la rotación
+=== b72142ea08
+{t1}Senzatela con los Rockies (hacia 2019){/t1}{t2}Foto: {t3}Ian D'Andrea{/t3} / {t4}CC BY-SA 2.0{/t4} ({t5}Wikimedia Commons{/t5}){/t2}
+=== 7058863e6f
+{t1}Coors Field: su estadio con los Rockies{/t1}{t2}Foto: {t3}Thelastcanadian{/t3} / {t4}CC BY-SA 4.0{/t4} ({t5}Wikimedia Commons{/t5}){/t2}
+=== ffd22a9af7
+En 2019 se asentó en la rotación e hizo 25 aperturas, pero sufrió con una efectividad de 6.71[^22].
+=== f69cc498ed
+Aprendiendo de eso, {t1}bajó unas 15 libras (unos 7 kg){/t1} antes de los entrenamientos de primavera de 2020. El objetivo era moverse mejor y alargar su carrera; dijo: “Tengo que tratar mi cuerpo como un atleta”[^24][^25]. El resultado: en la {t2}temporada 2020 de 60 juegos hizo 12 aperturas con marca de 5-3 y efectividad de 3.44{/t2}, la mejor temporada de su carrera como abridor. {t3}El 15 de septiembre ante los Athletics (en el Coors Field) lanzó un juego completo de 109 pitcheos, 6 hits y 1 carrera, la primera victoria en juego completo de su carrera{/t3}. Fue el primer juego completo de los Rockies en la temporada[^26][^27][^28]. Según MLB.com, cuando el mánager Bud Black salió a verlo en la 8.ª entrada, pidió seguir: “Estoy bien, déjame terminarlo”.
+=== b8d2626f0a
+El 12 de enero de 2021, con derecho a arbitraje salarial por primera vez, {t1}evitó el arbitraje al acordar un contrato de un año y 3 millones de dólares{/t1}. Su salario de 2020 había sido de 573,500 dólares, de los que cobró unos 210,000 por la temporada acortada[^92][^93].
+=== bef2ac2900
+En 2021 logró {t1}sus máximos de carrera con 28 aperturas, 156.2 entradas y 105 ponches{/t1}. Pero su marca fue de 4-10 con efectividad de 4.42[^22].
+=== 1ded7203db
+Al final de esa temporada, {t1}en octubre de 2021, firmó con los Rockies una extensión de cinco años y 50.5 millones de dólares para 2022-26{/t1}. Pagaba 7.25 millones en 2022 y 2023 y 12 millones en cada año de 2024 a 2026, con una opción del club de 14 millones para 2027 (sin compra de salida). También incluía una cláusula que sumaba 1 millón en 2022 y otro en 2023 si llegaba a 200 entradas[^64][^65]. Antes del acuerdo, iba camino de pasar dos años más de arbitraje y ser agente libre tras la temporada 2023[^65].
+=== f003859800
+En esta etapa era un clásico lanzador “de contacto”. Según FanGraphs (2026), su tasa de ponches en la carrera, 14.9%, es la segunda más baja entre los lanzadores activos con al menos 200 entradas. Los analistas describían su estilo como ganar con contacto débil y rodados[^29].
+=== d7b1afbf60
+23 de abril de 2022
+=== 7868b8661a
+Frente a un gran compatriota en su hit 3,000
+=== 379b12852c
+{t1}Comerica Park (Detroit): escenario del hit 3,000 de Miguel Cabrera el 23 de abril de 2022{/t1}{t2}Foto: {t3}MJCdetroit{/t3} / {t4}CC BY-SA 3.0{/t4} ({t5}Wikimedia Commons{/t5}){/t2}
+=== 7fb4dcae21
+{t1}El 23 de abril de 2022, en un juego en Detroit, le permitió a su compatriota venezolano Miguel Cabrera el hit 3,000 de su carrera (un sencillo al jardín derecho){/t1}[^30][^31]. Su nombre quedó en los registros como el lanzador al otro lado de un hit histórico.
+=== 58f8fc7bcd
+2022–2025
+=== 98fe639eca
+Lesiones graves y regreso: superando la rotura del ligamento cruzado y la cirugía Tommy John
+=== 7d5b1d5cdc
+Agosto de 2022
+=== 81de8217fa
+Rotura del ligamento cruzado anterior de la rodilla
+=== 5e4ad4c2f8
+En agosto de 2022 {t1}se rompió el ligamento cruzado anterior de la rodilla{/t1}[^1][^32]. Según Wikipedia, se lesionó ante los Cardinals el 18 de agosto, lo que terminó su temporada. Ese año terminó con 3-7 y efectividad de 5.07.
+=== c90276cec2
+2023–2024
+=== 9e087943b6
+Cirugía Tommy John
+=== 6df913fc08
+En 2023, tras la cirugía de rodilla, volvió en mayo, pero poco después {t1}se lesionó el ligamento colateral cubital del codo y se sometió a la cirugía Tommy John{/t1}[^1][^33]. Según Wikipedia, la operación fue el 14 de julio (una nota de Associated Press da el 26 de julio; las fuentes difieren en la fecha). Según AP, sus únicas aperturas de 2023 fueron el 5 y el 10 de mayo. Entre 2023 y 2024 hizo apenas 5 aperturas en las Mayores.
+=== 99f603a339
+Según AP, tras cinco salidas de rehabilitación en las menores, {t1}el 16 de septiembre de 2024 abrió en las Mayores por primera vez en unos 16 meses, ante los Diamondbacks{/t1}. Lanzó algo más de 3 entradas con 2 carreras y 4 hits, y los Rockies ganaron 3-2[^85].
+=== 22f6e6dbf9
+Una temporada dura como abridor
+=== a1a7ecb559
+2025 fue por fin una temporada que empezó completamente sano, pero como abridor fue muy dura. {t1}Su efectividad como abridor fue de 7.42 y sus 15 derrotas fueron las más de las Mayores{/t1}[^34][^33]. Contando sus apariciones como relevista, terminó la temporada con 4-15 y efectividad de 6.65[^22]. MLB.com señaló como causas la falta de ritmo tras la Tommy John y una ampolla en el dedo medio de la mano derecha. Más tarde le dijo a MLB.com en español que intentó verlo de forma positiva, como “el primer año completamente sano en cuatro años”[^35].
+=== 87ef05e8f7
+Según MLB.com en español (febrero de 2025), en sus salidas de rehabilitación en las menores poco después de volver de la lesión de rodilla llegaba a 96-98 mph, pero sentía que “la velocidad subió, pero el cuerpo no se sentía bien”. Al recordarlo, pensaba que quizá no estaba usando bien las piernas. Llamó al receso 2024-25 {t1}“mi primer receso normal desde 2021”{/t1}, feliz de poder entrenar en el gimnasio en vez de hacer rehabilitación[^103].
+=== e089392dbf
+Incluso esa temporada 2025 dejó una línea rara. Según MLB.com, en la primera victoria de los Rockies en la temporada, 2-1 ante los Rays, lanzó 4.1 entradas con {t1}9 hits, 0 ponches y 0 carreras{/t1}. Ningún lanzador había hecho una salida sin carreras con 9 o más hits y sin ponches desde Dave Dravecky (Padres) el 25 de junio de 1986, y en menos de 5 entradas nadie lo había hecho desde Bill Doak (Cardinals) en 1922, {t2}103 años antes{/t2}[^70].
+=== 53d185308a
+2025–2026
+=== 0e15ae5b03
+El paso al relevo: un “nuevo Senzatela” de 97 mph de promedio
+=== 0fd27828f4
+28 de agosto de 2025
+=== e2118155ea
+Pasa al bullpen
+=== 46cb003dfb
+{t1}El 28 de agosto de 2025, los Rockies lo pasaron al bullpen{/t1}[^1][^34]. Según MLB.com, el 7 de septiembre ante los Padres lanzó en un solo juego los cinco pitcheos más rápidos de su carrera, encabezados por 99.7 mph, y dejó efectividad de 2.86 en 7 apariciones como relevista. El mánager Warren Schaeffer dijo entonces que el plan era prepararlo para 2026 como relevista de una o dos entradas a máxima intensidad[^33]. Schaeffer, entonces mánager interino, también dijo: “A largo plazo creo que Senz [su apodo] puede volver a abrir. Pero también puede ser un buen lanzador desde el bullpen”[^94].
+=== b8fdbb3649
+Receso 2025-26
+=== 1c7e156c0c
+Rehace su mecánica
+=== b89f417401
+En el receso {t1}rehízo su mecánica para usar el tren inferior en Push Performance, un centro de entrenamiento en Arizona{/t1}[^32][^35]. {t2}Su recta promedió unas 97 mph, más de 2 mph por encima de su promedio de carrera{/t2}[^32][^36][^37].
+=== da6d0e348a
+También cambió el uso de sus lanzamientos. {t1}Redujo la recta de cuatro costuras, cerca del 57% de sus lanzamientos en 2025, a alrededor de un tercio, y lanzó más cutters y sinkers{/t1}. Prácticamente dejó de usar el slider en el que se había apoyado durante años[^32][^29][^36]. Según Purple Row, su porcentaje de primer lanzamiento en strike subió del 61% al 76%. Según Just Baseball, a principios de mayo su tasa de persecución (swings a lanzamientos fuera de la zona) llegaba al 34.2%, muy por encima de su mejor marca anterior, 24.4%.
+=== c1d0e29f3c
+Abril–agosto de 2026
+=== 64f7a8d8d4
+Desde el bullpen de los Rockies
+=== fbf241dccc
+Según CBS Sports, {t1}el 7 de abril ante los Astros lanzó 2.2 entradas perfectas (3 ponches) para el primer salvamento de sus 10 años en las Mayores{/t1}[^95].
+=== f8bf23df81
+Según FantasyPros, consiguió su segundo salvamento de la temporada ante los Mets el 25 de abril[^38]. Con los Rockies, antes del cambio, tuvo {t1}marca de 9-2, efectividad de 3.61 y 3 salvamentos en 34 juegos, todos como relevista{/t1}[^3][^39]. El mánager Schaeffer dijo estar “orgulloso de cómo encara su trabajo”[^32].
+=== cede443e9b
+Arrancó de forma tremenda: según Yahoo Sports (SI), tuvo {t1}efectividad de 0.46 en 9 apariciones en marzo y abril{/t1}, y todavía era de 1.36 a finales de mayo[^58]. Según Full-Count, ante los Red Sox en junio (en una nota del día 25, hora de Japón) lanzó 2 entradas sin hits ni carreras para {t2}su 8.ª victoria sin derrota{/t2}, igualando a Shohei Ohtani en victorias[^96]. Antes del Juego de Estrellas en julio, Purple Row defendió su candidatura señalando que era “el líder de todo el equipo en bWAR (1.8)”, pero el receptor Hunter Goodman fue el único Todo Estrella de los Rockies y Senzatela no fue elegido[^71][^72].
+=== 1563a1ca58
+A los Brewers: deja su club de 15 años por el bullpen de un equipo de 100 victorias
+=== abbce26ca7
+{t1}Miller Park (hoy American Family Field): casa de su nuevo equipo, los Brewers{/t1}{t2}Foto: {t3}Carol H. Highsmith{/t3} / dominio público ({t4}Wikimedia Commons{/t4}){/t2}
+=== 17766b3deb
+3 de agosto de 2026
+=== f7e345e741
+Cambiado a los Brewers
+=== a13969ed9f
+{t1}El 3 de agosto de 2026, los Rockies lo cambiaron a los Brewers por el zurdo Mark Manfredi y el infielder Juan Martínez{/t1}[^3][^40]. Fue el primer cambio para un jugador que había pasado sus 10 años en las Mayores con los Rockies. Reviewing the Brew señaló que su capacidad de lanzar varias entradas era especialmente valiosa para el mánager Pat Murphy[^41].
+=== a455653ebc
+Según The Denver Gazette, el día del cambio fue despidiéndose de sus compañeros y del personal del Coors Field. Su compañero de tantos años Kyle Freeland, con quien pasó 12 años desde las menores, lo llamó “uno de los hermanos” y dijo que extrañaría a una gran persona[^42]. Según Rockies Pitch, se enteró del cambio por sus compañeros mientras jugaba a la pelota y dijo que fue “muy emotivo”. Freeland también dijo: “Crecimos juntos en este mundo”[^97].
+=== 832df56150
+{t1}Su número con los Brewers es el 49{/t1}, que ningún Brewer usaba desde Enoli Paredes en 2024[^73].
+=== 8f87b5eeb6
+Según MLB.com en español, cuando supo del cambio le dijo a Néstor Corredor, coach de los Brewers y también venezolano: {t1}“Oye, voy a un equipo que puede ganar”{/t1}. Corredor, Chourio, el receptor Contreras y el lanzador Zerpa habían sido sus compañeros en la selección de Venezuela que ganó el Clásico Mundial[^105].
+=== 3e75faf97e
+Agosto–septiembre de 2026
+=== 265a78672d
+En el bullpen de los Brewers
+=== 93fdc0b9cd
+Según MLB.com, su debut con los Brewers fue al día siguiente, el 4 de agosto, ante los Pirates. Había llegado al estadio apenas unos 30 minutos antes del primer lanzamiento, pero lanzó la 7.ª entrada sin carreras. Después contó entre risas que bajó del avión, se preparó y fue el primer nombre que llamaron, y dijo: “Simplemente me encanta lanzar”[^43]. El mánager Murphy lo elogió: “Me ha encantado ese muchacho desde lejos por mucho tiempo”[^98]. Según Brewers On SI (en Yardbarker), desperdició dos salvamentos justo después del cambio, pero luego se estabilizó y cada vez le confiaron más los finales de juegos ganados[^44]. Según RotoWire, en septiembre ante los Phillies sacó los últimos cinco outs para su cuarto salvamento de la temporada[^45].
+=== 71920c245f
+Números combinados con ambos clubes y las primeras 100 victorias del club
+=== c207fc2c2e
+Según Baseball-Reference, {t1}su línea combinada de 2026 con ambos clubes fue de 57 juegos, todos como relevista: 11-5, efectividad de 4.05, 4 salvamentos y 60 ponches en 73.1 entradas{/t1}[^22]. Según MLB.com, los Brewers ganaron 100 juegos por primera vez en su historia y entraron a la postemporada como primer sembrado general[^46].
+=== 693a788541
+Octubre de 2026
+=== 32628768d4
+Sólido en la postemporada; los Brewers ganan su primera Serie Mundial
+=== d7704b6db7
+En la Serie Divisional (NLDS) ante los Padres lanzó en 2 juegos un total de 1.2 entradas y solo permitió una carrera sucia. No lanzó en la Serie de Campeonato[^57]. El Juego 1, el 3 de octubre, fue {t1}su primera aparición en postemporada en 2,921 días{/t1}, desde la Serie Divisional de 2018. En la Serie Mundial ante los Rays lanzó 2 entradas sin carreras en el Juego 3[^58]. {t2}En 4 juegos de postemporada no permitió carreras limpias en 4.1 entradas{/t2} (3 hits, 2 bases por bolas, 3 ponches), y los Brewers ganaron la serie 4-1 para {t3}el primer título de Serie Mundial de su historia{/t3}[^58][^59]. Last Word on Sports dijo que fue una temporada digna de candidatura al Regreso del Año de la Liga Nacional[^60], pero el premio, anunciado el 12 de noviembre, fue para Zack Wheeler, de los Phillies[^74].
+=== 56941404c5
+En una conferencia de prensa el 22 de octubre, el día antes de la Serie Mundial, dijo que la Serie Mundial “siempre fue un sueño” y calificó de “increíbles” a la organización de los Brewers y a sus compañeros del clubhouse[^75]. Según MLB.com en español, junto a sus compatriotas Chourio y Contreras tenía en mente el “doblete” con el Clásico, y decía: “[Este año] tenemos que ganar dos títulos”[^99]. En el campo, tras ganar el título, dijo {t1}“Es un sueño hecho realidad”{/t1}, y añadió que “ganar la Serie Mundial y el Clásico en el mismo año es histórico”[^100].

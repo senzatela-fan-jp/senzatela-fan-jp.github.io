@@ -22,9 +22,14 @@ pages = [os.path.basename(p) for p in glob.glob(os.path.join(ROOT, "*.html"))]
 pages = [p for p in pages if p not in SKIP]
 pages.sort(key=lambda p: (ORDER.index(p) if p in ORDER else len(ORDER), p))
 lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-for p in pages:
-    loc = BASE if p == "index.html" else BASE + p
-    lines += ["  <url>", "    <loc>%s</loc>" % loc, "    <lastmod>%s</lastmod>" % lastmod(p), "  </url>"]
+# 英語版（en/）・スペイン語版（es/）も載せる（tools/build_i18n.py が作ったものだけ）
+for lang in ("", "en/", "es/"):
+    for p in pages:
+        f = lang + p
+        if not os.path.exists(os.path.join(ROOT, f)):
+            continue
+        loc = BASE + lang + ("" if p == "index.html" else p)
+        lines += ["  <url>", "    <loc>%s</loc>" % loc, "    <lastmod>%s</lastmod>" % lastmod(f), "  </url>"]
 lines.append("</urlset>")
 open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8").write("\n".join(lines) + "\n")
-print(len(pages), "pages")
+print(lines.count("  <url>"), "pages")

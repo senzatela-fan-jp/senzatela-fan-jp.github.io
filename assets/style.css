@@ -894,7 +894,7 @@ main:focus { outline: none; }
 /* =============================================================
    言語の切り替え・英語版／スペイン語版
    ============================================================= */
-.site-title { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.site-title { display: flex; align-items: center; justify-content: space-between; gap: 2px 12px; flex-wrap: wrap; }
 .lang-switch { display: flex; margin: 0; padding: 0; list-style: none; font-size: .74rem; line-height: 1; white-space: nowrap; }
 .lang-switch li + li::before { content: "/"; color: var(--rule); margin: 0 5px; }
 .lang-switch a, .lang-switch span { display: inline-flex; align-items: center; min-height: 28px; }

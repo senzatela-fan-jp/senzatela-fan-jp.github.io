@@ -34,11 +34,11 @@
       "捕手側から": "Desde el receptor", "捕手と三塁の間から": "Entre receptor y 3B", "三塁側から": "Desde el lado de 3B",
       "三塁側の後ろから": "Desde atrás, lado de 3B", "背中側（センター側）から": "Desde atrás (jardín central)",
       "一塁側の後ろから": "Desde atrás, lado de 1B", "一塁側から": "Desde el lado de 1B", "捕手と一塁の間から": "Entre receptor y 1B",
-      "{y}年：{a}°": "{y}: {a}°", "{y}年のリリース：高さ{h}": "Soltada {y}: altura {h}",
+      "{y}年：{a}°": "{y}: {a}°", "{y}年のリリース：高さ{h}": "Soltura {y}: altura {h}",
       "利き腕側へ{x}・投手板から{e}前": "{x} hacia el lado del brazo · {e} delante de la goma",
       "{y}年のリリース：腕の角度{a}°、ボールの高さ{h}、体の中心から利き腕側へ{x}。{v}見た模式アニメーション。":
-        "Soltada {y}: ángulo del brazo {a}°, altura de la pelota {h}, {x} hacia el lado del brazo desde el centro del cuerpo. Animación esquemática, vista {v}.",
-      "腕の角度": "Ángulo del brazo", "リリースの高さ": "Altura de soltada", "利き腕側への幅": "Distancia al lado del brazo", "肩の高さ": "Altura del hombro",
+        "Soltura {y}: ángulo del brazo {a}°, altura de la pelota {h}, {x} hacia el lado del brazo desde el centro del cuerpo. Animación esquemática, vista {v}.",
+      "腕の角度": "Ángulo del brazo", "リリースの高さ": "Altura de soltura", "利き腕側への幅": "Distancia al lado del brazo", "肩の高さ": "Altura del hombro",
       "エクステンション": "Extensión", "4シーム平均": "Recta de 4 costuras (prom.)", "{y}年": "{y}",
       "捕手側": "Receptor", "背中側": "Atrás", "一時停止": "Pausa", "再生": "Reproducir"
     }
