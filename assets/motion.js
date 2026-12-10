@@ -64,15 +64,20 @@
   var gArc = el("path", {}, guide);
   var gTxt = el("text", { "class": "m-angle" }, guide);
 
-  // 体
+  // 体（身長185cmの体格比に合わせた骨格）
   var body = el("g", { "class": "m-body" });
-  var legB = el("polyline", { "class": "m-limb" }, body);
-  var legF = el("polyline", { "class": "m-limb" }, body);
-  var torso = el("path", { "class": "m-torso" }, body);
-  var armG = el("polyline", { "class": "m-limb" }, body);
-  var head = el("circle", { r: 0.34 * K, "class": "m-head" }, body);
-  var cap = el("path", { "class": "m-cap" }, body);
-  var armT = el("polyline", { "class": "m-arm" }, body);
+  function part(cls) { return el("path", { "class": cls }, body); }
+  var legB = { thigh: part("m-pants"), shin: part("m-pants"), sock: part("m-sock"), foot: part("m-shoe") };
+  var legF = { thigh: part("m-pants"), shin: part("m-pants"), sock: part("m-sock"), foot: part("m-shoe") };
+  var pelvis = part("m-pants");
+  var torso = part("m-jersey");
+  var belt = part("m-belt");
+  var armG = { upper: part("m-jersey"), fore: part("m-skin"), glove: part("m-glove") };
+  var neck = part("m-skin");
+  var head = el("ellipse", { "class": "m-head" }, body);
+  var cap = part("m-cap");
+  var brim = part("m-cap");
+  var armT = { upper: part("m-sleeve"), fore: part("m-arm"), hand: part("m-hand") };
   var trail = el("path", { "class": "m-trail" });
   var ball = el("circle", { r: 5, "class": "m-ball" });
   var flash = el("circle", { r: 10, "class": "m-flash" });
@@ -87,16 +92,16 @@
       S: S,
       Gs: [S[0] + 1.3, S[1] - 0.32],
       P: [S[0] + 0.85, S[1] - 1.75],
-      kneeF: [S[0] + 1.55, 1.45], footF: [S[0] + 1.5, 0.05],
-      kneeB: [S[0] + 0.15, 1.15], footB: [S[0] - 0.35, 0.35]
+      kneeF: [S[0] + 1.75, 1.4], footF: [S[0] + 1.75, 0.05],
+      kneeB: [S[0] + 0.2, 1.4], footB: [S[0] + 0.1, 0.5]
     };
     var set = {
-      S: [-0.62, 5.0], Gs: [0.62, 5.0], P: [0, 3.25],
+      S: [-0.65, 4.95], Gs: [0.65, 4.95], P: [0, 3.1],
       kneeF: [0.42, 1.6], footF: [0.35, 0.05], kneeB: [-0.3, 1.6], footB: [-0.35, 0.05]
     };
     var lift = {
-      S: [-0.6, 5.1], Gs: [0.6, 5.05], P: [0.05, 3.3],
-      kneeF: [0.55, 3.2], footF: [0.75, 2.2], kneeB: [-0.3, 1.6], footB: [-0.35, 0.05]
+      S: [-0.63, 5.0], Gs: [0.65, 4.95], P: [0.05, 3.15],
+      kneeF: [0.6, 3.0], footF: [0.45, 1.55], kneeB: [-0.3, 1.6], footB: [-0.35, 0.05]
     };
     var follow = {
       S: [S[0] + 0.55, S[1] - 0.75], Gs: [S[0] + 1.75, S[1] - 0.85], P: [S[0] + 1.15, S[1] - 2.0],
@@ -156,22 +161,121 @@
   function pts(list) { return list.map(function (q) { return px(q).join(","); }).join(" "); }
 
   var trailPts = [];
+  // ---------- 骨格の計算 ----------
+  var LEN = { upper: 1.13, fore: 1.24, thigh: 1.49, shin: 1.42 }; // フィート
+  function sub(a, b) { return [a[0] - b[0], a[1] - b[1]]; }
+  function add(a, b) { return [a[0] + b[0], a[1] + b[1]]; }
+  function mul(a, k) { return [a[0] * k, a[1] * k]; }
+  function len(a) { return Math.hypot(a[0], a[1]); }
+  // 2本の骨の逆運動学：根元 a から先端 c に届く関節位置（hint に近い側）
+  function ik(a, c, l1, l2, hint) {
+    var v = sub(c, a), d = len(v), u = mul(v, 1 / (d || 1));
+    if (d >= l1 + l2 - 1e-3) { c = add(a, mul(u, l1 + l2 - 1e-3)); d = l1 + l2 - 1e-3; }
+    if (d < Math.abs(l1 - l2) + 1e-3) d = Math.abs(l1 - l2) + 1e-3;
+    var cosA = (l1 * l1 + d * d - l2 * l2) / (2 * l1 * d), A = Math.acos(Math.max(-1, Math.min(1, cosA)));
+    var c1 = [u[0] * Math.cos(A) - u[1] * Math.sin(A), u[0] * Math.sin(A) + u[1] * Math.cos(A)];
+    var c2 = [u[0] * Math.cos(-A) - u[1] * Math.sin(-A), u[0] * Math.sin(-A) + u[1] * Math.cos(-A)];
+    var j1 = add(a, mul(c1, l1)), j2 = add(a, mul(c2, l1));
+    var j = len(sub(j1, hint)) <= len(sub(j2, hint)) ? j1 : j2;
+    return { joint: j };
+  }
+  // 太さが変わる骨（両端が丸い）
+  function limb(p, q, w1, w2) {
+    var P = px(p), Q = px(q), dx = Q[0] - P[0], dy = Q[1] - P[1], n = Math.hypot(dx, dy) || 1;
+    var nx = -dy / n, ny = dx / n, r1 = w1 * K / 2, r2 = w2 * K / 2;
+    var a1 = [P[0] + nx * r1, P[1] + ny * r1], a2 = [Q[0] + nx * r2, Q[1] + ny * r2];
+    var b2 = [Q[0] - nx * r2, Q[1] - ny * r2], b1 = [P[0] - nx * r1, P[1] - ny * r1];
+    return "M" + a1 + " L" + a2 + " A" + r2 + " " + r2 + " 0 0 0 " + b2 + " L" + b1 + " A" + r1 + " " + r1 + " 0 0 0 " + a1 + " Z";
+  }
+  function poly(list) { return "M" + list.map(function (q) { return px(q).join(","); }).join(" L") + " Z"; }
+  function smooth(list) {
+    // 点列を丸めた閉じた輪郭に
+    var P = list.map(px), n = P.length, d = "";
+    for (var i = 0; i < n; i++) {
+      var a = P[i], b = P[(i + 1) % n], m = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
+      d += (i === 0 ? "M" + m : " Q" + b + " " + [(b[0] + P[(i + 2) % n][0]) / 2, (b[1] + P[(i + 2) % n][1]) / 2]);
+    }
+    return d + " Z";
+  }
+  function drawLeg(L, hip, ankle, hint, side) {
+    // 正面から見た脚は手前・奥に向くので、ひざの横ずれは小さく（奥行きは縮んで見える）
+    var v = sub(ankle, hip), dist = len(v), Lsum = LEN.thigh + LEN.shin;
+    var ank = dist > Lsum ? add(hip, mul(v, Lsum / dist)) : ankle;
+    var m = lp(hip, ank, 0.5), nv = [-v[1] / (dist || 1), v[0] / (dist || 1)];
+    var bend = Math.min(0.28, Math.sqrt(Math.max(0, Lsum * Lsum / 4 - dist * dist / 4)) * 0.3);
+    var k1 = add(m, mul(nv, bend)), k2 = add(m, mul(nv, -bend));
+    var knee = len(sub(k1, hint)) <= len(sub(k2, hint)) ? k1 : k2;
+    L.thigh.setAttribute("d", limb(hip, knee, 0.62, 0.42));
+    L.shin.setAttribute("d", limb(knee, lp(knee, ank, 0.55), 0.42, 0.34));
+    L.sock.setAttribute("d", limb(lp(knee, ank, 0.55), ank, 0.32, 0.24));
+    // 捕手側から見た足（つま先は手前を向くので短い台形に見える）
+    var toe = [ank[0] + side * 0.12, Math.max(0.02, ank[1] - 0.22)];
+    L.foot.setAttribute("d", poly([[ank[0] - 0.17, ank[1] + 0.02], [ank[0] + 0.17, ank[1] + 0.02], [toe[0] + 0.2, toe[1]], [toe[0] - 0.2, toe[1]]]));
+  }
+  function drawArm(A, sh, hand, hint, isThrow) {
+    // グラブ側の腕は手前に曲げているので、正面からは短く見える
+    var l1 = isThrow ? LEN.upper : 0.95, l2 = isThrow ? LEN.fore : 0.75;
+    var r = ik(sh, hand, l1, l2, hint), elb = r.joint;
+    var tip = add(elb, mul(sub(hand, elb), Math.min(1, l2 / (len(sub(hand, elb)) || 1))));
+    A.upper.setAttribute("d", limb(sh, elb, 0.42, 0.32));
+    if (isThrow) {
+      A.fore.setAttribute("d", limb(elb, lp(elb, tip, 0.86), 0.3, 0.22));
+      var h = px(lp(elb, tip, 0.93));
+      A.hand.setAttribute("d", "M" + (h[0] - 0.13 * K) + " " + h[1] + " a" + 0.13 * K + " " + 0.13 * K + " 0 1 0 " + 0.26 * K + " 0 a" + 0.13 * K + " " + 0.13 * K + " 0 1 0 " + (-0.26 * K) + " 0");
+    } else {
+      A.fore.setAttribute("d", limb(elb, lp(elb, tip, 0.85), 0.3, 0.22));
+      var g = px(lp(elb, tip, 0.95)), rx = 0.3 * K, ry = 0.36 * K;
+      A.glove.setAttribute("d", "M" + (g[0] - rx) + " " + g[1] + " a" + rx + " " + ry + " 0 1 0 " + 2 * rx + " 0 a" + rx + " " + ry + " 0 1 0 " + (-2 * rx) + " 0");
+    }
+    return tip;
+  }
+
+  var trailPts = [];
   function draw(t) {
     var d = byYear[current], f = frame(d, t), b = f.b;
-    legB.setAttribute("points", pts([[b.P[0] - 0.42, b.P[1]], b.kneeB, b.footB]));
-    legF.setAttribute("points", pts([[b.P[0] + 0.42, b.P[1]], b.kneeF, b.footF]));
-    var s = px(b.S), g = px(b.Gs), hl = px([b.P[0] - 0.45, b.P[1]]), hr = px([b.P[0] + 0.45, b.P[1]]);
-    torso.setAttribute("d", "M" + s + " L" + g + " L" + hr + " L" + hl + " Z");
-    var mid = lp(b.S, b.Gs, 0.5);
-    var dx = b.Gs[0] - b.S[0], dz = b.Gs[1] - b.S[1], n = Math.hypot(dx, dz);
-    var hc = [mid[0] - dz / n * 0.62, mid[1] + dx / n * 0.62];
-    var hp = px(hc);
+    var S = b.S, Gs = b.Gs;
+    var u = sub(Gs, S), ul = len(u); u = mul(u, 1 / ul);
+    var nrm = [-u[1], u[0]]; if (nrm[1] < 0) nrm = mul(nrm, -1);       // 肩の線に垂直で上向き
+    var mid = lp(S, Gs, 0.5);
+    var hipT = [b.P[0] - 0.38, b.P[1]], hipG = [b.P[0] + 0.38, b.P[1]];
+    var spine = sub(mid, b.P), sl = len(spine), sv = mul(spine, 1 / sl), sn = [sv[1], -sv[0]];
+    var waist = add(b.P, mul(spine, 0.3));
+
+    // 脚（投球側＝後ろ足、グラブ側＝踏み出した足）
+    var ankB = [b.footB[0], b.footB[1] + 0.25], ankF = [b.footF[0], b.footF[1] + 0.25];
+    drawLeg(legB, hipT, ankB, b.kneeB, -1);
+    drawLeg(legF, hipG, ankF, b.kneeF, 1);
+
+    // 骨盤（パンツ）と胴体（ユニフォーム）
+    pelvis.setAttribute("d", smooth([
+      add(waist, mul(sn, -0.52)), add(waist, mul(sn, 0.52)),
+      add(hipG, mul(sn, 0.2)), add(hipG, mul(sv, -0.25)), add(hipT, mul(sv, -0.25)), add(hipT, mul(sn, -0.2))
+    ]));
+    torso.setAttribute("d", smooth([
+      add(S, add(mul(nrm, 0.16), mul(u, -0.12))), add(mid, mul(nrm, 0.24)), add(Gs, add(mul(nrm, 0.16), mul(u, 0.12))),
+      add(Gs, add(mul(nrm, -0.55), mul(u, 0.02))),
+      add(waist, mul(sn, 0.5)), add(waist, mul(sn, -0.5)),
+      add(S, add(mul(nrm, -0.55), mul(u, -0.02)))
+    ]));
+    belt.setAttribute("d", limb(add(waist, mul(sn, -0.5)), add(waist, mul(sn, 0.5)), 0.12, 0.12));
+
+    // 首と頭
+    var nb = add(mid, mul(nrm, 0.1)), nt = add(mid, mul(nrm, 0.36));
+    neck.setAttribute("d", limb(nb, nt, 0.3, 0.26));
+    var hc = add(mid, mul(nrm, 0.72)), hp = px(hc), rot = -Math.atan2(u[1], u[0]) * 180 / Math.PI;
     head.setAttribute("cx", hp[0]); head.setAttribute("cy", hp[1]);
-    var r = 0.34 * K;
-    cap.setAttribute("d", "M" + (hp[0] - r) + " " + hp[1] + " A" + r + " " + r + " 0 0 1 " + (hp[0] + r) + " " + hp[1] + " Z");
-    cap.setAttribute("transform", "rotate(" + (-Math.atan2(dz, dx) * 180 / Math.PI) + " " + hp[0] + " " + hp[1] + ")");
-    armG.setAttribute("points", pts([b.Gs, [b.Gs[0] + 0.45, b.Gs[1] - 0.75], [b.Gs[0] + 0.05, b.Gs[1] - 1.05]]));
-    armT.setAttribute("points", pts([b.S, f.elbow, f.hand]));
+    head.setAttribute("rx", 0.29 * K); head.setAttribute("ry", 0.37 * K);
+    head.setAttribute("transform", "rotate(" + rot + " " + hp[0] + " " + hp[1] + ")");
+    var rx = 0.31 * K, ry = 0.3 * K;
+    cap.setAttribute("d", "M" + (hp[0] - rx) + " " + (hp[1] - 0.04 * K) + " A" + rx + " " + ry + " 0 0 1 " + (hp[0] + rx) + " " + (hp[1] - 0.04 * K) + " Z");
+    cap.setAttribute("transform", "rotate(" + rot + " " + hp[0] + " " + hp[1] + ")");
+    brim.setAttribute("d", "M" + (hp[0] - 0.34 * K) + " " + (hp[1] - 0.02 * K) + " a" + 0.34 * K + " " + 0.07 * K + " 0 1 0 " + 0.68 * K + " 0 a" + 0.34 * K + " " + 0.07 * K + " 0 1 0 " + (-0.68 * K) + " 0");
+    brim.setAttribute("transform", "rotate(" + rot + " " + hp[0] + " " + hp[1] + ")");
+
+    // 腕
+    drawArm(armG, Gs, [Gs[0] - 0.3, Gs[1] - 0.75], [Gs[0] + 0.25, Gs[1] - 1.2], false);
+    var tip = drawArm(armT, S, f.hand, f.elbow, true);
+    f.hand = tip;
 
     // 手の軌跡
     if (t < 0.22) trailPts = [];

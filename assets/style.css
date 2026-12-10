@@ -794,11 +794,18 @@ sup.ref a:hover { text-decoration: underline; }
 .motion-svg .m-grid text { font-size: 11px; fill: var(--muted); font-family: var(--font-num); }
 .motion-svg .m-mound { fill: var(--paper-2); stroke: var(--rule); }
 .motion-svg .m-rubber { stroke: var(--white); stroke-width: 4; }
-.motion-svg .m-limb { fill: none; stroke: #9aa0aa; stroke-width: 11; stroke-linecap: round; stroke-linejoin: round; }
-.motion-svg .m-torso { fill: #9aa0aa; stroke: #9aa0aa; stroke-width: 10; stroke-linejoin: round; }
-.motion-svg .m-head { fill: #9aa0aa; }
+.motion-svg .m-body path, .motion-svg .m-body ellipse { stroke: none; }
+.motion-svg .m-body .m-jersey { stroke: #959ba5; stroke-width: 1; stroke-linejoin: round; }
+.motion-svg .m-jersey { fill: #a9aeb7; }
+.motion-svg .m-pants { fill: #c8cbd1; }
+.motion-svg .m-belt, .motion-svg .m-sock, .motion-svg .m-shoe { fill: #4a4f58; }
+.motion-svg .m-skin { fill: #b89f8a; }
+.motion-svg .m-head { fill: #b89f8a; }
 .motion-svg .m-cap { fill: var(--ink-2); }
-.motion-svg .m-arm { fill: none; stroke: var(--accent); stroke-width: 11; stroke-linecap: round; stroke-linejoin: round; }
+.motion-svg .m-glove { fill: #5b4634; }
+.motion-svg .m-sleeve { fill: #2d4f86; }
+.motion-svg .m-arm { fill: var(--accent); }
+.motion-svg .m-hand { fill: var(--accent); }
 .motion-svg .m-trail { fill: none; stroke: var(--accent); stroke-width: 2; stroke-dasharray: 2 5; opacity: .55; }
 .motion-svg .m-ball { fill: var(--white); stroke: var(--loss); stroke-width: 2; }
 .motion-svg .m-flash { fill: none; stroke: var(--accent); stroke-width: 2; }
