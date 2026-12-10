@@ -443,11 +443,72 @@
     });
   }
 
+  // グラフの点：タップ／クリック／カーソル／キーボードで数字を表示（スマホでも読めるように）
+  function chartTips() {
+    var hits = document.querySelectorAll(".chart .pt-hit");
+    if (!hits.length) return;
+    var tip = document.createElement("div");
+    tip.className = "chart-tip";
+    tip.setAttribute("role", "status");
+    tip.hidden = true;
+    document.body.appendChild(tip);
+    var cur = null;
+    function show(g) {
+      cur = g;
+      Array.prototype.forEach.call(hits, function (h) { h.classList.toggle("on", h === g); });
+      tip.textContent = g.getAttribute("data-tip");
+      tip.hidden = false;
+      var r = g.querySelector(".hit").getBoundingClientRect();
+      var w = tip.offsetWidth, h = tip.offsetHeight, vw = document.documentElement.clientWidth;
+      var x = r.left + r.width / 2 - w / 2;
+      x = Math.max(8, Math.min(vw - w - 8, x));
+      var y = r.top - h - 6;
+      if (y < 60) y = r.bottom + 6;
+      tip.style.left = (x + window.scrollX) + "px";
+      tip.style.top = (y + window.scrollY) + "px";
+    }
+    function hide() {
+      cur = null;
+      tip.hidden = true;
+      Array.prototype.forEach.call(hits, function (h) { h.classList.remove("on"); });
+    }
+    Array.prototype.forEach.call(hits, function (g) {
+      var t = g.querySelector("title");
+      if (!t) return;
+      g.setAttribute("data-tip", t.textContent);
+      g.setAttribute("aria-label", t.textContent);
+      g.setAttribute("tabindex", "0");
+      g.setAttribute("role", "button");
+      t.parentNode.removeChild(t);
+      g.addEventListener("pointerenter", function (e) { if (e.pointerType === "mouse") show(g); });
+      g.addEventListener("pointerleave", function (e) { if (e.pointerType === "mouse" && cur === g) hide(); });
+      g.addEventListener("click", function (e) { e.stopPropagation(); show(g); });
+      g.addEventListener("focus", function () { show(g); });
+      g.addEventListener("blur", function () { if (cur === g) hide(); });
+    });
+    document.addEventListener("click", function () { if (cur) hide(); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && cur) hide(); });
+    window.addEventListener("resize", function () { if (cur) show(cur); });
+    // 折れ線グラフには数字の一覧（開閉式）を添える
+    Array.prototype.forEach.call(document.querySelectorAll(".chart-fig"), function (fig) {
+      if (!fig.querySelector(".chart .line")) return;
+      var rows = "";
+      Array.prototype.forEach.call(fig.querySelectorAll(".pt-hit[data-tip]"), function (g) {
+        var t = g.getAttribute("data-tip"), i = t.indexOf("：");
+        if (i > 0) rows += "<tr><th>" + esc(t.slice(0, i)) + "</th><td>" + esc(t.slice(i + 1)) + "</td></tr>";
+      });
+      if (!rows) return;
+      var d = document.createElement("details");
+      d.className = "chart-data";
+      d.innerHTML = "<summary>数字の一覧</summary><table><tbody>" + rows + "</tbody></table>";
+      fig.appendChild(d);
+    });
+  }
+
   // 目次：「年代　見出し」を年代チップ＋見出しに分けてカード表示
   function enhanceToc() {
     Array.prototype.forEach.call(document.querySelectorAll(".toc a"), function (a) {
       var t = a.textContent, i = t.indexOf("　");
-      if (i < 0) i = t.indexOf("：");
       if (i > 0) a.innerHTML = '<span class="toc-year">' + esc(t.slice(0, i)) + '</span><span class="toc-text">' + esc(t.slice(i + 1)) + "</span>";
       else a.innerHTML = '<span class="toc-text">' + esc(t) + "</span>";
     });
@@ -469,6 +530,7 @@
 
   renderLayout();
   enhanceToc();
+  chartTips();
   backToTop();
   if (["bio", "character", "places", "pitching", "science", "stats", "games"].indexOf(page) >= 0) externalLinksInNewTab();
   if (page === "home") renderHome();
