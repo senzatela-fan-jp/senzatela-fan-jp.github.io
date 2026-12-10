@@ -277,6 +277,7 @@ window.SITE_I18N = { lang: "en", t: {
 "投手としての守備の見せ場。": "A highlight of his fielding as a pitcher.",
 "投手（リリーフ）": "Pitcher (reliever)",
 "投打": "Bats/Throws",
+"投球の科学": "Pitching Science",
 "投球スタイル": "Pitching style",
 "敗(10-5)": "L (10-5)",
 "数字の一覧": "Show the numbers",
