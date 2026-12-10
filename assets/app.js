@@ -11,6 +11,7 @@
   var NAV = [
     { id: "home", href: "index.html", label: "トップ" },
     { id: "bio", href: "biography.html", label: "経歴" },
+    { id: "character", href: "personality.html", label: "人柄" },
     { id: "pitching", href: "pitching.html", label: "投球スタイル" },
     { id: "stats", href: "stats.html", label: "年度別成績" },
     { id: "games", href: "games.html", label: "登板記録" },

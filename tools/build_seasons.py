@@ -355,7 +355,7 @@ def page(y, ctx):
         '<li><a href="season-%d.html"%s>%d</a></li>' % (x, ' aria-current="page"' if x == y else "", x) for x in YEARS) + "</ul></nav>"
 
     body = ['<header class="page-head">',
-            '<p class="page-kicker"><b>04</b>Season %d</p>' % y,
+            '<p class="page-kicker"><b>05</b>Season %d</p>' % y,
             '<h1 class="page-title">%d年シーズン</h1>' % y,
             '<p class="page-lead">%s</p>' % esc(lead), "</header>", nav,
             stat_dl(total)]
