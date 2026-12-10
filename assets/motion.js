@@ -125,8 +125,8 @@
       P: [0.05, 1.7, 2.95], hu: [-0.1, 1, 0], S: m.S, G: m.G,
       aT: set.aT, aG: [-0.3, 3.3, 0.8], kT: [-1, 0.9, 1.5], kG: [-0.7, 3.0, 2.5],
       fT: set.fT, fG: [-0.45, 0.65, -0.6],
-      hT: add(m.S, [-0.4, -0.55, -1.6]), eT: add(m.S, [-0.3, -0.9, -0.7]),
-      hG: add(m.G, [-0.25, 1.25, 0.05]), eG: add(m.G, [-0.3, 0.55, 0.4])
+      hT: add(m.S, [-0.45, -0.7, -1.95]), eT: add(m.S, [-0.75, -0.45, -0.9]),
+      hG: add(m.G, [-0.25, 1.25, 0.05]), eG: add(m.G, [-0.5, 0.6, -0.15])
     };
     m = shoulders([-0.05, 2.75, 4.25], [0.12, 1, 0.12]);
     var plant = {
@@ -137,7 +137,8 @@
       hG: add(m.G, [-0.25, 1.35, -0.3]), eG: add(m.G, [0.0, 0.8, 0.35])
     };
     var swing = mixKF(drift, plant, 0.55);
-    swing.hT = add(swing.S, [-0.55, -1.35, -0.2]); swing.eT = add(swing.S, [-0.2, -0.8, -0.8]);
+    // 腕はほぼ伸びたまま下から後ろへ振り上げる
+    swing.hT = add(swing.S, [-0.75, -1.85, -0.55]); swing.eT = add(swing.S, [-0.6, -0.9, -0.75]);
     m = shoulders([0.06, 4.95, 4.42], [0.7, 0.7, -0.1]);
     var elb = add(m.S, [-0.75, -0.7, 0.3]);
     var mer = {
@@ -162,7 +163,8 @@
       P: add(P, [0.2, 0.3, -0.12]), hu: [1, 0.05, 0], S: Sd, G: Gd,
       aT: [-0.3, 3.6, 0.95], aG: plant.aG, kT: [-0.4, 4.6, 1.0], kG: rel.kG,
       fT: [0, 0.6, -0.8], fG: plant.fG,
-      hT: add(Sd, [1.2, 0.9, -1.5]), eT: add(Sd, [0.4, 1.0, -0.3]),
+      // 振り抜き：腕は伸びたまま体の前を横切り、グラブ側の腰の前へ（ひじは外向き）
+      hT: add(Sd, [1.25, 1.0, -1.65]), eT: add(Sd, [0.35, 0.95, -0.35]),
       hG: add(Gd, [0.1, -0.45, -0.8]), eG: add(Gd, [0.5, -0.4, -0.6])
     };
     m = shoulders([-0.12, 5.5, 4.0], [1, -0.1, 0]);
@@ -170,14 +172,28 @@
       P: [-0.15, 5.05, 2.55], hu: [1, -0.05, 0], S: m.S, G: m.G,
       aT: [-0.75, 4.95, 0.28], aG: plant.aG, kT: [-0.65, 6.2, 1.6], kG: [0.4, 6.2, 1.6],
       fT: [-0.2, 1, 0], fG: plant.fG,
-      hT: [-0.45, 6.15, 3.3], eT: [-0.9, 5.6, 3.05], hG: [0.3, 6.3, 3.6], eG: [0.65, 5.7, 3.05]
+      // 守備の構え：両手は体の前、腰の高さ。ひじは下向きに軽く曲げる
+      hT: add(m.S, [0.4, 0.95, -1.05]), eT: add(m.S, [-0.05, 0.3, -1.0]),
+      hG: add(m.G, [-0.3, 1.0, -0.9]), eG: add(m.G, [0.1, 0.35, -1.0])
     };
+    // リリース直後：腕は前へ伸びながら下へ、体の前を横切り始める
+    var pro = mixKF(rel, decel, 0.45);
+    pro.hT = add(pro.S, [0.4, 1.7, -1.3]); pro.eT = add(pro.S, [-0.4, 0.95, -0.1]);
     var swing2 = mixKF(decel, finish, 0.5);
     swing2.aT = [-0.55, 4.55, 1.15]; swing2.kT = [-0.6, 5.6, 2.3]; swing2.fT = [-0.1, 1, -0.4];
+    // 振り抜いた手はグラブ側のひざの外まで下がってから、構えに戻る
+    swing2.hT = add(swing2.S, [1.45, 0.55, -1.85]); swing2.eT = add(swing2.S, [0.5, 0.75, -0.6]);
     var list = [
       [0, set], [0.08, set], [0.17, lift0], [0.3, peak], [0.42, drift], [0.49, swing], [0.55, plant],
-      [0.605, mer], [TR, rel], [0.7, decel], [0.76, swing2], [0.83, finish], [0.9, finish]
+      [0.605, mer], [TR, rel], [0.668, pro], [0.7, decel], [0.76, swing2], [0.83, finish], [0.9, finish]
     ];
+    // 腕は肩（グラブ側は左肩）からの相対位置で補間する。体と一緒に動き、手は弧を描く
+    list = list.map(function (k) {
+      var o = {};
+      FIELDS.forEach(function (f) { o[f] = k[1][f]; });
+      o.hT = sub(o.hT, o.S); o.eT = sub(o.eT, o.S); o.hG = sub(o.hG, o.G); o.eG = sub(o.eG, o.G);
+      return [k[0], o];
+    });
     // 接線（速度）：前後のキーフレームの差。前後どちらかと同じ値なら止まっている（0）とみなす
     var same = function (a, b) { return Math.abs(a[0] - b[0]) + Math.abs(a[1] - b[1]) + Math.abs(a[2] - b[2]) < 1e-6; };
     var tan = list.map(function (k, i) {
@@ -217,8 +233,15 @@
     p.aT[2] = Math.max(p.aT[2], 0.26); p.aG[2] = Math.max(p.aG[2], 0.26);
     var lT = ik(hipT, p.aT, LEN.thigh, LEN.shin, p.kT);
     var lG = ik(hipG, p.aG, LEN.thigh, LEN.shin, p.kG);
-    var aT = ik(S, p.hT, LEN.upper, LEN.fore, p.eT);
-    var aG = ik(G, p.hG, LEN.upper, LEN.gfore, p.eG);
+    // 手の位置：肩からの向きは補間した値、距離はキーフレーム間で直線的に変える（弧を描く）
+    function arm(f, base) {
+      var a = L[i][1][f], b = L[i + 1][1][f], r = lerp(len(a), len(b), s);
+      return add(base, mul(norm(p[f]), r));
+    }
+    var hT = arm("hT", S), hG = arm("hG", G);
+    if (Math.abs(t - TR) < 1e-4) hT = K2.B;
+    var aT = ik(S, hT, LEN.upper, LEN.fore, add(S, p.eT));
+    var aG = ik(G, hG, LEN.upper, LEN.gfore, add(G, p.eG));
     return {
       S: S, G: G, P: p.P, u: u, fwd: fwd, hu: hu, hipT: hipT, hipG: hipG,
       kneeT: lT.joint, ankT: lT.end, kneeG: lG.joint, ankG: lG.end, fT: norm(p.fT), fG: norm(p.fG),
@@ -552,6 +575,7 @@
     }).observe(root);
   }
   root.motionSeek = function (t) { playing = false; syncButtons(); tNow = t; render(); };  // 確認用
+  root.motionPose = function (t, y) { return pose(byYear[y || current], t); };  // 確認用
   setView(0);
   if (playing) tNow = 0;
   render();
