@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Shippori+Mincho+B1:wght@700;800&display=swap">
-<link rel="stylesheet" href="assets/style.css?v=20261210d">
+<link rel="stylesheet" href="assets/style.css?v=20261210e">
 </head>
 <body data-page="pitching">
 <main class="wrap">
@@ -40,7 +40,7 @@
 <li><a href="#findings">わかったこと</a></li>
 <li><a href="#video">投球映像で見るフォーム</a></li>
 <li><a href="#arm">腕の角度とリリース位置</a></li>
-<li><a href="#motion">動きで見る：投球モーションの模式アニメーション</a></li>
+<li><a href="#motion">動きで見る：360度回せる投球モーション</a></li>
 <li><a href="#vaa">4シームの「進入角」</a></li>
 <li><a href="#spin">回転効率と縫い目の効果</a></li>
 <li><a href="#movement">変化量マップ：2021年と2026年</a></li>
@@ -170,16 +170,20 @@
 </div>
 <p class="note table-note">横位置は、プレートの中心から三塁側へどれだけ離れた位置でボールを放したか（捕手から見て）。ブルワーズに移った8月を境に約35センチ小さく（一塁側に）なり、腕の角度も4°ほど下がりました。8月は移行期で、ばらつきが大きくなっています。<sup class="ref"><a href="#ref-1">※1</a></sup></p>
 
-<h2 class="section" id="motion">動きで見る：投球モーションの模式アニメーション</h2>
-<p class="prose">Baseball Savantは、リリースの瞬間の<strong>肩とボールの位置</strong>を毎球はかっています。その年ごとの平均値に合わせて、捕手側から見た投球動作を動かしてみました。年を切り替えると、2026年は腕が下がり（44.5°→39.4°）、ボールを離す位置が利き腕側（三塁側）へ広がったことが分かります。</p>
+<h2 class="section" id="motion">動きで見る：360度回せる投球モーション</h2>
+<p class="prose">Baseball Savantは、リリースの瞬間の<strong>肩とボールの位置</strong>を毎球はかっています。その年ごとの平均値（とエクステンション）に合わせて、立体の骨格モデルを動かしてみました。<strong>図をドラッグ（スマホは左右にスワイプ）するか、下のつまみやボタンで、好きな向きから見られます。</strong>年を切り替えると、2026年は腕が下がり（44.5°→39.4°）、ボールを離す位置が利き腕側（三塁側）へ広がったことが分かります。</p>
 <div class="motion card" id="motion-box">
 <div class="motion-controls">
 <div class="motion-years" role="group" aria-label="表示する年"></div>
 <div class="motion-btns"><button type="button" class="motion-play" aria-pressed="true">一時停止</button><button type="button" class="motion-slow" aria-pressed="false">スロー</button></div>
 </div>
 <div class="motion-stage"></div>
+<div class="motion-rotate">
+<label class="motion-angle-label">向き <input type="range" class="motion-angle" min="0" max="359" step="1" value="0" aria-label="見る向き（度）"></label>
+<div class="motion-views" role="group" aria-label="見る向きを選ぶ"></div>
+</div>
 <dl class="motion-values"></dl>
-<p class="note motion-note">【この図について】腕の線（肩→ボール）の位置と角度は Baseball Savant の実測平均です。脚・胴体・グラブ側の腕の動きと、リリースまでの腕の通り道はイメージ（模式）で、本人の体の動きを撮影・計測したものではありません。AIで作った映像でもありません。灰色の細い線は、ほかの2年（年のボタンで切り替え）のリリース時の腕です。データは <code>data/motion.js</code> にまとめています。<sup class="ref"><a href="#ref-5">※5</a></sup></p>
+<p class="note motion-note">【この図について】リリースの瞬間の肩とボールの位置（左右・高さ）と、エクステンション（投手板からどれだけ前で離したか）は Baseball Savant の実測平均です。奥行きの細かい位置、脚・胴体・グラブ側の腕の動き、リリースまでの腕の通り道はイメージ（模式）で、本人の体の動きを撮影・計測したものではありません。AIで作った映像でもありません。灰色の細い線は、ほかの2年（年のボタンで切り替え）のリリース時の腕です。データは <code>data/motion.js</code> にまとめています。<sup class="ref"><a href="#ref-5">※5</a></sup></p>
 </div>
 <p class="callout"><a href="https://baseballsavant.mlb.com/leaderboard/pitcher-arm-angles" target="_blank" rel="noopener noreferrer"><b>本家の可視化：Baseball Savant「Pitcher Arm Angles」</b>MLB公式のデータサイトでも、投手のシルエットで腕の角度を比べられます（英語）。センザテーラ投手を検索して、ほかの投手と並べてみてください ↗</a></p>
 
@@ -1324,7 +1328,7 @@
 </section>
 
 </main>
-<script src="data/motion.js?v=20261210d"></script>
-<script src="assets/app.js?v=20261210d"></script>
-<script src="assets/motion.js?v=20261210d"></script>
+<script src="data/motion.js?v=20261210e"></script>
+<script src="assets/app.js?v=20261210e"></script>
+<script src="assets/motion.js?v=20261210e"></script>
 </body></html>

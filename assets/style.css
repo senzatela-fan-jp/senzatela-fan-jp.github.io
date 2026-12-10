@@ -821,3 +821,16 @@ sup.ref a:hover { text-decoration: underline; }
 .motion-values dd { margin: 0; font-family: var(--font-num); font-size: 1.35rem; font-weight: 700; color: var(--ink); }
 .motion-note { margin: 0; }
 @media (max-width: 600px) { .motion { padding: 14px 12px 12px; } }
+/* 360度回転 */
+.motion-svg { touch-action: pan-y; cursor: grab; user-select: none; -webkit-user-select: none; }
+.motion-svg.is-dragging { cursor: grabbing; }
+.motion-svg .m-mound { fill: #efe9de; stroke: #e0d7c5; }
+.motion-svg .m-rubber { fill: var(--white); stroke: #cfc7b5; stroke-width: 1; }
+.motion-svg .m-home { stroke: var(--muted); stroke-width: 2; stroke-dasharray: 4 4; }
+.motion-svg .m-home-t { font-size: 12px; fill: var(--muted); font-weight: 700; }
+.motion-svg .m-view { font-size: 12px; fill: var(--muted); font-weight: 700; }
+.motion-rotate { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 16px; margin-top: 6px; }
+.motion-angle-label { display: flex; align-items: center; gap: 8px; font-size: .84rem; font-weight: 700; color: var(--ink); }
+.motion-angle { width: 200px; accent-color: var(--accent); }
+.motion-views { display: flex; flex-wrap: wrap; gap: 6px; }
+.motion-views button { font-size: .78rem; padding: 5px 10px; min-height: 32px; }
