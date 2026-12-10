@@ -335,62 +335,66 @@
     shadow.setAttribute("d", smoothClosed(hull(sh)));
     shadow.style.opacity = fade;
 
-    // 脚（すね・ソックス・スパイク）
-    [[b.hipT, b.kneeT, b.ankT, b.fT], [b.hipG, b.kneeG, b.ankG, b.fG]].forEach(function (L) {
-      limb3("m-pants", L[0], L[1], 0.6, 0.42);
-      limb3("m-pants", L[1], lp(L[1], L[2], 0.55), 0.42, 0.34);
-      limb3("m-sock", lp(L[1], L[2], 0.55), L[2], 0.32, 0.26);
-      var heel = add(add(L[2], mul(L[3], -0.18)), [0, 0, -0.14]);
-      var toe = add(add(L[2], mul(L[3], 0.74)), [0, 0, -0.2]);
-      limb3("m-shoe", heel, toe, 0.34, 0.22);
-      limb3("m-sole", add(toe, mul(L[3], -0.12)), toe, 0.22, 0.2, 0.01);
-    });
-    // 骨盤（腰の向き）と胴体（肩の向き）を別々に回す
-    var pv = blob(add(b.P, mul(spine, 0.12)), pside, pf, spine, 0.6, 0.43, 0.45);
-    item("m-pants", pv.d, pv.z);
-    var cc = lp(waist, mid, 0.55);
-    var ch = blob(cc, side, f, spine, 0.78, 0.46, 0.95);
-    item("m-jersey", ch.d, ch.z);
-    var bz = proj(waist)[2];
-    limb3("m-belt", add(add(waist, mul(pside, -0.52)), mul(pf, 0.12)), add(add(waist, mul(pside, 0.52)), mul(pf, 0.12)), 0.13, 0.13, 0.02);
-    var facing = dot(f, cam);
-    // 胸側：ボタンの線（正面が見えるときだけ）
-    if (facing > 0.08) {
-      var t1 = add(add(mid, mul(spine, -0.05)), mul(f, 0.43)), t2 = add(add(waist, mul(spine, 0.08)), mul(f, 0.44));
-      var P1 = proj(t1), P2 = proj(t2);
-      parts.push({ z: ch.z + 0.03, html: '<line class="m-placket" x1="' + P1[0] + '" y1="' + P1[1] + '" x2="' + P2[0] + '" y2="' + P2[1] + '"/>' });
+    // ---- マネキン風の人形：一色のなめらかな体。手前ほど明るく、奥ほど暗く塗って立体感を出す ----
+    var zc = proj(mid)[2];
+    function lit(z) { return clamp((z - zc) / 1.4 * 0.5 + 0.5); }
+    function gray(z, dk) { return "hsl(216,8%," + (56 + 24 * lit(z) - (dk || 0)).toFixed(1) + "%)"; }
+    function navy(z) { return "hsl(217,48%," + (28 + 20 * lit(z)).toFixed(1) + "%)"; }
+    function shape(d, z, fill, bias) { parts.push({ z: z + (bias || 0), html: '<path d="' + d + '" fill="' + fill + '"/>' }); }
+    function seg3(a, c, w1, w2, color, bias) {
+      var A = proj(a), C = proj(c), z = (A[2] + C[2]) / 2;
+      shape(capsule(A, C, w1, w2), z, color === "navy" ? navy(z) : gray(z), bias);
     }
+    function joint(p3, r, color) {
+      var q = proj(p3);
+      shape(circleD(q, r * K), q[2], color === "navy" ? navy(q[2] - 0.3) : gray(q[2], 7), 0.004);
+    }
+    // 脚
+    [[b.hipT, b.kneeT, b.ankT, b.fT], [b.hipG, b.kneeG, b.ankG, b.fG]].forEach(function (L) {
+      seg3(L[0], L[1], 0.52, 0.38);
+      seg3(L[1], L[2], 0.36, 0.25);
+      joint(L[1], 0.19);
+      var heel = add(add(L[2], mul(L[3], -0.16)), [0, 0, -0.14]);
+      var toe = add(add(L[2], mul(L[3], 0.72)), [0, 0, -0.2]);
+      var A = proj(heel), C = proj(toe), z = (A[2] + C[2]) / 2;
+      shape(capsule(A, C, 0.3, 0.2), z, gray(z, 22));
+    });
+    // 骨盤（腰の向き）と胸（肩の向き）を別々に回す
+    var pv = blob(add(b.P, mul(spine, 0.1)), pside, pf, spine, 0.56, 0.4, 0.42);
+    shape(pv.d, pv.z, gray(pv.z, 4));
+    var cc = lp(waist, mid, 0.58);
+    var ch = blob(cc, side, f, spine, 0.74, 0.44, 0.88);
+    shape(ch.d, ch.z, gray(ch.z));
+    var facing = dot(f, cam);
     // 背中側：背番号49（背中が見えるときだけ）
     if (facing < -0.12) {
-      var bc = add(add(cc, mul(f, -0.47)), mul(spine, 0.12));
+      var bc = add(add(cc, mul(f, -0.45)), mul(spine, 0.1));
       var o = proj(bc), ex = sub(proj(add(bc, mul(side, -1))), o), ey = sub(proj(add(bc, mul(spine, -1))), o);
-      parts.push({ z: ch.z + 0.03, html: '<text class="m-num" text-anchor="middle" font-size="0.62" y="0.22" transform="matrix(' +
+      parts.push({ z: ch.z + 0.03, html: '<text class="m-num" text-anchor="middle" font-size="0.56" y="0.2" transform="matrix(' +
         [ex[0], ex[1], ey[0], ey[1], o[0], o[1]].map(function (v) { return v.toFixed(2); }).join(" ") + ')" opacity="' +
         Math.min(1, (-facing - 0.12) * 4).toFixed(2) + '">49</text>' });
     }
-    // 首・頭：顔と後頭部を塗り分け、帽子のつばは顔の向き
-    limb3("m-skin", add(mid, mul(spine, 0.1)), add(mid, mul(spine, 0.42)), 0.32, 0.28);
+    // 首・頭：頭は卵形、鼻の出っ張りで顔の向きが分かる
+    seg3(add(mid, mul(spine, 0.08)), add(mid, mul(spine, 0.42)), 0.26, 0.24);
     var hd = norm(sub([0, 1, -0.06], mul(spine, dot([0, 1, -0.06], spine))));
     var hs = norm(cross(hd, spine));
-    var hc = add(mid, mul(spine, 0.75));
-    var face = blob(add(hc, mul(hd, 0.05)), hs, hd, spine, 0.29, 0.31, 0.37);
-    item("m-head", face.d, face.z);
-    var hair = blob(add(hc, mul(hd, -0.07)), hs, hd, spine, 0.28, 0.28, 0.34);
-    item("m-hair", hair.d, hair.z);
-    var cp = blob(add(hc, mul(spine, 0.2)), hs, hd, spine, 0.31, 0.33, 0.19);
-    item("m-cap", cp.d, Math.max(face.z, hair.z) + 0.01);
-    var brim = blob(add(add(hc, mul(spine, 0.14)), mul(hd, 0.33)), hs, hd, spine, 0.27, 0.2, 0.025);
-    item("m-cap", brim.d, Math.max(face.z, hair.z) + 0.02);
+    var hc = add(mid, mul(spine, 0.74));
+    var head = blob(hc, hs, hd, spine, 0.28, 0.31, 0.36);
+    shape(head.d, head.z, gray(head.z));
+    var nose = blob(add(add(hc, mul(hd, 0.3)), mul(spine, -0.03)), hs, hd, spine, 0.07, 0.09, 0.1);
+    shape(nose.d, nose.z, gray(nose.z, 8), 0.02);
     // グラブ側の腕（左）
-    limb3("m-jersey", b.G, b.elbG, 0.42, 0.32);
-    limb3("m-skin", b.elbG, lp(b.elbG, b.handG, 0.8), 0.3, 0.22);
+    seg3(b.G, b.elbG, 0.36, 0.28);
+    seg3(b.elbG, lp(b.elbG, b.handG, 0.85), 0.27, 0.2);
+    joint(b.G, 0.2); joint(b.elbG, 0.15);
     var gp = proj(b.handG);
-    item("m-glove", circleD(gp, 0.34 * K), gp[2]);
-    // 投げる腕（右）
-    limb3("m-sleeve", b.S, b.elbT, 0.42, 0.32);
-    limb3("m-arm", b.elbT, lp(b.elbT, b.handT, 0.9), 0.3, 0.22);
+    shape(circleD(gp, 0.3 * K), gp[2], "#6a5240", 0.01);
+    // 投げる腕（右）は紺で強調
+    seg3(b.S, b.elbT, 0.36, 0.28, "navy");
+    seg3(b.elbT, lp(b.elbT, b.handT, 0.9), 0.27, 0.2, "navy");
+    joint(b.S, 0.2, "navy"); joint(b.elbT, 0.15, "navy");
     var hp = proj(lp(b.elbT, b.handT, 0.94));
-    item("m-hand", circleD(hp, 0.13 * K), hp[2] + 0.01);
+    shape(circleD(hp, 0.13 * K), hp[2], navy(hp[2]), 0.01);
 
     parts.sort(function (a, c) { return a.z - c.z; });
     gBody.innerHTML = parts.map(function (p) { return p.html; }).join("");
