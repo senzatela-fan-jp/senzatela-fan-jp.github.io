@@ -8,8 +8,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 files = glob.glob(os.path.join(ROOT, "*.html")) + glob.glob(os.path.join(ROOT, "data", "*.js"))
 urls = {}
 for f in files:
-    for u in re.findall(r'https?://[^\s"\'<>)]+', open(f, encoding="utf-8").read()):
+    for u in re.findall(r'https?://[^\s"\'<>]+', open(f, encoding="utf-8").read()):
         u = html.unescape(u).rstrip(".,;")
+        while u.endswith(")") and u.count(")") > u.count("("):  # 文中の閉じかっこは除く
+            u = u[:-1]
         if not u.isascii():  # 説明用の例（【ここ】など）は除く
             continue
         if any(h in u for h in ("fonts.googleapis.com", "fonts.gstatic.com", "w3.org", "senzatela-fan-jp.github.io", "creativecommons.org")):
