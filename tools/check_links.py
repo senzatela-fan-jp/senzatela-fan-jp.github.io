@@ -19,6 +19,8 @@ for f in files:
         urls.setdefault(u, set()).add(os.path.basename(f))
 
 UA = "Mozilla/5.0 (compatible; fan-site-link-check)"
+# 自動アクセスには404を返すが、ブラウザでは開ける（検索エンジンにも載っている）サイト。リンク切れ扱いにせず「要目視」にします。
+BOT_BLOCKED = ("pressreader.com",)
 
 
 def check(u):
@@ -41,7 +43,9 @@ def check(u):
 bad, warn = [], []
 with concurrent.futures.ThreadPoolExecutor(8) as ex:
     for u, code in ex.map(check, sorted(urls)):
-        if code in (404, 410) or isinstance(code, str):
+        if any(h in u for h in BOT_BLOCKED) and code != 200:
+            warn.append((u, code))
+        elif code in (404, 410) or isinstance(code, str):
             bad.append((u, code))
         elif isinstance(code, int) and code >= 400:
             warn.append((u, code))
