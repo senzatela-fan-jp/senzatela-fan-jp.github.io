@@ -85,12 +85,12 @@ window.SITE_DATA.news = [
     url: "https://full-count.jp/2026/06/25/post1980956/"
   },
   {
-    date: "2025-03-30",
+    date: "2025-03",
     lang: "ja",
-    source: "MLB.JP",
-    title: "ロッキーズ右腕が103年ぶり珍事 ５回途中９安打でも無失点",
+    source: "THE ANSWER",
+    title: "打たれても打たれても…開幕直後のMLBで珍事 強運すぎたロ軍右腕、好守備に支えられ103年ぶり珍記録",
     summary: "レイズ戦で4回1/3を9安打無失点。日本で話題になるきっかけの一つになった登板。",
-    url: "https://www.mlb.jp/2025/03/30/79109/"
+    url: "https://spread-sports.jp/archives/329620"
   },
   {
     date: "2025",
@@ -101,12 +101,12 @@ window.SITE_DATA.news = [
     url: "https://news.yahoo.co.jp/expert/articles/a78548ca01dea2435825507811a74202adbff997"
   },
   {
-    date: "2026-11",
-    lang: "ja",
-    source: "日刊スポーツ（Yahoo!ニュース）",
-    title: "ブルワーズ、救援右腕センサテーラと１年7.6億円で再契約 今年８月にロッキーズから加入",
-    summary: "日刊スポーツによる再契約のニュース（円換算で約7.6億円）。",
-    url: "https://news.yahoo.co.jp/articles/ff4c350df3029dc1aeb54f4daae3e2753e690465"
+    date: "2026-11-25",
+    lang: "en",
+    source: "MLB.com",
+    title: "Brewers sign Antonio Senzatela to one-year contract",
+    summary: "ブルワーズが1年475万ドルで再契約したことを伝える、MLB公式サイトの記事。",
+    url: "https://www.mlb.com/brewers/news/antonio-senzatela-brewers-contract"
   },
   {
     date: "2026-10-30",
@@ -215,10 +215,10 @@ window.SITE_DATA.news = [
   {
     date: "2026-10-29",
     lang: "en",
-    source: "BVM Sports",
-    title: "Brewers Trio Wins WBC and World Series in Historic 2026 Season",
-    summary: "チョウリオ、コントレラスとともに、同じ年にWBCとワールドシリーズを制覇。",
-    url: "https://bvmsports.com/2026/10/29/brewers-trio-wins-wbc-and-world-series-in-historic-2026-season/"
+    source: "MLB.com",
+    title: "Champs twice in one year! Brewers' Venezuelan trio pulls off rare feat with WBC, WS wins",
+    summary: "チョウリオ、コントレラスとともに、同じ年にWBCとワールドシリーズを制覇。2017年のブレグマン、グレガーソン以来の快挙。",
+    url: "https://www.mlb.com/news/jackson-chourio-william-contreras-antonio-senzatela-2026-world-baseball-classic-world-series"
   },
   {
     date: "2026-10",

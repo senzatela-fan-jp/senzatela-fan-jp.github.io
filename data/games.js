@@ -187,7 +187,6 @@ window.SITE_DATA.postseason = [
     pitches: 18,
     memo: "11回途中から登板し、ウォールズを三振、ディアスに四球でこの回を締める。12回裏は先頭カミネロが遊撃手の送球エラーで出塁したところで交代。その走者が還り、自責点のつかない1失点に。チームはサヨナラ負け。",
     sources: [
-      { label: "Yahoo Sports", url: "https://sports.yahoo.com/articles/brewers-t-close-world-series-044236926.html" },
       { label: "Brewer Fanatic", url: "https://brewerfanatic.com/news-rumors/milwaukee-brewers/this-time-it-was-the-brewers-with-the-rare-miscues-costing-a-chance-to-sweep-the-world-series-r5192/" },
       { label: "MLB.com", url: "https://www.mlb.com/news/rays-win-world-series-game-4-2026" }
     ]
