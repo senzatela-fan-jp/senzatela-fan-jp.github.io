@@ -834,3 +834,12 @@ sup.ref a:hover { text-decoration: underline; }
 .motion-angle { width: 200px; accent-color: var(--accent); }
 .motion-views { display: flex; flex-wrap: wrap; gap: 6px; }
 .motion-views button { font-size: .78rem; padding: 5px 10px; min-height: 32px; }
+.motion-svg .m-shadow { fill: #000; fill-opacity: .1; }
+.motion-svg .m-hair { fill: #2f2a27; }
+.motion-svg .m-sole { fill: #2a2d33; }
+.motion-svg .m-placket { stroke: #7d838e; stroke-width: 2; stroke-dasharray: 1 6; stroke-linecap: round; }
+.motion-svg .m-num { font-family: var(--font-num); font-weight: 800; fill: #2d4f86; }
+.motion-svg .m-dir { font-size: 12px; font-weight: 700; fill: #9a8f7c; letter-spacing: .08em; }
+.motion-svg .m-dir.is-home { fill: var(--accent); }
+.motion-legend { margin: 8px 0 0; font-size: 13px; color: var(--muted); text-align: center; }
+.motion-legend b { color: var(--ink); }

@@ -62,6 +62,7 @@
   }
   var title = el("title", {});
   var gGround = el("g", { "class": "m-ground" });
+  var shadow = el("path", { "class": "m-shadow" });
   var gGhost = el("g", { "class": "m-ghosts" });
   var gGuide = el("g", { "class": "m-guide" });
   var gBody = el("g", { "class": "m-body" });
@@ -90,62 +91,138 @@
   }
 
   // ---------- キーフレーム（模式） ----------
-  function keyframes(d) {
+  // 投球の流れ：セット → 脚上げ → 前へ移動 → 着地（腰が先に開き、肩はまだ閉じる）
+  // → 腕がしなる（最大外旋）→ リリース（実測値）→ 減速 → 後ろ脚が前へ → 守備の構え
+  // 各フィールドは3D座標。キーフレームの間はなめらかな曲線（エルミート補間）でつなぎ、途中で止まらないようにします。
+  var FIELDS = ["P", "hu", "S", "G", "aT", "aG", "kT", "kG", "fT", "fG", "hT", "eT", "hG", "eG"];
+  var TR = 0.64;                      // リリースの時刻（1周を1とした割合）
+  function mixKF(a, b, k) { var o = {}; FIELDS.forEach(function (f) { o[f] = lp(a[f], b[f], k); }); return o; }
+  function shoulders(M, u) { u = mul(norm(u), 0.62); return { S: sub(M, u), G: add(M, u) }; }
+
+  function buildKF(d) {
     var ext = d.extension, B = [d.ballX, ext, d.ballZ];
-    var S = [d.shoulderX, ext - 0.35, d.shoulderZ];
-    var Gs = add(S, [1.25, 0.25, -0.3]);
-    var P = add(S, [0.8, -0.55, -1.75]);
     var set = {
-      S: [0, -0.62, 4.95], G: [0, 0.62, 4.95], P: [0, 0.1, 3.15],
-      kT: [-0.1, -0.35, 1.6], aT: [0, -0.3, 0.28], kG: [-0.1, 0.6, 1.6], aG: [0, 0.85, 0.28],
-      eT: [-0.45, -0.55, 4.05], hT: [-0.65, 0.0, 4.35], eG: [-0.45, 0.55, 4.05], hG: [-0.7, 0.1, 4.3]
+      P: [0, 0.85, 3.1], hu: [0, 1, 0], S: [0, 0.23, 4.95], G: [0, 1.47, 4.95],
+      aT: [0.05, 0.2, 0.28], aG: [0, 1.55, 0.28], kT: [-1, 0.2, 1.6], kG: [-1, 1.6, 1.6],
+      fT: [-1, 0, 0], fG: [-1, 0.15, 0],
+      hT: [-0.72, 0.82, 4.12], eT: [-0.3, 0.2, 3.5], hG: [-0.8, 0.95, 4.18], eG: [-0.3, 1.5, 3.5]
     };
-    var lift = {
-      S: [0, -0.62, 5.0], G: [0, 0.6, 4.95], P: [0, 0.0, 3.2],
-      kT: [-0.1, -0.3, 1.62], aT: [0, -0.3, 0.28], kG: [-1.0, 0.35, 3.0], aG: [-0.45, 0.4, 1.7],
-      eT: [-0.45, -0.55, 4.1], hT: [-0.65, 0.0, 4.4], eG: [-0.45, 0.5, 4.1], hG: [-0.7, 0.1, 4.35]
+    var lift0 = {
+      P: [0.02, 0.82, 3.12], hu: [-0.08, 1, 0], S: [0.02, 0.2, 4.97], G: [-0.03, 1.44, 4.97],
+      aT: set.aT, aG: [-0.35, 1.25, 0.65], kT: set.kT, kG: [-1.6, 1.2, 2.6],
+      fT: set.fT, fG: [-0.8, 0.15, -0.5],
+      hT: [-0.74, 0.8, 4.3], eT: [-0.3, 0.2, 3.65], hG: [-0.82, 0.93, 4.35], eG: [-0.3, 1.5, 3.65]
     };
-    var cock = {
-      S: [-0.3, 1.55, 4.55], G: [0.35, 2.85, 4.45], P: [0.05, 2.3, 2.8],
-      kT: [-0.4, 1.15, 1.25], aT: [-0.2, 0.3, 0.45], kG: [0.35, 3.9, 1.5], aG: [0.3, 4.6, 0.28],
-      eT: [-1.35, 1.2, 4.7], hT: [-1.55, 0.95, 5.55], eG: [0.75, 3.75, 4.35], hG: [0.6, 4.25, 3.9]
+    var m = shoulders([0.06, 0.78, 4.97], [-0.2, 1, 0]);
+    var peak = {
+      P: [0.06, 0.72, 3.15], hu: [-0.25, 1, 0], S: m.S, G: m.G,
+      aT: set.aT, aG: [-1.0, 0.95, 1.75], kT: set.kT, kG: [-1.7, 1.0, 3.4],
+      fT: set.fT, fG: [-0.55, 0.15, -0.8],
+      hT: [-0.72, 0.72, 4.4], eT: [-0.25, 0.15, 3.75], hG: [-0.8, 0.86, 4.45], eG: [-0.25, 1.4, 3.75]
     };
+    m = shoulders([0.0, 1.6, 4.72], [-0.05, 1, 0.08]);
+    var drift = {
+      P: [0.05, 1.7, 2.95], hu: [-0.1, 1, 0], S: m.S, G: m.G,
+      aT: set.aT, aG: [-0.3, 3.3, 0.8], kT: [-1, 0.9, 1.5], kG: [-0.7, 3.0, 2.5],
+      fT: set.fT, fG: [-0.45, 0.65, -0.6],
+      hT: add(m.S, [-0.4, -0.55, -1.6]), eT: add(m.S, [-0.3, -0.9, -0.7]),
+      hG: add(m.G, [-0.25, 1.25, 0.05]), eG: add(m.G, [-0.3, 0.55, 0.4])
+    };
+    m = shoulders([-0.05, 2.75, 4.25], [0.12, 1, 0.12]);
+    var plant = {
+      P: [0.1, 3.1, 2.45], hu: [0.6, 0.8, 0], S: m.S, G: m.G,
+      aT: [-0.2, 1.0, 0.45], aG: [0.15, 5.2, 0.28], kT: [-0.9, 2.0, 0.9], kG: [-0.2, 5.0, 2.1],
+      fT: [-0.9, 0.25, -0.4], fG: [-0.3, 1, 0],
+      hT: add(m.S, [-0.4, -1.0, 1.25]), eT: add(m.S, [-0.3, -1.1, -0.05]),
+      hG: add(m.G, [-0.25, 1.35, -0.3]), eG: add(m.G, [0.0, 0.8, 0.35])
+    };
+    var swing = mixKF(drift, plant, 0.55);
+    swing.hT = add(swing.S, [-0.55, -1.35, -0.2]); swing.eT = add(swing.S, [-0.2, -0.8, -0.8]);
+    m = shoulders([0.06, 4.95, 4.42], [0.7, 0.7, -0.1]);
+    var elb = add(m.S, [-0.75, -0.7, 0.3]);
+    var mer = {
+      P: [0.25, 3.85, 2.62], hu: [0.9, 0.45, 0], S: m.S, G: m.G,
+      aT: [-0.25, 1.9, 0.55], aG: plant.aG, kT: [-0.6, 2.9, 0.7], kG: [0.0, 5.6, 2.1],
+      fT: [-0.5, 0.5, -0.7], fG: plant.fG,
+      hT: add(elb, [0.1, -0.9, 0.75]), eT: elb,
+      hG: add(m.G, [0.1, 0.85, -0.65]), eG: add(m.G, [0.45, 0.35, -0.3])
+    };
+    var S = [d.shoulderX, ext - 0.35, d.shoulderZ];
+    var G = add(S, mul(norm([1.2, 0.25, -0.35]), 1.24));
+    var P = [S[0] + 0.7, S[1] - 1.25, S[2] - 1.58];
     var rel = {
-      S: S, G: Gs, P: P,
-      kT: add(P, [-0.45, -1.15, -1.35]), aT: add(P, [-0.6, -2.3, -2.05]),
-      kG: add(P, [0.95, 0.45, -1.25]), aG: [S[0] + 1.75, ext - 1.2, 0.28],
-      eT: add(lp(S, B, 0.48), [0.05, -0.12, -0.1]), hT: B,
-      eG: add(Gs, [0.35, -0.25, -0.95]), hG: add(Gs, [-0.35, 0.35, -0.8])
+      P: P, hu: [0.95, 0.3, 0], S: S, G: G,
+      aT: [-0.3, 2.75, 0.62], aG: plant.aG, kT: [-0.5, 3.9, 0.6], kG: add(P, [0.0, 1.6, -0.9]),
+      fT: [-0.2, 0.55, -0.8], fG: plant.fG,
+      hT: B, eT: add(lp(S, B, 0.48), [0.05, -0.12, -0.1]),
+      hG: add(G, [-0.35, 0.35, -0.8]), eG: add(G, [0.35, -0.25, -0.95])
     };
-    var follow = {
-      S: add(S, [0.6, 0.35, -0.8]), G: add(Gs, [0.45, -0.55, -0.6]), P: add(P, [0.3, 0.1, -0.2]),
-      kT: add(P, [-0.05, -0.65, -0.95]), aT: add(P, [0.05, -1.7, -1.1]),
-      kG: rel.kG, aG: rel.aG,
-      eT: add(S, [1.2, 1.0, -1.4]), hT: [S[0] + 2.1, ext - 0.6, 1.7],
-      eG: add(Gs, [0.6, -0.9, -0.75]), hG: add(Gs, [0.3, -0.4, -1.0])
+    var Sd = add(S, [0.45, 0.4, -0.55]), Gd = add(Sd, mul(norm([0.9, -0.35, -0.2]), 1.24));
+    var decel = {
+      P: add(P, [0.2, 0.3, -0.12]), hu: [1, 0.05, 0], S: Sd, G: Gd,
+      aT: [-0.3, 3.6, 0.95], aG: plant.aG, kT: [-0.4, 4.6, 1.0], kG: rel.kG,
+      fT: [0, 0.6, -0.8], fG: plant.fG,
+      hT: add(Sd, [1.2, 0.9, -1.5]), eT: add(Sd, [0.4, 1.0, -0.3]),
+      hG: add(Gd, [0.1, -0.45, -0.8]), eG: add(Gd, [0.5, -0.4, -0.6])
     };
-    return { set: set, lift: lift, cock: cock, rel: rel, follow: follow, B: B };
+    m = shoulders([-0.12, 5.5, 4.0], [1, -0.1, 0]);
+    var finish = {
+      P: [-0.15, 5.05, 2.55], hu: [1, -0.05, 0], S: m.S, G: m.G,
+      aT: [-0.75, 4.95, 0.28], aG: plant.aG, kT: [-0.65, 6.2, 1.6], kG: [0.4, 6.2, 1.6],
+      fT: [-0.2, 1, 0], fG: plant.fG,
+      hT: [-0.45, 6.15, 3.3], eT: [-0.9, 5.6, 3.05], hG: [0.3, 6.3, 3.6], eG: [0.65, 5.7, 3.05]
+    };
+    var swing2 = mixKF(decel, finish, 0.5);
+    swing2.aT = [-0.55, 4.55, 1.15]; swing2.kT = [-0.6, 5.6, 2.3]; swing2.fT = [-0.1, 1, -0.4];
+    var list = [
+      [0, set], [0.08, set], [0.17, lift0], [0.3, peak], [0.42, drift], [0.49, swing], [0.55, plant],
+      [0.605, mer], [TR, rel], [0.7, decel], [0.76, swing2], [0.83, finish], [0.9, finish]
+    ];
+    // 接線（速度）：前後のキーフレームの差。前後どちらかと同じ値なら止まっている（0）とみなす
+    var same = function (a, b) { return Math.abs(a[0] - b[0]) + Math.abs(a[1] - b[1]) + Math.abs(a[2] - b[2]) < 1e-6; };
+    var tan = list.map(function (k, i) {
+      var o = {};
+      FIELDS.forEach(function (f) {
+        if (i === 0 || i === list.length - 1) { o[f] = [0, 0, 0]; return; }
+        var a = list[i - 1], c = list[i + 1];
+        if (same(a[1][f], k[1][f]) || same(c[1][f], k[1][f])) { o[f] = [0, 0, 0]; return; }
+        o[f] = mul(sub(c[1][f], a[1][f]), 1 / (c[0] - a[0]));
+      });
+      return o;
+    });
+    return { list: list, tan: tan, B: B };
   }
-  function blend(a, b, t) { var o = {}; for (var k in a) o[k] = lp(a[k], b[k], t); return o; }
+  var kfCache = {};
+  function kfFor(d) { return kfCache[d.year] || (kfCache[d.year] = buildKF(d)); }
+
+  function herm(p0, p1, m0, m1, dt, s) {
+    var s2 = s * s, s3 = s2 * s;
+    var h00 = 2 * s3 - 3 * s2 + 1, h10 = s3 - 2 * s2 + s, h01 = -2 * s3 + 3 * s2, h11 = s3 - s2;
+    return [0, 1, 2].map(function (i) { return h00 * p0[i] + h10 * dt * m0[i] + h01 * p1[i] + h11 * dt * m1[i]; });
+  }
 
   function pose(d, t) {
-    var f = keyframes(d), p;
-    if (t < 0.2) p = blend(f.set, f.lift, ease(seg(t, 0, 0.2)));
-    else if (t < 0.44) p = blend(f.lift, f.cock, ease(seg(t, 0.2, 0.44)));
-    else if (t < 0.56) p = blend(f.cock, f.rel, ease(seg(t, 0.44, 0.56)));
-    else p = blend(f.rel, f.follow, ease(seg(t, 0.56, 0.8)));
-    // 体の向き：肩の線（投球側→グラブ側）を左に90°回した向きが胸の正面
-    var u = norm(sub(p.G, p.S));
+    var K2 = kfFor(d), L = K2.list, p = {};
+    var tt = Math.min(t, L[L.length - 1][0]), i = 0;
+    while (i < L.length - 2 && tt > L[i + 1][0]) i++;
+    var t0 = L[i][0], t1 = L[i + 1][0], dt = t1 - t0, s = dt > 0 ? clamp((tt - t0) / dt) : 0;
+    FIELDS.forEach(function (f) { p[f] = herm(L[i][1][f], L[i + 1][1][f], K2.tan[i][f], K2.tan[i + 1][f], dt, s); });
+    // 肩幅と腰の向きを保つ
+    var M = lp(p.S, p.G, 0.5), u = norm(sub(p.G, p.S));
+    var S = sub(M, mul(u, 0.62)), G = add(M, mul(u, 0.62));
+    if (Math.abs(t - TR) < 1e-4) { S = p.S; G = p.G; }
     var fwd = norm([-u[1], u[0], 0]);
-    var hipT = add(p.P, mul(u, -0.38)), hipG = add(p.P, mul(u, 0.38));
+    var hu = norm([p.hu[0], p.hu[1], 0]);
+    var hipT = add(p.P, mul(hu, -0.38)), hipG = add(p.P, mul(hu, 0.38));
+    p.aT[2] = Math.max(p.aT[2], 0.26); p.aG[2] = Math.max(p.aG[2], 0.26);
     var lT = ik(hipT, p.aT, LEN.thigh, LEN.shin, p.kT);
     var lG = ik(hipG, p.aG, LEN.thigh, LEN.shin, p.kG);
-    var aT = ik(p.S, p.hT, LEN.upper, LEN.fore, p.eT);
-    var aG = ik(p.G, p.hG, LEN.upper, LEN.gfore, p.eG);
+    var aT = ik(S, p.hT, LEN.upper, LEN.fore, p.eT);
+    var aG = ik(G, p.hG, LEN.upper, LEN.gfore, p.eG);
     return {
-      S: p.S, G: p.G, P: p.P, u: u, fwd: fwd, hipT: hipT, hipG: hipG,
-      kneeT: lT.joint, ankT: lT.end, kneeG: lG.joint, ankG: lG.end,
-      elbT: aT.joint, handT: aT.end, elbG: aG.joint, handG: aG.end, B: f.B
+      S: S, G: G, P: p.P, u: u, fwd: fwd, hu: hu, hipT: hipT, hipG: hipG,
+      kneeT: lT.joint, ankT: lT.end, kneeG: lG.joint, ankG: lG.end, fT: norm(p.fT), fG: norm(p.fG),
+      elbT: aT.joint, handT: aT.end, elbG: aG.joint, handG: aG.end, B: K2.B
     };
   }
 
@@ -194,12 +271,14 @@
   }
 
   // ---------- 1コマ描画 ----------
-  var trail3 = [], parts = [];
-  function item(cls, d, z) { parts.push({ cls: cls, d: d, z: z }); }
+  var parts = [], trailCache = {};
+  function camDir() { var a = view.a * Math.PI / 180; return [-Math.sin(a), Math.cos(a), 0]; }
+  function item(cls, d, z) { parts.push({ z: z, html: '<path class="' + cls + '" d="' + d + '"/>' }); }
   function limb3(cls, a, b, w1, w2, bias) {
     var A = proj(a), B = proj(b);
     item(cls, capsule(A, B, w1, w2), (A[2] + B[2]) / 2 + (bias || 0));
   }
+  function pts2d(list) { return list.map(function (p) { return p[0].toFixed(1) + "," + p[1].toFixed(1); }); }
 
   function drawGround() {
     gGround.innerHTML = "";
@@ -208,75 +287,130 @@
       var th = i / 64 * Math.PI * 2;
       pts.push(proj([Math.cos(th) * 9, 1.5 + Math.sin(th) * 9, 0]));
     }
-    el("path", { d: "M" + pts.map(function (p) { return p[0] + "," + p[1]; }).join(" L") + " Z", "class": "m-mound" }, gGround);
+    el("path", { d: "M" + pts2d(pts).join(" L") + " Z", "class": "m-mound" }, gGround);
     var r = [[-1, -0.5, 0], [1, -0.5, 0], [1, 0, 0], [-1, 0, 0]].map(proj);
-    el("path", { d: "M" + r.map(function (p) { return p[0] + "," + p[1]; }).join(" L") + " Z", "class": "m-rubber" }, gGround);
-    var h1 = proj([0, 8.0, 0]), h2 = proj([0, 10.0, 0]);
+    el("path", { d: "M" + pts2d(r).join(" L") + " Z", "class": "m-rubber" }, gGround);
+    var h1 = proj([0, 7.0, 0]), h2 = proj([0, 8.6, 0]);
     el("line", { x1: h1[0], y1: h1[1], x2: h2[0], y2: h2[1], "class": "m-home" }, gGround);
-    var ah = proj([0, 10.8, 0]);
-    if (Math.abs(view.a - 180) > 35) el("text", { x: ah[0], y: ah[1] + 4, "text-anchor": "middle", "class": "m-home-t" }, gGround).textContent = "本塁へ";
+    // 球場の方角（地面に書いた文字）
+    [[[C0[0], C0[1] + 5.7, 0], "本塁"], [[C0[0], C0[1] - 5.4, 0], "二塁側"],
+     [[C0[0] + 5.3, C0[1], 0], "一塁側"], [[C0[0] - 5.3, C0[1], 0], "三塁側"]].forEach(function (g) {
+      var q = proj(g[0]);
+      if (q[0] < 24 || q[0] > W - 24 || q[1] > H - 4) return;
+      el("text", { x: q[0], y: q[1] + 4, "text-anchor": "middle", "class": "m-dir" + (g[1] === "本塁" ? " is-home" : "") }, gGround).textContent = g[1];
+    });
+  }
+
+  function trailFor(d) {
+    if (trailCache[d.year]) return trailCache[d.year];
+    var out = [];
+    for (var s = 0.40; s <= 0.745; s += 0.004) out.push([s, pose(d, s).handT]);
+    return (trailCache[d.year] = out);
   }
 
   function draw(t) {
-    var d = byYear[current], b = pose(d, t);
+    var d = byYear[current];
+    // 一周の最後はふっと消えて、セットの姿勢から再登場
+    var fade = 1, tp = t;
+    if (t > 0.9 && t <= 0.95) fade = 1 - seg(t, 0.9, 0.95);
+    else if (t > 0.95) { fade = seg(t, 0.95, 1); tp = 0; }
+    var b = pose(d, tp);
     parts = [];
-    var u = b.u, f = b.fwd;
+    var cam = camDir(), f = b.fwd;
     var mid = lp(b.S, b.G, 0.5);
     var spine = norm(sub(mid, b.P));
-    var side = norm(cross(f, spine));          // 胴体の左右の軸
+    var side = norm(cross(f, spine));          // 胸の左方向（グラブ側）
+    var pside = norm(sub(b.hu, mul(spine, dot(b.hu, spine))));
+    var pf = norm(cross(spine, pside));         // 腰の正面
     var waist = lp(b.P, mid, 0.3);
 
-    // 脚
-    [[b.hipT, b.kneeT, b.ankT], [b.hipG, b.kneeG, b.ankG]].forEach(function (L) {
+    // 地面の影
+    var sh = [];
+    [b.P, b.ankT, b.ankG, add(b.ankT, mul(b.fT, 0.7)), add(b.ankG, mul(b.fG, 0.7))].forEach(function (c) {
+      for (var i = 0; i < 10; i++) {
+        var th = i / 10 * Math.PI * 2;
+        sh.push(proj([c[0] + Math.cos(th) * 0.55, c[1] + Math.sin(th) * 0.4, 0]));
+      }
+    });
+    shadow.setAttribute("d", smoothClosed(hull(sh)));
+    shadow.style.opacity = fade;
+
+    // 脚（すね・ソックス・スパイク）
+    [[b.hipT, b.kneeT, b.ankT, b.fT], [b.hipG, b.kneeG, b.ankG, b.fG]].forEach(function (L) {
       limb3("m-pants", L[0], L[1], 0.6, 0.42);
       limb3("m-pants", L[1], lp(L[1], L[2], 0.55), 0.42, 0.34);
-      limb3("m-sock", lp(L[1], L[2], 0.55), L[2], 0.32, 0.25);
-      var toe = add(add(L[2], mul(f, 0.75)), [0, 0, -0.2]);
-      limb3("m-shoe", add(L[2], [0, 0, -0.12]), toe, 0.3, 0.24);
+      limb3("m-sock", lp(L[1], L[2], 0.55), L[2], 0.32, 0.26);
+      var heel = add(add(L[2], mul(L[3], -0.18)), [0, 0, -0.14]);
+      var toe = add(add(L[2], mul(L[3], 0.74)), [0, 0, -0.2]);
+      limb3("m-shoe", heel, toe, 0.34, 0.22);
+      limb3("m-sole", add(toe, mul(L[3], -0.12)), toe, 0.22, 0.2, 0.01);
     });
-    // 骨盤・胴体
-    var pv = blob(add(b.P, mul(spine, 0.1)), side, f, spine, 0.6, 0.42, 0.42);
+    // 骨盤（腰の向き）と胴体（肩の向き）を別々に回す
+    var pv = blob(add(b.P, mul(spine, 0.12)), pside, pf, spine, 0.6, 0.43, 0.45);
     item("m-pants", pv.d, pv.z);
-    var ch = blob(lp(waist, mid, 0.55), side, f, spine, 0.78, 0.45, 0.95);
+    var cc = lp(waist, mid, 0.55);
+    var ch = blob(cc, side, f, spine, 0.78, 0.46, 0.95);
     item("m-jersey", ch.d, ch.z);
-    limb3("m-belt", add(add(waist, mul(side, -0.5)), mul(f, 0.1)), add(add(waist, mul(side, 0.5)), mul(f, 0.1)), 0.12, 0.12, 0.02);
-    // 首・頭・帽子
-    limb3("m-skin", add(mid, mul(spine, 0.1)), add(mid, mul(spine, 0.4)), 0.32, 0.28);
-    var hc = add(add(mid, mul(spine, 0.75)), mul(f, 0.05));
-    var hd = blob(hc, side, f, spine, 0.3, 0.32, 0.38);
-    item("m-head", hd.d, hd.z);
-    var cp = blob(add(hc, mul(spine, 0.17)), side, f, spine, 0.32, 0.34, 0.22);
-    item("m-cap", cp.d, cp.z + 0.01);
-    limb3("m-cap", add(add(hc, mul(spine, 0.12)), mul(f, 0.25)), add(add(hc, mul(spine, 0.1)), mul(f, 0.55)), 0.3, 0.26, 0.02);
-    // グラブ側の腕
+    var bz = proj(waist)[2];
+    limb3("m-belt", add(add(waist, mul(pside, -0.52)), mul(pf, 0.12)), add(add(waist, mul(pside, 0.52)), mul(pf, 0.12)), 0.13, 0.13, 0.02);
+    var facing = dot(f, cam);
+    // 胸側：ボタンの線（正面が見えるときだけ）
+    if (facing > 0.08) {
+      var t1 = add(add(mid, mul(spine, -0.05)), mul(f, 0.43)), t2 = add(add(waist, mul(spine, 0.08)), mul(f, 0.44));
+      var P1 = proj(t1), P2 = proj(t2);
+      parts.push({ z: ch.z + 0.03, html: '<line class="m-placket" x1="' + P1[0] + '" y1="' + P1[1] + '" x2="' + P2[0] + '" y2="' + P2[1] + '"/>' });
+    }
+    // 背中側：背番号49（背中が見えるときだけ）
+    if (facing < -0.12) {
+      var bc = add(add(cc, mul(f, -0.47)), mul(spine, 0.12));
+      var o = proj(bc), ex = sub(proj(add(bc, mul(side, -1))), o), ey = sub(proj(add(bc, mul(spine, -1))), o);
+      parts.push({ z: ch.z + 0.03, html: '<text class="m-num" text-anchor="middle" font-size="0.62" y="0.22" transform="matrix(' +
+        [ex[0], ex[1], ey[0], ey[1], o[0], o[1]].map(function (v) { return v.toFixed(2); }).join(" ") + ')" opacity="' +
+        Math.min(1, (-facing - 0.12) * 4).toFixed(2) + '">49</text>' });
+    }
+    // 首・頭：顔と後頭部を塗り分け、帽子のつばは顔の向き
+    limb3("m-skin", add(mid, mul(spine, 0.1)), add(mid, mul(spine, 0.42)), 0.32, 0.28);
+    var hd = norm(sub([0, 1, -0.06], mul(spine, dot([0, 1, -0.06], spine))));
+    var hs = norm(cross(hd, spine));
+    var hc = add(mid, mul(spine, 0.75));
+    var face = blob(add(hc, mul(hd, 0.05)), hs, hd, spine, 0.29, 0.31, 0.37);
+    item("m-head", face.d, face.z);
+    var hair = blob(add(hc, mul(hd, -0.07)), hs, hd, spine, 0.28, 0.28, 0.34);
+    item("m-hair", hair.d, hair.z);
+    var cp = blob(add(hc, mul(spine, 0.2)), hs, hd, spine, 0.31, 0.33, 0.19);
+    item("m-cap", cp.d, Math.max(face.z, hair.z) + 0.01);
+    var brim = blob(add(add(hc, mul(spine, 0.14)), mul(hd, 0.33)), hs, hd, spine, 0.27, 0.2, 0.025);
+    item("m-cap", brim.d, Math.max(face.z, hair.z) + 0.02);
+    // グラブ側の腕（左）
     limb3("m-jersey", b.G, b.elbG, 0.42, 0.32);
     limb3("m-skin", b.elbG, lp(b.elbG, b.handG, 0.8), 0.3, 0.22);
     var gp = proj(b.handG);
-    item("m-glove", circleD(gp, 0.33 * K), gp[2]);
-    // 投球側の腕
+    item("m-glove", circleD(gp, 0.34 * K), gp[2]);
+    // 投げる腕（右）
     limb3("m-sleeve", b.S, b.elbT, 0.42, 0.32);
     limb3("m-arm", b.elbT, lp(b.elbT, b.handT, 0.9), 0.3, 0.22);
     var hp = proj(lp(b.elbT, b.handT, 0.94));
     item("m-hand", circleD(hp, 0.13 * K), hp[2] + 0.01);
 
     parts.sort(function (a, c) { return a.z - c.z; });
-    gBody.innerHTML = parts.map(function (p) { return '<path class="' + p.cls + '" d="' + p.d + '"/>'; }).join("");
+    gBody.innerHTML = parts.map(function (p) { return p.html; }).join("");
+    gBody.style.opacity = fade;
 
-    // 手の軌跡（3Dで記録して毎回投影）
-    if (t < 0.2) trail3 = [];
-    if (t >= 0.2 && t <= 0.8) trail3.push(b.handT);
-    trail.setAttribute("d", trail3.length > 1 ? "M" + trail3.map(function (p) { var q = proj(p); return q[0] + "," + q[1]; }).join(" L") : "");
+    // 手の通り道
+    var tr = t >= 0.4 && t <= 0.95 ? trailFor(d).filter(function (x) { return x[0] <= t; }) : [];
+    trail.setAttribute("d", tr.length > 1 ? "M" + pts2d(tr.map(function (x) { return proj(x[1]); })).join(" L") : "");
+    trail.style.opacity = fade;
 
     // ボール
-    if (t < 0.56) {
-      var bp = proj(b.handT);
-      ball.setAttribute("cx", bp[0]); ball.setAttribute("cy", bp[1]); ball.style.opacity = 1;
+    if (tp < TR) {
+      ball.setAttribute("cx", hp[0]); ball.setAttribute("cy", hp[1]);
+      ball.style.opacity = tp < 0.42 ? 0 : fade;  // 構えている間はグラブの中
     } else {
-      var k = seg(t, 0.56, 0.72), q = proj(add(b.B, [0, 9 * k, -1.2 * k]));
+      var k = seg(t, TR, TR + 0.1), q = proj(add(b.B, [0, 16 * k, -1.4 * k]));
       ball.setAttribute("cx", q[0]); ball.setAttribute("cy", q[1]);
-      ball.style.opacity = 1 - seg(t, 0.66, 0.74);
+      ball.style.opacity = 1 - seg(t, TR + 0.07, TR + 0.11);
     }
-    var rp = proj(b.B), fl = t >= 0.55 && t < 0.66 ? 1 - seg(t, 0.55, 0.66) : 0;
+    var rp = proj(b.B), fl = t >= TR - 0.005 && t < TR + 0.08 ? 1 - seg(t, TR - 0.005, TR + 0.08) : 0;
     flash.setAttribute("cx", rp[0]); flash.setAttribute("cy", rp[1]);
     flash.setAttribute("r", 8 + 18 * (1 - fl)); flash.style.opacity = fl;
   }
@@ -337,9 +471,9 @@
 
   // ---------- 操作 ----------
   var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var playing = !reduce, speed = 1, t0 = null, CYCLE = 2600;
-  var tNow = 0.56 * 0.85;
-  function render() { draw(Math.min(tNow / 0.85, 1)); }
+  var playing = !reduce, speed = 1, t0 = null, CYCLE = 3400;
+  var tNow = TR;
+  function render() { draw(tNow); }
   var btnPlay = root.querySelector(".motion-play");
   var btnSlow = root.querySelector(".motion-slow");
   var yearBox = root.querySelector(".motion-years");
@@ -351,7 +485,7 @@
     b.type = "button"; b.textContent = y + "年"; b.setAttribute("data-year", y);
     b.setAttribute("aria-pressed", y === current ? "true" : "false");
     b.addEventListener("click", function () {
-      current = y; trail3 = [];
+      current = y;
       Array.prototype.forEach.call(yearBox.children, function (c) { c.setAttribute("aria-pressed", c === b ? "true" : "false"); });
       drawStatic(); render();
     });
@@ -413,6 +547,7 @@
       });
     }).observe(root);
   }
+  root.motionSeek = function (t) { playing = false; syncButtons(); tNow = t; render(); };  // 確認用
   setView(0);
   if (playing) tNow = 0;
   render();
