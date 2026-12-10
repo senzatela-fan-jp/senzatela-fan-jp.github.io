@@ -8,6 +8,18 @@
   var D = window.SITE_DATA || {};
   var page = document.body.getAttribute("data-page");
 
+  // ---------- 言語（日本語が元。英語・スペイン語は data/i18n.<言語>.js の辞書で置き換える） ----------
+  var LANG = (document.documentElement.getAttribute("lang") || "ja").slice(0, 2);
+  var DICT = (window.SITE_I18N || {}).t || {};
+  function T(s) {
+    if (s == null) return s;
+    var k = String(s);
+    return Object.prototype.hasOwnProperty.call(DICT, k) ? DICT[k] : k;
+  }
+  // データ内の画像パス（assets/...）は、en/・es/ のページからは1つ上を指す
+  function asset(u) { return LANG !== "ja" && u && !/^(https?:|\/|\.\.\/)/.test(u) ? "../" + u : u; }
+  var LOCALE = { ja: "ja-JP", en: "en-US", es: "es-ES" }[LANG] || "ja-JP";
+
   var NAV = [
     { id: "home", href: "index.html", label: "トップ" },
     { id: "bio", href: "biography.html", label: "経歴" },
@@ -36,43 +48,74 @@
   function $(id) { return document.getElementById(id); }
   function sourceList(sources, title) {
     if (!sources || !sources.length) return "";
-    return '<div class="source">' + esc(title || "出典") + "：<ul>" +
+    return '<div class="source">' + esc(title || T("出典")) + T("：") + "<ul>" +
       sources.map(function (s) { return "<li>" + ext(s.url, s.label) + "</li>"; }).join("") +
       "</ul></div>";
   }
   function formatDate(d) {
     // "2026-08-05" → "2026年8月5日" / "2026-08" → "2026年8月" / "2026" → "2026年"
     var p = String(d).split("-");
+    if (LANG !== "ja") {
+      if (!p[1]) return p[0];
+      var dt = new Date(Date.UTC(+p[0], +p[1] - 1, +(p[2] || 1)));
+      var o = p[2] ? { year: "numeric", month: "short", day: "numeric", timeZone: "UTC" } : { year: "numeric", month: "long", timeZone: "UTC" };
+      return dt.toLocaleDateString(LOCALE, o);
+    }
     var out = p[0] + "年";
     if (p[1]) out += Number(p[1]) + "月";
     if (p[2]) out += Number(p[2]) + "日";
     return out;
   }
+  // 試合結果「○10-7(延長10回)」・勝敗「勝(11-5)」などを各言語の表記に
+  function trResult(r) {
+    if (LANG === "ja" || !r) return r;
+    var W = { en: "W", es: "G" }[LANG], L = { en: "L", es: "P" }[LANG];
+    return String(r).replace(/^○/, W + " ").replace(/^●/, L + " ")
+      .replace(/\(延長(\d+)回\)/, LANG === "en" ? " ($1 inn.)" : " ($1 entr.)");
+  }
+  function trDecision(d) {
+    if (LANG === "ja" || !d) return d;
+    var m = String(d).match(/^(勝|敗|セーブ|ホールド|セーブ失敗)(?:\((.+)\))?$/);
+    if (!m) return T(d);
+    var lab = { en: { "勝": "W", "敗": "L", "セーブ": "SV", "ホールド": "HLD", "セーブ失敗": "BS" },
+                es: { "勝": "G", "敗": "P", "セーブ": "SV", "ホールド": "HLD", "セーブ失敗": "SV fallido" } }[LANG][m[1]];
+    return lab + (m[2] ? " (" + m[2] + ")" : "");
+  }
   function byDateDesc(a, b) { return String(b.date).localeCompare(String(a.date)); }
   function newsCard(n) {
     return '<li class="news-item lang-' + esc(n.lang) + '">' +
-      '<div class="news-meta"><span class="badge lang">' + ({ ja: "日本語", en: "英語", es: "スペイン語" }[n.lang] || n.lang) + "</span>" +
+      '<div class="news-meta"><span class="badge lang">' + T({ ja: "日本語", en: "英語", es: "スペイン語" }[n.lang] || n.lang) + "</span>" +
         "<time>" + formatDate(n.date) + "</time>" +
         '<span class="news-source">' + esc(n.source) + "</span></div>" +
-      '<h3><a class="news-link" href="' + esc(n.url) + '" target="_blank" rel="noopener">' + esc(n.title) + "</a></h3>" +
-      "<p>" + esc(n.summary) + "</p>" +
-      '<span class="news-go" aria-hidden="true">記事を読む ↗</span></li>';
+      '<h3><a class="news-link" href="' + esc(n.url) + '" target="_blank" rel="noopener">' + esc(T(n.title)) + "</a></h3>" +
+      "<p>" + esc(T(n.summary)) + "</p>" +
+      '<span class="news-go" aria-hidden="true">' + T("記事を読む ↗") + "</span></li>";
   }
 
   // ---------- 共通レイアウト ----------
   function renderLayout() {
     var header = document.createElement("header");
     header.className = "site-header";
+    // 言語の切り替え（同じページの別の言語版へ）
+    var file = (location.pathname.split("/").pop() || "index.html");
+    if (!/\.html$/.test(file)) file = "index.html";
+    var home = LANG === "ja" ? "" : "../";
+    var langs = [["ja", "日本語"], ["en", "English"], ["es", "Español"]];
+    var switcher = '<ul class="lang-switch" aria-label="Language">' + langs.map(function (l) {
+      var href = home + (l[0] === "ja" ? "" : l[0] + "/") + file;
+      return "<li>" + (l[0] === LANG ? '<span aria-current="true" lang="' + l[0] + '">' + l[1] + "</span>"
+        : '<a href="' + href + '" hreflang="' + l[0] + '" lang="' + l[0] + '">' + l[1] + "</a>") + "</li>";
+    }).join("") + "</ul>";
     header.innerHTML =
       '<div class="wrap">' +
         '<div class="site-title">' +
-          '<a class="brand" href="index.html" aria-label="センザテーラ応援サイト（非公式ファンサイト）トップページへ">' +
-            '<span class="brand-name">センザテーラ応援サイト</span>' +
+          '<a class="brand" href="index.html" aria-label="' + esc(T("センザテーラ応援サイト（非公式ファンサイト）トップページへ")) + '">' +
+            '<span class="brand-name">' + T("センザテーラ応援サイト") + "</span>" +
             '<span class="brand-tag">Unofficial fan site</span>' +
-          "</a></div>" +
-        '<nav aria-label="メインメニュー"><ul class="nav">' +
+          "</a>" + switcher + "</div>" +
+        '<nav aria-label="' + esc(T("メインメニュー")) + '"><ul class="nav">' +
           NAV.map(function (n) {
-            return '<li><a href="' + n.href + '"' + (n.id === page ? ' aria-current="page"' : "") + ">" + n.label + "</a></li>";
+            return '<li><a href="' + n.href + '"' + (n.id === page ? ' aria-current="page"' : "") + ">" + T(n.label) + "</a></li>";
           }).join("") +
         "</ul></nav>" +
       "</div>";
@@ -81,14 +124,13 @@
     footer.className = "site-footer";
     footer.innerHTML =
       '<div class="wrap">' +
-        '<nav aria-label="フッターメニュー"><ul class="footer-nav">' +
-          NAV.map(function (n) { return '<li><a href="' + n.href + '">' + n.label + "</a></li>"; }).join("") +
+        '<nav aria-label="' + esc(T("フッターメニュー")) + '"><ul class="footer-nav">' +
+          NAV.map(function (n) { return '<li><a href="' + n.href + '">' + T(n.label) + "</a></li>"; }).join("") +
         "</ul></nav>" +
-        "<p>球団名・選手名は説明のために使用しています。球団ロゴは掲載していません。" +
-        "成績・記事・動画・写真の権利はそれぞれの出典元・撮影者に帰属します。</p>" +
-        "<p>成績は各ページに記載した出典をもとに手作業でまとめています。最新・正確な数字は" +
-        ext("https://www.mlb.com/player/antonio-senzatela-622608", "MLB.com の選手ページ") + "でご確認ください。</p>" +
-        '<p class="disclaimer">' + DISCLAIMER + "</p>" +
+        "<p>" + T("球団名・選手名は説明のために使用しています。球団ロゴは掲載していません。成績・記事・動画・写真の権利はそれぞれの出典元・撮影者に帰属します。") + "</p>" +
+        "<p>" + T("成績は各ページに記載した出典をもとに手作業でまとめています。最新・正確な数字は{link}でご確認ください。")
+          .replace("{link}", ext("https://www.mlb.com/player/antonio-senzatela-622608", T("MLB.com の選手ページ"))) + "</p>" +
+        '<p class="disclaimer">' + T(DISCLAIMER) + "</p>" +
       "</div>";
 
     document.body.insertBefore(header, document.body.firstChild);
@@ -102,7 +144,7 @@
       var skip = document.createElement("a");
       skip.className = "skip-link";
       skip.href = "#" + main.id;
-      skip.textContent = "本文へスキップ";
+      skip.textContent = T("本文へスキップ");
       document.body.insertBefore(skip, header);
     }
 
@@ -131,42 +173,43 @@
     var ph = p.photo;
     var photo = ph ?
       '<figure class="player-photo">' +
-        '<img src="' + esc(ph.src) + '" alt="' + esc(ph.alt) + '" width="400" height="500" decoding="async">' +
-        "<figcaption>" + esc(ph.caption) +
+        '<img src="' + esc(asset(ph.src)) + '" alt="' + esc(T(ph.alt)) + '" width="400" height="500" decoding="async">' +
+        "<figcaption>" + esc(T(ph.caption)) +
           '<span class="credit">Photo: ' + ext(ph.sourceUrl, ph.author) + " / " + ext(ph.licenseUrl, ph.license) +
-          "（" + ext(ph.sourceUrl, "Wikimedia Commons") + "）</span>" +
+          T("（") + ext(ph.sourceUrl, "Wikimedia Commons") + T("）") + "</span>" +
         "</figcaption></figure>"
       : "";
     var bar = [
-      ["防御率", "ERA", t.ERA], ["登板", "G", t.G], ["勝敗", "W-L", t.W + "-" + t.L],
-      ["セーブ", "SV", t.SV], ["奪三振", "SO", t.SO]
+      [T("防御率"), "ERA", t.ERA], [T("登板"), "G", t.G], [T("勝敗"), "W-L", t.W + "-" + t.L],
+      [T("セーブ"), "SV", t.SV], [T("奪三振"), "SO", t.SO]
     ];
 
     $("hero").innerHTML =
       '<div class="wrap player-hero-inner">' +
         '<div class="player-id">' +
-          '<p class="player-team"><b>#49</b> ' + esc(p.team) + "</p>" +
-          '<h1 class="player-name"><span class="en">' + esc(p.nameEn) + '</span><span class="ja">' + esc(p.nameJa) + "</span></h1>" +
-          '<p class="player-meta">' + esc(p.position) + "</p>" +
+          '<p class="player-team"><b>#49</b> ' + esc(T(p.team)) + "</p>" +
+          '<h1 class="player-name"><span class="en">' + esc(p.nameEn) + "</span>" +
+            (LANG === "ja" ? '<span class="ja">' + esc(p.nameJa) + "</span>" : "") + "</h1>" +
+          '<p class="player-meta">' + esc(T(p.position)) + "</p>" +
         "</div>" + photo +
       "</div>" +
       '<div class="statbar"><div class="wrap">' +
-        '<p class="statbar-title">' + esc(s.year) + " シーズン成績</p>" +
+        '<p class="statbar-title">' + T("{y} シーズン成績").replace("{y}", esc(s.year)) + "</p>" +
         '<dl class="statbar-list">' + bar.map(function (x) {
-          return '<div class="stat"><dt>' + esc(x[0]) + '<span>' + esc(x[1]) + "</span></dt><dd>" + val(x[2]) + "</dd></div>";
+          return '<div class="stat"><dt>' + esc(x[0]) + (LANG === "ja" ? "<span>" + esc(x[1]) + "</span>" : "") + "</dt><dd>" + val(x[2]) + "</dd></div>";
         }).join("") + "</dl>" +
       "</div></div>" +
-      (s.highlight ? '<div class="statbar-note"><div class="wrap"><p>' + esc(s.highlight) +
-        ' <a href="games.html#postseason">ポストシーズンの記録 →</a></p></div></div>' : "");
+      (s.highlight ? '<div class="statbar-note"><div class="wrap"><p>' + esc(T(s.highlight)) +
+        ' <a href="games.html#postseason">' + T("ポストシーズンの記録 →") + "</a></p></div></div>" : "");
 
     // 選手名鑑風の顔写真（トリミングの位置・拡大率は style.css の .headshot-frame img で調整）
     var hs = p.headshot, headshot = "";
     if (hs) {
       headshot =
         '<figure class="headshot">' +
-          '<div class="headshot-frame"><img src="' + esc(hs.src) + '" alt="' + esc(hs.alt) + '" decoding="async"></div>' +
+          '<div class="headshot-frame"><img src="' + esc(asset(hs.src)) + '" alt="' + esc(T(hs.alt)) + '" decoding="async"></div>' +
           '<figcaption><span class="credit">Photo: ' + ext(hs.sourceUrl, hs.author) + " / " + ext(hs.licenseUrl, hs.license) +
-            "（トリミングして使用）（" + ext(hs.sourceUrl, "Wikimedia Commons") + "）</span></figcaption>" +
+            T("（トリミングして使用）") + T("（") + ext(hs.sourceUrl, "Wikimedia Commons") + T("）") + "</span></figcaption>" +
         "</figure>";
     }
 
@@ -179,14 +222,14 @@
       '<div class="profile-top">' + headshot +
       '<dl class="profile-list">' +
         (p.details || []).map(function (d) {
-          return "<dt>" + esc(d[0]) + "</dt><dd>" + esc(d[1]) + (d[2] ? '<span class="dd-note">' + esc(d[2]) + "</span>" : "") + "</dd>";
+          return "<dt>" + esc(T(d[0])) + "</dt><dd>" + esc(T(d[1])) + (d[2] ? '<span class="dd-note">' + esc(T(d[2])) + "</span>" : "") + "</dd>";
         }).join("") +
       "</dl></div>" +
-      '<div class="profile-intro">' + (p.intro || []).map(function (t) { return "<p>" + esc(t) + "</p>"; }).join("") + "</div>" +
-      '<p class="profile-more"><a href="biography.html">詳しい経歴はこちら →</a>' +
-        '<span class="note">プロフィールの出典は経歴ページの「出典」にまとめています。</span></p>';
+      '<div class="profile-intro">' + (p.intro || []).map(function (t) { return "<p>" + esc(T(t)) + "</p>"; }).join("") + "</div>" +
+      '<p class="profile-more"><a href="biography.html">' + T("詳しい経歴はこちら →") + "</a>" +
+        '<span class="note">' + T("プロフィールの出典は経歴ページの「出典」にまとめています。") + "</span></p>";
 
-    $("season-title").textContent = s.year + "年シーズン成績";
+    $("season-title").textContent = T("{y}年シーズン成績").replace("{y}", s.year);
 
     // ポストシーズン（data/games.js の postseason を合計）
     var post = null, ps = (D.postseason || []).filter(function (g) { return String(g.date).slice(0, 4) === String(s.year); });
@@ -199,16 +242,16 @@
       });
       var cnt = function (re) { return ps.filter(function (g) { return re.test(g.decision || ""); }).length; };
       post = {
-        label: "ポストシーズン", G: ps.length, GS: 0, W: cnt(/^勝/), L: cnt(/^敗/), SV: cnt(/^セーブ\(/),
+        label: T("ポストシーズン"), G: ps.length, GS: 0, W: cnt(/^勝/), L: cnt(/^敗/), SV: cnt(/^セーブ\(/),
         IP: Math.floor(outs / 3) + "." + (outs % 3), SO: so, BB: bb, HR: hr,
         ERA: outs ? (er * 27 / outs).toFixed(2) : null, WHIP: outs ? ((h + bb) * 3 / outs).toFixed(3) : null
       };
     }
 
     var cols = ["G", "GS", "W", "L", "SV", "IP", "SO", "BB", "HR", "ERA", "WHIP"];
-    var head = ["", "登板", "先発", "勝", "敗", "S", "投球回", "奪三振", "四球", "被本", "防御率", "WHIP"];
+    var head = ["", "登板", "先発", "勝", "敗", "S", "投球回", "奪三振", "四球", "被本", "防御率", "WHIP"].map(T);
     function row(r, cls) {
-      return "<tr" + (cls ? ' class="' + cls + '"' : "") + "><td>" + esc(r.label) + "</td>" +
+      return "<tr" + (cls ? ' class="' + cls + '"' : "") + "><td>" + esc(T(r.label)) + "</td>" +
         cols.map(function (c) { return "<td>" + val(r[c]) + "</td>"; }).join("") + "</tr>";
     }
     $("season-table").innerHTML =
@@ -218,9 +261,9 @@
       "</tbody></table>";
 
     var notes = s.splits.filter(function (r) { return r.note; })
-      .map(function (r) { return "<li>" + esc(r.label) + "：" + esc(r.note) + "</li>"; }).join("");
+      .map(function (r) { return "<li>" + esc(T(r.label)) + T("：") + esc(T(r.note)) + "</li>"; }).join("");
     $("season-notes").innerHTML =
-      '<p class="note">' + esc(s.note) + "（" + formatDate(s.asOf) + " 確認）「—」は出典で確認できなかった項目です。</p>" +
+      '<p class="note">' + esc(T(s.note)) + T("（{d} 確認）「—」は出典で確認できなかった項目です。").replace("{d}", formatDate(s.asOf)) + "</p>" +
       (notes ? '<ul class="note">' + notes + "</ul>" : "") +
       sourceList(s.sources);
   }
@@ -229,7 +272,7 @@
   function renderGames() {
     var games = (D.games || []).slice().sort(byDateDesc);
     var cols = ["IP", "H", "R", "ER", "HR", "BB", "SO", "pitches", "ERA"];
-    var head = ["日付", "相手", "結果", "勝敗等", "投球回", "被安打", "失点", "自責点", "被本塁打", "与四球", "奪三振", "球数", "防御率"];
+    var head = ["日付", "相手", "結果", "勝敗等", "投球回", "被安打", "失点", "自責点", "被本塁打", "与四球", "奪三振", "球数", "防御率"].map(T);
 
     function shortDate(d) {
       var p = String(d).split("-");
@@ -237,12 +280,12 @@
     }
     function resultCell(r) {
       var cls = /^○/.test(r) ? "res-w" : /^●/.test(r) ? "res-l" : "";
-      return '<span class="' + cls + '">' + esc(r) + "</span>";
+      return '<span class="' + cls + '">' + esc(trResult(r)) + "</span>";
     }
     function decisionBadge(d) {
       if (!d) return "—";
       var cls = /^勝/.test(d) ? "w" : /^敗/.test(d) ? "l" : /^セーブ\(/.test(d) ? "sv" : /^ホールド/.test(d) ? "hld" : "";
-      return '<span class="badge ' + cls + '">' + esc(d) + "</span>";
+      return '<span class="badge ' + cls + '">' + esc(trDecision(d)) + "</span>";
     }
 
     $("games-count").textContent = games.length;
@@ -257,7 +300,7 @@
             cols.map(function (c) { return "<td>" + val(g[c]) + "</td>"; }).join("") +
             "</tr>";
         }).join("") + "</tbody></table>"
-      : '<p style="padding:16px">まだ登板記録がありません。</p>';
+      : '<p style="padding:16px">' + T("まだ登板記録がありません。") + "</p>";
 
     // 注目の登板・ポストシーズン：1試合ずつ「日付｜内容｜数字」の行で見せる
     var TEAM = { SD: "パドレス", TB: "レイズ", MIA: "マーリンズ", HOU: "アストロズ", LAD: "ドジャース",
@@ -265,22 +308,23 @@
       BAL: "オリオールズ", CIN: "レッズ", CHC: "カブス" };
     function jaDate(d) {
       var p = String(d).split("-");
+      if (LANG !== "ja") return p.length === 3 ? formatDate(d).replace(/,? ?\d{4}$/, "").replace(/ de \d{4}$/, "") : esc(T(d));
       return p.length === 3 ? Number(p[1]) + "月" + Number(p[2]) + "日" : esc(d);
     }
     function gameItem(g, round) {
-      var line = [["投球回", val(g.IP)], ["被安打", val(g.H)], ["失点", val(g.R)]];
-      if ("ER" in g) line.push(["自責", val(g.ER)]);
-      if ("BB" in g) line.push(["四球", val(g.BB)]);
-      line.push(["三振", val(g.SO)]);
-      if ("pitches" in g) line.push(["球数", val(g.pitches)]);
+      var line = [[T("投球回"), val(g.IP)], [T("被安打"), val(g.H)], [T("失点"), val(g.R)]];
+      if ("ER" in g) line.push([T("自責"), val(g.ER)]);
+      if ("BB" in g) line.push([T("四球"), val(g.BB)]);
+      line.push([T("三振"), val(g.SO)]);
+      if ("pitches" in g) line.push([T("球数"), val(g.pitches)]);
       return '<li class="game">' +
         '<p class="game-when"><span class="game-date">' + jaDate(g.date) + "</span>" +
-          (round ? '<span class="game-round">' + esc(round) + "</span>" : "") + "</p>" +
-        '<div class="game-main"><p class="game-head">対' + esc(TEAM[g.opponent] || g.opponent) +
-          '<small class="game-venue">（' + (g.home === false ? "敵地" : "本拠地") + "）</small>" +
+          (round ? '<span class="game-round">' + esc(T(round)) + "</span>" : "") + "</p>" +
+        '<div class="game-main"><p class="game-head">' + T("対{t}").replace("{t}", esc(T(TEAM[g.opponent] || g.opponent))) +
+          '<small class="game-venue">' + T("（") + T(g.home === false ? "敵地" : "本拠地") + T("）") + "</small>" +
           (g.result ? resultCell(g.result) : "") +
-          (g.decision ? '<span class="rec">' + esc(g.decision) + "</span>" : "") + "</p>" +
-          (g.memo ? '<p class="game-memo">' + esc(g.memo) + "</p>" : "") + "</div>" +
+          (g.decision ? '<span class="rec">' + esc(trDecision(g.decision)) + "</span>" : "") + "</p>" +
+          (g.memo ? '<p class="game-memo">' + esc(T(g.memo)) + "</p>" : "") + "</div>" +
         '<dl class="game-line" style="--n:' + line.length + '">' + line.map(function (x) {
           return "<div><dt>" + x[0] + "</dt><dd>" + x[1] + "</dd></div>";
         }).join("") + "</dl></li>";
@@ -296,22 +340,22 @@
       function outs(ip) { var p = String(ip).split("."); return Number(p[0]) * 3 + Number(p[1] || 0); }
       var o = 0, sum = { H: 0, R: 0, ER: 0, BB: 0, SO: 0, pitches: 0 };
       post.forEach(function (g) { o += outs(g.IP); for (var k in sum) sum[k] += Number(g[k] || 0); });
-      var tot = [["登板", post.length], ["投球回", Math.floor(o / 3) + (o % 3 ? "." + (o % 3) : ".0")], ["被安打", sum.H],
-        ["失点", sum.R], ["自責点", sum.ER], ["与四球", sum.BB], ["奪三振", sum.SO], ["球数", sum.pitches]];
+      var tot = [[T("登板"), post.length], [T("投球回"), Math.floor(o / 3) + (o % 3 ? "." + (o % 3) : ".0")], [T("被安打"), sum.H],
+        [T("失点"), sum.R], [T("自責点"), sum.ER], [T("与四球"), sum.BB], [T("奪三振"), sum.SO], [T("球数"), sum.pitches]];
       var sm = D.postseasonSummary;
       $("postseason-summary").innerHTML =
         '<dl class="totals">' + tot.map(function (x) { return "<div><dt>" + x[0] + "</dt><dd>" + x[1] + "</dd></div>"; }).join("") + "</dl>" +
-        (sm ? '<p class="prose">' + esc(sm.text) + "</p>" : "");
+        (sm ? '<p class="prose">' + esc(T(sm.text)) + "</p>" : "");
     }
 
     var src = D.gameLogSource;
-    $("gamelog-links").innerHTML = src ? "出典：" + ext(src.url, src.label) + "（全登板の記録もこちら）" : "";
+    $("gamelog-links").innerHTML = src ? T("出典") + T("：") + ext(src.url, T(src.label)) + T("（全登板の記録もこちら）") : "";
 
     // 出典はページ末にまとめる（同じURLは1回だけ）
     var seen = {};
     function group(title, list) {
       var items = (list || []).filter(function (x) { if (!x || seen[x.url]) return false; seen[x.url] = 1; return true; });
-      return items.length ? "<h3>" + esc(title) + "</h3><ul>" + items.map(function (x) { return "<li>" + ext(x.url, x.label) + "</li>"; }).join("") + "</ul>" : "";
+      return items.length ? "<h3>" + esc(T(title)) + "</h3><ul>" + items.map(function (x) { return "<li>" + ext(x.url, T(x.label)) + "</li>"; }).join("") + "</ul>" : "";
     }
     function flat(arr) { var out = []; arr.forEach(function (g) { out = out.concat(g.sources || []); }); return out; }
     if ($("games-sources")) {
@@ -340,7 +384,7 @@
         html += newsCard(n);
       });
       if (lastMonth !== null) html += "</ul>";
-      $("news-list").innerHTML = html || '<p class="note">記事はありません。</p>';
+      $("news-list").innerHTML = html || '<p class="note">' + T("記事はありません。") + "</p>";
     }
 
     var buttons = document.querySelectorAll("#news-filters button");
@@ -361,21 +405,21 @@
       var url = isYt ? "https://www.youtube.com/watch?v=" + encodeURIComponent(v.youtube)
                      : "https://www.mlb.com/video/" + encodeURIComponent(v.slug);
       var thumb = isYt ? "https://i.ytimg.com/vi/" + encodeURIComponent(v.youtube) + "/hqdefault.jpg" : v.thumb;
-      var where = isYt ? "YouTube（MLB公式チャンネル）" : "MLB.com";
+      var where = isYt ? T("YouTube（MLB公式チャンネル）") : "MLB.com";
       return '<article class="video-card official-card">' +
         '<div class="video-frame">' +
-          '<a class="video-thumb" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer" aria-label="' + esc(v.title) + "（" + where + ' で開く）">' +
+          '<a class="video-thumb" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer" aria-label="' + esc(T(v.title)) + esc(T("（{w} で開く）").replace("{w}", where)) + '">' +
             '<img src="' + esc(thumb) + '" alt="" width="640" height="360" loading="lazy" decoding="async" referrerpolicy="no-referrer">' +
             '<span class="icon" aria-hidden="true">▶</span>' +
             (v.duration ? '<span class="video-dur">' + esc(v.duration) + "</span>" : "") +
           "</a></div>" +
         '<div class="video-body">' +
           '<p class="video-date">' + formatDate(v.date) + '<span class="video-src">' + (isYt ? "YouTube · MLB" : "MLB.com") + "</span></p>" +
-          "<h3>" + esc(v.title) + "</h3>" +
-          '<p class="note" lang="en">（' + esc(v.original) + "）</p>" +
-          "<p>" + esc(v.comment) + "</p>" +
-          '<div class="links">' + ext(url, where + " で見る ↗") +
-            (isYt ? '<button type="button" class="video-play" data-id="' + esc(v.youtube) + '" data-title="' + esc(v.title) + '">ここで再生</button>' : "") +
+          "<h3>" + esc(T(v.title)) + "</h3>" +
+          (LANG === "en" && T(v.title) === v.original ? "" : '<p class="note" lang="en">' + T("（") + esc(v.original) + T("）") + "</p>") +
+          "<p>" + esc(T(v.comment)) + "</p>" +
+          '<div class="links">' + ext(url, T("{w} で見る ↗").replace("{w}", where)) +
+            (isYt ? '<button type="button" class="video-play" data-id="' + esc(v.youtube) + '" data-title="' + esc(T(v.title)) + '">' + T("ここで再生") + "</button>" : "") +
           "</div>" +
         "</div></article>";
     }
@@ -392,8 +436,8 @@
         ? '<img class="channel-icon" src="' + esc(c.icon) + '" alt="" width="48" height="48" loading="lazy" referrerpolicy="no-referrer">'
         : "";
       return '<div class="card channel-card"><span class="channel-avatar">' + initial + icon + "</span>" +
-        '<div class="channel-text"><strong>' + ext(c.url, c.name) + "</strong>" +
-        '<p style="margin:4px 0 0">' + esc(c.description) + "</p></div></div>";
+        '<div class="channel-text"><strong>' + ext(c.url, T(c.name)) + "</strong>" +
+        '<p style="margin:4px 0 0">' + esc(T(c.description)) + "</p></div></div>";
     }).join("");
     // アイコンが読み込めなかったら頭文字の丸アイコンだけを残す
     Array.prototype.forEach.call(document.querySelectorAll("#channels .channel-icon"), function (img) {
@@ -404,17 +448,18 @@
       var watch = "https://www.youtube.com/watch?v=" + encodeURIComponent(v.id);
       return '<article class="video-card">' +
         '<div class="video-frame">' +
-          '<a class="video-thumb" href="' + esc(watch) + '" target="_blank" rel="noopener noreferrer" aria-label="' + esc(v.title) + '（YouTube で開く）">' +
+          '<a class="video-thumb" href="' + esc(watch) + '" target="_blank" rel="noopener noreferrer" aria-label="' + esc(v.title) + esc(T("（YouTube で開く）")) + '">' +
             '<img src="https://i.ytimg.com/vi/' + encodeURIComponent(v.id) + '/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">' +
             '<span class="icon" aria-hidden="true">▶</span>' +
           "</a></div>" +
         '<div class="video-body">' +
-          "<h3>" + esc(v.title) + "</h3>" +
-          '<p class="note">チャンネル：' + (v.channel ? (v.channelUrl ? ext(v.channelUrl, v.channel) : esc(v.channel)) : "YouTube の動画ページでご確認ください") + "</p>" +
-          "<p>" + esc(v.comment) + "</p>" +
-          '<div class="links">' + ext(watch, "YouTube で見る ↗") +
-            '<button type="button" class="video-play" data-id="' + esc(v.id) + '" data-title="' + esc(v.title) + '">ここで再生</button>' +
-            '<span class="note">' + formatDate(v.verified) + " 実在確認</span></div>" +
+          "<h3" + (LANG === "ja" ? "" : ' lang="ja"') + ">" + esc(v.title) + "</h3>" +
+          (LANG === "ja" ? "" : '<p class="note">' + esc(T(v.title)) + "</p>") +
+          '<p class="note">' + T("チャンネル：") + (v.channel ? (v.channelUrl ? ext(v.channelUrl, T(v.channel)) : esc(T(v.channel))) : T("YouTube の動画ページでご確認ください")) + "</p>" +
+          "<p>" + esc(T(v.comment)) + "</p>" +
+          '<div class="links">' + ext(watch, T("YouTube で見る ↗")) +
+            '<button type="button" class="video-play" data-id="' + esc(v.id) + '" data-title="' + esc(v.title) + '">' + T("ここで再生") + "</button>" +
+            '<span class="note">' + T("{d} 実在確認").replace("{d}", formatDate(v.verified)) + "</span></div>" +
         "</div></article>";
     }).join("");
 
@@ -494,13 +539,13 @@
       if (!fig.querySelector(".chart .line")) return;
       var rows = "";
       Array.prototype.forEach.call(fig.querySelectorAll(".pt-hit[data-tip]"), function (g) {
-        var t = g.getAttribute("data-tip"), i = t.indexOf("：");
-        if (i > 0) rows += "<tr><th>" + esc(t.slice(0, i)) + "</th><td>" + esc(t.slice(i + 1)) + "</td></tr>";
+        var t = g.getAttribute("data-tip"), m = t.match(/^(.+?)(?:：|: )(.+)$/);
+        if (m) rows += "<tr><th>" + esc(m[1]) + "</th><td>" + esc(m[2]) + "</td></tr>";
       });
       if (!rows) return;
       var d = document.createElement("details");
       d.className = "chart-data";
-      d.innerHTML = "<summary>数字の一覧</summary><table><tbody>" + rows + "</tbody></table>";
+      d.innerHTML = "<summary>" + T("数字の一覧") + "</summary><table><tbody>" + rows + "</tbody></table>";
       fig.appendChild(d);
     });
   }
@@ -519,7 +564,7 @@
     var b = document.createElement("a");
     b.href = "#top";
     b.className = "to-top";
-    b.setAttribute("aria-label", "ページの先頭へ戻る");
+    b.setAttribute("aria-label", T("ページの先頭へ戻る"));
     b.textContent = "↑";
     b.addEventListener("click", function (e) { e.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); });
     document.body.appendChild(b);

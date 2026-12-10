@@ -13,6 +13,42 @@
   var root = document.getElementById("motion-box");
   if (!D || !root) return;
 
+  // 表示する言葉（日本語ページはそのまま、英語・スペイン語ページは下の表で置き換え）
+  var LANG = (document.documentElement.getAttribute("lang") || "ja").slice(0, 2);
+  var MT = {
+    en: {
+      "本塁": "Home", "二塁側": "2B side", "一塁側": "1B side", "三塁側": "3B side",
+      "捕手側から": "From the catcher", "捕手と三塁の間から": "Between catcher and 3B", "三塁側から": "From the 3B side",
+      "三塁側の後ろから": "From behind, 3B side", "背中側（センター側）から": "From behind (center field)",
+      "一塁側の後ろから": "From behind, 1B side", "一塁側から": "From the 1B side", "捕手と一塁の間から": "Between catcher and 1B",
+      "{y}年：{a}°": "{y}: {a}°", "{y}年のリリース：高さ{h}": "{y} release: height {h}",
+      "利き腕側へ{x}・投手板から{e}前": "{x} to the arm side · {e} in front of the rubber",
+      "{y}年のリリース：腕の角度{a}°、ボールの高さ{h}、体の中心から利き腕側へ{x}。{v}見た模式アニメーション。":
+        "{y} release: arm angle {a}°, ball height {h}, {x} to the arm side of the body's center. Schematic animation, viewed {v}.",
+      "腕の角度": "Arm angle", "リリースの高さ": "Release height", "利き腕側への幅": "Arm-side distance", "肩の高さ": "Shoulder height",
+      "エクステンション": "Extension", "4シーム平均": "Avg. 4-seam", "{y}年": "{y}",
+      "捕手側": "Catcher", "背中側": "Behind", "一時停止": "Pause", "再生": "Play"
+    },
+    es: {
+      "本塁": "Home", "二塁側": "Lado de 2B", "一塁側": "Lado de 1B", "三塁側": "Lado de 3B",
+      "捕手側から": "Desde el receptor", "捕手と三塁の間から": "Entre receptor y 3B", "三塁側から": "Desde el lado de 3B",
+      "三塁側の後ろから": "Desde atrás, lado de 3B", "背中側（センター側）から": "Desde atrás (jardín central)",
+      "一塁側の後ろから": "Desde atrás, lado de 1B", "一塁側から": "Desde el lado de 1B", "捕手と一塁の間から": "Entre receptor y 1B",
+      "{y}年：{a}°": "{y}: {a}°", "{y}年のリリース：高さ{h}": "Soltada {y}: altura {h}",
+      "利き腕側へ{x}・投手板から{e}前": "{x} hacia el lado del brazo · {e} delante de la goma",
+      "{y}年のリリース：腕の角度{a}°、ボールの高さ{h}、体の中心から利き腕側へ{x}。{v}見た模式アニメーション。":
+        "Soltada {y}: ángulo del brazo {a}°, altura de la pelota {h}, {x} hacia el lado del brazo desde el centro del cuerpo. Animación esquemática, vista {v}.",
+      "腕の角度": "Ángulo del brazo", "リリースの高さ": "Altura de soltada", "利き腕側への幅": "Distancia al lado del brazo", "肩の高さ": "Altura del hombro",
+      "エクステンション": "Extensión", "4シーム平均": "Recta de 4 costuras (prom.)", "{y}年": "{y}",
+      "捕手側": "Receptor", "背中側": "Atrás", "一時停止": "Pausa", "再生": "Reproducir"
+    }
+  }[LANG] || {};
+  function M(k, v) {
+    var s = Object.prototype.hasOwnProperty.call(MT, k) ? MT[k] : k;
+    for (var n in v || {}) s = s.split("{" + n + "}").join(v[n]);
+    return s;
+  }
+
   var NS = "http://www.w3.org/2000/svg";
   var W = 520, H = 420, K = 40, GY = 372;     // 1フィート=40px、地面の基準線
   var C0 = [-0.2, 3.6, 0];                    // 回転の中心
@@ -320,7 +356,7 @@
      [[C0[0] + 5.3, C0[1], 0], "一塁側"], [[C0[0] - 5.3, C0[1], 0], "三塁側"]].forEach(function (g) {
       var q = proj(g[0]);
       if (q[0] < 24 || q[0] > W - 24 || q[1] > H - 4) return;
-      el("text", { x: q[0], y: q[1] + 4, "text-anchor": "middle", "class": "m-dir" + (g[1] === "本塁" ? " is-home" : "") }, gGround).textContent = g[1];
+      el("text", { x: q[0], y: q[1] + 4, "text-anchor": "middle", "class": "m-dir" + (g[1] === "本塁" ? " is-home" : "") }, gGround).textContent = M(g[1]);
     });
   }
 
@@ -444,14 +480,14 @@
 
   function viewName(a) {
     a = ((a % 360) + 360) % 360;
-    if (a < 23 || a >= 338) return "捕手側から";
-    if (a < 68) return "捕手と三塁の間から";
-    if (a < 113) return "三塁側から";
-    if (a < 158) return "三塁側の後ろから";
-    if (a < 203) return "背中側（センター側）から";
-    if (a < 248) return "一塁側の後ろから";
-    if (a < 293) return "一塁側から";
-    return "捕手と一塁の間から";
+    if (a < 23 || a >= 338) return M("捕手側から");
+    if (a < 68) return M("捕手と三塁の間から");
+    if (a < 113) return M("三塁側から");
+    if (a < 158) return M("三塁側の後ろから");
+    if (a < 203) return M("背中側（センター側）から");
+    if (a < 248) return M("一塁側の後ろから");
+    if (a < 293) return M("一塁側から");
+    return M("捕手と一塁の間から");
   }
 
   function drawStatic() {
@@ -464,7 +500,7 @@
       var o = byYear[y], s = proj([o.shoulderX, o.extension - 0.35, o.shoulderZ]), bb = proj([o.ballX, o.extension, o.ballZ]);
       el("line", { x1: s[0], y1: s[1], x2: bb[0], y2: bb[1] }, gGhost);
       el("circle", { cx: bb[0], cy: bb[1], r: 4 }, gGhost);
-      el("title", {}, gGhost).textContent = y + "年：" + o.angle.toFixed(1) + "°";
+      el("title", {}, gGhost).textContent = M("{y}年：{a}°", { y: y, a: o.angle.toFixed(1) });
     });
     // 腕の角度の補助線（捕手側・背中側から見たときだけ表示）
     gGuide.innerHTML = "";
@@ -478,21 +514,21 @@
       el("path", { d: "M" + (S[0] + dir * R) + " " + S[1] + " A" + R + " " + R + " 0 0 " + (dir < 0 ? 1 : 0) + " " + (S[0] + dir * R * Math.cos(ang)) + " " + (S[1] - R * Math.sin(ang)) }, gGuide);
       el("text", { x: S[0] + dir * (R + 8), y: S[1] - 12, "text-anchor": dir < 0 ? "end" : "start", "class": "m-angle" }, gGuide).textContent = d.angle.toFixed(1) + "°";
     }
-    lbl1.textContent = current + "年のリリース：高さ" + fmtCm(d.ballZ);
-    lbl2.textContent = "利き腕側へ" + fmtCm(-d.ballX) + "・投手板から" + fmtCm(d.extension) + "前";
+    lbl1.textContent = M("{y}年のリリース：高さ{h}", { y: current, h: fmtCm(d.ballZ) });
+    lbl2.textContent = M("利き腕側へ{x}・投手板から{e}前", { x: fmtCm(-d.ballX), e: fmtCm(d.extension) });
     lblView.textContent = viewName(view.a);
-    title.textContent = current + "年のリリース：腕の角度" + d.angle.toFixed(1) + "°、ボールの高さ" + fmtCm(d.ballZ) +
-      "、体の中心から利き腕側へ" + fmtCm(-d.ballX) + "。" + viewName(view.a) + "見た模式アニメーション。";
+    title.textContent = M("{y}年のリリース：腕の角度{a}°、ボールの高さ{h}、体の中心から利き腕側へ{x}。{v}見た模式アニメーション。",
+      { y: current, a: d.angle.toFixed(1), h: fmtCm(d.ballZ), x: fmtCm(-d.ballX), v: LANG === "ja" ? viewName(view.a) : viewName(view.a).toLowerCase() });
 
     var dl = root.querySelector(".motion-values");
     if (dl) {
       dl.innerHTML =
-        "<div><dt>腕の角度</dt><dd>" + d.angle.toFixed(1) + "°</dd></div>" +
-        "<div><dt>リリースの高さ</dt><dd>" + fmtCm(d.ballZ) + "</dd></div>" +
-        "<div><dt>利き腕側への幅</dt><dd>" + fmtCm(-d.ballX) + "</dd></div>" +
-        "<div><dt>肩の高さ</dt><dd>" + fmtCm(d.shoulderZ) + "</dd></div>" +
-        "<div><dt>エクステンション</dt><dd>" + fmtCm(d.extension) + "</dd></div>" +
-        "<div><dt>4シーム平均</dt><dd>" + d.ffVelo.toFixed(1) + "mph</dd></div>";
+        "<div><dt>" + M("腕の角度") + "</dt><dd>" + d.angle.toFixed(1) + "°</dd></div>" +
+        "<div><dt>" + M("リリースの高さ") + "</dt><dd>" + fmtCm(d.ballZ) + "</dd></div>" +
+        "<div><dt>" + M("利き腕側への幅") + "</dt><dd>" + fmtCm(-d.ballX) + "</dd></div>" +
+        "<div><dt>" + M("肩の高さ") + "</dt><dd>" + fmtCm(d.shoulderZ) + "</dd></div>" +
+        "<div><dt>" + M("エクステンション") + "</dt><dd>" + fmtCm(d.extension) + "</dd></div>" +
+        "<div><dt>" + M("4シーム平均") + "</dt><dd>" + d.ffVelo.toFixed(1) + "mph</dd></div>";
     }
   }
 
@@ -509,7 +545,7 @@
 
   years.forEach(function (y) {
     var b = document.createElement("button");
-    b.type = "button"; b.textContent = y + "年"; b.setAttribute("data-year", y);
+    b.type = "button"; b.textContent = M("{y}年", { y: y }); b.setAttribute("data-year", y);
     b.setAttribute("aria-pressed", y === current ? "true" : "false");
     b.addEventListener("click", function () {
       current = y;
@@ -526,7 +562,7 @@
     });
     drawStatic(); render();
   }
-  if (presets) [[0, "捕手側"], [90, "三塁側"], [180, "背中側"], [270, "一塁側"]].forEach(function (v) {
+  if (presets) [[0, M("捕手側")], [90, M("三塁側")], [180, M("背中側")], [270, M("一塁側")]].forEach(function (v) {
     var b = document.createElement("button");
     b.type = "button"; b.textContent = v[1]; b.setAttribute("data-a", v[0]);
     b.addEventListener("click", function () { setView(v[0]); });
@@ -551,7 +587,7 @@
   svg.addEventListener("pointercancel", endDrag);
 
   function syncButtons() {
-    btnPlay.textContent = playing ? "一時停止" : "再生";
+    btnPlay.textContent = playing ? M("一時停止") : M("再生");
     btnPlay.setAttribute("aria-pressed", playing ? "true" : "false");
     btnSlow.setAttribute("aria-pressed", speed < 1 ? "true" : "false");
   }

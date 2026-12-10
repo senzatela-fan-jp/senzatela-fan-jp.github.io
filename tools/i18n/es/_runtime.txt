@@ -1,0 +1,599 @@
+# スペイン語：JavaScript で表示する文（assets/app.js と data/*.js）
+=== 5307be4b4d
+Inicio
+=== 600af150ee
+Biografía
+=== 3ebb966662
+Personalidad
+=== f44be44aca
+Lugares
+=== 816c2ebd1a
+Estilo de pitcheo
+=== 68cd1ffec8
+Noticias
+=== ef51bbebf2
+Videos
+=== 94ca797766
+Sitio de fans no oficial (sin relación con ningún equipo, MLB ni el jugador)
+=== 570462fe35
+:
+=== af022da5ca
+Leer el artículo ↗
+=== 1e36e86cb1
+Los nombres de equipos y jugadores se usan solo con fines descriptivos. No se muestran logotipos de equipos. Los derechos de estadísticas, artículos, videos y fotos pertenecen a sus respectivas fuentes y fotógrafos.
+=== 0ef45a5e75
+Las estadísticas se recopilan a mano a partir de las fuentes indicadas en cada página. Para los números oficiales más recientes, consulta {link}.
+=== e49fb9e3ce
+su página de jugador en MLB.com
+=== 1500ceec79
+Saltar al contenido
+=== 5170672444
+ (
+=== fa354ca634
+)
+=== ac009bb03b
+Temporada {y}
+=== 767227b323
+Registro de postemporada →
+=== c0bdc223e1
+ (recortada)
+=== 56e6568e4c
+Biografía completa →
+=== b3d39edfb4
+Las fuentes del perfil están en la sección “Fuentes” de la página de biografía.
+=== e33a7c567d
+Estadísticas de la temporada {y}
+=== 3250c95cb3
+Postemporada
+=== 0be6825450
+BB
+=== 9ae977cab2
+HR
+=== a346e1c846
+ (revisado el {d}). “—” indica datos que no se pudieron confirmar en las fuentes.
+=== 3a741f11e2
+Todavía no hay apariciones registradas.
+=== 8119a86e7d
+Rays
+=== e7ad868364
+Orioles
+=== 18681eac07
+CL
+=== c4497a317b
+K
+=== f6af07cb7d
+vs. {t}
+=== 1749012fca
+visitante
+=== 54250db7d1
+local
+=== 1beb9adc5b
+ (aquí también está el registro completo)
+=== 28acbcca24
+Últimos 10 juegos y registros completos
+=== e10c12a3cb
+Salidas destacadas
+=== a2239597bd
+No hay artículos.
+=== ad250f4da9
+YouTube (canal oficial de MLB)
+=== 6aee0f1b5b
+Ver en {w} ↗
+=== 1f50f04990
+Reproducir aquí
+=== 87ed4bb5c1
+Canal:
+=== c674e1d48e
+consulta la página del video en YouTube
+=== 62b3ad066e
+Ver en YouTube ↗
+=== f71aed2bc7
+Verificado el {d}
+=== 2a8fcf62de
+Ver los números
+=== 79da17218b
+Volver arriba
+=== 135c7ac139
+P (10-5)
+=== 389be9978a
+G 4-3 (10 entr.)
+=== eea9ca99f4
+G (11-5)
+=== 9efd85f2b7
+G 6-5 (10 entr.)
+=== c8baf18319
+SV (4)
+=== b97c5a027a
+Juego 1 de la NLDS
+=== bf374a5321
+Cinco relevistas lanzaron cinco entradas en blanco tras el abridor Misiorowski. W. Contreras dio el jonrón de la ventaja en la 7.ª para la victoria.
+=== 99aad48924
+Juego 3 de la NLDS
+=== 9b5022cf03
+En la 6.ª, Bogaerts anotó por un error de tiro del campocorto Pratt, así que la carrera fue sucia. El jonrón solitario de la ventaja de Cronenworth en la 5.ª fue contra Romero. Dos salidas en la NLDS, 1⅔ entradas en total. No lanzó en la NLCS.
+=== fda9a92083
+Juego 3 de la Serie Mundial
+=== 65d4ad1486
+Dos entradas sin hits ni carreras. El equipo ganó su tercer juego seguido y quedó a una victoria del título.
+=== a76bf464ef
+Baseball Almanac (box score)
+=== b016b435c7
+Juego 4 de la Serie Mundial
+=== 729253c845
+P 3-4 (12 entr.)
+=== 6a94d475cc
+Entró a mitad de la 11.ª, ponchó a Walls y dio boleto a Díaz para cerrar la entrada. En la baja de la 12.ª salió después de que el primer bateador, Caminero, se embasara por un error de tiro del campocorto. Ese corredor anotó, una carrera sucia, y el equipo perdió en el último turno.
+=== 493dd67d78
+Cero carreras limpias en cuatro juegos. No lanzó en la NLCS. Los Brewers vencieron a los Rays en el Juego 5 y ganaron la primera Serie Mundial de su historia (4-1).
+=== e3ea503cf4
+Registro de juegos 2026 de ESPN (números de cada juego de postemporada)
+=== 001c3a132a
+Registro de juegos de FOX Sports
+=== b366ba77c2
+Yahoo Sports (SI)
+=== afa9d170ad
+Registro de juegos 2026 de Baseball-Reference
+=== c2d8db85eb
+Registro de juegos 2026 de Baseball-Reference (todas las apariciones)
+=== 1e964671ba
+Página del jugador en MLB.com (Game Log)
+=== d1586cbfe4
+Página del jugador en Sportsnavi (en japonés)
+=== c8c66ea132
+Primera salida de la temporada. Relevo largo de casi tres entradas como visitante en Miami.
+=== c08f67df01
+MLB Stats API (pitcheo por juego)
+=== f19ff76a34
+SV (1)
+=== 9a2a533db2
+Retiró a los ocho bateadores que enfrentó y logró el primer salvamento de su carrera, en su décima temporada en las Grandes Ligas.
+=== d4e16d6df3
+G (1-0)
+=== 79b9c45aba
+Permitió su primera carrera de la temporada, pero consiguió su primera victoria. Tras el juego: 14⅓ entradas y efectividad de 0.63.
+=== 9f4bae698a
+SV (2)
+=== 8ea3bd9102
+Sacó los últimos cinco outs y cerró con un ponche tirándole a 98 mph. En Japón ya era el día 25.
+=== cd0bf95021
+SV (3)
+=== 181c33f6c0
+Tres de tres en oportunidades de salvamento. En ese momento: 28⅓ entradas y efectividad de 1.27.
+=== 5fed0592aa
+Primera salida tras llegar a los Brewers. Sin carreras, sobre todo con sinkers.
+=== 46df65afcf
+Presenta a los tres venezolanos que ganaron el Clásico Mundial y la Serie Mundial (Chourio, Contreras y Senzatela).
+=== fcda0c6163
+MLB.com en español
+=== 63c5c8673a
+Su frase tras el cambio, “voy a un equipo que puede ganar”, y un vistazo al grupo venezolano de campeones del Clásico en los Brewers.
+=== dba0ff8fd7
+Tras un mal año, brilla como relevista. Explica los cambios en sus lanzamientos y en su uso durante el receso, con sus propias palabras.
+=== e4eeb27989
+Informa que Magallanes, el equipo de su natal Valencia, abrió conversaciones directas para que abriera al final de la temporada invernal.
+=== 823cd1de73
+“Magallanero hasta la muerte”. Una entrevista sobre su deseo de volver a lanzar en Venezuela.
+=== d07f60b329
+Tras las cirugías de rodilla y codo, pasó “su primer receso normal desde 2021”.
+=== 2913720afd
+Liga Venezolana a los 20 años: cinco entradas, una carrera y sin boletos ante el archirrival Caracas.
+=== 998367a189
+BASEBALL KING
+=== 64e8e74de7
+Los Brewers ejercen la opción del receptor titular Contreras y lo retienen por un año y 14,5 millones de dólares; Senzatela y otros dos jugadores quedan como agentes libres
+=== 8828d88210
+Informa que los Brewers declinaron su opción del club para 2027 y quedó como agente libre.
+=== b2f3087797
+De “mal contrato de 8000 millones de yenes” a su 8.ª victoria, a la par de Ohtani: tras 15 derrotas el año pasado, un regreso total que lo inscribe en la historia del club
+=== d32ebe3f25
+Dos entradas sin hits ni carreras ante los Red Sox para su 8.ª victoria como relevista, aún invicto. Sobre su regreso tras 15 derrotas el año anterior.
+=== 8ab7896ae7
+Le batean una y otra vez, pero… Una rareza al inicio de la temporada: el derecho de los Rockies, con suerte y una gran defensa detrás, logra una marca que no se veía en 103 años
+=== aafbf4b18e
+Nueve hits pero ninguna carrera en 4⅓ entradas ante los Rays. Una de las salidas que lo hicieron popular en Japón.
+=== 2f33104a08
+Yahoo! News Expert (Natsuki Une)
+=== 43d3f31212
+Dejó que 11 de 21 bateadores, más de la mitad, se embasaran, y aun así lanzó 4.1 entradas en blanco. ¿Cómo lo logró?
+=== ff6b92c56e
+Un análisis con datos de su salida “inédita en 103 años” del 30 de marzo de 2025.
+=== 1abc54db7a
+Artículo de MLB.com sobre su renovación con los Brewers por un año y 4,75 millones de dólares.
+=== 440bfeb7d1
+Algo que ni Shohei Ohtani ha logrado… una hazaña “histórica” de Senzatela y otros; un analista de EE. UU. dice que “reinan”
+=== a068438b33
+Sobre la “hazaña histórica” de ganar el Clásico Mundial y la Serie Mundial el mismo año.
+=== 0bd2dec849
+El trío venezolano de los Brewers, campeón del mundo por segunda vez este año; los primeros en ganar el Clásico y la Serie Mundial desde 2017
+=== 88f08bd03e
+Con Chourio y Contreras, su segundo título mundial del año tras el Clásico.
+=== 1bebd57d1d
+Yahoo Sports (AP)
+=== 61bf70d987
+La primera noticia de AP sobre la renovación: un año y 4,75 millones, con Tyler Black designado para asignación.
+=== b82ac2315a
+Informa la renovación y la designación para asignación de Tyler Black para abrir un lugar en el róster de 40.
+=== 1e60898f6e
+Noticia sobre la renovación.
+=== 4202728056
+Como los incentivos dependen de las aperturas, analiza si podría abrir juegos en 2027.
+=== 874dde6ac1
+BASEBALL KING (Yahoo! News)
+=== 30d39a3bdd
+Los Brewers renuevan por un año a Senzatela, clave en la Serie Mundial; récord personal de 11 victorias y 11 holds tras pasar al bullpen
+=== 8304c6227c
+Noticia de la renovación en japonés. En su primer año como relevista logró récords personales de 11 victorias y 11 holds.
+=== dcdd7b2169
+“Algún día, seguro en Japón”: por qué Senzatela está fascinado — las palabras de Tomoyuki Sugano que lo marcaron y su amistad con un importado de Orix
+=== 6d25eba8db
+Una entrevista sobre su respeto por Sugano y su sueño de jugar algún día en Japón.
+=== eef44a217d
+Un equipo pequeño le preguntó “¿quieres quedarte?”… Senzatela, tema de conversación en Japón, sobre el contrato de cinco años que firmó sin dudar y lo que siente por el club que lo formó
+=== eca45cad65
+Lo que siente por los Rockies, que lo formaron desde los 16 años, y por qué firmó cinco años sin dudarlo.
+=== c27ba4803c
+¿Su “popularidad loca” en Japón? “¡Sí, lo sé!” De 15 derrotas y 6.65 de efectividad a “otro pitcher”: el agradecimiento de Senzatela a un país lejano
+=== 21c9347ba3
+Él sabía de su popularidad en Japón. Su agradecimiento a los fans japoneses, con palabras que dice haber aprendido de Sugano.
+=== 262ed84da2
+Yahoo Sports / Purple Row
+=== d772046cb9
+7.º en el ranking de jugadores de 2026 de un sitio de fans de su exequipo, los Rockies.
+=== 84c338fde6
+Explica el plan de prepararlo como abridor en los entrenamientos de primavera y qué significan los incentivos por aperturas.
+=== d8f129c96a
+Los Brewers declinaron su opción de 14 millones para 2027 y quedó como agente libre.
+=== 3acf5c3540
+Con Chourio y Contreras ganó el Clásico Mundial y la Serie Mundial el mismo año, algo que no pasaba desde Bregman y Gregerson en 2017.
+=== 7b6f9e5c37
+Un sitio de fans de su exequipo sobre sus palabras en la conferencia previa a la Serie Mundial: “Siempre fue un sueño”.
+=== c0803ee382
+Un artículo que proponía a Senzatela, líder del equipo en bWAR, para el Juego de Estrellas (no fue elegido).
+=== 27675876fb
+Un año y 4,75 millones de dólares, más hasta 3 millones en incentivos ligados a las aperturas.
+=== 3b8672f89a
+Lee los incentivos por aperturas como señal de que podría abrir en 2027.
+=== 91244df976
+Los Brewers lo renovaron por un año (salario de 4,75 millones), su primer movimiento de agentes libres del receso. Tyler Black fue designado para asignación para abrir un lugar en el róster de 40.
+=== dcf87a0f61
+Sobre una renovación que premia su gran pitcheo hasta la Serie Mundial.
+=== a14d15cb54
+Repasa un año que pasó de 4-15 a un regreso como relevista y terminó con el título de la Serie Mundial.
+=== 9506dbc8e1
+Campeón del mundo con los Brewers.
+=== d7175276fb
+Cuatro salidas de postemporada, 4⅓ entradas en blanco. El “final perfecto”, visto desde su exequipo.
+=== 18c9ec3d1a
+Su 10.ª victoria de la temporada ante los Cubs el 2 de septiembre: diez victorias sin una sola apertura y la tercera temporada de dos dígitos de su carrera.
+=== fb8001cd98
+Un sitio de fans de los Brewers repasa sus dificultades en sus primeras salidas tras el cambio.
+=== f1dd7d3d45
+En el montículo unos 30 minutos después de llegar al estadio, debutó con los Brewers con una entrada en blanco.
+=== e074fa3ff4
+Crónica del juego con la apertura de Dustin May, adquirido al mismo tiempo, y el debut de Senzatela.
+=== 869a8803ce
+De unas terribles 15 derrotas a un regreso total y un cambio de equipo — la noticia llegó durante la práctica… el año agitado del “popular derecho”
+=== 3cd4bf9cf4
+Un artículo japonés sobre su regreso como relevista tras 15 derrotas y el cambio, incluido cómo se enteró mientras jugaba a la pelota.
+=== 3c5792583b
+MLB.com (comunicado de los Brewers)
+=== b6ea3fd0c4
+Anuncio oficial del cambio. A cambio: Juan Martínez y Mark Manfredi.
+=== c4a7cef46f
+Resumen de las incorporaciones de los Brewers en la fecha límite de cambios.
+=== 67dda947d1
+Un sitio de fans de los Rockies informa del cambio: cómo se recibió en su exequipo.
+=== bb40521976
+Un artículo que califica el cambio como un acierto para los Brewers.
+=== fa74515092
+Un artículo de pretemporada 2026 sobre su paso de la rotación al bullpen.
+=== d5e8d57d9b
+Antonio Senzatela
+=== b3d863cd0a
+Milwaukee Brewers
+=== f40a6a5738
+Lanzador (relevista)
+=== d54d12f95c
+Nombre
+=== 3d7db9ec65
+Antonio Senzatela
+=== bbb6f2f899
+En japonés se escribe センザテーラ (también センザテラ o センサテーラ)
+=== d069af77ba
+Nombre completo
+=== f4b8340399
+Milwaukee Brewers (desde agosto de 2026)
+=== cb8cebe4ed
+Renovó por un año el 25 de noviembre de 2026
+=== deff13211c
+Contrato
+=== fc3e6e876c
+2027: un año, 4,75 millones de dólares más hasta 3 millones en incentivos
+=== 1ef63bd86f
+Incentivos por aperturas (300.000 dólares a las 5 y a las 10; 600.000 a las 15, 20, 25 y 30)
+=== 1e092278c2
+Posición
+=== 354be5b997
+Número
+=== ef44eb64e1
+49 (Brewers)
+=== 02cc03dc50
+Batea/Lanza
+=== 48b06e1815
+Derecho/Derecho
+=== fa97fbbb0e
+Estatura
+=== b65fe97918
+1,85 m (6 pies 1 pulgada)
+=== ac354d7920
+Nacimiento
+=== 774ea90f3e
+21 de enero de 1995 (31 años)
+=== cd41014c34
+Lugar de origen
+=== de105a9589
+Valencia, Carabobo, Venezuela
+=== cbb40ceb03
+Firma profesional
+=== 5e89673a45
+8 de julio de 2011, con los Rockies a los 16 años
+=== eec021994c
+Debut en MLB
+=== a7a303ea70
+6 de abril de 2017 (vs. Brewers)
+=== 02313c2be6
+Colorado Rockies (2011–2026) → Milwaukee Brewers (2026–)
+=== d72aa1e685
+Lanzamientos
+=== 98ac5ccea8
+Recta de cuatro costuras (prom. unas 97 mph), cutter, sinker, cambio, curva
+=== 7b0a37b156
+Premios
+=== 78252b0033
+Lanzador del Año de la Liga de California (2015), Novato del Mes de la Liga Nacional (abril de 2017)
+=== 41005b0bb5
+Títulos
+=== efa6e11cd9
+Serie Mundial (2026, Brewers)
+=== fd805144e3
+También ganó el Clásico Mundial ese año (los primeros desde Bregman y Gregerson en 2017)
+=== 9e0346735e
+Selección
+=== a04fc8ad0a
+Venezuela (campeón del Clásico Mundial 2026)
+=== b573b3769e
+Apodo
+=== e2b3c9630d
+Por su paisano valenciano Félix Hernández, el “Rey Félix”
+=== 3e701badd7
+Derecho de Valencia, Venezuela. Un scout de los Rockies lo descubrió como tercera base a los 15 años y firmó como profesional a los 16. En las menores fue Lanzador del Año de la Liga de California en 2015, y al llegar a las Grandes Ligas en 2017 sin pasar por Triple-A fue elegido de inmediato Novato del Mes de la Liga Nacional. Durante años fue parte de la rotación de los Rockies, provocando contacto en el Coors Field, un parque que favorece a los bateadores.
+=== 0faed932e6
+Tras superar dos lesiones graves —rotura del ligamento cruzado anterior de la rodilla y la cirugía Tommy John— pasó al bullpen a finales de 2025. Una reconstrucción de su mecánica en el receso subió su recta a unas 97 mph de promedio, y con un nuevo cutter y sinker se convirtió en otro lanzador. En marzo de 2026 ganó el Clásico Mundial con Venezuela, y en agosto fue cambiado a los Brewers, el rival de su debut en las Mayores. En octubre no permitió carreras limpias en 4⅓ entradas en cuatro juegos de postemporada y ayudó al club a ganar su primera Serie Mundial. En noviembre renovó con los Brewers por un año y 4,75 millones (hasta 7,75 millones con incentivos). De pocas palabras pero muy competitivo, es un artesano del bullpen que dice simplemente que “le encanta lanzar”.
+=== 40137e0ee9
+Senzatela con los Rockies (hacia 2019)
+=== 1a3f099b93
+Retrato de Antonio Senzatela (2017, con los Rockies)
+=== 81c5b8334a
+Estadísticas al final de la temporada regular 2026 (Baseball-Reference).
+=== 57a63a7389
+Total 2026 (COL + MIL)
+=== e3b5361a48
+Rockies (antes del cambio)
+=== b672f5655c
+Brewers (después del cambio)
+=== a9a2e73688
+Cero carreras limpias en cuatro juegos de postemporada. Ayudó a los Brewers a ganar la primera Serie Mundial de su historia, y lanzará otra vez para los Brewers en 2027 (contrato de un año).
+=== 5e1e938af5
+Página del jugador en Baseball-Reference
+=== 18d1e484f6
+Página del jugador en MLB.com (estadísticas oficiales más recientes)
+=== 4965fd5b7a
+センザテーラ (@A.Senzatela)
+=== 78f2cdb9e4
+Un canal de un fan japonés de los Rockies (aclara que no tiene relación con el jugador ni con el equipo). Publica la serie “THE FEATURE PLAYER”, que repasa sus salidas una por una.
+=== 760052d9af
+MLB Park Japan / Sakai (@MLB_Park_Japan)
+=== 2b8e79f15c
+El canal de Sakai sobre temas de MLB en japonés, con muchos videos cariñosos y en tono de broma que celebran a Senzatela.
+=== 4431bd79c4
+[MLB] La primera Serie Mundial de Antonio Senzatela
+=== 603e29ee44
+Un video sobre su primera Serie Mundial, con los Brewers.
+=== ccb8bc5e72
+[MLB] Antonio Senzatela, Serie Mundial parte 2
+=== 6b86ef7a76
+El segundo video sobre sus salidas en la Serie Mundial.
+=== 2735fc5a5a
+Senzatela: video musical del doble título 2026
+=== 7f5bbd17d8
+Un video musical hecho por fans que celebra su “doblete” de 2026: el Clásico Mundial y la Serie Mundial.
+=== 79a52aac26
+[MLB] El teatro de Senzatela, sin cortes
+=== ef6fdaa339
+Su salida del 19 de junio de 2026, sin cortes.
+=== 9bac649187
+[MLB] Recopilación del misteriosamente despierto Antonio Senzatela de 2026 #rockies #mlbb
+=== 52344380ab
+Una recopilación de sus mejores momentos de 2026, el año en que “despertó” como relevista.
+=== 932798e692
+[MLB] ¿Con quién se intercambió Senzatela?
+=== 8e17018382
+Un video en broma sobre lo distinto que se vio su pitcheo en 2026 comparado con 2025.
+=== 4ad8b821b5
+[MLB] Los premios de la Liga Nacional que Senzatela podría ganar este año
+=== ff95821105
+A partir de su gran primera mitad de 2026, los títulos individuales a los que podría aspirar.
+=== bb4ed8ece8
+[MLB] Regresó otra vez este año: Antonio Senzatela, mejores lanzamientos, 20/2/2026, Rockies vs. D-backs
+=== 4ff71e5332
+Lo mejor de su primera salida de primavera 2026 (20 de febrero ante los D-backs).
+=== 718a5bfceb
+[MLB] Senzatela logra una marca que no se veía en 103 años
+=== 39bdb495cd
+Su salida del 30 de marzo de 2025: nueve hits y ninguna carrera, algo que no pasaba en 103 años.
+=== 295c8d2f81
+Senzatela: “¡Gran relevo, solo 2 carreras por dos jonrones enormes! ¡Logró todos los ponches del equipo y cumplió sin problemas en un juego perdido!” (THE FEATURE PLAYER)
+=== cb9e63f0cf
+Una serie que repasa sus relevos con títulos irónicos.
+=== 576f39745a
+Senzatela: “¡0.2 entradas y 8 carreras, un pitcheo que encendió a su propia ofensiva! ¡Provocó una remontada dramática!” (THE FEATURE PLAYER)
+=== 8be09dcb1a
+Un episodio de la serie que da un título deliberadamente optimista a una mala salida.
+=== e08d85f91a
+Senzatela: “¡Listo para el Clásico! ¡Gran relevo, 3 entradas en blanco con 4 ponches!” (THE FEATURE PLAYER)
+=== 879c6b2891
+Una salida antes del Clásico: tres entradas en blanco de relevo largo con cuatro ponches.
+=== ea58517d66
+Senzatela: “¡Relevo perfecto para la victoria! ¡8.ª victoria invicto, listo para su primer Juego de Estrellas y para bajar de la montaña!” (THE FEATURE PLAYER)
+=== 211fd8ef82
+La salida en la que logró su 8.ª victoria como relevista, todavía invicto.
+=== f1dca5d1f7
+Senzatela: “¡Relevo perfecto que no le dio impulso al rival! ¡Provocó la remontada del equipo!” (THE FEATURE PLAYER)
+=== 0c7fbfe5ac
+Un gran relevo que llevó a una remontada.
+=== 4444a751a9
+Senzatela: “¡Su salida más larga del año: 7 entradas, 6 hits, 3 carreras! ¡4.ª victoria, igualando a P. Skenes!” (THE FEATURE PLAYER)
+=== caf3f287f1
+Una apertura de su etapa en la rotación: siete entradas de esfuerzo.
+=== f44169a299
+Senzatela: “¡Solo 7 corredores permitidos! ¡Unas dominantes 5 entradas, 1 carrera y 0 ponches para su 2.ª victoria, empatado en el liderato del equipo!” (THE FEATURE PLAYER)
+=== 0d041836b2
+Una apertura típica de Senzatela, provocando contacto.
+=== 6148c96edc
+Antonio Senzatela, misteriosamente popular en ciertos círculos: recopilación de ponches de 2025
+=== a3c73b5e0e
+Una recopilación de sus ponches de la temporada 2025.
+=== 2616148e8f
+Gracias, Antonio Senzatela: video musical de sus años con los Rockies
+=== 411b76d8be
+Un video musical hecho por fans que repasa sus más de nueve años con los Rockies.
+=== 4a4c218334
+[Canción no oficial del Clásico n.º 2] Senzatela
+=== e3cb3e4e77
+El episodio de Senzatela de una serie de canciones no oficiales del Clásico.
+=== dec9738477
+[Parodia musical de MLB] Senzatela
+=== b2fd7bf897
+Una canción paródica sobre Senzatela.
+=== 051efd23d4
+[Parodia musical de MLB] Senzatela (“Senzatera”)
+=== 56ddfa4bdf
+Debut en MLB: 5 entradas en blanco y 6 ponches
+=== 198b428951
+Su debut en Milwaukee: cinco entradas sin carreras y seis ponches.
+=== f9566788a8
+Primera victoria en MLB
+=== 698839ff57
+Su primera victoria: siete entradas y dos carreras ante los Padres en el Coors Field.
+=== 8a45ab30ff
+Recordando a su madre en el campo
+=== adf23960ce
+Un video oficial de MLB sobre lo que siente por su madre, fallecida el año anterior (en inglés).
+=== b73571ba01
+Primer hit en MLB
+=== bbb4dbc8a3
+Su primer hit en las Mayores, ante los Padres.
+=== d68f8fac5c
+Primeras carreras impulsadas en MLB (dos)
+=== e4605af7df
+Un hit oportuno ante los Reds para sus dos primeras impulsadas.
+=== 68e8154794
+Ocho entradas en blanco ante los Cardinals
+=== 587fc31522
+Una joya en su año de novato: ocho entradas sin carreras.
+=== b255b70595
+Lanzando y bateando en una victoria 1-0
+=== a73df7a464
+Ante los Marlins lanzó en blanco e impulsó la carrera de la victoria con un doble.
+=== bb05b3b40e
+Siete entradas y una carrera en la pelea de septiembre
+=== 4ec7c901df
+Una gran apertura ante los D-backs en septiembre de 2018, con un lugar en postemporada en juego.
+=== c8d12410cd
+Conferencia antes de su primera apertura de postemporada
+=== 4b8cbde25e
+Con el mánager Bud Black, antes de su apertura en la NLDS de 2018 (contra los Brewers). En inglés.
+=== ec5f012b01
+Lo mejor del juego ante los Cardinals
+=== e7753d51c5
+Seis entradas, una carrera y cinco ponches para la victoria. Lo mejor de todo el juego.
+=== 144c5d5aa6
+Senzatela al bate: sencillo de dos carreras para empatar
+=== eaff5a9cc0
+En la 4.ª ante los Mets, un hit de dos carreras que empató el juego y cortó una racha de 0 de 37.
+=== c1a69c29f5
+Su 11.ª victoria de 2019
+=== c2fccc18a2
+Seis entradas, dos carreras y seis ponches ante los Brewers para su 11.ª victoria del año.
+=== 20c4c6d32e
+Siete entradas en blanco ante los Padres
+=== 7f5780a737
+En la temporada corta de 2020, una apertura en la que dejó en blanco a los Padres por siete entradas.
+=== 25603dd03c
+Entrevista tras su juego completo
+=== 8cd4f02f35
+Tras su victoria en juego completo, Senzatela habla de cómo se sintió en el montículo (en inglés).
+=== b54ce91d42
+Primera victoria en juego completo: lo mejor del juego
+=== 395d6c6760
+Nueve entradas y una carrera ante los Athletics para la primera victoria en juego completo de su carrera.
+=== ff0429aa66
+Lo mejor del juego ante los Dodgers
+=== 50e092793a
+En la apertura siguiente a su juego completo, una victoria sobre los poderosos Dodgers.
+=== 4e8915aba2
+Ocho entradas en blanco en el Coors Field
+=== 2bc8adeaf4
+Cuatro hits, dos boletos y ocho entradas sin carreras ante los D-backs.
+=== 9bfb262cdd
+Siete entradas, dos hits y ninguna carrera ante los Dodgers
+=== 559d8af5ac
+Limitó a dos hits a la poderosa ofensiva de los Dodgers.
+=== 4861568d95
+El hit 3000 de Miguel Cabrera
+=== c334c42de8
+El momento en que Cabrera (Tigers) se convirtió en el 33.º jugador con 3000 hits. El lanzador era Senzatela.
+=== 5f6e1c0599
+Una salida tras volver de la cirugía Tommy John
+=== f1ec74f0f7
+Su salida de septiembre de 2024 ante los Dodgers tras volver de la cirugía Tommy John, con datos de pitcheo en pantalla.
+=== e6264883f2
+500 ponches en su carrera
+=== fa752ea658
+En la 5.ª ante los Brewers, ponche sin tirarle a Hoskins para su ponche n.º 500.
+=== 8091aeebf8
+Primer salvamento en MLB
+=== df0433745e
+En 2026, ya como relevista, lanzó 2⅔ entradas ante los Astros para el primer salvamento de su carrera. El último out.
+=== d3b878450f
+Un tiro en salto a la defensiva
+=== 867d1d26c3
+Un momento destacado de su defensa como lanzador.
+=== 9d0ed6e07d
+La primera temporada de 100 victorias de los Brewers
+=== 25c998bb05
+Senzatela se encargó él mismo del último out para la victoria n.º 100, algo inédito en la historia del club.
+=== ae9f5d4e1d
+Juego 3 de la Serie Mundial: ponche a DeLuca
+=== f64a1fa98c
+Cerrando la baja de la 8.ª con un ponche.
+=== e1e632a31f
+Juego 4 de la Serie Mundial: llevando el juego a la 12.ª
+=== 8cce5f386c
+Dominó a Aranda para llevar el Juego 4 a la 12.ª entrada.
+=== 5b48d3665f
+Clásico Mundial 2026: Venezuela, campeón
+=== 20b9fc0641
+Venezuela, con Senzatela en el róster, gana el título mundial. Los últimos tres outs de la final.
+=== 36f3dc3eb8
+Lo mejor del Juego 1 de la NLDS
+=== 68d8b3f11a
+El juego de su primera salida de postemporada con los Brewers.
+=== 0ad40a7ba1
+Lo mejor del Juego 4 de la Serie Mundial
+=== 54bce4b198
+El juego en que Senzatela sacó los outs para llevarlo a la 12.ª (los Rays ganaron en el último turno).
+=== a5abd3ee9e
+Los Brewers ganan la Serie Mundial
+=== 20b33eeee8
+Juego 5: el último out que aseguró el primer título de Serie Mundial en la historia del club.

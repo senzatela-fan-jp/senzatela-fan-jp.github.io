@@ -1,0 +1,149 @@
+# 英語：年度別成績（stats.html）とシーズン別ページ（season-*.html）の定型でない文
+=== 8f4e19c85a
+Stats by year | Senzatela Fan Site (unofficial)
+=== 6fd6fc1c2a
+Stats by year
+=== a1bafcfa17
+His MLB and minor league stats by year. On phones, swipe the tables sideways (the year and team columns stay in place).
+=== ef9873edb8
+Season pages
+=== 2bdde90c56
+Pick a year to open a page with every appearance, monthly splits, pitch data and advanced metrics for that season.
+=== aa37bbeafb
+Major leagues
+=== 5408a70dd7
+W
+=== dfc2567e32
+L
+=== c282663c04
+2026 total
+=== 617d56354c
+{t1}2 teams{/t1}
+=== ba37c781a1
+Career (10 yrs)
+=== 1f293c4f24
+For 2026, the table shows each team separately (COL = Rockies, MIL = Brewers) and the combined total (2026 total). Career totals are through the end of the 2026 season. Source: [^1]{t1/}Abbreviations: WHIP = walks plus hits per inning pitched; K/9 = strikeouts per nine innings; K/BB = strikeouts divided by walks.
+=== 93256468f3
+MLB ERA by year
+=== 3dea96de12
+Shorter bars are better (the axis runs from 0 to 8.00). Red marks 2020, his best ERA, and 2026, his second best (both teams combined, after the move to relief). 2023 and 2024 were seasons with few appearances.
+=== 0c0c036150
+Minor leagues
+=== e81c9dc27e
+Year-by-year stats from MLB’s official records (MLB Stats API)[^5]. For how he was rated at the time and where he ranked in his league, we referred to Purple Row[^2], the club’s announcement[^3] and BR Bullpen[^4], among others. In 2013 he pitched for two teams: the Dominican Summer League (DSL) club and Tri-City.
+=== 62abc551ce
+Before reaching the majors (2012–2016)
+=== 09be00aed2
+Team (level)
+=== 2ed23d6f4f
+DSL Rockies (Rookie)
+=== 9ba758f073
+Tri-City (A-)
+=== 073a5b8b8c
+Asheville (A)
+=== 01844f57d3
+Modesto (A+)
+=== 8d18fa9ccb
+Hartford (AA)
+=== d77e3a8d9d
+From 2012 to 2016 he went 41-19 in all. Note 2: some sources list his 2014 innings as 144⅓ and his ERA as 3.12. Note 3: his 2015 ERA of 2.51 led the California League[^3].
+=== 1bb8e522af
+Minor league outings after reaching the majors (tune-ups and rehab)
+=== 58943ddcb5
+Albuquerque (AAA)
+=== 6ae8b0ec47
+ACL Rockies (Rookie)
+=== 5783967b40
+Spokane (A+)
+=== a76989c618
+From 2017 to 2019 these were mostly tune-up outings; from 2021 on, mostly injury rehab.
+=== 39c0fc9430
+Venezuelan Winter League (LVBP)
+=== a61fb186b9
+Magallanes
+=== 5d02f74408
+His only season (2015-16) with Navegantes del Magallanes of his hometown, Valencia[^6].
+=== 5f6fc1893c
+Numbers may differ from the official records. For the latest, check Baseball-Reference[^1].
+=== f855d157af
+For how his pitching changed, see {t1}Pitching style{/t1}; for his story, see the {t2}Biography{/t2}.
+=== 19f605a162
+{t1}※3{/t1}{t2}{t3}Rockies announcement{/t3}{t4}mlb.com/press-release/rockies-name-winners-of-2015-minor-league-player-development-awards-169643254{/t4}{/t2}
+=== 7b5f7c40d4
+{t1}※5{/t1}{t2}{t3}MLB Stats API (minor league and winter league stats by year){/t3}{t4}statsapi.mlb.com/api/v1/people/622608/stats{/t4}{/t2}
+=== 0140f8377b
+{t1}※6{/t1}{t2}{t3}El Emergente (March 2025, Spanish){/t3}{t4}elemergente.com/2025/03/antonio-senzatela-se-alista-en-el-magallanes-soy-magallanero-muerte.html{/t4}{/t2}
+=== e1e0ea98b9
+Antonio Senzatela’s year-by-year MLB and minor league stats (unofficial fan site).
+=== 9d26e4a053
+ERA by year: 2017 4.68, 2018 4.38, 2019 6.71, 2020 3.44, 2021 4.42, 2022 5.07, 2023 4.70, 2024 6.57, 2025 6.65, 2026 4.05
+=== 2d98a613d0
+{t1}Stats by year{/t1}{t2}{t3}{t4}2017{/t4}{/t3}{t5}{t6}2018{/t6}{/t5}{t7}{t8}2019{/t8}{/t7}{t9}{t10}2020{/t10}{/t9}{t11}{t12}2021{/t12}{/t11}{t13}{t14}2022{/t14}{/t13}{t15}{t16}2023{/t16}{/t15}{t17}{t18}2024{/t18}{/t17}{t19}{t20}2025{/t20}{/t19}{t21}{t22}2026{/t22}{/t21}{/t2}
+=== 7ec48b92e5
+The year in brief
+=== 1f51ba6fef
+Longest outing
+=== 0a0dd0a84f
+Most strikeouts
+=== 72edd89528
+Scoreless outings
+=== e95977fc9f
+Quality starts
+=== 1ccb015248
+His year and his pitching
+=== cb1ec77eca
+In date order, oldest first. “@” marks road games; ERA is his season ERA after each game.[^1]
+=== d2aee2e6d7
+Date
+=== a12f52f255
+Opp.
+=== adc81b8761
+GS/RP
+=== a77c4c0857
+Result
+=== 8b8a8bb611
+Dec.
+=== 68305d8466
+H
+=== c89cada736
+R
+=== 44af8b013b
+ER
+=== 6f32b52ce4
+HR
+=== a22902990e
+BB
+=== c11c41c4af
+RP
+=== b02a38f72c
+By month
+=== 1e4674c6f5
+Pitch data
+=== f949586573
+Advanced metrics and pitch outcomes
+=== 835febbab8
+Strike %
+=== dbae0c4006
+First-pitch strike %
+=== f888826441
+Chase %
+=== 9da9c3b49f
+FIP, xERA, ERA+ and bWAR: Baseball-Reference / Baseball Savant. xFIP, fWAR, Stuff+ and Location+: FanGraphs. DRA- and WARP: Baseball Prospectus (for DRA-, 100 is average and lower is better). Strike % and similar rates are calculated from Statcast pitch-by-pitch data.[^4][^2][^3][^5]
+=== 1701c820a2
+Choose a season
+=== 593c55136d
+Series
+=== 45f8cfc27e
+A season of few appearances, his comeback year from injury.
+=== 3d3343d9f3
+Rockies: 34 games, 9-2, 3 saves, 3.61 ERA / Brewers: 23 games, 2-3, 1 save, 5.14 ERA
+=== abc2eb860b
+Outings with the Brewers start here
+=== 529ee89d40
+Round
+=== 77522b999a
+Exhibition (not an official game)
+=== 612166823f
+Pool play
+=== c432fb3cc2
+Not included in his season stats. The tournament is covered on the {t1}Biography page{/t1}.[^6]

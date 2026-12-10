@@ -1,0 +1,2656 @@
+=== 7ef286c3ff
+# biography.html
+経歴｜センザテーラ応援サイト（非公式）
+
+=== ecfa79a3ed
+# biography.html
+※このサイトは非公式ファンサイトで、球団・MLBとは無関係です。
+
+=== 6daea4d12e
+# biography.html
+三塁手だった少年が、100勝球団のブルペンに立つまで
+
+=== d08e1495f7
+# biography.html
+アントニオ・センザテーラ投手は{t1}1995年1月21日、ベネズエラ・バレンシア生まれ{/t1}の右腕で、{t2}2011年7月8日に16歳でコロラド・ロッキーズと契約{/t2}し、15年間ロッキーズ組織一筋で過ごしたあと、{t3}2026年8月3日のトレードでミルウォーキー・ブルワーズへ移籍{/t3}しました[^1][^2][^3]。マイナーでは2015年にカリフォルニアリーグ最優秀投手、メジャーでは2017年4月にナ・リーグ月間最優秀新人を受賞しています。その後は「三振を取らずゴロを打たせる先発」として長くローテーションを支えました。ところが2022年に膝の前十字靱帯断裂、2023年にトミー・ジョン手術と大けがが続き、復帰した2025年は先発として大きく苦しみます。転機はシーズン終盤の2025年8月のリリーフ転向でした。翌2026年は球速が平均約97マイルまで上がり、球種構成も作り直して、別人のような救援投手に生まれ変わっています。同じ2026年3月には、ベネズエラ代表の一員としてWBC優勝も経験しました。
+
+=== e296af140f
+# biography.html
+{t1}{t2}人柄と素顔（別ページ）{/t2}呼び名、母への思い、信仰、仲間との絆、日本のファンへの言葉 →{/t1}{t3}{t4}故郷とゆかりの地{/t4}バレンシアからミルウォーキーまで、土地ごとの物語 →{/t3}
+
+=== ce78ea2b43
+# biography.html
+{t1}1995〜2011年 ベネズエラ時代と契約{/t1}
+
+=== 268367996f
+# biography.html
+{t1}2012〜2016年 マイナー時代{/t1}
+
+=== 43516642c7
+# biography.html
+{t1}2017〜2022年 メジャー各年{/t1}
+
+=== 29d17a3a46
+# biography.html
+{t1}2022〜2025年 大けがと復活{/t1}
+
+=== 78cb8120c7
+# biography.html
+{t1}2025〜2026年 リリーフ転向と投球の変化{/t1}
+
+=== be58d21dfb
+# biography.html
+{t1}2026年8月〜 ブルワーズ移籍・世界一・再契約{/t1}
+
+=== 00d05a93f7
+# biography.html
+{t1}2026年3月 WBC2026{/t1}
+
+=== 0da7d6c9de
+# biography.html
+1995〜2011
+
+=== 83340d7750
+# biography.html
+ベネズエラ時代と契約：15歳の「ひょろっとした三塁手」をスカウトが見初めた
+
+=== 22da32c96e
+# biography.html
+{t1}バレンシア（ベネズエラ・カラボボ州）：センザテーラ投手の生まれ故郷{/t1}{t2}Photo: {t3}Ricardo Juliao{/t3} / {t4}CC BY-SA 3.0{/t4}（{t5}Wikimedia Commons{/t5}）{/t2}
+
+=== 9415d031de
+# biography.html
+1995年1月21日
+
+=== 60f4c0f5a0
+# biography.html
+ベネズエラ・バレンシアで誕生
+
+=== e6818594c5
+# biography.html
+センザテーラ投手は1995年1月21日、ベネズエラ北部カラボボ州の都市バレンシアで生まれました[^1][^4]。バレンシアは、フェリックス・ヘルナンデス投手やサルバドール・ペレス捕手の出身地でもあります[^4]。
+
+=== 1ec3715f9c
+# biography.html
+15歳
+
+=== d90640ccf3
+# biography.html
+トライアウトのキャンプでスカウトの目に留まる
+
+=== 0a71da3bf0
+# biography.html
+少年時代の記録は多くありません。デンバー・ポスト紙（2018年）によると、ロッキーズの国際スカウト部門を長く率いたロランド・フェルナンデス氏が初めて彼を見たのはトライアウトのキャンプでした。当時の彼は{t1}15歳、バレンシアで三塁を守る痩せた少年{/t1}で、すでに他のプロ球団も関心を示していたといいます。同じ記事でフェルナンデス氏は、練習を見てスカウトの報告も聞いたうえで母親に会い、「契約できるかは分からないが全力を尽くす」と伝えたと振り返っています。センザテーラ投手自身も、フェルナンデス氏について「15歳のときにキャンプで会ったころと何も変わらない人」と語り、自分の成長は同氏と球団の育成スタッフのおかげだと感謝しています[^5]。三塁手からいつ投手に転向したのかを具体的に説明した資料は見つかりませんでした。
+
+=== 100cc17d21
+# biography.html
+MLB.com（2017年）によると、少年時代にいちばん好きだった投手は同郷のフェリックス・ヘルナンデスでした。2017年5月に初めて本人と対面したときは「夢のようだった」と喜んだそうです。ロッキーズのチームメートは「キング・フェリックス」にちなんで、彼を{t1}「リトル・プリンス」{/t1}と呼んだと伝えられています[^6]。
+
+=== 0a784bb21d
+# biography.html
+2011年7月8日
+
+=== 3ff96a7793
+# biography.html
+16歳でロッキーズと契約
+
+=== 4e2241662c
+# biography.html
+{t1}2011年7月8日、16歳でロッキーズと国際フリーエージェントとして契約{/t1}しました[^2][^1][^7][^8]。デンバー・ポストは、同じフェルナンデス氏の育成網から出た中南米出身選手として、ウバルド・ヒメネス、ホルリス・チャシン、カルロス・エステベスらと並べて彼の名を挙げています[^5]。
+
+=== 0224ee4312
+# biography.html
+2012〜2016
+
+=== 7711aa2d33
+# biography.html
+マイナー時代：ルーキー級からの4年間で通算防御率2点台
+
+=== d65a1fe239
+# biography.html
+{t1}マコーミック・フィールド：2014年に所属したA級アッシュビル・ツーリスツの本拠地{/t1}{t2}Photo: パブリックドメイン（{t3}Wikimedia Commons{/t3}）{/t2}
+
+=== fed21556d7
+# biography.html
+2012〜2014年
+
+=== c1d85e4428
+# biography.html
+ドミニカのサマーリーグからサウスアトランティックリーグへ
+
+=== c36557c5d9
+# biography.html
+プロ初年度の{t1}2012年はドミニカン・サマーリーグ（DSL）のロッキーズ{/t1}でデビューしました[^2][^1]。Purple Rowによると、この年は62回2/3を投げて防御率0.72でした[^9]。{t2}2013年はDSLから米国に渡り、ショートシーズンA級ノースウェストリーグのトライシティ・ダストデビルズで8試合に先発し、防御率3.83{/t2}を記録しています[^9][^8]。
+
+=== f689b6dc7f
+# biography.html
+{t1}2014年は19歳でA級アッシュビル・ツーリスツに所属し、15勝2敗{/t1}の成績を残しました[^2][^8][^1]。防御率は資料によって3.12と3.11に分かれます。MLB公式の記録によると、26試合に先発して144回2/3を投げています[^8]。Purple Rowによると、7月にはリーグの月間最優秀投手に選ばれています。Wikipediaによると、この年アッシュビルはリーグ優勝を果たしました[^1]。チームメートからは「センゼ」と呼ばれていたとPurple Rowは伝えています[^9]。
+
+=== d64ab0d696
+# biography.html
+ブレイクの年：カリフォルニアリーグ最優秀投手
+
+=== 1071373e4a
+# biography.html
+{t1}2015年は20歳でハイA級モデスト・ナッツに所属し、9勝9敗、防御率2.51でリーグの防御率1位、154回を投げて143奪三振{/t1}を記録しました[^10][^2][^11]。球団は、この防御率を「カリフォルニアリーグで10年以上なかった好成績」と紹介しています。Baseball Americaによると、防御率に加えてWHIPと被打率（.229）でもリーグ1位でした。奪三振率（9イニングあたりの三振数）は前年の5.5から約8.4へ上がっています[^8]。
+
+=== b679b7b955
+# biography.html
+この年、{t1}カリフォルニアリーグ最優秀投手{/t1}に選ばれました[^10][^2]。球団発表によると、さらに球団のマイナー年間最優秀選手賞（ダグ・ミリオン賞）、リーグのオールスター（前半・後半）、Baseball Americaのハイ・クラスA オールスターにも選ばれています。2015年までのプロ4年間の通算は{t2}37勝18敗、防御率2.49{/t2}でした[^10][^11]。
+
+=== a6ca65aea5
+# biography.html
+この活躍を受けて、{t1}2015年11月20日、ルール5ドラフトで他球団に取られないよう、トレバー・ストーリーらとともに40人枠に登録{/t1}されました[^12][^1]。El Emergenteによると、同じオフに地元バレンシアを本拠地とするベネズエラ冬季リーグのナベガンテス・デル・マガジャネスで投げ、22回1/3を投げて1勝0敗、防御率2.82を記録しています。2025年のインタビューでは、マガジャネスへの愛着と「また投げたい」という気持ちを語っています[^13]。2025年12月には、マガジャネスが彼をシーズン終盤の先発陣に加えようと直接交渉に入ったと報じられました（実際に登板したかは確認できていません）[^81]。
+
+=== a85850bfc0
+# biography.html
+LVBP（ベネズエラ・ウィンターリーグ）の公式サイトによると、この冬には{t1}宿敵レオネス・デル・カラカスとの「カラカス対マガジャネス」戦に初めて先発し、5回を被安打5、1失点、3奪三振、無四球{/t1}に抑えました。球数71のうちストライクが49球で、この時点で4試合・17回1/3を投げてまだ四球がありませんでした。本人は「カラカス対マガジャネス戦で投げるのは夢でした。観客が叫ぶあの雰囲気の中にいられたのは信じられない。忘れられません」と話し、カルロス・ガルシア監督も「速球と変化球をうまく組み合わせた。この経験が投手としての成長につながる」とたたえています[^102]。
+
+=== 5156418916
+# biography.html
+当時の評価で目立つのは速球の制球です。MLB.comは、角度のある速球のコントロールを「球団のマイナーで随一」と評しました[^14]。Baseball Americaによると、モデスト時代の投手コーチは彼を「サイレント・アサシン（物静かな暗殺者）」と呼び、勝負を好む性格だと話しています[^11]。一方で、Rox Pileは「多くの人からトップ有望株とは見られていなかった」と書き、変化球と耐久性への不安からリリーフ向きと見る声もあったと伝えています[^15]。
+
+=== 78f3dfd8bf
+# biography.html
+肩の故障と、母との別れ
+
+=== 9cf9488f3f
+# biography.html
+{t1}2016年はダブルA級ハートフォード・ヤードゴーツに所属しましたが、右肩の故障を繰り返し、先発は7試合にとどまりました{/t1}。6月以降は登板していません[^7][^8][^15]。Baseball Americaによると、手術は必要ない症状でした。BR Bullpenによると、成績は4勝1敗、防御率1.82です。
+
+=== ad19ff328b
+# biography.html
+この年の夏、{t1}お母さまががんで亡くなりました{/t1}[^16][^17][^18]。MLB.comによると、この年の登板が少なかったのは肩の故障に加えて、お母さまのそばで過ごす時間をとったためでもありました。結局、彼は3Aを経験しないまま、2Aから直接メジャーに上がることになります[^2]。
+
+=== 7a303c62aa
+# biography.html
+2017〜2022
+
+=== a5fecf5db4
+# biography.html
+メジャー各年：月間最優秀新人から、ゴロを打たせる先発へ
+
+=== 75fe9dc970
+# biography.html
+メジャー年度別成績
+
+=== 65a158e15e
+# biography.html
+所属
+
+=== 0c8bd857e4
+# biography.html
+勝敗
+
+=== 01b782c61d
+# biography.html
+防御率
+
+=== b8227b5b11
+# biography.html
+登板
+
+=== efa430d2ee
+# biography.html
+先発
+
+=== 856660dfa7
+# biography.html
+投球回
+
+=== 59154fddbe
+# biography.html
+奪三振
+
+=== f0b6b40f8c
+# biography.html
+出典：[^22]{t1/}注：数字は公式記録と異なる場合があります。通算成績・マイナー成績は{t2}年度別成績{/t2}、投球内容の変化は{t3}投球スタイル{/t3}のページへ。
+
+=== c4fd9d98be
+# biography.html
+デビュー戦の相手はブルワーズ
+
+=== f57cb7bb51
+# biography.html
+{t1}2017年4月27日、メジャー1年目のセンザテーラ投手{/t1}{t2}Photo: {t3}Jeff Warrington{/t3} / {t4}CC BY 2.0{/t4}（{t5}Wikimedia Commons{/t5}）{/t2}
+
+=== dc52cd65fb
+# biography.html
+{t1}ミラー・パーク（現アメリカンファミリー・フィールド）：2017年4月6日、メジャーデビュー戦の球場{/t1}{t2}Photo: {t3}Carol H. Highsmith{/t3} / パブリックドメイン（{t4}Wikimedia Commons{/t4}）{/t2}
+
+=== 02468a6ace
+# biography.html
+{t1}メジャーデビューは2017年4月6日、ミルウォーキーでのブルワーズ戦{/t1}でした[^1][^2][^19]。9年後に自分が移籍する球団が、最初の対戦相手だったことになります。この日、彼は亡き母を想って{t2}金色のロザリオ{/t2}を身につけていました[^19][^16]。Fox News（MLB.comの記事を引用）によると、初勝利は4月11日のパドレス戦で、7回2失点でした[^17]。
+
+=== f431d14be2
+# biography.html
+4月は5試合に先発して3勝1敗、防御率2.81の成績で、{t1}ナ・リーグ月間最優秀新人{/t1}に選ばれました。同じ月のア・リーグの受賞者はアーロン・ジャッジです[^20][^21]。MLB.comによると、デビューから5試合で3勝以上かつ防御率2点台を記録したのは、球団史上で彼とカイル・フリーランドの2人だけでした。シーズンは{t2}10勝5敗{/t2}で終えています。前年の故障で投球回が少なかったため、後半はイニング数を抑える目的でリリーフに回りました[^1]。
+
+=== 1d90689579
+# biography.html
+リリーフと先発を行き来しながらカーブを習得
+
+=== 8fbb74e5a4
+# biography.html
+2018年はリリーフで開幕し、10試合に登板したあと3Aアルバカーキへ降格しました。7月にはマメで故障者リスト入りし、シーズンは6勝6敗、防御率4.38（23試合、うち先発13試合）でした[^1][^22]。Purple Rowによると、シーズン終盤の3先発ではカーブとチェンジアップの割合を大きく増やしていました。この年のカーブの被xwOBAは.131という非常に優秀な数字だったといいます[^23]。
+
+=== bd1e8d3b11
+# biography.html
+ロッキーズはワイルドカードゲームを勝ち抜き、{t1}10月4日のブルワーズとの地区シリーズ第1戦（ミラー・パーク）で、彼が先発を任されました{/t1}。キャリア初のポストシーズン登板です[^84]。NBC Sportsによると、5回を投げて被安打3、与四球2、奪三振1、73球で降板しました。試合は延長10回、ブルワーズがマイク・ムスタカス選手のサヨナラ打で3-2と勝っています[^82][^83]。次にポストシーズンのマウンドに立つのは、8年後の2026年、今度はブルワーズの一員としてでした。
+
+=== d41bf09b62
+# biography.html
+2019〜2021年
+
+=== 6f84489db8
+# biography.html
+ローテーションの柱として
+
+=== b72142ea08
+# biography.html
+{t1}ロッキーズ時代（2019年ごろ）のセンザテーラ投手{/t1}{t2}Photo: {t3}Ian D'Andrea{/t3} / {t4}CC BY-SA 2.0{/t4}（{t5}Wikimedia Commons{/t5}）{/t2}
+
+=== 7058863e6f
+# biography.html
+{t1}クアーズ・フィールド：ロッキーズ時代の本拠地{/t1}{t2}Photo: {t3}Thelastcanadian{/t3} / {t4}CC BY-SA 4.0{/t4}（{t5}Wikimedia Commons{/t5}）{/t2}
+
+=== ffd22a9af7
+# biography.html
+2019年はローテーションに定着して25試合に先発しましたが、防御率は6.71と苦しみました[^22]。
+
+=== f69cc498ed
+# biography.html
+その反省から、2020年の春季キャンプ前に{t1}体重を約15ポンド（約7kg）落としました{/t1}。動きの良さと長く現役を続けることを意識した取り組みで、本人は「アスリートとして体を扱う必要がある」と話しています[^24][^25]。その結果、60試合制の{t2}2020年は12試合に先発して5勝3敗、防御率3.44{/t2}と、先発投手としてのキャリア最高のシーズンになりました。{t3}9月15日のアスレチックス戦（クアーズ・フィールド）では、109球6安打1失点でキャリア初の完投勝利{/t3}を挙げています。これはロッキーズにとってこのシーズン初の完投でした[^26][^27][^28]。MLB.comによると、8回にバド・ブラック監督が様子を見に来たとき、彼は「大丈夫、最後まで投げさせて」と続投を願い出たそうです。
+
+=== b8d2626f0a
+# biography.html
+2021年1月12日には、初めての年俸調停の権利を得たうえで、{t1}調停を避けて1年300万ドルで合意{/t1}しました。前年2020年の年俸は57万3500ドルで、短縮シーズンのため実際の支払いは約21万ドルでした[^92][^93]。
+
+=== bef2ac2900
+# biography.html
+2021年は{t1}先発28試合、156回2/3、105奪三振で、いずれもキャリア最多{/t1}となりました。ただし成績は4勝10敗、防御率4.42です[^22]。
+
+=== 1ded7203db
+# biography.html
+このシーズン終盤の{t1}2021年10月、ロッキーズと2022〜26年の5年総額5050万ドルの延長契約{/t1}を結びました。年俸は2022・23年が各725万ドル、2024〜26年が各1200万ドルで、2027年は1400万ドルの球団オプション（バイアウトなし）が付いていました。2022・23年はそれぞれ200イニングに届けば100万ドルずつ上乗せされる条項もありました[^64][^65]。契約前の時点では、あと2年の年俸調停を経て2023年オフにFAとなる見込みでした[^65]。
+
+=== f003859800
+# biography.html
+この時期の彼は、典型的な「打たせて取る」投手でした。FanGraphs（2026年）によると、キャリア通算の奪三振率は14.9%で、200イニング以上投げた現役投手の中で2番目に低い数字です。弱い打球とゴロで勝負するスタイルだと分析されています[^29]。
+
+=== d7b1afbf60
+# biography.html
+2022年4月23日
+
+=== 7868b8661a
+# biography.html
+同郷の大打者の3000本安打の相手に
+
+=== 379b12852c
+# biography.html
+{t1}コメリカ・パーク（デトロイト）：2022年4月23日、ミゲル・カブレラの通算3000本安打の試合の球場{/t1}{t2}Photo: {t3}MJCdetroit{/t3} / {t4}CC BY-SA 3.0{/t4}（{t5}Wikimedia Commons{/t5}）{/t2}
+
+=== 7fb4dcae21
+# biography.html
+{t1}2022年4月23日、デトロイトでの試合で、同じベネズエラ出身のミゲル・カブレラに通算3000本目の安打（右前打）を許しました{/t1}[^30][^31]。歴史的な一打の相手として、彼の名前も記録に残ることになりました。
+
+=== 58f8fc7bcd
+# biography.html
+2022〜2025
+
+=== 98fe639eca
+# biography.html
+大けがと復活：前十字靱帯断裂とトミー・ジョン手術を乗り越えて
+
+=== 7d5b1d5cdc
+# biography.html
+2022年8月
+
+=== 81de8217fa
+# biography.html
+膝の前十字靱帯を断裂
+
+=== 5e4ad4c2f8
+# biography.html
+2022年8月、{t1}膝の前十字靱帯を断裂{/t1}しました[^1][^32]。Wikipediaによると、8月18日のカージナルス戦で負傷し、そのままシーズンを終えています。このシーズンは3勝7敗、防御率5.07でした。
+
+=== c90276cec2
+# biography.html
+2023〜2024年
+
+=== 9e087943b6
+# biography.html
+トミー・ジョン手術
+
+=== 6df913fc08
+# biography.html
+膝の手術から戻った2023年は、5月の復帰から間もなく{t1}肘の内側側副靱帯を痛めてトミー・ジョン手術{/t1}を受けました[^1][^33]。Wikipediaによると、手術日は7月14日です（AP通信の配信記事は7月26日としていて、資料によって日付が異なります）。AP通信によると、2023年の先発は5月5日と10日の2試合だけでした。2023年と2024年の2年間で、メジャーでの先発はわずか5試合でした。
+
+=== 99f603a339
+# biography.html
+AP通信によると、マイナーで5試合のリハビリ登板をこなしたあと、{t1}2024年9月16日のダイヤモンドバックス戦で約16か月ぶりにメジャーで先発{/t1}しました。3回あまりを投げて被安打4、2失点で、試合はロッキーズが3-2で勝っています[^85]。
+
+=== 22f6e6dbf9
+# biography.html
+先発として苦しんだシーズン
+
+=== a1a7ecb559
+# biography.html
+ようやく万全の状態で迎えた2025年でしたが、先発投手としては非常に厳しいシーズンになりました。{t1}先発での防御率は7.42で、15敗はメジャー最多{/t1}でした[^34][^33]。リリーフでの登板も含めたシーズン全体の成績は4勝15敗、防御率6.65です[^22]。MLB.comは、不振の原因として、トミー・ジョン手術明けの実戦感覚の鈍りと、右手中指のマメを挙げています。本人はのちにMLB.comスペイン語版で、「4年ぶりに完全に健康な1年だった」と前向きにとらえようとしていたと振り返っています[^35]。
+
+=== 87ef05e8f7
+# biography.html
+MLB.comスペイン語版（2025年2月）によると、膝のけがから戻った直後のマイナーでのリハビリ登板では96〜98マイル（約154〜158キロ）が出ていたものの、「球速は上がったけれど、体の感じは良くない」と思っていたそうです。足をうまく使えていなかったのかもしれない、と振り返っています。そのうえで2024〜25年のオフを{t1}「2021年以来、初めての普通のオフ」{/t1}と呼び、リハビリではなく普通にジムで練習できたことを喜んでいました[^103]。
+
+=== e089392dbf
+# biography.html
+そんな2025年にも珍しい記録があります。MLB.comによると、ロッキーズのシーズン初勝利となったレイズ戦（2対1で勝利）で、4回1/3を{t1}被安打9、奪三振0、失点0{/t1}に抑えました。被安打9以上・奪三振0・無失点という投球は1986年6月25日のデーブ・ドラベッキー（パドレス）以来で、5イニング未満に限ると1922年のビル・ドーク（カージナルス）以来、{t2}103年ぶり{/t2}だったそうです[^70]。
+
+=== 53d185308a
+# biography.html
+2025〜2026
+
+=== 0e15ae5b03
+# biography.html
+リリーフ転向と投球の変化：平均97マイルの「新しいセンザテーラ」
+
+=== 0fd27828f4
+# biography.html
+2025年8月28日
+
+=== e2118155ea
+# biography.html
+リリーフに転向
+
+=== 46cb003dfb
+# biography.html
+{t1}2025年8月28日、ロッキーズは彼をリリーフに回しました{/t1}[^1][^34]。MLB.comによると、9月7日のパドレス戦ではキャリア最速の99.7マイルを含む自己最速トップ5の球をすべてこの試合で記録し、リリーフ7試合で防御率2.86を残しました。これを受けてウォーレン・シェイファー監督は、2026年も1〜2イニングを全力で投げるリリーフとして準備させる方針を示しています[^33]。当時暫定監督だったシェイファー氏は「長い目で見れば、センズ（彼の愛称）はまた先発もできると思う。でもブルペンでも良い投手になれる」とも話していました[^94]。
+
+=== b8fdbb3649
+# biography.html
+2025〜26年オフ
+
+=== 1c7e156c0c
+# biography.html
+投球フォームを作り直す
+
+=== b89f417401
+# biography.html
+オフには{t1}アリゾナ州のトレーニング施設「プッシュ・パフォーマンス」で、下半身を使う投球フォームを作り直しました{/t1}[^32][^35]。{t2}4シームの平均球速は約97マイルで、キャリア平均より2マイル以上速くなりました{/t2}[^32][^36][^37]。
+
+=== da6d0e348a
+# biography.html
+球種の使い方も変わりました。2025年は約57%を占めていた{t1}4シームの割合を3分の1程度まで下げ、カッターとシンカーを増やしています{/t1}。長年投げてきたスライダーはほとんど使わなくなりました[^32][^29][^36]。Purple Rowによると、初球ストライク率は61%から76%に上がりました。Just Baseballによると、5月上旬の時点でボール球を振らせる率（チェイス率）は34.2%に達し、キャリア最高だった24.4%を大きく上回っていました。
+
+=== c1d0e29f3c
+# biography.html
+2026年4〜8月
+
+=== 64f7a8d8d4
+# biography.html
+ロッキーズのリリーフとして
+
+=== fbf241dccc
+# biography.html
+CBS Sportsによると、{t1}4月7日のアストロズ戦で2回2/3を完全に抑え（3奪三振）、メジャー10年目で初めてのセーブ{/t1}を記録しました[^95]。
+
+=== f8bf23df81
+# biography.html
+FantasyProsによると、4月25日のメッツ戦ではシーズン2セーブ目を挙げています[^38]。トレードまでのロッキーズでの成績は{t1}34試合すべてリリーフで9勝2敗、防御率3.61、3セーブ{/t1}でした[^3][^39]。シェイファー監督は「彼の仕事への向き合い方を誇りに思う」と語っています[^32]。
+
+=== cede443e9b
+# biography.html
+開幕直後の勢いはすさまじく、Yahoo Sports（SI）によると{t1}3・4月の9登板で防御率0.46{/t1}、5月末の時点でも1.36でした[^58]。Full-Countによると、6月のレッドソックス戦（日本時間25日の記事）では2回を無安打無失点に抑えて{t2}無傷の8勝目{/t2}を挙げ、勝利数で大谷翔平選手と並びました[^96]。7月のオールスター前には、Purple Rowが「チーム全体でもbWARがトップ（1.8）」として選出を訴えましたが、ロッキーズからはハンター・グッドマン捕手1人だけが選ばれ、選出はなりませんでした[^71][^72]。
+
+=== 1563a1ca58
+# biography.html
+ブルワーズ移籍：15年在籍した球団を離れ、100勝チームのブルペンへ
+
+=== abbce26ca7
+# biography.html
+{t1}ミラー・パーク（現アメリカンファミリー・フィールド）：移籍先ブルワーズの本拠地{/t1}{t2}Photo: {t3}Carol H. Highsmith{/t3} / パブリックドメイン（{t4}Wikimedia Commons{/t4}）{/t2}
+
+=== 17766b3deb
+# biography.html
+2026年8月3日
+
+=== f7e345e741
+# biography.html
+トレードでブルワーズへ
+
+=== a13969ed9f
+# biography.html
+{t1}2026年8月3日、ロッキーズはマーク・マンフレディ投手（左腕）とフアン・マルティネス内野手との交換で、彼をブルワーズへ放出しました{/t1}[^3][^40]。メジャー10年間をすべてロッキーズで過ごしてきた選手の、初めての移籍です。Reviewing the Brewは、複数イニングを投げられる点がパット・マーフィー監督にとって価値が大きいと分析しています[^41]。
+
+=== a455653ebc
+# biography.html
+デンバー・ガゼット紙によると、移籍が決まった日、彼はチームメートやクアーズ・フィールドの職員に別れのあいさつをして回っていたそうです。長年の同僚カイル・フリーランド投手は、マイナー時代から12年間一緒に過ごした彼を「兄弟の一人」と呼び、素晴らしい人間だと惜しみました[^42]。Rockies Pitchによると、本人はキャッチボール中にチームメートからトレードを知らされ、「とても感情的になった」と話しています。フリーランド投手は「僕たちはこの世界で一緒に成長してきた」とも語りました[^97]。
+
+=== 832df56150
+# biography.html
+ブルワーズでの{t1}背番号は49{/t1}。ブルワーズでは2024年のエノリ・パレデス投手以来の着用です[^73]。
+
+=== 8f87b5eeb6
+# biography.html
+MLB.comスペイン語版によると、トレードを知ったとき、同じベネズエラ出身のブルワーズのネストル・コレドール・コーチに{t1}「おっ、勝てるチームに行くんだ」{/t1}と話したそうです。コレドール・コーチ、チョウリオ選手、コントレラス捕手、ゼルパ投手はいずれもWBCで一緒に優勝したベネズエラ代表の仲間でした[^105]。
+
+=== 3e75faf97e
+# biography.html
+2026年8月〜9月
+
+=== 265a78672d
+# biography.html
+ブルワーズのブルペンで
+
+=== 93fdc0b9cd
+# biography.html
+MLB.comによると、ブルワーズでのデビューは翌8月4日のパイレーツ戦でした。試合開始の約30分前に球場に着いたばかりでしたが、7回を無失点に抑えました。試合後は、飛行機を降りてすぐ準備したら最初に名前を呼ばれたと笑い、「投げるのが大好きなんだ」と話しました[^43]。マーフィー監督は「ずっと遠くから、あの若者のことが大好きだった」とたたえています[^98]。Brewers On SI（Yardbarker掲載）によると、移籍直後に2度セーブに失敗したものの、その後は安定し、勝ち試合の終盤を任される場面が増えていったといいます[^44]。RotoWireによると、9月のフィリーズ戦では最後の5アウトを取り、シーズン4つ目のセーブを挙げました[^45]。
+
+=== 71920c245f
+# biography.html
+2球団合計の成績と、球団初の100勝
+
+=== c207fc2c2e
+# biography.html
+Baseball-Referenceによると、{t1}2026年の2球団合計は57試合すべてリリーフで、11勝5敗、防御率4.05、4セーブ、73回1/3で60奪三振{/t1}でした[^22]。MLB.comによると、ブルワーズは球団史上初のシーズン100勝を達成し、全体1位シードでポストシーズンに進みました[^46]。
+
+=== 693a788541
+# biography.html
+2026年10月
+
+=== 32628768d4
+# biography.html
+ポストシーズンで好投、球団初のワールドシリーズ制覇
+
+=== d7704b6db7
+# biography.html
+パドレスとの地区シリーズ（NLDS）では2試合に登板して計1回2/3を投げ、失点は自責点のつかない1点だけでした。リーグ優勝決定シリーズでは登板がありませんでした[^57]。10月3日の第1戦は、2018年の地区シリーズ以来{t1}2921日ぶりのポストシーズン登板{/t1}でした。レイズとのワールドシリーズでは、第3戦で2イニングを無失点に抑えています[^58]。{t2}ポストシーズンは4試合で計4回1/3を自責点0{/t2}（被安打3、与四球2、奪三振3）に抑え、ブルワーズは4勝1敗で{t3}球団史上初のワールドシリーズ制覇{/t3}を果たしました[^58][^59]。Last Word on Sportsは、ナ・リーグのカムバック賞候補にふさわしいシーズンだったと評しました[^60]が、11月12日に発表されたナ・リーグのカムバック賞はフィリーズのザック・ウィーラー投手が受賞しています[^74]。
+
+=== 56941404c5
+# biography.html
+ワールドシリーズ前日の10月22日の会見では、「ずっと夢だった」とワールドシリーズへの思いを語り、ブルワーズの球団やクラブハウスの仲間を「素晴らしい」とたたえました[^75]。MLB.comスペイン語版によると、同じベネズエラ出身のチョウリオ選手、コントレラス選手とともにWBCとの“2冠”を意識し、「（今年は）タイトルを2つ取らないと」と話していました[^99]。優勝が決まったグラウンドでは{t1}「夢がかなった（Es un sueño hecho realidad）」{/t1}と話し、「ワールドシリーズとWBCを同じ年に勝つのは歴史的なこと」と喜びました[^100]。
+
+=== 7ea91c8ed0
+# biography.html
+3月のWBCに続く優勝で、ブルワーズのジャクソン・チョウリオ選手、ウィリアム・コントレラス選手とともに、{t1}同じ年にWBCとワールドシリーズの両方を制した{/t1}ことになります。同じ年に両方を制した選手は、2017年のアレックス・ブレグマン選手とルーク・グレガーソン投手（いずれもアストロズ／アメリカ代表）以来です[^76][^77][^90]。Full-Countもこの快挙を日本語で伝えました[^91]。優勝パレードのあと、チョウリオ選手、プラット選手とともにNBAバックスの試合（ファイサーブ・フォーラム）に招かれ、地元ファンから大きな拍手を受けています[^89]。
+
+=== c6358e0ff9
+# biography.html
+2026年11月
+
+=== e791058e5f
+# biography.html
+ブルワーズと再契約
+
+=== 37195b9404
+# biography.html
+ロッキーズ時代の延長契約に付いていた2027年の球団オプション（1400万ドル、バイアウトなし）は、11月2日にブルワーズが行使しないことを決め、彼はFAになりました[^68][^69][^66]。オプションの金額は一部の記事で1800万ドルとされていますが、NBC Sportsなど多くの報道と2021年の契約内容に合わせて1400万ドルとしています[^68][^65]。Brewer Fanaticは、より安い条件で再契約できると見込んでの判断だったと伝えています[^63]。
+
+=== 16d261d79d
+# biography.html
+そして{t1}11月25日、ブルワーズと1年契約で再契約しました{/t1}。MLB Trade Rumorsによると、{t2}年俸は475万ドルで、出来高で最大300万ドルが上乗せ{/t2}されます。出来高はリリーフではなく先発登板数に連動していて、5先発と10先発で各30万ドル、15・20・25・30先発で各60万ドルです[^66]。Yahoo Sportsは、この出来高の内容から、ブルワーズが2027年に彼を先発ローテーションの候補としても見ている可能性を指摘しています[^67]。今オフのブルワーズにとって最初のFA補強で、40人枠を空けるためにタイラー・ブラック選手がDFA（事実上の戦力外）となっています[^61][^62]。The Athleticの報道によると、ブルワーズは2027年の春季キャンプで彼を{t3}先発として調整させる{/t3}方針です。ただ、キャンプでは何人かのリリーフにも同じ調整をさせるのが恒例で、地元メディアの多くは、開幕はブルペンでの起用が有力と見ています[^78][^79]。Brewer Fanaticは、来季はブルワーズのもとで「変身」を完成させられると期待を寄せています[^63]。
+
+=== cce90f4394
+# biography.html
+古巣ロッキーズのファンサイトPurple Rowが選ぶ「2026年のロッキーズ選手ランキング」では、WBC優勝、トレード、ワールドシリーズ制覇という1年が評価されて{t1}7位{/t1}に入りました（12月3日掲載）[^80]。
+
+=== 0c5c4f4ab1
+# biography.html
+同じ記事によると、ロッキーズでの通算成績は{t1}52勝（球団歴代10位）、874回1/3（7位）、145先発（8位）、577奪三振{/t1}です[^80]。
+
+=== f19b37558e
+# biography.html
+2026年3月
+
+=== cc456eb23c
+# biography.html
+WBC2026：ベネズエラ代表として世界一に
+
+=== df68ac00a8
+# biography.html
+{t1}ローンデポ・パーク（マイアミ）：WBC2026決勝の球場{/t1}{t2}Photo: {t3}Ven-Lib{/t3} / {t4}CC BY-SA 4.0{/t4}（{t5}Wikimedia Commons{/t5}）{/t2}
+
+=== ced060ca04
+# biography.html
+2026年3月4日
+
+=== 05ec3db28a
+# biography.html
+ベネズエラ代表に選出、強化試合で好投
+
+=== ca834a1c85
+# biography.html
+2026年3月のワールド・ベースボール・クラシック（WBC）では、{t1}ベネズエラ代表に選ばれました{/t1}[^47][^48][^49]。3月4日のナショナルズとの強化試合（公式戦ではありません）では3回を無失点、4奪三振に抑えています[^50]。
+
+=== 78984568dc
+# biography.html
+MLB.comスペイン語版（2026年2月）によると、代表入りについて{t1}「生まれた国であり、祈りをささげる国です」{/t1}と話しています。前回2023年の大会は、膝のけがからの回復中で出場できませんでした[^35]。CNNスペイン語版は大会を振り返り、彼を「ベネズエラのリリーフ陣で輝いた投手の一人」と書いています[^104]。
+
+=== 4a1612f7d0
+# biography.html
+2026年3月11日
+
+=== 89f3697555
+# biography.html
+本大会ドミニカ共和国戦に登板
+
+=== 939eb721e1
+# biography.html
+本大会では、{t1}3月11日のドミニカ共和国戦（マイアミ）に4回から登板し、フェルナンド・タティスJr.に3ランホームランを打たれました{/t1}。MLB公式の試合記録によると、先発エドゥアルド・ロドリゲス投手、エデュアルド・バザード投手に続く3人目の投手でした。3対4とリードされた4回表、ジュニオール・カミネロ選手を内野ゴロ、フリオ・ロドリゲス選手を三振に打ち取ったあと、四球と安打で一、二塁とされ、タティスJr.選手に3ランを浴びて3対7となりました。この回は投げ切り（1回、被安打2、失点3、与四球1、奪三振1、22球）、5回からはホセ・ブットー投手が投げています[^101]。試合は5対7で敗れています[^51][^52]。大会での登板はこの1試合だけです。
+
+=== 5d2c9637d5
+# biography.html
+2026年3月17日
+
+=== a981280459
+# biography.html
+決勝でアメリカに勝ち、世界一
+
+=== a314116d55
+# biography.html
+3月17日の決勝でアメリカに3対2で勝った試合では登板していません[^53]。それでも、{t1}チームの一員として優勝を経験{/t1}しました[^54]。
+
+=== ea5aa11864
+# biography.html
+優勝後、彼はガゼット紙に「泣きたくなった」と話しています。国歌を聞きながら家族や知り合いのことを思い出し、少年野球で一緒にプレーした子どもたちのことも思い出したといいます[^54][^55]。
+
+=== 57858e1d79
+# biography.html
+{t1}{t2}人柄と素顔は別のページにまとめました{/t2}母への思い、信仰、仲間との絆、日本のファンへの言葉、ロッキーズへの思いなど →{/t1}
+
+=== 3a316042e8
+# biography.html
+このページは、各メディアの記事をもとにファンがまとめたものです。各記述の出典はリンク先をご覧ください。
+
+=== e82f2d2d96
+# biography.html
+出典
+
+=== 979af9f307
+# biography.html
+{t1}※3{/t1}{t2}{t3}MLB.com球団発表{/t3}{t4}mlb.com/press-release/press-release-brewers-acquire-right-handed-reliever-antonio-senzatela-from-rockies{/t4}{/t2}
+
+=== 938b52262b
+# biography.html
+{t1}※8{/t1}{t2}{t3}MLB Stats API（マイナーリーグ年度別成績）{/t3}{t4}statsapi.mlb.com/api/v1/people/622608/stats?stats=yearByYear&amp;group=pitching&amp;leagueListId=milb_all{/t4}{/t2}
+
+=== 7c74d769bb
+# biography.html
+{t1}※10{/t1}{t2}{t3}ロッキーズ球団発表{/t3}{t4}mlb.com/press-release/rockies-name-winners-of-2015-minor-league-player-development-awards-169643254{/t4}{/t2}
+
+=== fd55cf51f9
+# biography.html
+{t1}※50{/t1}{t2}{t3}MLB.com動画{/t3}{t4}mlb.com/video/antonio-senzatela-tosses-three-scoreless-innings{/t4}{/t2}
+
+=== 8668a92244
+# biography.html
+{t1}※53{/t1}{t2}{t3}Wikipedia：決勝{/t3}{t4}en.wikipedia.org/wiki/2026_World_Baseball_Classic_championship{/t4}{/t2}
+
+=== 07493e0a30
+# biography.html
+{t1}※64{/t1}{t2}{t3}MLB.com（2021年10月）{/t3}{t4}mlb.com/news/antonio-senzatela-rockies-deal{/t4}{/t2}
+
+=== 9d889d6e9a
+# biography.html
+{t1}※65{/t1}{t2}{t3}CBS Sports（2021年10月）{/t3}{t4}cbssports.com/mlb/news/rockies-sign-starter-antonio-senzatela-first-baseman-c-j-cron-to-extensions-per-reports{/t4}{/t2}
+
+=== 1b1565574e
+# biography.html
+{t1}※66{/t1}{t2}{t3}MLB Trade Rumors（2026年11月）{/t3}{t4}mlbtraderumors.com/2026/11/brewers-sign-antonio-senzatela.html{/t4}{/t2}
+
+=== 5325606ad1
+# biography.html
+{t1}※67{/t1}{t2}{t3}Yahoo Sports（2026年11月）{/t3}{t4}sports.yahoo.com/mlb/articles/milwaukee-brewers-antonio-senzatela-contract-194248609.html{/t4}{/t2}
+
+=== ea2092f20a
+# biography.html
+{t1}※68{/t1}{t2}{t3}NBC Sports（2026年11月2日）{/t3}{t4}nbcsports.com/fantasy/baseball/player-news/2026-11-02/brewers-turn-down-antonio-senztelas-option{/t4}{/t2}
+
+=== 45e458ce4a
+# biography.html
+{t1}※70{/t1}{t2}{t3}MLB.com（2025年）{/t3}{t4}mlb.com/news/antonio-senzatela-bizarre-scoreless-pitching-line{/t4}{/t2}
+
+=== 7522cc2f6b
+# biography.html
+{t1}※71{/t1}{t2}{t3}Purple Row（2026年）{/t3}{t4}purplerow.com/colorado-rockies-news/90160/making-an-all-star-case-for-antonio-senzatela{/t4}{/t2}
+
+=== 96f2860ec5
+# biography.html
+{t1}※72{/t1}{t2}{t3}Purple Row（2026年7月）{/t3}{t4}purplerow.com/colorado-rockies-news/94428/colorado-rockies-hunter-goodman-named-to-the-national-league-all-star-team{/t4}{/t2}
+
+=== fae05a64dc
+# biography.html
+{t1}※74{/t1}{t2}{t3}Herald-Standard（AP、2026年11月12日）{/t3}{t4}heraldstandard.com/sports/local-sports/2026/nov/12/wheeler-alvarez-earn-mlb-comeback-player-of-the-year-awards{/t4}{/t2}
+
+=== 4e29646506
+# biography.html
+{t1}※75{/t1}{t2}{t3}Purple Row（2026年10月）{/t3}{t4}purplerow.com/colorado-rockies-news/109476/scaling-the-rocks-its-senza-time{/t4}{/t2}
+
+=== ed5cafab9a
+# biography.html
+{t1}※76{/t1}{t2}{t3}MLB.com（2026年10月29日）{/t3}{t4}www.mlb.com/news/jackson-chourio-william-contreras-antonio-senzatela-2026-world-baseball-classic-world-series{/t4}{/t2}
+
+=== a908698fe1
+# biography.html
+{t1}※78{/t1}{t2}{t3}Reviewing the Brew（2026年11月）{/t3}{t4}reviewingthebrew.com/antonio-senzatela-s-free-agent-contract-comes-with-intriguing-wrinkle-that-hints-at-brewers-plans-01m8g8qp186x{/t4}{/t2}
+
+=== 2fdf2376ff
+# biography.html
+{t1}※79{/t1}{t2}{t3}Yahoo Sports（2026年11月）{/t3}{t4}sports.yahoo.com/mlb/articles/ten-pitchers-five-spots-brewers-190741200.html{/t4}{/t2}
+
+=== 05f5047542
+# biography.html
+{t1}※80{/t1}{t2}{t3}Yahoo Sports／Purple Row（2026年12月3日）{/t3}{t4}sports.yahoo.com/mlb/articles/ranking-rockies-2026-no-7-190000887.html{/t4}{/t2}
+
+=== d086cffdbe
+# biography.html
+{t1}※81{/t1}{t2}{t3}El Emergente（2025年12月）{/t3}{t4}elemergente.com/2025/12/el-magallanes-avanza-para-sumar-al-grandeliga-antonio-senzatela-a-su-rotacion.html{/t4}{/t2}
+
+=== e33638481b
+# biography.html
+{t1}※82{/t1}{t2}{t3}NBC Sports（2018年10月4日）{/t3}{t4}mlb.nbcsports.com/2018/10/04/brewers-nearly-collapse-instead-walk-off-3-2-winners-against-rockies-in-nlds-game-1/{/t4}{/t2}
+
+=== ae2e9eebb1
+# biography.html
+{t1}※83{/t1}{t2}{t3}DNVR（2018年10月）{/t3}{t4}thednvr.com/rockies-force-extras-but-lose-heartbreaker-in-first-game-of-nlds/{/t4}{/t2}
+
+=== a7bd0748ac
+# biography.html
+{t1}※84{/t1}{t2}{t3}MLB.com（2018年10月）{/t3}{t4}www.mlb.com/news/rockies-turn-to-antonio-senzatela-for-game-1-c296983184{/t4}{/t2}
+
+=== b01b89a030
+# biography.html
+{t1}※85{/t1}{t2}{t3}Sentinel Colorado（AP通信、2024年9月）{/t3}{t4}sentinelcolorado.com/sports/pro/colorado-rockies/senzatela-returns-from-tommy-john-surgery-pitches-3-innings-in-first-rockies-start-in-16-months/{/t4}{/t2}
+
+=== 743e41852a
+# biography.html
+{t1}※86{/t1}{t2}{t3}Full-Count（2026年5月26日）{/t3}{t4}full-count.jp/2026/05/26/post1967415/{/t4}{/t2}
+
+=== b4765683cc
+# biography.html
+{t1}※87{/t1}{t2}{t3}Full-Count（2026年7月8日）{/t3}{t4}full-count.jp/2026/07/08/post1987071/{/t4}{/t2}
+
+=== 0fd80c00b1
+# biography.html
+{t1}※88{/t1}{t2}{t3}Full-Count（2026年7月9日）{/t3}{t4}full-count.jp/2026/07/09/post1987467/{/t4}{/t2}
+
+=== 44a09fe061
+# biography.html
+{t1}※89{/t1}{t2}{t3}Yahoo Sports（2026年11月）{/t3}{t4}sports.yahoo.com/articles/brewers-special-milwaukee-welcome-ending-032747758.html{/t4}{/t2}
+
+=== 3624eb033c
+# biography.html
+{t1}※90{/t1}{t2}{t3}FOX Sports（2026年10月）{/t3}{t4}www.foxsports.com/stories/mlb/brewers-trio-joins-rare-company-wbc-world-series-titles-same-year{/t4}{/t2}
+
+=== 96e0dee342
+# biography.html
+{t1}※91{/t1}{t2}{t3}Full-Count（2026年10月30日）{/t3}{t4}full-count.jp/2026/10/30/post2038354/{/t4}{/t2}
+
+=== 8300c2d5a5
+# biography.html
+{t1}※92{/t1}{t2}{t3}MLB.com（2021年1月）{/t3}{t4}www.mlb.com/news/antonio-senzatela-rockies-reach-deal-for-2021{/t4}{/t2}
+
+=== 5eebbf9897
+# biography.html
+{t1}※94{/t1}{t2}{t3}DenverSports.com（2025年）{/t3}{t4}denversports.com/mlb/colorado-rockies/senzatela-bullpen{/t4}{/t2}
+
+=== f7ce961c6c
+# biography.html
+{t1}※95{/t1}{t2}{t3}CBS Sports（2026年4月）{/t3}{t4}sportsfly.cbsistatic.com/fantasy/baseball/news/rockies-antonio-senzatela-records-first-career-save{/t4}{/t2}
+
+=== f5dbd4fbf5
+# biography.html
+{t1}※96{/t1}{t2}{t3}Full-Count（2026年6月25日）{/t3}{t4}full-count.jp/2026/06/25/post1980956/{/t4}{/t2}
+
+=== 2056e8d365
+# biography.html
+{t1}※97{/t1}{t2}{t3}Rockies Pitch（2026年8月）{/t3}{t4}www.rockiespitch.com/some-thoughts-on-the-rockies-trade-deadline/{/t4}{/t2}
+
+=== 260b7ab722
+# biography.html
+{t1}※98{/t1}{t2}{t3}Yahoo Sports（2026年8月）{/t3}{t4}sports.yahoo.com/articles/senzatela-records-scoreless-inning-brewers-043549810.html{/t4}{/t2}
+
+=== 9a9476b8fa
+# biography.html
+{t1}※99{/t1}{t2}{t3}MLB.com スペイン語版（2026年10月）{/t3}{t4}www.mlb.com/es/amp/news/un-sueno-para-este-trio-venezolano-podria-verse-un-doble-campeonato-este-ano.html{/t4}{/t2}
+
+=== df1f0f7e25
+# biography.html
+{t1}※100{/t1}{t2}{t3}El Informador（ベネズエラ、2026年10月30日）{/t3}{t4}elinformadorve.com/30/10/2026/deportes/doble-campeones-primero-el-clasico-y-ahora-la-serie-mundial-para-este-trio-venezolano/{/t4}{/t2}
+
+=== 54b7d2522a
+# biography.html
+{t1}※101{/t1}{t2}{t3}MLB.com Gameday（2026年3月11日 ドミニカ共和国対ベネズエラの試合記録）{/t3}{t4}www.mlb.com/gameday/788101{/t4}{/t2}
+
+=== 7428591135
+# biography.html
+{t1}※102{/t1}{t2}{t3}LVBP.com（2015年12月、スペイン語）{/t3}{t4}lvbp.com/jugador-mas-valioso/jugador-de-la-semana/senzatela-saco-buena-nota-en-su-primer-caracas-magallanes/{/t4}{/t2}
+
+=== 296b9295b0
+# biography.html
+{t1}※103{/t1}{t2}{t3}MLB.com スペイン語版（2025年2月25日）{/t3}{t4}mlb.com/es/news/por-fin-en-salud-senzatela-disfruta-de-una-preparacion-normal-para-2025{/t4}{/t2}
+
+=== 2e8c2360ca
+# biography.html
+{t1}※104{/t1}{t2}{t3}CNN en Español（2026年10月29日）{/t3}{t4}cnnespanol.cnn.com/2026/10/29/deportes/venezolanos-campeones-brewers-serie-mundial-mlb-orix{/t4}{/t2}
+
+=== af2e069f0b
+# biography.html
+{t1}※105{/t1}{t2}{t3}MLB.com スペイン語版（2026年8月18日）{/t3}{t4}mlb.com/es/news/cerveceros-serie-mundial-inspirados-venezuela-clasico{/t4}{/t2}
+
+=== d86b754464
+# biography.html
+センザテーラ,センザテラ,センサテーラ,アントニオ・センザテーラ,Antonio Senzatela,ミルウォーキー・ブルワーズ,コロラド・ロッキーズ,ファンサイト
+
+=== 693d43abbb
+# biography.html
+アントニオ・センザテーラ（センザテラ）投手の経歴。ベネズエラでの契約からマイナー、ロッキーズ、リリーフ転向、ブルワーズ移籍まで（非公式ファンサイト）。
+
+=== 6b1eeb27b1
+# biography.html
+目次
+
+=== 749a3694eb
+# biography.html
+バレンシアの街並みと公園
+
+=== 62d2cfbf9d
+# biography.html
+マコーミック・フィールドの入口
+
+=== 735d6a0dc9
+# biography.html
+ロッキーズのユニフォームで投球するアントニオ・センザテーラ投手（2017年）
+
+=== a3976f8144
+# biography.html
+ミルウォーキーのミラー・パークの外観
+
+=== 09097e6060
+# biography.html
+コロラド・ロッキーズのユニフォームを着たアントニオ・センザテーラ投手
+
+=== 1de3b72b69
+# biography.html
+デンバーのクアーズ・フィールド
+
+=== f6521551ae
+# biography.html
+デトロイトのコメリカ・パーク
+
+=== 13b7fa51e9
+# biography.html
+マイアミのローンデポ・パーク
+
+=== bf047acc89
+# personality.html
+人柄と素顔｜センザテーラ応援サイト（非公式）
+
+=== 6ee227fa3d
+# personality.html
+人柄と素顔
+
+=== c9ebfecd4a
+# personality.html
+口数は多くないけれど、マウンドでは負けず嫌い。母を思い、神に感謝し、仲間に「兄弟」と呼ばれる。本人の言葉と、周りの人たちの証言から、センザテーラ投手の人柄を紹介します。
+
+=== 069a26ebca
+# personality.html
+このページは報道された発言をもとにしています。家族の名前や私生活には触れていません。各発言の出典は※印のリンク先をご覧ください。経歴の詳しい流れは{t1}経歴{/t1}のページにあります。
+
+=== 44cbbd4e73
+# personality.html
+{t1}物静かな闘志{/t1}{t2}「サイレント・アサシン」と呼ばれた負けず嫌い{/t2}
+
+=== 9b9fa8ce23
+# personality.html
+{t1}母への思い{/t1}{t2}2016年に亡くした母を、今も毎日思う{/t2}
+
+=== 3cdabec32d
+# personality.html
+{t1}信仰{/t1}{t2}ロザリオを身につけ、神とチームに感謝する{/t2}
+
+=== f4803e210c
+# personality.html
+{t1}変わることを恐れない{/t1}{t2}減量、フォーム改造、リリーフ転向{/t2}
+
+=== 4d15f55086
+# personality.html
+{t1}仲間に愛される{/t1}{t2}同僚から「兄弟の一人」{/t2}
+
+=== e0c467b5bb
+# personality.html
+{t1}故郷への誇り{/t1}{t2}「死ぬまでマガジャネスの男」{/t2}
+
+=== 250d6371d1
+# personality.html
+呼び名
+
+=== 7403cf0277
+# personality.html
+リトル・プリンス
+
+=== b17ccfea0a
+# personality.html
+少年時代のあこがれは、同じバレンシア出身のフェリックス・ヘルナンデス投手（愛称「キング・フェリックス」）。MLB.comによると、ロッキーズのチームメートはそれにちなんで彼を「リトル・プリンス（小さな王子）」と呼んだそうです。2017年5月に本人と初めて会ったときは「夢のようだった」と喜びました。[^1]
+
+=== 4539e1c0c4
+# personality.html
+センゼ
+
+=== 21dff652be
+# personality.html
+Purple Rowによると、マイナー時代のチームメートからの呼び名です。[^2]
+
+=== f4309d847f
+# personality.html
+サイレント・アサシン
+
+=== 20e9c8326a
+# personality.html
+Baseball Americaによると、2015年のモデスト時代の投手コーチがつけた呼び名で、「物静かな暗殺者」の意味。おとなしく見えて勝負を好む性格を表しています。[^3]
+
+=== 2ac4b54056
+# personality.html
+物静かな闘志
+
+=== 10f2860897
+# personality.html
+普段は穏やかでも、マウンドでは引きません。MLB.comによると、2020年9月15日のアスレチックス戦で8回にバド・ブラック監督が様子を見に来たとき、彼は続投を願い出て、そのままキャリア初の完投勝利を挙げました。[^4]
+
+=== 282bcf40db
+# personality.html
+大丈夫、最後まで投げさせて
+
+=== f111dcf289
+# personality.html
+2020年、初完投の試合で監督に[^4]
+
+=== c111556a47
+# personality.html
+2026年8月、ブルワーズに移籍した翌日のデビュー戦では、飛行機を降りて準備したらすぐに名前を呼ばれたと笑っていました。[^5]
+
+=== d48e6c88ce
+# personality.html
+投げるのが大好きなんだ
+
+=== 623f3b9b57
+# personality.html
+2026年8月、ブルワーズでのデビュー後に[^5]
+
+=== f63c2f14c5
+# personality.html
+母への思い
+
+=== 54d126c9da
+# personality.html
+本人が公の場でいちばん多く語ってきたのは、2016年夏にがんで亡くなったお母さまのことです。マイナー時代のその年、彼は肩の故障もあって、お母さまのそばで過ごす時間をとっていました。[^6][^7]
+
+=== 8a921c60df
+# personality.html
+いつも互いに『愛している』と言い合っていた
+
+=== 3a6ec59234
+# personality.html
+2017年、メジャーデビューの日に。身につけていたロザリオについて[^8]
+
+=== 3d4082c440
+# personality.html
+Fox News（MLB.comを引用）によると、メジャー初勝利のウイニングボールは、ベネズエラに持ち帰ってお母さまのお墓に供えるつもりだと話していました。2017年の母の日には、球団が先発の順番を入れ替えて彼を登板させています。[^7][^6][^9]
+
+=== b11b1850d1
+# personality.html
+毎日、母のことを思い出している
+
+=== 6976851660
+# personality.html
+2017年の母の日の登板前に[^6]
+
+=== 0279bab8f5
+# personality.html
+信仰
+
+=== aa40add641
+# personality.html
+デビュー戦ではロザリオを身につけていました。DNVRによると、2019年の母の日に好投したあとには、ここで投げる機会を与えてくれた神とチームに感謝していると語っています。[^8][^10]
+
+=== cc7263267b
+# personality.html
+2026年2月、WBCのベネズエラ代表入りについては、こう話しました。[^11]
+
+=== e3219392e7
+# personality.html
+生まれた国であり、祈りをささげる国です
+
+=== b5877f841b
+# personality.html
+2026年2月、WBC代表入りについて[^11]
+
+=== 1ca9a2a547
+# personality.html
+変わることを恐れない
+
+=== abab543dec
+# personality.html
+キャリアの節目で、彼は何度も自分を作り替えてきました。2020年の春季キャンプ前には約7キロの減量に取り組み、その年は先発としてキャリア最高の防御率3.44を記録しています。[^12][^13]
+
+=== 6098be1af1
+# personality.html
+アスリートとして体を扱う必要がある
+
+=== b11e92d168
+# personality.html
+2020年、減量について[^12]
+
+=== bbe263af5c
+# personality.html
+膝とひじの手術が続いた時期も、数字だけを見て満足することはありませんでした。MLB.comスペイン語版によると、リハビリ登板で96〜98マイルが出ていたときも、こう感じていたそうです。[^14]
+
+=== f503686a74
+# personality.html
+球速は上がったけれど、体の感じは良くない
+
+=== 9894312f9d
+# personality.html
+2025年2月、リハビリ期を振り返って[^14]
+
+=== b120e67003
+# personality.html
+先発で15敗した2025年のあと、彼はオフにフォームと球種を大きく変え、リリーフとして生まれ変わりました。[^15]
+
+=== 0894e52a29
+# personality.html
+今年はたくさんの変化がありました。きっかけは、去年のひどいシーズンです。オフにはたくさんのことを変えなければ、と目標を立てました
+
+=== 78bc6161f7
+# personality.html
+2026年5月[^15]
+
+=== 497429523c
+# personality.html
+それでも、苦しかった2025年を悪いことばかりとは捉えていません。「4年ぶりに完全に健康な1年だった」と振り返っています。ロッキーズのシェイファー監督も「彼の仕事への向き合い方を誇りに思う」と話しています。[^11][^16]
+
+=== 514c09e009
+# personality.html
+仲間との絆
+
+=== 2a58f02f22
+# personality.html
+16歳で彼を見いだしたロッキーズのスカウト、ロランド・フェルナンデス氏について、彼は「15歳のときにキャンプで会ったころと何も変わらない人」と話し、自分の成長はフェルナンデス氏と育成スタッフのおかげだと感謝しています。[^17]
+
+=== 8d10d0938a
+# personality.html
+2026年8月にトレードが決まった日、彼はチームメートやクアーズ・フィールドの職員に別れのあいさつをして回っていたそうです。本人は「とても感情的になった」と話しています。[^18][^19]
+
+=== c4a99ec99d
+# personality.html
+兄弟の一人。僕たちはこの世界で一緒に成長してきた
+
+=== 7fe46e9627
+# personality.html
+カイル・フリーランド投手（マイナー時代から12年間の同僚）[^18][^19]
+
+=== 23b2128bab
+# personality.html
+移籍先のブルワーズには、WBCで一緒に優勝したベネズエラの仲間が待っていました。トレードを知ったとき、同郷のネストル・コレドール・コーチには「おっ、勝てるチームに行くんだ」と話しています。[^20]
+
+=== efd58efb60
+# personality.html
+本当に素晴らしい人。投球でもクラブハウスでも、このチームにぴったりだと分かっていた
+
+=== d2cd484c17
+# personality.html
+ジャクソン・チョウリオ選手（ブルワーズ）[^21]
+
+=== cbc81dfc54
+# personality.html
+故郷と母国への誇り
+
+=== 0a2321f876
+# personality.html
+地元バレンシアのウィンターリーグ球団、ナベガンテス・デル・マガジャネスでは2015〜16年に一度だけ投げました。宿敵カラカスとの一戦は、今も特別な思い出です。[^22]
+
+=== ad469ebbdd
+# personality.html
+カラカス対マガジャネス戦で投げるのは夢でした。観客が叫ぶあの雰囲気の中にいられたのは信じられない。忘れられません
+
+=== 87a63e6736
+# personality.html
+2015年12月[^22]
+
+=== 4f2cae6f72
+# personality.html
+死ぬまでマガジャネスの男です
+
+=== 8744322f05
+# personality.html
+2025年3月、「また地元で投げたい」と語ったインタビューで[^23]
+
+=== 22053bea58
+# personality.html
+2026年3月、ベネズエラがWBCで初優勝したときは、国歌を聞きながら家族や知り合い、少年野球で一緒にプレーした子どもたちのことを思い出し、「泣きたくなった」と話しています。同じ年にワールドシリーズも制し、「夢がかなった」と喜びました。[^24][^25][^26]
+
+=== 130794451e
+# personality.html
+日本のファンへ
+
+=== 5dabb2ae26
+# personality.html
+日本では、2025年の4勝15敗をきっかけにSNSで名前が話題になりました。Full-Countによると、本人はそのことを知っていて、こう話しています。教えてくれたのは、2026年にロッキーズで同僚になった菅野智之投手でした。[^27]
+
+=== 157303af1d
+# personality.html
+ああ、知ってるよ！ 日本の皆さんが私を好きでいてくれることに心から感謝しています
+
+=== b5069fa083
+# personality.html
+2026年5月、Full-Countの取材に[^27]
+
+=== 5bbbdd1600
+# personality.html
+5歳上の菅野投手のハードワークを「毎日見習っている」と尊敬し、日本のファンに直接会ってお礼を伝えたい、「いつか絶対に日本で」プレーしたいという夢も語っています。大谷翔平選手や佐々木朗希投手の名前を挙げて日本の野球のレベルの高さをたたえ、オリックスでプレーする助っ人との交流にも触れていました。[^28]
+
+=== 62b09166e8
+# personality.html
+同じ時期のインタビューでは、16歳から育ててくれたロッキーズについて「ここの人々が大好き」と話し、2021年の5年延長契約にも迷いはなかったと振り返っています。一方で、今後もロッキーズに残りたいかという問いには、どのユニフォームであってもメジャーで長くプレーし続けたい、と冷静に答えました。その約1か月後に、ブルワーズへのトレードが決まりました。[^29]
+
+=== f64f801846
+# personality.html
+{t1}※14{/t1}{t2}{t3}MLB.com スペイン語版（2025年2月25日）{/t3}{t4}mlb.com/es/news/por-fin-en-salud-senzatela-disfruta-de-una-preparacion-normal-para-2025{/t4}{/t2}
+
+=== 5063e3cc38
+# personality.html
+{t1}※15{/t1}{t2}{t3}MLB.com スペイン語版（2026年5月24日）{/t3}{t4}mlb.com/es/news/antonio-senzatela-goza-su-giro-de-180-grados-habra-un-cambio-a-la-vista{/t4}{/t2}
+
+=== 0ee47c9ca4
+# personality.html
+{t1}※19{/t1}{t2}{t3}Rockies Pitch（2026年8月）{/t3}{t4}rockiespitch.com/some-thoughts-on-the-rockies-trade-deadline/{/t4}{/t2}
+
+=== 1a0fe8d6c4
+# personality.html
+{t1}※20{/t1}{t2}{t3}MLB.com スペイン語版（2026年8月18日）{/t3}{t4}mlb.com/es/news/cerveceros-serie-mundial-inspirados-venezuela-clasico{/t4}{/t2}
+
+=== 43d5adbafd
+# personality.html
+{t1}※21{/t1}{t2}{t3}MLB.com（2026年8月18日）{/t3}{t4}mlb.com/news/antonio-senzatela-joins-teammates-from-team-venezuela-on-brewers{/t4}{/t2}
+
+=== 24073439f8
+# personality.html
+{t1}※22{/t1}{t2}{t3}LVBP.com（2015年12月、スペイン語）{/t3}{t4}lvbp.com/jugador-mas-valioso/jugador-de-la-semana/senzatela-saco-buena-nota-en-su-primer-caracas-magallanes/{/t4}{/t2}
+
+=== fe06a22de6
+# personality.html
+{t1}※26{/t1}{t2}{t3}El Informador（ベネズエラ、2026年10月30日）{/t3}{t4}elinformadorve.com/30/10/2026/deportes/doble-campeones-primero-el-clasico-y-ahora-la-serie-mundial-para-este-trio-venezolano/{/t4}{/t2}
+
+=== 77ef3b222e
+# personality.html
+{t1}※27{/t1}{t2}{t3}Full-Count（2026年5月26日）{/t3}{t4}full-count.jp/2026/05/26/post1967415/{/t4}{/t2}
+
+=== 544262d00b
+# personality.html
+{t1}※28{/t1}{t2}{t3}Full-Count（2026年7月9日）{/t3}{t4}full-count.jp/2026/07/09/post1987467/{/t4}{/t2}
+
+=== 8f65a0e52e
+# personality.html
+{t1}※29{/t1}{t2}{t3}Full-Count（2026年7月8日）{/t3}{t4}full-count.jp/2026/07/08/post1987071/{/t4}{/t2}
+
+=== 67d9968c71
+# personality.html
+アントニオ・センザテーラ投手の人柄：呼び名、母への思い、信仰、仲間との絆、故郷への誇り、日本のファンへの言葉（非公式ファンサイト）。
+
+=== e25ae293ab
+# pitching-science.html
+投球の科学｜センザテーラ応援サイト（非公式）
+
+=== 4535a80258
+# pitching-science.html
+投球の科学
+
+=== 9c0c9872aa
+# pitching-science.html
+MLBの投球追跡システム（Statcast）が記録した1球ごとのデータ、約15,000球をこのサイトで計算し直して、フォームと球の変化を物理の目で読み解きます。投球映像はMLB公式のクリップにリンクしています。
+
+=== 57d233d68e
+# pitching-science.html
+{t1}わかったこと{/t1}
+
+=== 8b5e8763e5
+# pitching-science.html
+{t1}投球映像で見るフォーム{/t1}
+
+=== 1dce4296b2
+# pitching-science.html
+{t1}腕の角度とリリース位置{/t1}
+
+=== b1be508463
+# pitching-science.html
+{t1}動きで見る：360度回せる投球モーション{/t1}
+
+=== 89eafc233e
+# pitching-science.html
+{t1}4シームの「進入角」{/t1}
+
+=== f1faf9f8cd
+# pitching-science.html
+{t1}回転効率と縫い目の効果{/t1}
+
+=== 65d2c5b211
+# pitching-science.html
+{t1}変化量マップ：2021年と2026年{/t1}
+
+=== cf7e3d6336
+# pitching-science.html
+{t1}球速は疲れで落ちるのか{/t1}
+
+=== c5e6d3087c
+# pitching-science.html
+{t1}データと計算方法{/t1}
+
+=== 6e5359ff1d
+# pitching-science.html
+わかったこと
+
+=== b1634a2d40
+# pitching-science.html
+{t1}腕の位置が下がった。{/t1}腕の角度（Statcastの「アームアングル」）は2024年の46.3°から2026年は39.5°に下がり、記録がある2020年以降で最も低くなりました。ブルワーズ移籍後はさらに下がって36〜37°です。
+
+=== 06240cc021
+# pitching-science.html
+{t1}移籍後、リリースの位置が約35センチ一塁側へ移った。{/t1}ロッキーズ時代の2026年6〜7月と、ブルワーズでの9月を比べた数字です。プレートを踏む位置を変えたのか、腕の通り道が変わったのかは、データだけでは断定できません。
+
+=== 01d2da24f3
+# pitching-science.html
+{t1}4シームの進入角が、キャリアでいちばん「平ら」になった。{/t1}2026年は-4.54°で、それまでの−5.2〜−5.9°より水平に近い角度です。低いリリースと、ホップ成分（縦変化）の増加が重なった結果で、高めの速球で空振りを取りやすい性質です。
+
+=== acbc41af24
+# pitching-science.html
+{t1}シンカーは「回転では説明できない」動きをしている。{/t1}回転軸から予想される方向より、実際の変化の向きが約1時間ぶん（30°）ずれていて、縫い目が空気の流れを変える効果が働いていると考えられます。カッターは逆向きに1時間15分ずれています。
+
+=== 39c1df3f8c
+# pitching-science.html
+{t1}球速アップは「短いイニングだから」だけではない。{/t1}先発だった2025年も、試合の1〜15球目の速球は平均95.2マイル。2026年の1〜15球目は96.9マイルで、同じ条件で比べても約1.8マイル速くなっています。
+
+=== a2c8b72715
+# pitching-science.html
+いずれもこのサイトによるデータの計算と読み取りで、本人や球団が説明したものではありません。本人の話や報道は{t1}投球スタイル{/t1}のページにまとめています。[^1][^2]
+
+=== a534e2215c
+# pitching-science.html
+投球映像で見るフォーム
+
+=== 2a7a2ef689
+# pitching-science.html
+MLBの公式データサイト Baseball Savant で公開されている、1球ごとの映像へのリンクです。センター方向のカメラから投球フォームが見られます。各球種の中から、変化量がその年の平均にいちばん近い「典型的な1球」を選びました。[^2]
+
+=== 7f370474d5
+# pitching-science.html
+2026年（球種別）
+
+=== d46613cb89
+# pitching-science.html
+{t1}{t2}{t3}{/t3}4シーム{/t2}{t4}96.5{t5}mph{/t5}{/t4}{t6}2026年7月12日 対ジャイアンツ・打者 ラファエル・デバース{/t6}{/t1}
+
+=== 842fd6f956
+# pitching-science.html
+{t1}{t2}{t3}{/t3}シンカー{/t2}{t4}99.2{t5}mph{/t5}{/t4}{t6}2026年10月3日 対パドレス（地区シリーズ第1戦）・打者 マニー・マチャド{/t6}{/t1}
+
+=== 93f1b5b1ac
+# pitching-science.html
+{t1}{t2}{t3}{/t3}カッター{/t2}{t4}90.2{t5}mph{/t5}{/t4}{t6}2026年7月8日 対ドジャース・打者 大谷翔平{/t6}{/t1}
+
+=== 8db6f9a387
+# pitching-science.html
+{t1}{t2}{t3}{/t3}カーブ{/t2}{t4}82.7{t5}mph{/t5}{/t4}{t6}2026年6月29日 対マーリンズ・打者 カイル・ストワーズ{/t6}{/t1}
+
+=== e07f46b87c
+# pitching-science.html
+{t1}{t2}{t3}{/t3}チェンジアップ{/t2}{t4}90.9{t5}mph{/t5}{/t4}{t6}2026年5月13日 対パイレーツ・打者 オニール・クルーズ{/t6}{/t1}
+
+=== a4fbad7ff2
+# pitching-science.html
+{t1}{t2}{t3}{/t3}スライダー{/t2}{t4}83.1{t5}mph{/t5}{/t4}{t6}2026年4月22日 対パドレス・打者 マニー・マチャド{/t6}{/t1}
+
+=== feabdfe922
+# pitching-science.html
+比較用：2021年（先発時代）
+
+=== b800846bd9
+# pitching-science.html
+{t1}{t2}{t3}{/t3}4シーム{/t2}{t4}97.8{t5}mph{/t5}{/t4}{t6}2021年4月18日 対メッツ・打者 J.D.デービス{/t6}{/t1}
+
+=== 5f710239fc
+# pitching-science.html
+{t1}{t2}{t3}{/t3}スライダー{/t2}{t4}85.9{t5}mph{/t5}{/t4}{t6}2021年6月2日 対レンジャーズ・打者 ネイト・ロウ{/t6}{/t1}
+
+=== 0c49432a82
+# pitching-science.html
+リンク先はMLB公式のBaseball Savant（英語）です。映像の権利はMLBに帰属し、このサイトには埋め込んでいません。2021年と2026年の映像を並べると、腕の高さとリリースの位置の違いが分かりやすいはずです。
+
+=== 28be38e6a9
+# pitching-science.html
+腕の角度とリリース位置
+
+=== e0219f719f
+# pitching-science.html
+Statcastの「アームアングル」は、リリースの瞬間の腕の角度を、肩と手の位置から計算した数字です（0°が真横、90°が真上）。彼は2025〜26年のオフに下半身を使うフォームへ作り替えており[^3]、2026年の腕の角度は{t1}39.5°で、記録がある2020年以降でいちばん低い{/t1}数字になりました。
+
+=== 8b10794807
+# pitching-science.html
+腕の角度（°）
+
+=== 1e6abdf39e
+# pitching-science.html
+腕の角度の推移（2020〜2026年）
+
+=== da67fee19f
+# pitching-science.html
+4シームの平均球速（mph）
+
+=== ce51482fa2
+# pitching-science.html
+4シームの平均球速の推移（2017〜2026年）
+
+=== d889a5f235
+# pitching-science.html
+点をタップ（パソコンではカーソルを合わせる）と数字が出ます。グラフの下の「数字の一覧」でもまとめて見られます。腕の角度は2020年から記録されています。[^1]
+
+=== 9570795764
+# pitching-science.html
+2026年の月別リリース位置
+
+=== d9b59879f3
+# pitching-science.html
+月
+
+=== d895be8ecd
+# pitching-science.html
+球団
+
+=== b48a52f4be
+# pitching-science.html
+投球数
+
+=== a9356b920e
+# pitching-science.html
+中心からの横位置(cm)
+
+=== 3c960eda06
+# pitching-science.html
+高さ(cm)
+
+=== 265ff7c916
+# pitching-science.html
+腕の角度
+
+=== 72bbd99a0c
+# pitching-science.html
+横位置は、プレートの中心から三塁側へどれだけ離れた位置でボールを放したか（捕手から見て）。ブルワーズに移った8月を境に約35センチ小さく（一塁側に）なり、腕の角度も4°ほど下がりました。8月は移行期で、ばらつきが大きくなっています。[^1]
+
+=== ba9186d032
+# pitching-science.html
+動きで見る：360度回せる投球モーション
+
+=== a5981c7f3d
+# pitching-science.html
+Baseball Savantは、リリースの瞬間の{t1}肩とボールの位置{/t1}を毎球はかっています。その年ごとの平均値（とエクステンション）に合わせて、立体の骨格モデルを動かしてみました。{t2}図をドラッグ（スマホは左右にスワイプ）するか、下のつまみやボタンで、好きな向きから見られます。{/t2}年を切り替えると、2026年は腕が下がり（44.5°→39.4°）、ボールを離す位置が利き腕側（三塁側）へ広がったことが分かります。
+
+=== 21941967f1
+# pitching-science.html
+一時停止
+
+=== b7a4048827
+# pitching-science.html
+スロー
+
+=== 6ad28c35e6
+# pitching-science.html
+向き {t1/}
+
+=== 538370a1b0
+# pitching-science.html
+見分け方：{t1}紺色の腕{/t1}＝右腕（投げる腕）／{t2}茶色のグラブ{/t2}＝左手／{t3}鼻の出っ張り{/t3}＝顔の向き／{t4}背番号49{/t4}＝背中側。体は手前ほど明るく、奥ほど暗く塗っています。地面の文字は球場の方角です。
+
+=== ce9ccaf69d
+# pitching-science.html
+【この図について】リリースの瞬間の肩とボールの位置（左右・高さ）と、エクステンション（投手板からどれだけ前で離したか）は Baseball Savant の実測平均です。奥行きの細かい位置、脚・胴体・グラブ側の腕の動き、リリースまでの腕の通り道や各動作のタイミングは、一般的な投球動作の順番（脚上げ→着地→腰が回る→肩が回る→腕がしなる→リリース）に沿ったイメージ（模式）で、本人の体の動きを撮影・計測したものではありません。AIで作った映像でもありません。腕の角度はSavantのリーダーボードの集計値（2026年は39.4°）です。上の「腕の角度とリリース位置」のグラフは1球ごとのデータを自分で平均した値（39.5°）なので、集計のしかたの違いで0.1°ずれています。灰色の細い線は、ほかの2年（年のボタンで切り替え）のリリース時の腕です。データは {t1}data/motion.js{/t1} にまとめています。[^5]
+
+=== 40a50137ee
+# pitching-science.html
+{t1}{t2}本家の可視化：Baseball Savant「Pitcher Arm Angles」{/t2}MLB公式のデータサイトでも、投手のシルエットで腕の角度を比べられます（英語）。センザテーラ投手を検索して、ほかの投手と並べてみてください ↗{/t1}
+
+=== 83f7717c39
+# pitching-science.html
+4シームの「進入角」
+
+=== c33f3503ab
+# pitching-science.html
+進入角（VAA＝Vertical Approach Angle）は、ボールがホームベースを通過するときの下向きの角度です。同じ高さに投げても、角度が平らな速球ほど打者には「浮き上がる」ように見え、バットの上を通りやすくなります。リリースが低く、ホップ成分（重力を除いた縦の変化量）が大きいほど平らになります。
+
+=== 475ab3395a
+# pitching-science.html
+進入角
+
+=== c70923f6aa
+# pitching-science.html
+リリースの高さ(cm)
+
+=== 7d97a78765
+# pitching-science.html
+縦変化(in)
+
+=== fa17f235d9
+# pitching-science.html
+平均球速(mph)
+
+=== 1f9e1bb3b3
+# pitching-science.html
+4シームのみ、レギュラーシーズン。進入角は0°に近いほど平ら。1球ごとの初速・加速度から、このサイトで計算しました（2023・2024年は投球数が少ない年）。[^1]
+
+=== 96f48fe985
+# pitching-science.html
+前の年の2025年と比べると、リリースの高さは185センチから180センチへ下がり、縦変化は11.8インチから13.3インチへ増えました。その結果、{t1}進入角は-5.35°から-4.54°へ{/t1}。Baseball Savantによると4シームの空振り率は2025年の12.9%から2026年は28.6%へと2倍以上になっていて、この「平らな速球」がその理由の一つと考えられます。[^1][^2]
+
+=== b20220e288
+# pitching-science.html
+回転効率と縫い目の効果
+
+=== e8a28b2451
+# pitching-science.html
+ボールの変化は、主に回転による力（マグヌス効果）で生まれます。ただし回転のすべてが変化に使われるわけではなく、進行方向に沿った「ジャイロ回転」は曲がりを生みません。変化を生む回転の割合が{t1}回転効率（アクティブスピン）{/t1}です。また、Statcastは実際の回転軸（実測）と、変化量から逆算した回転軸（推定）を時計の針の向きで表しています。この2つがずれるのは、縫い目の向きが空気の流れを変える効果（シーム・シフテッド・ウェイク）によるものと考えられています。[^4]
+
+=== dbfb1854b2
+# pitching-science.html
+球種
+
+=== 6b1b97bb08
+# pitching-science.html
+回転数{t1/}2026
+
+=== a269ad78bc
+# pitching-science.html
+回転効率
+
+=== 2024192a70
+# pitching-science.html
+回転軸 実測→推定
+
+=== b5c28df2fd
+# pitching-science.html
+ずれ
+
+=== f74e1a9605
+# pitching-science.html
+{t1}{/t1}4シーム
+
+=== 63cecb8be9
+# pitching-science.html
+0分
+
+=== 8dc96e0d5a
+# pitching-science.html
++30分
+
+=== d8b448cb1e
+# pitching-science.html
+{t1}{/t1}シンカー
+
+=== 82048c6570
+# pitching-science.html
+-30分
+
+=== 8ca546b4b9
+# pitching-science.html
+-60分
+
+=== 8c8db790d6
+# pitching-science.html
+{t1}{/t1}カッター
+
+=== d8c4247341
+# pitching-science.html
++75分
+
+=== 185ba2e628
+# pitching-science.html
+{t1}{/t1}カーブ
+
+=== 18f275a8b5
+# pitching-science.html
++60分
+
+=== 16e2d9b897
+# pitching-science.html
+{t1}{/t1}チェンジアップ
+
+=== c32fd87e52
+# pitching-science.html
+-45分
+
+=== 604cb1e585
+# pitching-science.html
+{t1}{/t1}スライダー
+
+=== cbf1feb7c2
+# pitching-science.html
+回転軸は捕手から見た時計の針の向き（例：1:15は右上へ向かう回転）。「ずれ」は実測と推定の差で、1時間＝30°。スライダーは2026年の投球数が21球と少なく参考値です。[^4]
+
+=== d6333ddd70
+# pitching-science.html
+2026年の主力3球種を見ると、{t1}4シームとシンカーは回転効率が80%台{/t1}で、回転をほぼそのまま変化に変えています。一方で{t2}シンカーは推定の軸が実測より1時間ぶん（30°）ずれていて{/t2}、回転だけで説明できるより大きく三塁側（右打者の内側）へ沈みながら食い込んでいます。{t3}カッターは回転効率46%{/t3}とジャイロ回転が多く、変化は小さめでも、速球と見分けにくい球です。[^4]
+
+=== fa7a1f4d78
+# pitching-science.html
+変化量マップ：2021年と2026年
+
+=== b65e7c7358
+# pitching-science.html
+1球ごとの変化量（重力の影響を除いた、回転と空気による曲がり）を、捕手から見た図に並べました。大きな点がその球種の平均です。2021年は4シームとスライダーの2つのかたまりが中心でしたが、2026年は{t1}4シーム・シンカー・カッターの3つの速い球が、異なる方向へ分かれる{/t1}形になっています。打者からすると、同じ腕の振りから3方向に動く球が来ることになります。[^1]
+
+=== 9d8cdaa461
+# pitching-science.html
+2021年（先発）
+
+=== 419f69f630
+# pitching-science.html
+2021年の変化量（捕手から見た図）
+
+=== bfa2ad7f82
+# pitching-science.html
+← 三塁側
+
+=== 797a91ba8a
+# pitching-science.html
+一塁側 →
+
+=== 5aca7e6600
+# pitching-science.html
+4シーム（2021年・投球の55%）：横4.9インチ、縦11.0インチ
+
+=== 68b08dc13b
+# pitching-science.html
+スライダー（2021年・投球の32%）：横5.0インチ、縦2.5インチ
+
+=== 601bab04c5
+# pitching-science.html
+チェンジアップ（2021年・投球の6%）：横7.5インチ、縦8.2インチ
+
+=== f5afdde376
+# pitching-science.html
+カーブ（2021年・投球の6%）：横6.6インチ、縦-6.2インチ
+
+=== ee9ad427fb
+# pitching-science.html
+シンカー（2021年・投球の2%）：横10.5インチ、縦12.7インチ
+
+=== 639ecd85a7
+# pitching-science.html
+シンカー
+
+=== eb78b074a3
+# pitching-science.html
+4シーム
+
+=== 555341361d
+# pitching-science.html
+チェンジアップ
+
+=== b07bb811fd
+# pitching-science.html
+スライダー
+
+=== 1fb32040e2
+# pitching-science.html
+カーブ
+
+=== 2a28a778e5
+# pitching-science.html
+2026年（救援）
+
+=== ee9bab8df0
+# pitching-science.html
+2026年の変化量（捕手から見た図）
+
+=== 66896fbbb2
+# pitching-science.html
+カッター（2026年・投球の34%）：横2.7インチ、縦7.0インチ
+
+=== 36b4a788f5
+# pitching-science.html
+4シーム（2026年・投球の31%）：横5.6インチ、縦13.3インチ
+
+=== 5561b714a5
+# pitching-science.html
+シンカー（2026年・投球の21%）：横13.9インチ、縦6.7インチ
+
+=== 83c88bbf69
+# pitching-science.html
+カーブ（2026年・投球の8%）：横5.2インチ、縦-4.6インチ
+
+=== f72e3b5328
+# pitching-science.html
+チェンジアップ（2026年・投球の5%）：横11.8インチ、縦6.9インチ
+
+=== cc9892d9c8
+# pitching-science.html
+スライダー（2026年・投球の2%）：横6.6インチ、縦4.7インチ
+
+=== f7d9e16bb8
+# pitching-science.html
+カッター
+
+=== 4ea2eb639c
+# pitching-science.html
+横軸＝横の変化量、縦軸＝縦の変化量（いずれもインチ、捕手から見た図）。各球種から最大110球を無作為に抜き出して表示しています。大きな点をタップ（パソコンではカーソルを合わせる）と平均値が出ます。数字の一覧は{t1}投球スタイルのページ{/t1}にあります。[^1]
+
+=== 6eeb17b197
+# pitching-science.html
+球速は疲れで落ちるのか
+
+=== 6d61c87ac3
+# pitching-science.html
+救援に回ると球速が上がる、とよく言われます。試合の中で何球目に投げたかごとに、速球（4シームとシンカー）の平均球速を比べました。
+
+=== 9329f5f0dc
+# pitching-science.html
+試合での球数
+
+=== 324feb154b
+# pitching-science.html
+2025年（主に先発）
+
+=== 030b9a8e0e
+# pitching-science.html
+1〜15球目
+
+=== f7f8cefc62
+# pitching-science.html
+16〜30球目
+
+=== 3052cfae4c
+# pitching-science.html
+31〜60球目
+
+=== c77b18856d
+# pitching-science.html
+61〜90球目
+
+=== 716e12ae71
+# pitching-science.html
+単位はmph。レギュラーシーズン。該当する速球が25球未満の欄は「—」。[^1]
+
+=== 4d09fc707b
+# pitching-science.html
+先発時代も、90球近くまで投げて落ちる球速は0.5マイル前後で、もともとスタミナで球速が落ちにくい投手でした。そして2026年は、{t1}試合の最初の15球で比べても2025年より約1.8マイル速い{/t1}。短いイニングで全力を出せることに加えて、フォーム改造そのものが球速を押し上げたと読み取れます。なお、先発時代（2017〜2025年）の打順の巡目別の被wOBAは、1巡目0.368・2巡目0.358・3巡目0.374で、巡目が進んでも極端には打たれていませんでした。[^1]
+
+=== 814b9e65ed
+# pitching-science.html
+データと計算方法
+
+=== 96c63f24a0
+# pitching-science.html
+1球ごとのデータは Baseball Savant の Statcast Search（2017〜2026年、レギュラーシーズン、計14,823球）を使い、このサイトで集計しました。
+
+=== f66872defe
+# pitching-science.html
+進入角は、各球の初速度（vy0・vz0）と加速度（ay・az）から、ホームベースの前端（本塁から17インチ）を通過する瞬間の角度を計算しています。
+
+=== 4e6c7bfae0
+# pitching-science.html
+回転効率・回転軸は、Baseball Savant の Spin Axis データ（Hawk-Eyeによる実測）によります。
+
+=== 618597235d
+# pitching-science.html
+腕の角度は Statcast の「Arm Angle」（2020年以降）。リリース位置・高さは release_pos_x / release_pos_z の平均です。
+
+=== a882bfbe87
+# pitching-science.html
+ここで述べている因果関係は、データからの推測です。正確なフォームの分析には、球団が使うモーションキャプチャーなどの計測が必要です。
+
+=== d82cd6da8d
+# pitching-science.html
+{t1}※1{/t1}{t2}{t3}Baseball Savant Statcast Search（1球ごとのデータ）{/t3}{t4}baseballsavant.mlb.com/statcast_search{/t4}{/t2}
+
+=== a102e95343
+# pitching-science.html
+{t1}※2{/t1}{t2}{t3}Baseball Savant 選手ページ（投球映像・アームアングル）{/t3}{t4}baseballsavant.mlb.com/savant-player/antonio-senzatela-622608{/t4}{/t2}
+
+=== 80ffcb9738
+# pitching-science.html
+{t1}※3{/t1}{t2}{t3}投球スタイル（2025〜26年オフのフォーム改造）{/t3}{t4}このサイト内{/t4}{/t2}
+
+=== 3d33293921
+# pitching-science.html
+{t1}※4{/t1}{t2}{t3}Baseball Savant Spin Axis（回転効率・回転軸）{/t3}{t4}baseballsavant.mlb.com/leaderboard/spin-direction-pitches{/t4}{/t2}
+
+=== 1b7d0a8e9f
+# pitching-science.html
+{t1}※5{/t1}{t2}{t3}Baseball Savant Pitcher Arm Angles（肩とボールのリリース位置、2020〜2026年）{/t3}{t4}baseballsavant.mlb.com/leaderboard/pitcher-arm-angles{/t4}{/t2}
+
+=== 5fc18b1c3a
+# pitching-science.html
+アントニオ・センザテーラ投手の投球をStatcastの1球ごとのデータで分析：腕の角度、リリース位置、進入角、回転効率、変化量、球速と疲労。投球映像へのリンクつき（非公式ファンサイト）。
+
+=== d41aea5003
+# pitching-science.html
+表示する年
+
+=== f6c309fdb9
+# pitching-science.html
+見る向き（度）
+
+=== 3cb8103a94
+# pitching-science.html
+見る向きを選ぶ
+
+=== edb9622ed3
+# pitching.html
+投球スタイル｜センザテーラ応援サイト（非公式）
+
+=== 9060368763
+# pitching.html
+打たせて取る先発から、97マイルのリリーフへ
+
+=== 5597e6008f
+# pitching.html
+先発時代のセンザテーラ投手は、4シームとスライダーを軸に{t1}三振よりゴロで打ち取る{/t1}タイプでした。2025年終盤のリリーフ転向をきっかけに球速が上がり、2026年は{t2}4シームを減らしてカッターとシンカーを増やす{/t2}など、球種構成を大きく作り直しています。時代ごとの変化をまとめました（数字は各項目の出典によるもので、時点や集計方法が異なる場合があります）。
+
+=== cfe8cbedce
+# pitching.html
+{t1}{t2}投球の科学{/t2}腕の角度・リリース位置・進入角・回転効率などを1球ごとのデータで分析したページと、球種別の投球映像（MLB公式）はこちら →{/t1}
+
+=== d134995878
+# pitching.html
+{t1}2017〜2025年 先発時代{/t1}
+
+=== 06b87c208c
+# pitching.html
+{t1}2025年9月〜2026年 リリーフ転向後{/t1}
+
+=== 429e654bbf
+# pitching.html
+{t1}データで見る投球（Statcast・Stuff+ ほか）{/t1}
+
+=== 0b3269edbd
+# pitching.html
+2017〜2025
+
+=== ed800a2161
+# pitching.html
+先発時代：4シームとスライダーで打たせて取る
+
+=== 6d7204ec89
+# pitching.html
+4シーム中心、スライダーが軸
+
+=== 38c9393d70
+# pitching.html
+投球の55〜66%が4シームで、スライダーが軸の組み立て。三振を奪うより打たせて取るタイプで、通算の奪三振率14.9%は、200イニング以上を投げている現役投手の中で2番目に低い数字でした。[^1]
+
+=== 954a976097
+# pitching.html
+終盤にカーブとチェンジアップを増やす
+
+=== f55d9b31b7
+# pitching.html
+シーズン終盤の3先発では、カーブを20.7%、チェンジアップを16.8%まで増やしました。Purple Row によると、このカーブの被xwOBAは.131でした。
+
+=== 40084f2839
+# pitching.html
+MLB.comによると、このカーブは{t1}同僚のヘルマン・マルケス投手とのキャッチボールで投げていたもの{/t1}を試合で使い始めたもので、これで「本物の緩い球」を手に入れたと紹介されています。[^2][^12]
+
+=== de80bba88a
+# pitching.html
+球速アップと4シームの割合ダウン
+
+=== 9e8f1b6b22
+# pitching.html
+4シーム平均球速
+
+=== 912fb36326
+# pitching.html
+スライダー平均球速
+
+=== b019b850d7
+# pitching.html
+4シームの割合
+
+=== 211bdcec93
+# pitching.html
+出典：[^3]
+
+=== 2e84ce5ea3
+# pitching.html
+2020年春
+
+=== 80d0b73029
+# pitching.html
+15ポンド（約7kg）の減量
+
+=== 66f44c0e5a
+# pitching.html
+2020年の春季キャンプ前に{t1}約15ポンド減量{/t1}し、新しいカーブと磨き直したチェンジアップを携えてキャンプに入りました。当時のバド・ブラック監督は「投球動作の中で、より良く動けるようになる」と期待を語っています。この年は防御率3.44で、キャリアでいちばん良い成績でした。[^13]
+
+=== 6dd38e6208
+# pitching.html
+ゴロを打たせる先発の完成形
+
+=== f6c5b73e71
+# pitching.html
+28先発で156回2/3を投げ、{t1}ゴロ率51.8%はナ・リーグ7位{/t1}（25先発以上）。三振は少なくても、四球を出さずにゴロを打たせる「打たせて取る」スタイルがいちばんはっきり表れたシーズンです。このオフに5年延長契約を結びました。[^14]
+
+=== fbbd652b68
+# pitching.html
+先発最後のシーズン
+
+=== 5b7ed009f0
+# pitching.html
+4シームの割合は56.9%。右打者に対して10%以上投げる球種は3つでした。開幕直後はシンカーも投げていましたが、途中から使わなくなっています。カッターはわずか2%ほどでした。
+
+=== 14ce22dc61
+# pitching.html
+奪三振率（対戦打者あたり）は11.8%、ゴロ率は44.4%、xERA（打球の質などから計算した「本来の防御率」）は6.98でした。[^4][^15][^16]
+
+=== b791016c7b
+# pitching.html
+2025年9月〜2026
+
+=== d7e10e53d1
+# pitching.html
+リリーフ転向後：球速アップと球種の作り直し
+
+=== e2f0782a78
+# pitching.html
+2025年9月7日
+
+=== 508a54969c
+# pitching.html
+キャリア最速99.7マイル
+
+=== 2ace8b3268
+# pitching.html
+リリーフに回った直後の登板で、キャリア最速となる99.7mphを記録しました。[^5]
+
+=== a8a7abc5ba
+# pitching.html
+下半身を使うフォームに改造
+
+=== c42bc9f145
+# pitching.html
+オフにアリゾナの「プッシュ・パフォーマンス」でトレーニングし、下半身を使うフォームに作り変えました。
+
+=== 62b83bb950
+# pitching.html
+MLB.comによると、この施設は{t1}ロッキーズのスタッフ2人の勧め{/t1}で選んだもので、本人は「プッシュ・パフォーマンスで良いコーチに出会えたし、ここ（ロッキーズ）のコーチたちも助けてくれている」と話しています。2025年の不振のあと「変えなければ」と決意し、球種を増やしました。2025年に2%ほどだった{t2}カッターが、2026年には投球の約3割を占める主力球{/t2}になります。データ分析アカウントのMLBPitchClassは、4月上旬に「新球種（カッター）」と「シンカーの復活」を指摘しました。[^5][^17]
+
+=== 5ad4be957a
+# pitching.html
+リリーフ専任で「別人」に
+
+=== e82629b884
+# pitching.html
+4シームの平均球速は約97mph。キャリア平均より約2mph以上速くなりました。
+
+=== 20bc257abd
+# pitching.html
+4シームの割合は約3分の1まで下げ、カッター（約28%）とシンカーを増やしました。スライダーはほぼ封印しています。
+
+=== 533dcdd296
+# pitching.html
+チェンジアップも87〜88mphから90.6mphに。
+
+=== 223bf8e279
+# pitching.html
+右打者に10%以上投げる球種は、3つから6つに増えました。
+
+=== 9e75dcd67f
+# pitching.html
+初球ストライク率は61%から76%に上がりました。
+
+=== 6e8eb222bb
+# pitching.html
+Just Baseball によると、5月上旬の時点でチェイス率（ボール球を振らせた割合）は34.2%（キャリア最高は24.4%）、カッターの被xwOBAは.158でした。
+
+=== 843af24d19
+# pitching.html
+出典：[^6][^4][^7]
+
+=== 130c9ac039
+# pitching.html
+2026年8月
+
+=== fe356da5e9
+# pitching.html
+トレード時のStatcast評価
+
+=== b9dca5bbef
+# pitching.html
+ブルワーズへのトレード時点で、Statcastのパーセンタイルは速球の球速が87、バレル率が78でした（100に近いほど上位）。[^8]
+
+=== e9f1c35d4f
+# pitching.html
+2026年8〜9月
+
+=== 336f1e62af
+# pitching.html
+ブルワーズで「シンカーとカッター」の投手に
+
+=== 95a90f0281
+# pitching.html
+SI（Brewers On SI）によると、ブルワーズ移籍後は{t1}シンカーとカッターの割合が42%から88%に{/t1}増え、{t2}4シームは40%から9%{/t2}に減りました。Brewer Fanaticは、速球系の割合をロッキーズ時代81.3%、ブルワーズで93.9%としていて、2ストライクのときに時々4シームを見せる程度の「シンカー・カッター投手」になったと書いています。ブルワーズでは{t3}キャリア最速のシンカー（100.1mph）{/t3}も記録しました。[^20][^21]
+
+=== 7bab42ba8b
+# pitching.html
+2026年通年
+
+=== f2b3e4861d
+# pitching.html
+空振りが増え、カーブとスライダーは激減
+
+=== 1d9f541f6f
+# pitching.html
+2026年は1141球を投げ、速球の平均は97.1mph。奪三振率（対戦打者あたり）は19.1%、空振り率は23.6%で、2025年の18.1%から大きく上がりました。
+
+=== 77af2ec507
+# pitching.html
+ブルワーズ移籍後の空振り率は22.1%。移籍前から2ポイントほどの低下にとどまっています。
+
+=== 567052cff2
+# pitching.html
+Pitcherstatによる通年の球種割合は、{t1}カッター33.6%（平均92.3mph）、4シーム30.6%（97.3mph）、シンカー21.0%（96.8mph）{/t1}。
+
+=== fa84137e64
+# pitching.html
+ゴロ率は48.9%（2025年は44.4%）、xERAは4.06（2025年は6.98）に改善しました。
+
+=== 657cea9728
+# pitching.html
+カーブとスライダーの割合は、2025年の15%・18%から、2026年は8%・2%に下がりました。
+
+=== 9af993a362
+# pitching.html
+Brewer Fanaticは、ブルワーズで「メジャーでいちばん極端な速球派」になった一方、打者にタイミングを合わされやすくなったと指摘しています。
+
+=== 1fcc9643cf
+# pitching.html
+出典：[^9][^10][^11][^18][^19][^16]
+
+=== 7c3792cb6b
+# pitching.html
+データで見る投球
+
+=== ad0f001159
+# pitching.html
+Baseball Savant（MLBのStatcast）と Baseball-Reference の数字を、球種・年度ごとに整理しました。球速・回転数・変化量・リリースなどの物理データと球種別の成績はSavant、球数・ストライク率などの基本記録と bWAR・ERA+ はBaseball-Reference、Stuff+などの評価指標はFanGraphs、DRA-などはBaseball Prospectusによります。2023・2024年は故障明けで投球数が少ない（120球・218球）ため、表では薄い色にしています。[^22][^25]
+
+=== 84769f2f96
+# pitching.html
+2026年の球種別データ
+
+=== 0bcb13a157
+# pitching.html
+割合
+
+=== fa36e666c7
+# pitching.html
+平均球速{t1/}(mph)
+
+=== fd687b34fe
+# pitching.html
+最速
+
+=== 24a845365a
+# pitching.html
+回転数{t1/}(rpm)
+
+=== 0911c85676
+# pitching.html
+縦変化{t1/}(in)
+
+=== 3d87c39d82
+# pitching.html
+横変化{t1/}(in)
+
+=== 0fc2d9d15d
+# pitching.html
+空振り率
+
+=== a9dcaa1c8a
+# pitching.html
+決め球率
+
+=== cfb5078484
+# pitching.html
+被打率
+
+=== d878b1ad4f
+# pitching.html
+被xwOBA
+
+=== ae239776f9
+# pitching.html
+得点価値
+
+=== 3daead38bd
+# pitching.html
+レギュラーシーズン（2球団合計）。縦変化は重力の影響を除いた変化量、横変化は曲がり幅の大きさ（いずれもインチ）。決め球率＝2ストライクから投げた球のうち三振になった割合。得点価値（Run Value）はプラスほど投手に有利。最速と回転数は1球ごとのデータからこのサイトで計算。[^22][^23][^24]
+
+=== 342f7b72e7
+# pitching.html
+移籍で変わった球種の組み立て（2026年）
+
+=== 7b30142cc1
+# pitching.html
+ロッキーズ（813球）
+
+=== 9259b8956a
+# pitching.html
+ブルワーズ（360球）
+
+=== 7a29c3ec79
+# pitching.html
+ポストシーズン（69球）
+
+=== f41466ac05
+# pitching.html
+球速
+
+=== cef312b853
+# pitching.html
+ロッキーズは8月2日まで、ブルワーズは8月3日以降のレギュラーシーズン。球速は平均（mph）。ブルワーズでは4シームが約4割から1割に減り、{t1}シンカーとカッターで8割以上{/t1}を占めるようになりました。ポストシーズンでは4シームで最速{t2}100.6マイル{/t2}を記録しています（Savantの1球ごとのデータより）。[^24]
+
+=== 0e0e8cf7f2
+# pitching.html
+球種割合の推移（2017〜2026年）
+
+=== 0dc836deba
+# pitching.html
+総球数
+
+=== f64b9efd48
+# pitching.html
+単位は%。Savantの球種分類によります。2026年にカッターとシンカーが主役になり、先発時代の軸だったスライダーはほぼ姿を消しました。[^22]
+
+=== b3040e150a
+# pitching.html
+球速・回転・変化・リリースの推移
+
+=== 4c820a793d
+# pitching.html
+4シーム{t1/}平均球速
+
+=== ff5d5aface
+# pitching.html
+4シーム{t1/}回転数
+
+=== f2b5f6f223
+# pitching.html
+4シーム{t1/}縦変化
+
+=== 7aeb8599de
+# pitching.html
+4シーム{t1/}横変化
+
+=== f370816761
+# pitching.html
+カーブ{t1/}回転数
+
+=== e8ecd4e487
+# pitching.html
+リリース{t1/}の高さ(ft)
+
+=== a33799f62e
+# pitching.html
+エクステン{t1/}ション(ft)
+
+=== 8157d9b1fe
+# pitching.html
+腕の角度{t1/}(度)
+
+=== ad5b8e21f6
+# pitching.html
+最速は全球種での最速。リリースの高さはマウンドからの高さ、エクステンションは投手板からリリースまでの踏み出しの長さ、腕の角度は0度が真横・90度が真上。2026年は腕の角度が39度と{t1}計測開始以来もっとも低く{/t1}なり、4シームの平均球速は97.1マイルまで上がりました。[^22][^24]
+
+=== 98544ae1db
+# pitching.html
+2026年のパーセンタイル順位
+
+=== 88c5f25f2c
+# pitching.html
+{t1}項目{/t1}{t2}{t3}0{/t3}{t4}50{/t4}{t5}100{/t5}{/t2}{t6}2026{/t6}{t7}2025{/t7}
+
+=== c7f124cb7e
+# pitching.html
+{t1}速球の球速{/t1}{t2}{t3}{/t3}{/t2}{t4}88{/t4}{t5}62{/t5}
+
+=== f0b34ff511
+# pitching.html
+{t1}被xwOBA{/t1}{t2}{t3}{/t3}{/t2}{t4}52{/t4}{t5}1{/t5}
+
+=== 9366a37264
+# pitching.html
+{t1}奪三振率{/t1}{t2}{t3}{/t3}{/t2}{t4}28{/t4}{t5}1{/t5}
+
+=== 21c961acf4
+# pitching.html
+{t1}与四球率{/t1}{t2}{t3}{/t3}{/t2}{t4}51{/t4}{t5}59{/t5}
+
+=== 9ab513a045
+# pitching.html
+{t1}チェイス率{/t1}{t2}{t3}{/t3}{/t2}{t4}54{/t4}{t5}3{/t5}
+
+=== 169f4e5704
+# pitching.html
+{t1}空振り率{/t1}{t2}{t3}{/t3}{/t2}{t4}37{/t4}{t5}4{/t5}
+
+=== 271b9174ee
+# pitching.html
+{t1}ゴロ率{/t1}{t2}{t3}{/t3}{/t2}{t4}83{/t4}{t5}61{/t5}
+
+=== dabe808768
+# pitching.html
+{t1}バレル率{/t1}{t2}{t3}{/t3}{/t2}{t4}72{/t4}{t5}34{/t5}
+
+=== 73be0e6b5d
+# pitching.html
+{t1}ハードヒット率{/t1}{t2}{t3}{/t3}{/t2}{t4}32{/t4}{t5}9{/t5}
+
+=== 5740830f3a
+# pitching.html
+{t1}平均打球速度{/t1}{t2}{t3}{/t3}{/t2}{t4}47{/t4}{t5}9{/t5}
+
+=== 74709edb4f
+# pitching.html
+{t1}速球の回転数{/t1}{t2}{t3}{/t3}{/t2}{t4}48{/t4}{t5}32{/t5}
+
+=== 458ed64f1c
+# pitching.html
+{t1}エクステンション{/t1}{t2}{t3}{/t3}{/t2}{t4}30{/t4}{t5}19{/t5}
+
+=== ab1b9026cb
+# pitching.html
+MLBの投手の中での位置（0〜100）。数字が大きいほど良く、50が平均。右端は2025年。2025年は1パーセンタイルが並んでいた被xwOBA・奪三振率・チェイス率が、2026年はほぼ平均まで戻りました。[^22]
+
+=== 43e42710e0
+# pitching.html
+投球内容の推移
+
+=== 36df360e32
+# pitching.html
+球数
+
+=== db19d09eaa
+# pitching.html
+1打席{t1/}あたり
+
+=== 614e953928
+# pitching.html
+ストライク{t1/}率
+
+=== 1131182707
+# pitching.html
+初球{t1/}ストライク
+
+=== 30beb04803
+# pitching.html
+ゾーン率
+
+=== 560119fffe
+# pitching.html
+チェイス率
+
+=== 58eb255d27
+# pitching.html
+奪三振率
+
+=== c462906565
+# pitching.html
+与四球率
+
+=== 17a8b03d14
+# pitching.html
+ゴロ率
+
+=== 912c434f60
+# pitching.html
+ハード{t1/}ヒット率
+
+=== 5180513bfb
+# pitching.html
+MLB平均
+
+=== 266b37971f
+# pitching.html
+球数・1打席あたり球数・ストライク率・初球ストライク率はBaseball-Reference、ほかはSavant。チェイス率＝ボール球に手を出させた割合、空振り率＝スイングのうち空振りの割合、ハードヒット率＝打球速度95マイル以上の割合。MLB平均は2026年の値。[^22][^25]
+
+=== 46799e4310
+# pitching.html
+防御率と指標の比較
+
+=== d63091c6cf
+# pitching.html
+通算
+
+=== 89bcd351ff
+# pitching.html
+FIP＝奪三振・四死球・被本塁打だけで計算した防御率、xERA＝打球の質から見込まれる防御率、ERA+＝球場とリーグの平均を100とした評価（高いほど良い）。打者有利のクアーズ・フィールドが本拠地だったため、防御率4点台でもERA+は100を超える年があります。[^22][^26]
+
+=== 7aab205f99
+# pitching.html
+FanGraphs と Baseball Prospectus の評価指標
+
+=== 8929fdab1d
+# pitching.html
+Stuff+＝球速・変化・リリースなど「球そのものの質」、Location+＝コースの良さ、Pitching+＝両方を合わせた評価。いずれも100がMLB平均で、高いほど良い数字です（FanGraphsでは2020年以降のみ）。xFIP＝被本塁打をリーグ平均の割合に置き換えたFIP。DRA-とcFIPは100が平均で、{t1}低いほど良い{/t1}数字です。fWAR・WARPはそれぞれのサイトによる勝利貢献度です。2026年のStuff+はロッキーズで103、ブルワーズで108でした。[^27][^28]
+
+=== 17e2c7fb82
+# pitching.html
+FanGraphsの数字で見ると、{t1}Stuff+は2020〜2025年に82〜93と平均を下回り続けていましたが、2026年は104で初めて100を超えました{/t1}。一方、Location+は毎年100を超えていて、制球力の高さは以前から変わっていません。Baseball ProspectusのDRA-も2025年の147から2026年は91へと大きく改善し、指標の上でも「球の質が上がった」ことが表れています。[^27][^28]
+
+=== 714b3f7ea2
+# pitching.html
+2026年の球種別 Stuff+（FanGraphs）
+
+=== 93dfc218d9
+# pitching.html
+レギュラーシーズン（2球団合計）。100がMLB平均。スライダーとチェンジアップは投球数が少ないため参考値です。[^27]
+
+=== 65fc285898
+# pitching.html
+{t1}※2{/t1}{t2}{t3}Purple Row（2018年10月）{/t3}{t4}purplerow.com/2018/10/4/17934692/mlb-playoffs-nlds-colorado-rockies-antonio-senzatela-curveball-changeup-pitch-mix{/t4}{/t2}
+
+=== b584d0174c
+# pitching.html
+{t1}※3{/t1}{t2}{t3}Purple Row（2020年11月）{/t3}{t4}purplerow.com/2020/11/6/21551436/colorado-rockies-reviews-antonio-senza-tional-2020{/t4}{/t2}
+
+=== 92ca1a4f49
+# pitching.html
+{t1}※9{/t1}{t2}{t3}TJStats（2026年）{/t3}{t4}tjstats.ca/player/antonio-senzatela-622608/{/t4}{/t2}
+
+=== 1550189c88
+# pitching.html
+{t1}※10{/t1}{t2}{t3}Brewer Fanatic（2026年）{/t3}{t4}brewerfanatic.com/news-rumors/milwaukee-brewers/are-the-brewers-flying-antonio-senzatelas-fastballs-too-close-to-the-sun-r5000{/t4}{/t2}
+
+=== 9c5b50dd98
+# pitching.html
+{t1}※11{/t1}{t2}{t3}Yahoo Sports（SI、2026年10月）{/t3}{t4}sports.yahoo.com/articles/antonio-senzatelas-stunning-turnaround-since-140005639.html{/t4}{/t2}
+
+=== 418efb851e
+# pitching.html
+{t1}※12{/t1}{t2}{t3}MLB.com（2020年）{/t3}{t4}www.mlb.com/rockies/news/antonio-senzatela-confident-entering-2020-season{/t4}{/t2}
+
+=== cae46e6855
+# pitching.html
+{t1}※13{/t1}{t2}{t3}Purple Row（2020年3月）{/t3}{t4}www.purplerow.com/2020/3/6/21167348/colorado-rockies-news-senzatela-drops-15-pounds-and-is-a-favorite-for-a-spot-in-starting-rotation{/t4}{/t2}
+
+=== 9ad8632c2d
+# pitching.html
+{t1}※14{/t1}{t2}{t3}MLB.com 選手ページ{/t3}{t4}www.mlb.com/player/antonio-senzatela-622608{/t4}{/t2}
+
+=== 84cae3de50
+# pitching.html
+{t1}※16{/t1}{t2}{t3}Last Word on Sports（2026年10月）{/t3}{t4}lastwordonsports.com/baseball/2026/10/30/antonio-senzatela-title/{/t4}{/t2}
+
+=== ab1eb8e79b
+# pitching.html
+{t1}※17{/t1}{t2}{t3}MLB.com（2026年）{/t3}{t4}www.mlb.com/news/antonio-senzatela-off-to-hot-start-out-of-bullpen-in-2026{/t4}{/t2}
+
+=== 4862f0cadb
+# pitching.html
+{t1}※19{/t1}{t2}{t3}Athlon Sports（2026年）{/t3}{t4}athlonsports.com/fantasy/fantasy-baseball-antonio-senzatela-trade-fantasy-impact-2026{/t4}{/t2}
+
+=== b0b6cf8e6b
+# pitching.html
+{t1}※21{/t1}{t2}{t3}Brewer Fanatic（2026年11月）{/t3}{t4}brewerfanatic.com/milwaukee-brewers-news/brewers/after-re-signing-antonio-senzatela-the-brewers-can-complete-his-transformation-r5286/{/t4}{/t2}
+
+=== 2c3c7d88d4
+# pitching.html
+{t1}※22{/t1}{t2}{t3}Baseball Savant 選手ページ（Statcast、2017〜2026年）{/t3}{t4}baseballsavant.mlb.com/savant-player/antonio-senzatela-622608{/t4}{/t2}
+
+=== 392fb55214
+# pitching.html
+{t1}※23{/t1}{t2}{t3}Baseball Savant Pitch Arsenal Stats（2026年）{/t3}{t4}baseballsavant.mlb.com/leaderboard/pitch-arsenal-stats{/t4}{/t2}
+
+=== d4ce25e322
+# pitching.html
+{t1}※24{/t1}{t2}{t3}Baseball Savant Statcast Search（1球ごとのデータ）{/t3}{t4}baseballsavant.mlb.com/statcast_search{/t4}{/t2}
+
+=== 719a7ae0c1
+# pitching.html
+{t1}※25{/t1}{t2}{t3}Baseball-Reference Pitching Summary（球数・ストライク率など）{/t3}{t4}www.baseball-reference.com/players/s/senzaan01-pitch.shtml{/t4}{/t2}
+
+=== 881b771dd0
+# pitching.html
+{t1}※26{/t1}{t2}{t3}Baseball-Reference 選手ページ（bWAR・ERA+・FIP）{/t3}{t4}www.baseball-reference.com/players/s/senzaan01.shtml{/t4}{/t2}
+
+=== cc09537455
+# pitching.html
+{t1}※27{/t1}{t2}{t3}FanGraphs 選手ページ（Stuff+・Location+・Pitching+・xFIP・fWAR）{/t3}{t4}fangraphs.com/players/antonio-senzatela/15488/stats/pitching{/t4}{/t2}
+
+=== 290df0d0ab
+# pitching.html
+{t1}※28{/t1}{t2}{t3}Baseball Prospectus 選手ページ（DRA・DRA-・cFIP・WARP）{/t3}{t4}baseballprospectus.com/player/101060/antonio-senzatela/{/t4}{/t2}
+
+=== 0d01bdb44c
+# pitching.html
+アントニオ・センザテーラ（センザテラ）投手の投球スタイルの変化。打たせて取る先発時代から、平均97マイルのリリーフへ（非公式ファンサイト）。
+
+=== a44ef3f23a
+# pitching.html
+球種割合の推移（2017〜2026年）。数字は下の表のとおり
+
+=== c30c2181b0
+# pitching.html
+4シーム 72.1%
+
+=== 99a37ebea3
+# pitching.html
+スライダー 22.1%
+
+=== e79551935e
+# pitching.html
+カーブ 3.1%
+
+=== 4c9e27f396
+# pitching.html
+チェンジアップ 2.7%
+
+=== e3a93d2f50
+# pitching.html
+4シーム 64.1%
+
+=== 1187666bb0
+# pitching.html
+スライダー 18.1%
+
+=== 6ee679e126
+# pitching.html
+カーブ 9.1%
+
+=== 83e872635c
+# pitching.html
+チェンジアップ 8.7%
+
+=== 8b0f447657
+# pitching.html
+4シーム 61.9%
+
+=== ae96db74cf
+# pitching.html
+スライダー 19.5%
+
+=== a0f07b115b
+# pitching.html
+カーブ 10.6%
+
+=== 5889a3a50b
+# pitching.html
+チェンジアップ 8.0%
+
+=== 9c75975dbd
+# pitching.html
+4シーム 55.9%
+
+=== cd2e24dac3
+# pitching.html
+スライダー 24.8%
+
+=== 069834d8c7
+# pitching.html
+カーブ 8.9%
+
+=== ed1b5bc601
+# pitching.html
+チェンジアップ 10.4%
+
+=== 3ad7899491
+# pitching.html
+4シーム 54.6%
+
+=== b28f04caf2
+# pitching.html
+シンカー 1.6%
+
+=== 74cfb525fa
+# pitching.html
+スライダー 31.9%
+
+=== 750107a972
+# pitching.html
+カーブ 5.8%
+
+=== 0a81484108
+# pitching.html
+チェンジアップ 6.2%
+
+=== 71038cd40c
+# pitching.html
+4シーム 53.3%
+
+=== ef7bb9fcbc
+# pitching.html
+シンカー 5.8%
+
+=== 3f8abf1d3e
+# pitching.html
+スライダー 27.1%
+
+=== 9368f58984
+# pitching.html
+カーブ 6.5%
+
+=== 2ee9adaf24
+# pitching.html
+チェンジアップ 7.4%
+
+=== c273b76ea3
+# pitching.html
+4シーム 55.0%
+
+=== 94af229798
+# pitching.html
+スライダー 27.5%
+
+=== aec3e66ce9
+# pitching.html
+カーブ 1.7%
+
+=== 04e7588505
+# pitching.html
+チェンジアップ 15.8%
+
+=== 56febb1625
+# pitching.html
+4シーム 57.3%
+
+=== 2c63e05ebc
+# pitching.html
+シンカー 1.4%
+
+=== 4601a4c0f2
+# pitching.html
+スライダー 22.5%
+
+=== 8632cab301
+# pitching.html
+カーブ 6.9%
+
+=== 1a8431b54c
+# pitching.html
+チェンジアップ 11.9%
+
+=== 597d6f9979
+# pitching.html
+4シーム 56.9%
+
+=== b9be537f14
+# pitching.html
+シンカー 0.5%
+
+=== 4c58749d2e
+# pitching.html
+カッター 1.8%
+
+=== 05069d7b9b
+# pitching.html
+スライダー 18.0%
+
+=== b0ea92166f
+# pitching.html
+カーブ 14.8%
+
+=== cf246418d5
+# pitching.html
+チェンジアップ 7.9%
+
+=== 8515e5dfa5
+# pitching.html
+4シーム 30.6%
+
+=== 4c957b1c12
+# pitching.html
+シンカー 21.0%
+
+=== d2465e0083
+# pitching.html
+カッター 33.6%
+
+=== fcdfbd86ee
+# pitching.html
+スライダー 1.8%
+
+=== 7fb0c6ac74
+# pitching.html
+カーブ 8.5%
+
+=== 0616d13c0a
+# pitching.html
+チェンジアップ 4.5%
+
+=== 5dc67b0ac2
+# places.html
+故郷とゆかりの地｜センザテーラ応援サイト（非公式）
+
+=== ef1806b7a9
+# places.html
+故郷とゆかりの地
+
+=== 54b69a3180
+# places.html
+ベネズエラのバレンシアで生まれ、ドミニカ共和国でプロ生活を始め、アメリカの小さな町を渡り歩いてメジャーへ。センザテーラ投手の歩みを、土地ごとにたどります。
+
+=== efa17bcc58
+# places.html
+{t1}{t2}バレンシア{/t2}1995{/t1}
+
+=== 56e9fdf5fe
+# places.html
+{t1}{t2}ドミニカ共和国{/t2}2012{/t1}
+
+=== dbac7498d9
+# places.html
+{t1}{t2}パスコ{/t2}2013{/t1}
+
+=== a4e45a2e8d
+# places.html
+{t1}{t2}アッシュビル{/t2}2014{/t1}
+
+=== 11c6b2b525
+# places.html
+{t1}{t2}モデスト{/t2}2015{/t1}
+
+=== e0c5ae8fa5
+# places.html
+{t1}{t2}ハートフォード{/t2}2016{/t1}
+
+=== da728d782f
+# places.html
+{t1}{t2}ミルウォーキー{/t2}2017・2026{/t1}
+
+=== 94b6f1f5a6
+# places.html
+{t1}{t2}デンバー{/t2}2017〜{/t1}
+
+=== 96e0111251
+# places.html
+{t1}{t2}アルバカーキ{/t2}2017〜{/t1}
+
+=== ab4e6e60ae
+# places.html
+{t1}{t2}デトロイト{/t2}2022{/t1}
+
+=== 81061a04eb
+# places.html
+{t1}{t2}マイアミ{/t2}2026{/t1}
+
+=== b6938544de
+# places.html
+{t1}{t2}セントピーターズバーグ{/t2}2026{/t1}
+
+=== 3a9980b149
+# places.html
+土地ごとの物語
+
+=== b2665f3190
+# places.html
+1995〜
+
+=== 87b6e10b30
+# places.html
+バレンシア{t1}ベネズエラ・カラボボ州{/t1}
+
+=== 1337fa42c6
+# places.html
+1995年1月21日に生まれた故郷です。ベネズエラ北部の工業都市で、フェリックス・ヘルナンデス投手やサルバドール・ペレス捕手の出身地でもあります。[^1]15歳のころは、ここで三塁を守る痩せた少年でした。[^2]
+
+=== 782b748a41
+# places.html
+地元の球団はウィンターリーグのナベガンテス・デル・マガジャネス。2015〜16年に一度だけ在籍し、5試合で1勝0敗、防御率2.82を記録しました。[^3][^4]本人は今も「死ぬまでマガジャネスの男」と話しています。[^5]
+
+=== 97113761be
+# places.html
+2012〜13
+
+=== 56377243ea
+# places.html
+ドミニカ共和国{t1}ドミニカン・サマーリーグ{/t1}
+
+=== 732084c38f
+# places.html
+16歳で契約したあと、プロ生活が始まった場所です。中南米の若手選手が最初に経験するルーキー級のリーグで、2012年は62回2/3を投げて防御率0.72でした。[^6][^3]
+
+=== 1fb6fa0fb0
+# places.html
+パスコ{t1}アメリカ・ワシントン州{/t1}
+
+=== 6655f87108
+# places.html
+初めてアメリカで投げた町です。ショートシーズンA級のトライシティ・ダストデビルズで8試合に先発しました。[^6][^3]
+
+=== a2583c7277
+# places.html
+アッシュビル{t1}アメリカ・ノースカロライナ州{/t1}
+
+=== 571c2b5d5d
+# places.html
+A級アッシュビル・ツーリスツで15勝2敗。7月にはリーグの月間最優秀投手に選ばれ、チームはこの年リーグ優勝しました。[^6][^7]
+
+=== 1efe702e5a
+# places.html
+モデスト{t1}アメリカ・カリフォルニア州{/t1}
+
+=== c48276ba62
+# places.html
+ブレイクの年。ハイA級モデスト・ナッツで防御率2.51のリーグ1位、カリフォルニアリーグ最優秀投手に選ばれました。「サイレント・アサシン」と呼ばれたのもこの町です。[^8][^9]
+
+=== 6efe3cbc4e
+# places.html
+ハートフォード{t1}アメリカ・コネチカット州{/t1}
+
+=== e37246a833
+# places.html
+ダブルA級ハートフォード・ヤードゴーツに所属。肩の故障と母の看病で登板は7試合にとどまりましたが、翌年は3Aを飛ばしてメジャーに上がりました。[^10][^11]
+
+=== 97e1bce74d
+# places.html
+2017・2026
+
+=== 995eaef23b
+# places.html
+ミルウォーキー{t1}アメリカ・ウィスコンシン州{/t1}
+
+=== f466122932
+# places.html
+不思議な縁のある町です。{t1}メジャーデビューは2017年4月6日、このミルウォーキーでのブルワーズ戦{/t1}でした。[^12]それから9年後の2026年8月、トレードでブルワーズの一員になり、10月には球団初のワールドシリーズ制覇を経験しました。[^13][^14]
+
+=== 14b8cc30f4
+# places.html
+2017〜2026
+
+=== 2833658d28
+# places.html
+デンバー{t1}アメリカ・コロラド州{/t1}
+
+=== 0ca2388770
+# places.html
+16歳から育ててくれたロッキーズの本拠地、クアーズ・フィールドがある町。打者有利で知られるこの球場で、10年間投げ続けました。本人は「ここの人々が大好き」と話しています。[^15]トレードが決まった日には、球場の職員にまで別れのあいさつをして回ったそうです。[^16]
+
+=== 47c651dbba
+# places.html
+2017〜23
+
+=== 6378e4f9d3
+# places.html
+アルバカーキ{t1}アメリカ・ニューメキシコ州{/t1}
+
+=== 51143cfcdc
+# places.html
+ロッキーズ傘下の3A、アルバカーキ・アイソトープスの本拠地。メジャー昇格後、調整やけがからのリハビリで何度も投げた場所です。[^3]
+
+=== 13323c7443
+# places.html
+デトロイト{t1}アメリカ・ミシガン州{/t1}
+
+=== 2214d1ec62
+# places.html
+2022年4月23日、コメリカ・パークでの試合で、同じベネズエラ出身のミゲル・カブレラ選手に通算3000本目の安打を許しました。歴史的な一打の相手として名前が残っています。[^17][^18]
+
+=== 97faa175fd
+# places.html
+マイアミ{t1}アメリカ・フロリダ州{/t1}
+
+=== 088b6c4a85
+# places.html
+WBC2026でベネズエラ代表として投げた町。3月11日のドミニカ共和国戦にローンデポ・パークで登板し、3月17日の決勝では、ベネズエラがアメリカを破って初優勝しました。[^19][^20]
+
+=== d20ec3c5cd
+# places.html
+セントピーターズバーグ{t1}アメリカ・フロリダ州{/t1}
+
+=== fdd04dfa25
+# places.html
+ワールドシリーズの第3・4戦に登板し、第5戦でブルワーズが優勝を決めた町です。CNNスペイン語版によると、優勝が決まったのは10月28日でした。[^14]
+
+=== e8b0a1f8ea
+# places.html
+写真はWikimedia Commonsのもので、撮影者とライセンスは各写真の下に記載しています。自宅など私生活に関わる場所は載せていません。
+
+=== 23de7c796f
+# places.html
+{t1}※3{/t1}{t2}{t3}MLB Stats API（マイナー・ウィンターリーグ年度別成績）{/t3}{t4}statsapi.mlb.com/api/v1/people/622608/stats?stats=yearByYear&amp;group=pitching&amp;leagueListId=milb_all{/t4}{/t2}
+
+=== ceb1ea16e7
+# places.html
+{t1}※4{/t1}{t2}{t3}LVBP.com（2015年12月、スペイン語）{/t3}{t4}lvbp.com/jugador-mas-valioso/jugador-de-la-semana/senzatela-saco-buena-nota-en-su-primer-caracas-magallanes/{/t4}{/t2}
+
+=== df27af9995
+# places.html
+{t1}※8{/t1}{t2}{t3}ロッキーズ球団発表{/t3}{t4}mlb.com/press-release/rockies-name-winners-of-2015-minor-league-player-development-awards-169643254{/t4}{/t2}
+
+=== 6bf27a83a9
+# places.html
+{t1}※12{/t1}{t2}{t3}MLB Stats API（2017年の登板記録）{/t3}{t4}statsapi.mlb.com/api/v1/people/622608/stats?stats=gameLog&amp;group=pitching&amp;season=2017{/t4}{/t2}
+
+=== 2218999e5a
+# places.html
+{t1}※13{/t1}{t2}{t3}MLB.com球団発表{/t3}{t4}mlb.com/press-release/press-release-brewers-acquire-right-handed-reliever-antonio-senzatela-from-rockies{/t4}{/t2}
+
+=== 7c2384b8ae
+# places.html
+{t1}※14{/t1}{t2}{t3}CNN en Español（2026年10月29日）{/t3}{t4}cnnespanol.cnn.com/2026/10/29/deportes/venezolanos-campeones-brewers-serie-mundial-mlb-orix{/t4}{/t2}
+
+=== 4cf9f2e65f
+# places.html
+{t1}※15{/t1}{t2}{t3}Full-Count（2026年7月8日）{/t3}{t4}full-count.jp/2026/07/08/post1987071/{/t4}{/t2}
+
+=== 8662f31987
+# places.html
+{t1}※19{/t1}{t2}{t3}MLB Stats API（WBC 2026の登板記録）{/t3}{t4}statsapi.mlb.com/api/v1/people/622608/stats?stats=gameLog&amp;group=pitching&amp;season=2026&amp;sportId=51&amp;gameType=E,F,D,L,W{/t4}{/t2}
+
+=== 667664283f
+# places.html
+アントニオ・センザテーラ投手の故郷バレンシアと、マイナー時代からメジャー、WBC、ワールドシリーズまでのゆかりの地を紹介（非公式ファンサイト）。
+
+=== 6b003beb9c
+# places.html
+ゆかりの地（年代順）
+
