@@ -1,0 +1,300 @@
+/*
+ * 投球モーションの模式アニメーション
+ * data/motion.js の実測値（肩とボールのリリース位置）に合わせて、
+ * 捕手側から見た投球動作を SVG で動かします。
+ * 腕以外の体の動きはイメージ（模式）です。
+ */
+(function () {
+  "use strict";
+  var D = (window.SITE_DATA || {}).motion;
+  var root = document.getElementById("motion-box");
+  if (!D || !root) return;
+
+  var NS = "http://www.w3.org/2000/svg";
+  var W = 440, H = 380, X0 = 262, G = 352, K = 44; // 原点（x=0）と地面、1フィート=44px
+  function px(p) { return [X0 + p[0] * K, G - p[1] * K]; }
+  function lerp(a, b, t) { return a + (b - a) * t; }
+  function lp(p, q, t) { return [lerp(p[0], q[0], t), lerp(p[1], q[1], t)]; }
+  function ease(t) { return t < .5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2; }
+  function clamp(t) { return Math.max(0, Math.min(1, t)); }
+  function seg(t, a, b) { return clamp((t - a) / (b - a)); }
+  function el(name, attrs, parent) {
+    var e = document.createElementNS(NS, name);
+    for (var k in attrs) e.setAttribute(k, attrs[k]);
+    (parent || svg).appendChild(e);
+    return e;
+  }
+  function fmtCm(ft) { return Math.round(ft * 30.48) + "cm"; }
+
+  var byYear = {};
+  D.forEach(function (d) { byYear[d.year] = d; });
+  var years = [2021, 2025, 2026].filter(function (y) { return byYear[y]; });
+  var current = years[years.length - 1];
+
+  // ---------- SVG の骨組み ----------
+  var stage = root.querySelector(".motion-stage");
+  var svg = document.createElementNS(NS, "svg");
+  svg.setAttribute("viewBox", "0 0 " + W + " " + H);
+  svg.setAttribute("class", "motion-svg");
+  svg.setAttribute("role", "img");
+  stage.appendChild(svg);
+  var title = el("title", {});
+
+  // 目盛り（高さ）
+  var grid = el("g", { "class": "m-grid" });
+  for (var z = 1; z <= 7; z++) {
+    if (z === 7) continue;
+    var y = G - z * K;
+    el("line", { x1: 30, x2: W - 10, y1: y, y2: y }, grid);
+    var t = el("text", { x: 26, y: y + 4, "text-anchor": "end" }, grid);
+    t.textContent = Math.round(z * 30.48) + "";
+  }
+  var unit = el("text", { x: 26, y: G - 6.5 * K + 4, "text-anchor": "end", "class": "m-unit" }, grid);
+  unit.textContent = "cm";
+  // 地面とマウンド
+  el("path", { d: "M30 " + G + " Q" + X0 + " " + (G - 10) + " " + (W - 10) + " " + G, "class": "m-mound" });
+  el("line", { x1: X0 - 0.75 * K, x2: X0 + 0.75 * K, y1: G - 3, y2: G - 3, "class": "m-rubber" });
+
+  // 他の年の腕の線（薄く）
+  var ghosts = el("g", { "class": "m-ghosts" });
+  // 腕の角度の補助線と弧
+  var guide = el("g", { "class": "m-guide" });
+  var gLine = el("line", {}, guide);
+  var gHz = el("line", {}, guide);
+  var gArc = el("path", {}, guide);
+  var gTxt = el("text", { "class": "m-angle" }, guide);
+
+  // 体
+  var body = el("g", { "class": "m-body" });
+  var legB = el("polyline", { "class": "m-limb" }, body);
+  var legF = el("polyline", { "class": "m-limb" }, body);
+  var torso = el("path", { "class": "m-torso" }, body);
+  var armG = el("polyline", { "class": "m-limb" }, body);
+  var head = el("circle", { r: 0.34 * K, "class": "m-head" }, body);
+  var cap = el("path", { "class": "m-cap" }, body);
+  var armT = el("polyline", { "class": "m-arm" }, body);
+  var trail = el("path", { "class": "m-trail" });
+  var ball = el("circle", { r: 5, "class": "m-ball" });
+  var flash = el("circle", { r: 10, "class": "m-flash" });
+  var label = el("g", { "class": "m-label" });
+  var lbl1 = el("text", {}, label);
+  var lbl2 = el("text", {}, label);
+
+  // ---------- ポーズ ----------
+  function poses(d) {
+    var S = [d.shoulderX, d.shoulderZ], B = [d.ballX, d.ballZ];
+    var rel = {
+      S: S,
+      Gs: [S[0] + 1.3, S[1] - 0.32],
+      P: [S[0] + 0.85, S[1] - 1.75],
+      kneeF: [S[0] + 1.55, 1.45], footF: [S[0] + 1.5, 0.05],
+      kneeB: [S[0] + 0.15, 1.15], footB: [S[0] - 0.35, 0.35]
+    };
+    var set = {
+      S: [-0.62, 5.0], Gs: [0.62, 5.0], P: [0, 3.25],
+      kneeF: [0.42, 1.6], footF: [0.35, 0.05], kneeB: [-0.3, 1.6], footB: [-0.35, 0.05]
+    };
+    var lift = {
+      S: [-0.6, 5.1], Gs: [0.6, 5.05], P: [0.05, 3.3],
+      kneeF: [0.55, 3.2], footF: [0.75, 2.2], kneeB: [-0.3, 1.6], footB: [-0.35, 0.05]
+    };
+    var follow = {
+      S: [S[0] + 0.55, S[1] - 0.75], Gs: [S[0] + 1.75, S[1] - 0.85], P: [S[0] + 1.15, S[1] - 2.0],
+      kneeF: [S[0] + 1.65, 1.35], footF: [S[0] + 1.5, 0.05], kneeB: [S[0] + 0.55, 1.4], footB: [S[0] + 0.2, 0.7]
+    };
+    return { set: set, lift: lift, rel: rel, follow: follow, B: B };
+  }
+  function blend(a, b, t) {
+    var o = {};
+    for (var k in a) o[k] = lp(a[k], b[k], t);
+    return o;
+  }
+
+  // 0〜1 の時間で姿勢を返す
+  function frame(d, t) {
+    var p = poses(d), body, hand, elbow;
+    if (t < 0.22) body = blend(p.set, p.lift, ease(seg(t, 0, 0.22)));
+    else if (t < 0.56) body = blend(p.lift, p.rel, ease(seg(t, 0.22, 0.56)));
+    else body = blend(p.rel, p.follow, ease(seg(t, 0.56, 0.78)));
+    var S = body.S, ang = d.angle * Math.PI / 180;
+    var L = Math.hypot(p.B[0] - d.shoulderX, p.B[1] - d.shoulderZ);
+    var mid = lp(body.S, body.Gs, 0.5);
+    if (t < 0.22) {
+      // セット：胸の前でグラブと合わせる
+      hand = [mid[0] - 0.05, mid[1] - 0.75];
+      elbow = [S[0] - 0.25, S[1] - 0.85];
+    } else if (t < 0.46) {
+      // テイクバック：下から後ろへ回して、ひじを上げる
+      var u = ease(seg(t, 0.22, 0.46));
+      var a0 = -100 * Math.PI / 180, a1 = (d.angle + 62) * Math.PI / 180;
+      var a = lerp(a0, a1, u);
+      var r = lerp(0.9, 0.95, u);
+      hand = [S[0] - Math.cos(a) * r, S[1] + Math.sin(a) * r];
+      elbow = [S[0] - Math.cos(ang) * 0.95, S[1] + Math.sin(ang) * 0.95 * u];
+    } else if (t < 0.56) {
+      // 加速からリリースへ
+      var v = ease(seg(t, 0.46, 0.56));
+      var a2 = lerp((d.angle + 62), d.angle, v) * Math.PI / 180;
+      var r2 = lerp(0.95, L, v);
+      hand = [S[0] - Math.cos(a2) * r2, S[1] + Math.sin(a2) * r2];
+      elbow = [S[0] - Math.cos(ang) * L * 0.5, S[1] + Math.sin(ang) * L * 0.5 + 0.08 * (1 - v)];
+    } else {
+      // フォロースルー：体の前を通ってグラブ側のひざへ
+      var w = ease(seg(t, 0.56, 0.8));
+      var rh = [S[0] - Math.cos(ang) * L, S[1] + Math.sin(ang) * L];
+      var end = [body.P[0] + 0.9, 1.75];
+      var ctl = [S[0] + 0.3, S[1] + 0.9];
+      hand = [
+        (1 - w) * (1 - w) * rh[0] + 2 * (1 - w) * w * ctl[0] + w * w * end[0],
+        (1 - w) * (1 - w) * rh[1] + 2 * (1 - w) * w * ctl[1] + w * w * end[1]
+      ];
+      elbow = lp(lp(S, rh, 0.5), [S[0] + 0.55, S[1] - 0.55], w);
+    }
+    return { b: body, hand: hand, elbow: elbow, p: p };
+  }
+
+  function pts(list) { return list.map(function (q) { return px(q).join(","); }).join(" "); }
+
+  var trailPts = [];
+  function draw(t) {
+    var d = byYear[current], f = frame(d, t), b = f.b;
+    legB.setAttribute("points", pts([[b.P[0] - 0.42, b.P[1]], b.kneeB, b.footB]));
+    legF.setAttribute("points", pts([[b.P[0] + 0.42, b.P[1]], b.kneeF, b.footF]));
+    var s = px(b.S), g = px(b.Gs), hl = px([b.P[0] - 0.45, b.P[1]]), hr = px([b.P[0] + 0.45, b.P[1]]);
+    torso.setAttribute("d", "M" + s + " L" + g + " L" + hr + " L" + hl + " Z");
+    var mid = lp(b.S, b.Gs, 0.5);
+    var dx = b.Gs[0] - b.S[0], dz = b.Gs[1] - b.S[1], n = Math.hypot(dx, dz);
+    var hc = [mid[0] - dz / n * 0.62, mid[1] + dx / n * 0.62];
+    var hp = px(hc);
+    head.setAttribute("cx", hp[0]); head.setAttribute("cy", hp[1]);
+    var r = 0.34 * K;
+    cap.setAttribute("d", "M" + (hp[0] - r) + " " + hp[1] + " A" + r + " " + r + " 0 0 1 " + (hp[0] + r) + " " + hp[1] + " Z");
+    cap.setAttribute("transform", "rotate(" + (-Math.atan2(dz, dx) * 180 / Math.PI) + " " + hp[0] + " " + hp[1] + ")");
+    armG.setAttribute("points", pts([b.Gs, [b.Gs[0] + 0.45, b.Gs[1] - 0.75], [b.Gs[0] + 0.05, b.Gs[1] - 1.05]]));
+    armT.setAttribute("points", pts([b.S, f.elbow, f.hand]));
+
+    // 手の軌跡
+    if (t < 0.22) trailPts = [];
+    if (t >= 0.22 && t <= 0.8) trailPts.push(px(f.hand));
+    trail.setAttribute("d", trailPts.length > 1 ? "M" + trailPts.join(" L") : "");
+
+    // ボール
+    var rel = px(f.p.B);
+    if (t < 0.56) {
+      var hp2 = px(f.hand);
+      ball.setAttribute("cx", hp2[0]); ball.setAttribute("cy", hp2[1]); ball.setAttribute("r", 5);
+      ball.style.opacity = 1;
+    } else {
+      var k = seg(t, 0.56, 0.72);
+      ball.setAttribute("cx", lerp(rel[0], X0 - 0.3 * K, k));
+      ball.setAttribute("cy", lerp(rel[1], G - 2.6 * K, k));
+      ball.setAttribute("r", lerp(5, 22, k * k));
+      ball.style.opacity = 1 - seg(t, 0.68, 0.74);
+    }
+    var fl = t >= 0.55 && t < 0.66 ? 1 - seg(t, 0.55, 0.66) : 0;
+    flash.setAttribute("cx", rel[0]); flash.setAttribute("cy", rel[1]);
+    flash.setAttribute("r", 8 + 18 * (1 - fl));
+    flash.style.opacity = fl;
+
+    // 角度の補助線はリリース前後に表示
+    var gOn = t > 0.5 ? 1 : 0.25;
+    guide.style.opacity = gOn;
+    label.style.opacity = 1;
+  }
+
+  function drawStatic() {
+    var d = byYear[current];
+    var S = px([d.shoulderX, d.shoulderZ]), B = px([d.ballX, d.ballZ]);
+    gLine.setAttribute("x1", S[0]); gLine.setAttribute("y1", S[1]);
+    gLine.setAttribute("x2", B[0] - (S[0] - B[0]) * 0.18); gLine.setAttribute("y2", B[1] - (S[1] - B[1]) * 0.18);
+    gHz.setAttribute("x1", S[0]); gHz.setAttribute("y1", S[1]);
+    gHz.setAttribute("x2", S[0] - 2.1 * K); gHz.setAttribute("y2", S[1]);
+    var R = 1.1 * K, a = d.angle * Math.PI / 180;
+    gArc.setAttribute("d", "M" + (S[0] - R) + " " + S[1] + " A" + R + " " + R + " 0 0 1 " + (S[0] - R * Math.cos(a)) + " " + (S[1] - R * Math.sin(a)));
+    gTxt.setAttribute("x", S[0] - R - 8); gTxt.setAttribute("y", S[1] - 12);
+    gTxt.setAttribute("text-anchor", "end");
+    gTxt.textContent = d.angle.toFixed(1) + "°";
+    lbl1.setAttribute("x", 40); lbl1.setAttribute("y", 22); lbl1.setAttribute("text-anchor", "start");
+    lbl1.textContent = current + "年のリリース：高さ" + fmtCm(d.ballZ);
+    lbl2.setAttribute("x", 40); lbl2.setAttribute("y", 40); lbl2.setAttribute("text-anchor", "start");
+    lbl2.textContent = "体の中心から利き腕側へ" + fmtCm(-d.ballX);
+
+    // 他の年の腕の線
+    ghosts.innerHTML = "";
+    years.forEach(function (y) {
+      if (y === current) return;
+      var o = byYear[y], s = px([o.shoulderX, o.shoulderZ]), bb = px([o.ballX, o.ballZ]);
+      el("line", { x1: s[0], y1: s[1], x2: bb[0], y2: bb[1] }, ghosts);
+      el("circle", { cx: bb[0], cy: bb[1], r: 4 }, ghosts);
+      el("title", {}, ghosts).textContent = y + "年：" + o.angle.toFixed(1) + "°";
+    });
+    title.textContent = current + "年のリリース：腕の角度" + d.angle.toFixed(1) + "°、ボールの高さ" + fmtCm(d.ballZ) +
+      "、体の中心から利き腕側へ" + fmtCm(-d.ballX) + "。捕手側から見た模式アニメーション。";
+
+    // 数値パネル
+    var dl = root.querySelector(".motion-values");
+    if (dl) {
+      dl.innerHTML =
+        "<div><dt>腕の角度</dt><dd>" + d.angle.toFixed(1) + "°</dd></div>" +
+        "<div><dt>リリースの高さ</dt><dd>" + fmtCm(d.ballZ) + "</dd></div>" +
+        "<div><dt>利き腕側への幅</dt><dd>" + fmtCm(-d.ballX) + "</dd></div>" +
+        "<div><dt>肩の高さ</dt><dd>" + fmtCm(d.shoulderZ) + "</dd></div>" +
+        "<div><dt>エクステンション</dt><dd>" + fmtCm(d.extension) + "</dd></div>" +
+        "<div><dt>4シーム平均</dt><dd>" + d.ffVelo.toFixed(1) + "mph</dd></div>";
+    }
+  }
+
+  // ---------- 操作 ----------
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var playing = !reduce, speed = 1, t0 = null, tNow = 0.56 * 0.85, CYCLE = 2600;
+  function render() { draw(Math.min(tNow / 0.85, 1)); }
+  var btnPlay = root.querySelector(".motion-play");
+  var btnSlow = root.querySelector(".motion-slow");
+  var yearBox = root.querySelector(".motion-years");
+
+  years.forEach(function (y) {
+    var b = document.createElement("button");
+    b.type = "button"; b.textContent = y + "年"; b.setAttribute("data-year", y);
+    b.setAttribute("aria-pressed", y === current ? "true" : "false");
+    b.addEventListener("click", function () {
+      current = y; trailPts = [];
+      Array.prototype.forEach.call(yearBox.children, function (c) {
+        c.setAttribute("aria-pressed", c === b ? "true" : "false");
+      });
+      drawStatic(); render();
+    });
+    yearBox.appendChild(b);
+  });
+  function syncButtons() {
+    btnPlay.textContent = playing ? "一時停止" : "再生";
+    btnPlay.setAttribute("aria-pressed", playing ? "true" : "false");
+    btnSlow.setAttribute("aria-pressed", speed < 1 ? "true" : "false");
+  }
+  btnPlay.addEventListener("click", function () { playing = !playing; t0 = null; syncButtons(); if (playing) requestAnimationFrame(loop); });
+  btnSlow.addEventListener("click", function () { speed = speed < 1 ? 1 : 0.35; t0 = null; syncButtons(); });
+
+  var base = 0;
+  function loop(ts) {
+    if (!playing) return;
+    if (t0 === null) { t0 = ts; base = tNow; }
+    var tt = base + (ts - t0) / CYCLE * speed;
+    tNow = tt % 1.0;
+    // 最後の 20% は静止（余韻）
+    render();
+    requestAnimationFrame(loop);
+  }
+  // 画面外では止める
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (!e.isIntersecting && playing) { playing = false; root.dataset.paused = "1"; syncButtons(); }
+        else if (e.isIntersecting && root.dataset.paused === "1" && !reduce) { root.dataset.paused = ""; playing = true; t0 = null; syncButtons(); requestAnimationFrame(loop); }
+      });
+    }).observe(root);
+  }
+  drawStatic();
+  if (playing) tNow = 0;
+  render();
+  syncButtons();
+  if (playing) requestAnimationFrame(loop);
+})();

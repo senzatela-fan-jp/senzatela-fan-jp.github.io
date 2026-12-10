@@ -776,3 +776,41 @@ sup.ref a:hover { text-decoration: underline; }
 .video-date { font-size: .78rem !important; font-weight: 700; letter-spacing: .08em; color: var(--accent); font-variant-numeric: tabular-nums; }
 .official-grid + h2 { margin-top: 56px; }
 .video-src { margin-left: 10px; padding-left: 10px; border-left: 1px solid var(--line, #c9c3b8); color: var(--muted, #6b655c); font-weight: 500; letter-spacing: .04em; }
+
+/* 投球モーションの模式アニメーション（pitching-science.html） */
+.motion { padding: 18px 18px 14px; margin: 8px 0 18px; }
+.motion-controls { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 16px; margin-bottom: 8px; }
+.motion-years, .motion-btns { display: flex; flex-wrap: wrap; gap: 6px; }
+.motion button {
+  font: inherit; font-size: .84rem; font-weight: 700; line-height: 1.2;
+  padding: 7px 12px; min-height: 36px; border: 1px solid var(--ink); background: var(--white); color: var(--ink); cursor: pointer;
+}
+.motion button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+.motion-years button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); }
+.motion button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.motion-stage { max-width: 560px; margin: 0 auto; }
+.motion-svg { display: block; width: 100%; height: auto; }
+.motion-svg .m-grid line { stroke: var(--rule); stroke-width: 1; }
+.motion-svg .m-grid text { font-size: 11px; fill: var(--muted); font-family: var(--font-num); }
+.motion-svg .m-mound { fill: var(--paper-2); stroke: var(--rule); }
+.motion-svg .m-rubber { stroke: var(--white); stroke-width: 4; }
+.motion-svg .m-limb { fill: none; stroke: #9aa0aa; stroke-width: 11; stroke-linecap: round; stroke-linejoin: round; }
+.motion-svg .m-torso { fill: #9aa0aa; stroke: #9aa0aa; stroke-width: 10; stroke-linejoin: round; }
+.motion-svg .m-head { fill: #9aa0aa; }
+.motion-svg .m-cap { fill: var(--ink-2); }
+.motion-svg .m-arm { fill: none; stroke: var(--accent); stroke-width: 11; stroke-linecap: round; stroke-linejoin: round; }
+.motion-svg .m-trail { fill: none; stroke: var(--accent); stroke-width: 2; stroke-dasharray: 2 5; opacity: .55; }
+.motion-svg .m-ball { fill: var(--white); stroke: var(--loss); stroke-width: 2; }
+.motion-svg .m-flash { fill: none; stroke: var(--accent); stroke-width: 2; }
+.motion-svg .m-guide line, .motion-svg .m-guide path { fill: none; stroke: var(--ink); stroke-width: 1.5; stroke-dasharray: 5 4; }
+.motion-svg .m-angle { font-family: var(--font-num); font-size: 20px; font-weight: 700; fill: var(--ink); }
+.motion-svg .m-label text { font-size: 12px; fill: var(--ink); font-weight: 700; paint-order: stroke; stroke: var(--white); stroke-width: 4px; }
+.motion-svg .m-ghosts line { stroke: var(--muted); stroke-width: 2; opacity: .55; }
+.motion-svg .m-ghosts circle { fill: var(--muted); opacity: .7; }
+.motion-svg .m-ghosts text { font-family: var(--font-num); font-size: 12px; fill: var(--muted); }
+.motion-values { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 0; margin: 12px 0 10px; border-top: 2px solid var(--ink); }
+.motion-values div { padding: 8px 10px 8px 0; border-bottom: 1px solid var(--rule); }
+.motion-values dt { font-size: .74rem; color: var(--muted); }
+.motion-values dd { margin: 0; font-family: var(--font-num); font-size: 1.35rem; font-weight: 700; color: var(--ink); }
+.motion-note { margin: 0; }
+@media (max-width: 600px) { .motion { padding: 14px 12px 12px; } }
