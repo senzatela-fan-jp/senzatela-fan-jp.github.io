@@ -1,0 +1,265 @@
+# 英語：投球スタイル（pitching.html）
+=== edb9622ed3
+Pitching Style | Senzatela Fan Site (unofficial)
+=== 9060368763
+From a contact-inducing starter to a 97 mph reliever
+=== 5597e6008f
+As a starter, Senzatela built his game around the four-seamer and slider, a pitcher who {t1}gets outs on grounders rather than strikeouts{/t1}. After moving to the bullpen late in 2025 his velocity jumped, and in 2026 he rebuilt his pitch mix, {t2}throwing fewer four-seamers and more cutters and sinkers{/t2}. Here is how his pitching changed over time (figures come from the source cited in each item; dates and methods may differ).
+=== cfe8cbedce
+{t1}{t2}Pitching Science{/t2}Pitch-by-pitch analysis of arm angle, release point, approach angle and spin efficiency, plus official MLB video of each pitch type →{/t1}
+=== d134995878
+{t1}2017–2025: The starter years{/t1}
+=== 06b87c208c
+{t1}Sept. 2025–2026: After the move to relief{/t1}
+=== 429e654bbf
+{t1}Pitching by the numbers (Statcast, Stuff+ and more){/t1}
+=== 0b3269edbd
+2017–2025
+=== ed800a2161
+The starter years: pitching to contact with the four-seamer and slider
+=== 6d7204ec89
+Mostly four-seamers, built around the slider
+=== 38c9393d70
+55–66% of his pitches were four-seamers, with the slider as his main secondary pitch. He was a pitch-to-contact type rather than a strikeout pitcher: his career strikeout rate of 14.9% was the second lowest among active pitchers with 200 or more innings.[^1]
+=== 954a976097
+More curveballs and changeups late in the season
+=== f55d9b31b7
+In his last three starts of the season he raised his curveball usage to 20.7% and his changeup to 16.8%. According to Purple Row, opponents had a .131 xwOBA against the curveball.
+=== 40084f2839
+According to MLB.com, this was a curveball {t1}he had been throwing while playing catch with teammate Germán Márquez{/t1} before he began using it in games, giving him “a true slow pitch.”[^2][^12]
+=== de80bba88a
+More velocity, fewer four-seamers
+=== 9e8f1b6b22
+Avg. four-seamer velocity
+=== 912fb36326
+Avg. slider velocity
+=== b019b850d7
+Four-seamer usage
+=== 211bdcec93
+Source: [^3]
+=== 2e84ce5ea3
+Spring 2020
+=== 80d0b73029
+Losing 15 pounds (about 7 kg)
+=== 66f44c0e5a
+Before spring training in 2020 he {t1}lost about 15 pounds{/t1} and arrived at camp with a new curveball and a refined changeup. Manager Bud Black said he expected him “to move better within his delivery.” That year he posted a 3.44 ERA, the best of his career.[^13]
+=== 6dd38e6208
+The ground-ball starter at his best
+=== f6c5b73e71
+He threw 156 2/3 innings in 28 starts, and his {t1}51.8% ground-ball rate ranked 7th in the NL{/t1} (min. 25 starts). Few strikeouts, but few walks and plenty of grounders: the season that showed his pitch-to-contact style most clearly. That offseason he signed a five-year extension.[^14]
+=== fbbd652b68
+His last season as a starter
+=== 5b7ed009f0
+Four-seamer usage was 56.9%. He threw only three pitches more than 10% of the time to right-handed batters. He used a sinker early in the season but dropped it partway through. The cutter was only about 2% of his pitches.
+=== 14ce22dc61
+His strikeout rate (per batter faced) was 11.8%, his ground-ball rate 44.4%, and his xERA (an “expected ERA” based on quality of contact and other factors) 6.98.[^4][^15][^16]
+=== b791016c7b
+Sept. 2025–2026
+=== d7e10e53d1
+After the move to relief: more velocity and a rebuilt arsenal
+=== e2f0782a78
+September 7, 2025
+=== 508a54969c
+Career-high 99.7 mph
+=== 2ace8b3268
+In one of his first outings after moving to the bullpen, he hit 99.7 mph, the fastest pitch of his career.[^5]
+=== a8a7abc5ba
+A new delivery that uses his lower body
+=== c42bc9f145
+In the offseason he trained at Push Performance in Arizona and rebuilt his delivery to use his lower body.
+=== 62b83bb950
+According to MLB.com, he chose the facility {t1}on the advice of two Rockies staff members{/t1}. He said, “I found good coaches at Push Performance, and the coaches here [with the Rockies] are helping me too.” After his poor 2025 he resolved that “I had to change,” and added pitches. The {t2}cutter, only about 2% of his pitches in 2025, became a main pitch at about 30% in 2026{/t2}. In early April, the data account MLBPitchClass pointed out “a new pitch (cutter)” and “the return of the sinker.”[^5][^17]
+=== 5ad4be957a
+A “different pitcher” as a full-time reliever
+=== e82629b884
+His four-seamer averaged about 97 mph, more than 2 mph above his career average.
+=== 20bc257abd
+He cut his four-seamer usage to about a third and threw more cutters (about 28%) and sinkers. He has all but shelved the slider.
+=== 533dcdd296
+His changeup also went from 87–88 mph to 90.6 mph.
+=== 223bf8e279
+The number of pitches he throws more than 10% of the time to righties went from three to six.
+=== 9e75dcd67f
+His first-pitch strike rate rose from 61% to 76%.
+=== 6e8eb222bb
+According to Just Baseball, as of early May his chase rate (swings at pitches outside the zone) was 34.2% (his previous career best was 24.4%), and opponents had a .158 xwOBA against his cutter.
+=== 843af24d19
+Sources: [^6][^4][^7]
+=== 130c9ac039
+August 2026
+=== fe356da5e9
+His Statcast profile at the trade
+=== b9dca5bbef
+At the time of his trade to the Brewers, his Statcast percentiles were 87 for fastball velocity and 78 for barrel rate (closer to 100 is better).[^8]
+=== e9f1c35d4f
+Aug.–Sept. 2026
+=== 336f1e62af
+A sinker-cutter pitcher in Milwaukee
+=== 95a90f0281
+According to SI (Brewers On SI), after the trade his {t1}sinker and cutter usage rose from 42% to 88%{/t1}, while his {t2}four-seamer fell from 40% to 9%{/t2}. Brewer Fanatic put his fastball usage at 81.3% with the Rockies and 93.9% with the Brewers, writing that he had become a “sinker-cutter pitcher” who only occasionally shows a four-seamer with two strikes. With the Brewers he also threw {t3}the fastest sinker of his career (100.1 mph){/t3}.[^20][^21]
+=== 7bab42ba8b
+2026 full season
+=== f2b3e4861d
+More whiffs, far fewer curveballs and sliders
+=== 1d9f541f6f
+In 2026 he threw 1,141 pitches, and his fastballs averaged 97.1 mph. His strikeout rate (per batter faced) was 19.1%, and his whiff rate was 23.6%, up sharply from 18.1% in 2025.
+=== 77af2ec507
+His whiff rate after the trade was 22.1%, only about two points below his rate before it.
+=== 567052cff2
+According to Pitcherstat, his full-season pitch mix was {t1}cutter 33.6% (avg. 92.3 mph), four-seamer 30.6% (97.3 mph) and sinker 21.0% (96.8 mph){/t1}.
+=== fa84137e64
+His ground-ball rate improved to 48.9% (44.4% in 2025) and his xERA to 4.06 (6.98 in 2025).
+=== 657cea9728
+His curveball and slider usage fell from 15% and 18% in 2025 to 8% and 2% in 2026.
+=== 9af993a362
+Brewer Fanatic noted that with the Brewers he became “the most extreme fastball pitcher in the majors,” but also that hitters found it easier to time him.
+=== 1fcc9643cf
+Sources: [^9][^10][^11][^18][^19][^16]
+=== 7c3792cb6b
+Pitching by the numbers
+=== ad0f001159
+Numbers from Baseball Savant (MLB’s Statcast) and Baseball-Reference, organized by pitch type and season. Physical data such as velocity, spin, movement and release, and results by pitch type, come from Savant; basic records such as pitch counts and strike rates, plus bWAR and ERA+, come from Baseball-Reference; evaluation metrics such as Stuff+ come from FanGraphs; and DRA- and similar from Baseball Prospectus. In 2023 and 2024 he threw few pitches coming back from injury (120 and 218), so those years are shown in a lighter color.[^22][^25]
+=== 84769f2f96
+2026 data by pitch type
+=== 0bcb13a157
+Usage
+=== fa36e666c7
+Avg. velo{t1/}(mph)
+=== fd687b34fe
+Max
+=== 24a845365a
+Spin{t1/}(rpm)
+=== 0911c85676
+Vert. break{t1/}(in)
+=== 3d87c39d82
+Horiz. break{t1/}(in)
+=== 0fc2d9d15d
+Whiff %
+=== a9dcaa1c8a
+PutAway %
+=== cfb5078484
+BA
+=== d878b1ad4f
+xwOBA
+=== ae239776f9
+Run value
+=== 3daead38bd
+Regular season (both teams combined). Vertical break is movement with gravity removed; horizontal break is the size of the break (both in inches). PutAway % = share of two-strike pitches that ended in a strikeout. Run value is better for the pitcher the higher it is. Max velocity and spin rate were calculated by this site from pitch-by-pitch data.[^22][^23][^24]
+=== 342f7b72e7
+How the trade changed his pitch mix (2026)
+=== 7b30142cc1
+Rockies (813 pitches)
+=== 9259b8956a
+Brewers (360 pitches)
+=== 7a29c3ec79
+Postseason (69 pitches)
+=== f41466ac05
+Velo
+=== cef312b853
+Rockies: regular season through August 2; Brewers: from August 3. Velocity is the average (mph). With the Brewers his four-seamer dropped from about 40% to 10%, and {t1}sinkers and cutters made up more than 80%{/t1}. In the postseason he reached {t2}100.6 mph{/t2} with his four-seamer (from Savant pitch-by-pitch data).[^24]
+=== 0e0e8cf7f2
+Pitch mix by season (2017–2026)
+=== 0dc836deba
+Total pitches
+=== f64b9efd48
+In percent, using Savant’s pitch classifications. In 2026 the cutter and sinker took over, and the slider, the backbone of his starter years, all but disappeared.[^22]
+=== b3040e150a
+Velocity, spin, movement and release by season
+=== 4c820a793d
+Four-seamer{t1/}avg. velo
+=== ff5d5aface
+Four-seamer{t1/}spin
+=== f2b5f6f223
+Four-seamer{t1/}vert. break
+=== 7aeb8599de
+Four-seamer{t1/}horiz. break
+=== f370816761
+Curveball{t1/}spin
+=== e8ecd4e487
+Release{t1/}height (ft)
+=== a33799f62e
+Exten-{t1/}sion (ft)
+=== 8157d9b1fe
+Arm angle{t1/}(deg.)
+=== ad5b8e21f6
+Max is the fastest pitch of any type. Release height is measured from the mound, extension is the distance from the rubber to the release point, and arm angle is 0° for sidearm and 90° for straight overhead. In 2026 his arm angle was 39°, {t1}the lowest since tracking began{/t1}, and his four-seamer averaged 97.1 mph.[^22][^24]
+=== 98544ae1db
+2026 percentile rankings
+=== 88c5f25f2c
+{t1}Metric{/t1}{t2}{t3}0{/t3}{t4}50{/t4}{t5}100{/t5}{/t2}{t6}2026{/t6}{t7}2025{/t7}
+=== 0553ea1d94
+Fastball velo
+=== c462906565
+BB %
+=== 560119fffe
+Chase %
+=== 58eb255d27
+K %
+=== 17a8b03d14
+GB %
+=== ffbd885f18
+Barrel %
+=== be857e80d4
+Hard-hit %
+=== 791ae2aaeb
+Avg. exit velo
+=== ec12544e90
+Fastball spin
+=== caf66a223a
+Extension
+=== ab1b9026cb
+Where he ranks among MLB pitchers (0–100). Higher is better and 50 is average. The right column is 2025. His xwOBA, strikeout rate and chase rate, all in the 1st percentile in 2025, came back to around average in 2026.[^22]
+=== 43e42710e0
+Pitching profile by season
+=== 36df360e32
+Pitches
+=== db19d09eaa
+Per{t1/}PA
+=== 614e953928
+Strike{t1/}%
+=== 1131182707
+First-pitch{t1/}strike
+=== 30beb04803
+Zone %
+=== 912c434f60
+Hard-{t1/}hit %
+=== 5180513bfb
+MLB avg.
+=== 266b37971f
+Pitches, pitches per PA, strike % and first-pitch strike % are from Baseball-Reference; the rest from Savant. Chase % = share of pitches outside the zone that batters swung at; whiff % = share of swings that missed; hard-hit % = share of batted balls at 95 mph or more. MLB average is the 2026 value.[^22][^25]
+=== 46799e4310
+ERA compared with other metrics
+=== d63091c6cf
+Career
+=== 89bcd351ff
+FIP = an ERA based only on strikeouts, walks/HBP and home runs; xERA = the ERA expected from quality of contact; ERA+ = ERA adjusted for park and league, where 100 is average (higher is better). Because his home park was hitter-friendly Coors Field, some seasons with an ERA in the 4s still have an ERA+ above 100.[^22][^26]
+=== 7aab205f99
+Metrics from FanGraphs and Baseball Prospectus
+=== 8929fdab1d
+Stuff+ = the quality of the pitch itself (velocity, movement, release and so on); Location+ = command of location; Pitching+ = both combined. For all three, 100 is MLB average and higher is better (FanGraphs has them only from 2020). xFIP = FIP with home runs replaced by the league-average rate. For DRA- and cFIP, 100 is average and {t1}lower is better{/t1}. fWAR and WARP are each site’s wins above replacement. His 2026 Stuff+ was 103 with the Rockies and 108 with the Brewers.[^27][^28]
+=== 17e2c7fb82
+By FanGraphs’ numbers, {t1}his Stuff+ was below average at 82–93 every year from 2020 to 2025, but in 2026 it was 104, over 100 for the first time{/t1}. His Location+, meanwhile, has been above 100 every year: his command was always good. Baseball Prospectus’ DRA- also improved sharply, from 147 in 2025 to 91 in 2026, so the metrics too show that “his stuff got better.”[^27][^28]
+=== 714b3f7ea2
+2026 Stuff+ by pitch type (FanGraphs)
+=== 93dfc218d9
+Regular season (both teams combined). 100 is MLB average. The slider and changeup were thrown rarely, so treat those numbers as rough.[^27]
+=== 9c5b50dd98
+{t1}※11{/t1}{t2}{t3}Yahoo Sports (SI, October 2026){/t3}{t4}sports.yahoo.com/articles/antonio-senzatelas-stunning-turnaround-since-140005639.html{/t4}{/t2}
+=== 9ad8632c2d
+{t1}※14{/t1}{t2}{t3}MLB.com player page{/t3}{t4}www.mlb.com/player/antonio-senzatela-622608{/t4}{/t2}
+=== 2c3c7d88d4
+{t1}※22{/t1}{t2}{t3}Baseball Savant player page (Statcast, 2017–2026){/t3}{t4}baseballsavant.mlb.com/savant-player/antonio-senzatela-622608{/t4}{/t2}
+=== d4ce25e322
+{t1}※24{/t1}{t2}{t3}Baseball Savant Statcast Search (pitch-by-pitch data){/t3}{t4}baseballsavant.mlb.com/statcast_search{/t4}{/t2}
+=== 719a7ae0c1
+{t1}※25{/t1}{t2}{t3}Baseball-Reference Pitching Summary (pitch counts, strike rates and more){/t3}{t4}www.baseball-reference.com/players/s/senzaan01-pitch.shtml{/t4}{/t2}
+=== 881b771dd0
+{t1}※26{/t1}{t2}{t3}Baseball-Reference player page (bWAR, ERA+, FIP){/t3}{t4}www.baseball-reference.com/players/s/senzaan01.shtml{/t4}{/t2}
+=== cc09537455
+{t1}※27{/t1}{t2}{t3}FanGraphs player page (Stuff+, Location+, Pitching+, xFIP, fWAR){/t3}{t4}fangraphs.com/players/antonio-senzatela/15488/stats/pitching{/t4}{/t2}
+=== 290df0d0ab
+{t1}※28{/t1}{t2}{t3}Baseball Prospectus player page (DRA, DRA-, cFIP, WARP){/t3}{t4}baseballprospectus.com/player/101060/antonio-senzatela/{/t4}{/t2}
+=== 0d01bdb44c
+How Antonio Senzatela’s pitching style changed: from a pitch-to-contact starter to a reliever averaging 97 mph (unofficial fan site).
+=== a44ef3f23a
+Pitch mix by season (2017–2026). Figures as in the table below

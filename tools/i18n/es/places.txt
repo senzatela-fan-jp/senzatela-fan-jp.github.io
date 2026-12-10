@@ -1,0 +1,99 @@
+# スペイン語：故郷とゆかりの地（places.html）
+=== 5dc67b0ac2
+Su tierra y lugares | Sitio de fans de Senzatela (no oficial)
+=== ef1806b7a9
+Su tierra y lugares
+=== 54b69a3180
+Nació en Valencia, Venezuela, empezó su carrera profesional en la República Dominicana y recorrió pequeñas ciudades de Estados Unidos hasta llegar a las Mayores. Este es su camino, lugar por lugar.
+=== efa17bcc58
+{t1}{t2}Valencia{/t2}1995{/t1}
+=== 56e9fdf5fe
+{t1}{t2}República Dominicana{/t2}2012{/t1}
+=== dbac7498d9
+{t1}{t2}Pasco{/t2}2013{/t1}
+=== a4e45a2e8d
+{t1}{t2}Asheville{/t2}2014{/t1}
+=== 11c6b2b525
+{t1}{t2}Modesto{/t2}2015{/t1}
+=== e0c5ae8fa5
+{t1}{t2}Hartford{/t2}2016{/t1}
+=== da728d782f
+{t1}{t2}Milwaukee{/t2}2017 · 2026{/t1}
+=== 94b6f1f5a6
+{t1}{t2}Denver{/t2}2017–{/t1}
+=== 96e0111251
+{t1}{t2}Albuquerque{/t2}2017–{/t1}
+=== ab4e6e60ae
+{t1}{t2}Detroit{/t2}2022{/t1}
+=== 81061a04eb
+{t1}{t2}Miami{/t2}2026{/t1}
+=== b6938544de
+{t1}{t2}San Petersburgo{/t2}2026{/t1}
+=== 3a9980b149
+La historia de cada lugar
+=== b2665f3190
+1995–
+=== 87b6e10b30
+Valencia{t1}Carabobo, Venezuela{/t1}
+=== 1337fa42c6
+Su ciudad natal, donde nació el 21 de enero de 1995. Es una ciudad industrial del norte de Venezuela y también la tierra del lanzador Félix Hernández y del receptor Salvador Pérez.[^1] A los 15 años era un muchacho flaco que jugaba tercera base aquí.[^2]
+=== 782b748a41
+El equipo local es el de la liga invernal, los Navegantes del Magallanes. Jugó con ellos una sola vez, en 2015-16, con marca de 1-0 y efectividad de 2.82 en cinco juegos.[^3][^4] Todavía dice que es “magallanero hasta la muerte”.[^5]
+=== 97113761be
+2012–13
+=== 56377243ea
+República Dominicana{t1}Liga Dominicana de Verano{/t1}
+=== 732084c38f
+Donde empezó su carrera profesional tras firmar a los 16 años. Es la liga de nivel novato donde arrancan los jóvenes latinoamericanos; en 2012 lanzó 62⅔ entradas con efectividad de 0.72.[^6][^3]
+=== 1fb6fa0fb0
+Pasco{t1}Washington, EE. UU.{/t1}
+=== 6655f87108
+La primera ciudad donde lanzó en Estados Unidos. Hizo ocho aperturas con los Tri-City Dust Devils, de Clase A de temporada corta.[^6][^3]
+=== a2583c7277
+Asheville{t1}Carolina del Norte, EE. UU.{/t1}
+=== 571c2b5d5d
+Tuvo marca de 15-2 con los Asheville Tourists de Clase A. Fue el Lanzador del Mes de la liga en julio, y el equipo ganó el campeonato ese año.[^6][^7]
+=== 1efe702e5a
+Modesto{t1}California, EE. UU.{/t1}
+=== c48276ba62
+El año de su despegue. Con los Modesto Nuts de High-A lideró la liga con efectividad de 2.51 y fue elegido Lanzador del Año de la Liga de California. También fue aquí donde lo llamaron el “Asesino Silencioso”.[^8][^9]
+=== 6efe3cbc4e
+Hartford{t1}Connecticut, EE. UU.{/t1}
+=== e37246a833
+Lanzó para los Hartford Yard Goats de Doble A. Una lesión en el hombro y el cuidado de su madre enferma lo limitaron a siete juegos, pero al año siguiente se saltó Triple A y llegó directo a las Mayores.[^10][^11]
+=== 97e1bce74d
+2017 · 2026
+=== 995eaef23b
+Milwaukee{t1}Wisconsin, EE. UU.{/t1}
+=== f466122932
+Una ciudad con un vínculo curioso. {t1}Su debut en MLB fue el 6 de abril de 2017, ante los Brewers aquí en Milwaukee{/t1}.[^12] Nueve años después, en agosto de 2026, un cambio lo convirtió en Brewer, y en octubre vivió el primer título de Serie Mundial del club.[^13][^14]
+=== 14b8cc30f4
+2017–2026
+=== 2833658d28
+Denver{t1}Colorado, EE. UU.{/t1}
+=== 0ca2388770
+Sede del Coors Field, el estadio de los Rockies, que lo formaron desde los 16 años. Lanzó diez años en este parque famoso por favorecer a los bateadores. “Amo a la gente de aquí”, dice.[^15] El día del cambio, según se cuenta, se despidió hasta del personal del estadio.[^16]
+=== 47c651dbba
+2017–23
+=== 6378e4f9d3
+Albuquerque{t1}Nuevo México, EE. UU.{/t1}
+=== 51143cfcdc
+Sede de los Albuquerque Isotopes, la sucursal Triple A de los Rockies. Tras llegar a las Mayores lanzó aquí muchas veces en asignaciones de preparación y de rehabilitación.[^3]
+=== 13323c7443
+Detroit{t1}Míchigan, EE. UU.{/t1}
+=== 2214d1ec62
+El 23 de abril de 2022, en el Comerica Park, permitió el hit 3000 de su compatriota Miguel Cabrera. Su nombre quedó registrado como el lanzador de ese hit histórico.[^17][^18]
+=== 97faa175fd
+Miami{t1}Florida, EE. UU.{/t1}
+=== 088b6c4a85
+Donde lanzó para Venezuela en el Clásico Mundial 2026. Subió al montículo ante la República Dominicana en el loanDepot park el 11 de marzo, y en la final del 17 de marzo Venezuela venció a Estados Unidos para ganar su primer título.[^19][^20]
+=== d20ec3c5cd
+San Petersburgo{t1}Florida, EE. UU.{/t1}
+=== fdd04dfa25
+Donde lanzó en los Juegos 3 y 4 de la Serie Mundial y donde los Brewers aseguraron el título en el Juego 5. Según CNN en Español, lo ganaron el 28 de octubre.[^14]
+=== e8b0a1f8ea
+Las fotos son de Wikimedia Commons; el autor y la licencia aparecen bajo cada foto. No se incluyen lugares de su vida privada, como su casa.
+=== 667664283f
+Valencia, la ciudad natal de Antonio Senzatela, y los lugares que marcaron su carrera, de las menores a las Mayores, el Clásico Mundial y la Serie Mundial (sitio de fans no oficial).
+=== 6b003beb9c
+Lugares (en orden cronológico)

@@ -1,0 +1,265 @@
+# スペイン語：投球スタイル（pitching.html）
+=== edb9622ed3
+Estilo de pitcheo | Sitio de fans de Senzatela (no oficial)
+=== 9060368763
+De abridor que provoca contacto a relevista de 97 mph
+=== 5597e6008f
+Como abridor, Senzatela basaba su juego en la recta de cuatro costuras y el slider: un lanzador que {t1}saca outs por rodados más que por ponches{/t1}. Tras pasar al bullpen a finales de 2025 subió su velocidad, y en 2026 rehízo su repertorio, {t2}con menos rectas de cuatro costuras y más cutters y sinkers{/t2}. Así cambió su pitcheo con los años (las cifras vienen de la fuente citada en cada punto; las fechas y los métodos pueden variar).
+=== cfe8cbedce
+{t1}{t2}La ciencia del pitcheo{/t2}Análisis lanzamiento por lanzamiento del ángulo del brazo, el punto de soltura, el ángulo de llegada y la eficiencia de giro, más videos oficiales de MLB de cada lanzamiento →{/t1}
+=== d134995878
+{t1}2017–2025: Los años de abridor{/t1}
+=== 06b87c208c
+{t1}Sept. 2025–2026: Tras pasar al relevo{/t1}
+=== 429e654bbf
+{t1}El pitcheo en números (Statcast, Stuff+ y más){/t1}
+=== 0b3269edbd
+2017–2025
+=== ed800a2161
+Los años de abridor: provocar contacto con la recta y el slider
+=== 6d7204ec89
+Sobre todo rectas, con el slider como eje
+=== 38c9393d70
+Entre el 55 y el 66% de sus lanzamientos eran rectas de cuatro costuras, con el slider como principal lanzamiento secundario. Era un lanzador de contacto más que de ponches: su tasa de ponches en la carrera, 14.9%, era la segunda más baja entre los lanzadores activos con 200 o más entradas.[^1]
+=== 954a976097
+Más curvas y cambios al final de la temporada
+=== f55d9b31b7
+En sus últimas tres aperturas de la temporada subió el uso de la curva al 20.7% y del cambio al 16.8%. Según Purple Row, los rivales tuvieron un xwOBA de .131 ante la curva.
+=== 40084f2839
+Según MLB.com, era una curva {t1}que lanzaba jugando a la pelota con su compañero Germán Márquez{/t1} antes de empezar a usarla en juegos, y con ella consiguió “un verdadero lanzamiento lento”.[^2][^12]
+=== de80bba88a
+Más velocidad, menos rectas
+=== 9e8f1b6b22
+Velocidad media de la recta
+=== 912fb36326
+Velocidad media del slider
+=== b019b850d7
+Uso de la recta
+=== 211bdcec93
+Fuente: [^3]
+=== 2e84ce5ea3
+Primavera de 2020
+=== 80d0b73029
+15 libras menos (unos 7 kg)
+=== 66f44c0e5a
+Antes de los entrenamientos de primavera de 2020 {t1}bajó unas 15 libras{/t1} y llegó al campamento con una curva nueva y un cambio pulido. El mánager Bud Black dijo esperar que “se moviera mejor dentro de su mecánica”. Ese año tuvo efectividad de 3.44, la mejor de su carrera.[^13]
+=== 6dd38e6208
+El abridor de rodados en su mejor versión
+=== f6c5b73e71
+Lanzó 156.2 entradas en 28 aperturas, y su {t1}51.8% de rodados fue el 7.º de la Liga Nacional{/t1} (mín. 25 aperturas). Pocos ponches, pero pocas bases por bolas y muchos rodados: la temporada que mostró más claramente su estilo de provocar contacto. Ese receso firmó una extensión de cinco años.[^14]
+=== fbbd652b68
+Su última temporada como abridor
+=== 5b7ed009f0
+El uso de la recta fue del 56.9%. Solo lanzaba tres pitcheos más del 10% de las veces a bateadores derechos. Usó un sinker al inicio de la temporada, pero lo dejó a mitad de camino. El cutter era apenas un 2% de sus lanzamientos.
+=== 14ce22dc61
+Su tasa de ponches (por bateador enfrentado) fue 11.8%, la de rodados 44.4% y su xERA (una “efectividad esperada” según la calidad del contacto y otros factores) 6.98.[^4][^15][^16]
+=== b791016c7b
+Sept. 2025–2026
+=== d7e10e53d1
+Tras pasar al relevo: más velocidad y un repertorio renovado
+=== e2f0782a78
+7 de septiembre de 2025
+=== 508a54969c
+Récord personal de 99.7 mph
+=== 2ace8b3268
+En una de sus primeras salidas tras pasar al bullpen llegó a 99.7 mph, el lanzamiento más rápido de su carrera.[^5]
+=== a8a7abc5ba
+Una nueva mecánica que usa el tren inferior
+=== c42bc9f145
+En el receso entrenó en Push Performance, en Arizona, y rehízo su mecánica para usar el tren inferior.
+=== 62b83bb950
+Según MLB.com, eligió ese centro {t1}por recomendación de dos miembros del personal de los Rockies{/t1}. Dijo: “Encontré buenos coaches en Push Performance, y los coaches de aquí [los Rockies] también me están ayudando”. Tras su mal 2025 decidió que “tenía que cambiar” y sumó lanzamientos. El {t2}cutter, apenas un 2% de sus lanzamientos en 2025, pasó a ser un lanzamiento principal con cerca del 30% en 2026{/t2}. A principios de abril, la cuenta de datos MLBPitchClass señaló “un lanzamiento nuevo (cutter)” y “el regreso del sinker”.[^5][^17]
+=== 5ad4be957a
+“Otro lanzador” como relevista a tiempo completo
+=== e82629b884
+Su recta promedió unas 97 mph, más de 2 mph por encima de su promedio de carrera.
+=== 20bc257abd
+Redujo el uso de la recta a cerca de un tercio y lanzó más cutters (alrededor del 28%) y sinkers. Prácticamente guardó el slider.
+=== 533dcdd296
+Su cambio también pasó de 87-88 mph a 90.6 mph.
+=== 223bf8e279
+Los lanzamientos que usa más del 10% de las veces ante derechos pasaron de tres a seis.
+=== 9e75dcd67f
+Su porcentaje de primer lanzamiento en strike subió del 61% al 76%.
+=== 6e8eb222bb
+Según Just Baseball, a principios de mayo su tasa de persecución (swings a lanzamientos fuera de la zona) era 34.2% (su mejor marca anterior era 24.4%), y los rivales tenían un xwOBA de .158 ante su cutter.
+=== 843af24d19
+Fuentes: [^6][^4][^7]
+=== 130c9ac039
+Agosto de 2026
+=== fe356da5e9
+Su perfil de Statcast al momento del cambio
+=== b9dca5bbef
+Cuando fue cambiado a los Brewers, sus percentiles de Statcast eran 87 en velocidad de la recta y 78 en tasa de barrels (más cerca de 100 es mejor).[^8]
+=== e9f1c35d4f
+Ago.–sept. 2026
+=== 336f1e62af
+Un lanzador de sinker y cutter en Milwaukee
+=== 95a90f0281
+Según SI (Brewers On SI), tras el cambio su {t1}uso de sinker y cutter subió del 42% al 88%{/t1}, mientras que la {t2}recta de cuatro costuras bajó del 40% al 9%{/t2}. Brewer Fanatic calculó su uso de rectas en 81.3% con los Rockies y 93.9% con los Brewers, y escribió que se convirtió en un “lanzador de sinker y cutter” que solo muestra la recta de cuatro costuras de vez en cuando con dos strikes. Con los Brewers también lanzó {t3}el sinker más rápido de su carrera (100.1 mph){/t3}.[^20][^21]
+=== 7bab42ba8b
+Temporada 2026 completa
+=== f2b3e4861d
+Más swings fallidos y muchas menos curvas y sliders
+=== 1d9f541f6f
+En 2026 lanzó 1,141 pitcheos, y sus rectas promediaron 97.1 mph. Su tasa de ponches (por bateador enfrentado) fue 19.1% y su tasa de swings fallidos 23.6%, muy por encima del 18.1% de 2025.
+=== 77af2ec507
+Su tasa de swings fallidos tras el cambio fue 22.1%, apenas unos dos puntos menos que antes.
+=== 567052cff2
+Según Pitcherstat, su repertorio de la temporada fue {t1}cutter 33.6% (prom. 92.3 mph), recta de cuatro costuras 30.6% (97.3 mph) y sinker 21.0% (96.8 mph){/t1}.
+=== fa84137e64
+Su tasa de rodados mejoró a 48.9% (44.4% en 2025) y su xERA a 4.06 (6.98 en 2025).
+=== 657cea9728
+El uso de la curva y el slider bajó del 15% y 18% en 2025 al 8% y 2% en 2026.
+=== 9af993a362
+Brewer Fanatic señaló que con los Brewers se convirtió en “el lanzador de rectas más extremo de las Mayores”, aunque también que a los bateadores les resultaba más fácil cuadrarle el tiempo.
+=== 1fcc9643cf
+Fuentes: [^9][^10][^11][^18][^19][^16]
+=== 7c3792cb6b
+El pitcheo en números
+=== ad0f001159
+Cifras de Baseball Savant (Statcast de MLB) y Baseball-Reference, ordenadas por lanzamiento y temporada. Los datos físicos como velocidad, giro, movimiento y soltura, y los resultados por lanzamiento, vienen de Savant; los registros básicos como número de lanzamientos y porcentaje de strikes, además de bWAR y ERA+, de Baseball-Reference; las métricas como Stuff+, de FanGraphs; y DRA- y similares, de Baseball Prospectus. En 2023 y 2024 lanzó pocos pitcheos al volver de lesiones (120 y 218), así que esos años aparecen en un color más claro.[^22][^25]
+=== 84769f2f96
+Datos de 2026 por lanzamiento
+=== 0bcb13a157
+Uso
+=== fa36e666c7
+Vel. media{t1/}(mph)
+=== fd687b34fe
+Máx.
+=== 24a845365a
+Giro{t1/}(rpm)
+=== 0911c85676
+Mov. vert.{t1/}(pulg.)
+=== 3d87c39d82
+Mov. horiz.{t1/}(pulg.)
+=== 0fc2d9d15d
+% swings fallidos
+=== a9dcaa1c8a
+% PutAway
+=== cfb5078484
+AVG
+=== d878b1ad4f
+xwOBA
+=== ae239776f9
+Valor en carreras
+=== 3daead38bd
+Temporada regular (ambos equipos). El movimiento vertical es el movimiento sin el efecto de la gravedad; el horizontal es la magnitud del quiebre (ambos en pulgadas). % PutAway = porcentaje de lanzamientos con dos strikes que terminaron en ponche. El valor en carreras es mejor para el lanzador cuanto más alto. La velocidad máxima y el giro los calculó este sitio a partir de los datos lanzamiento por lanzamiento.[^22][^23][^24]
+=== 342f7b72e7
+Cómo cambió su repertorio con el cambio de equipo (2026)
+=== 7b30142cc1
+Rockies (813 lanzamientos)
+=== 9259b8956a
+Brewers (360 lanzamientos)
+=== 7a29c3ec79
+Postemporada (69 lanzamientos)
+=== f41466ac05
+Vel.
+=== cef312b853
+Rockies: temporada regular hasta el 2 de agosto; Brewers: desde el 3 de agosto. La velocidad es el promedio (mph). Con los Brewers la recta de cuatro costuras bajó de cerca del 40% al 10%, y {t1}sinkers y cutters pasaron a ser más del 80%{/t1}. En la postemporada llegó a {t2}100.6 mph{/t2} con la recta (según los datos lanzamiento por lanzamiento de Savant).[^24]
+=== 0e0e8cf7f2
+Repertorio por temporada (2017–2026)
+=== 0dc836deba
+Total de lanzamientos
+=== f64b9efd48
+En porcentaje, según la clasificación de Savant. En 2026 el cutter y el sinker tomaron el protagonismo, y el slider, base de sus años de abridor, casi desapareció.[^22]
+=== b3040e150a
+Velocidad, giro, movimiento y soltura por temporada
+=== 4c820a793d
+Recta{t1/}vel. media
+=== ff5d5aface
+Recta{t1/}giro
+=== f2b5f6f223
+Recta{t1/}mov. vert.
+=== 7aeb8599de
+Recta{t1/}mov. horiz.
+=== f370816761
+Curva{t1/}giro
+=== e8ecd4e487
+Altura de{t1/}soltura (pies)
+=== a33799f62e
+Exten-{t1/}sión (pies)
+=== 8157d9b1fe
+Ángulo del{t1/}brazo (°)
+=== ad5b8e21f6
+La velocidad máxima es la del lanzamiento más rápido de cualquier tipo. La altura de soltura se mide desde el montículo, la extensión es la distancia desde la goma hasta el punto de soltura y el ángulo del brazo es 0° de lado y 90° completamente por encima. En 2026 su ángulo del brazo fue de 39°, {t1}el más bajo desde que hay mediciones{/t1}, y su recta promedió 97.1 mph.[^22][^24]
+=== 98544ae1db
+Percentiles de 2026
+=== 88c5f25f2c
+{t1}Métrica{/t1}{t2}{t3}0{/t3}{t4}50{/t4}{t5}100{/t5}{/t2}{t6}2026{/t6}{t7}2025{/t7}
+=== 0553ea1d94
+Velocidad de la recta
+=== c462906565
+% BB
+=== 560119fffe
+% persecución
+=== 58eb255d27
+% K
+=== 17a8b03d14
+% rodados
+=== ffbd885f18
+% barrels
+=== be857e80d4
+% contacto fuerte
+=== 791ae2aaeb
+Vel. de salida media
+=== ec12544e90
+Giro de la recta
+=== caf66a223a
+Extensión
+=== ab1b9026cb
+Su posición entre los lanzadores de MLB (0–100). Más alto es mejor y 50 es el promedio. La columna derecha es 2025. Su xwOBA, tasa de ponches y tasa de persecución, todas en el percentil 1 en 2025, volvieron a cerca del promedio en 2026.[^22]
+=== 43e42710e0
+Perfil de pitcheo por temporada
+=== 36df360e32
+Lanzamientos
+=== db19d09eaa
+Por{t1/}PA
+=== 614e953928
+% de{t1/}strikes
+=== 1131182707
+Primer lanz.{t1/}strike
+=== 30beb04803
+% en zona
+=== 912c434f60
+% contacto{t1/}fuerte
+=== 5180513bfb
+Prom. MLB
+=== 266b37971f
+Lanzamientos, lanzamientos por PA, % de strikes y % de primer lanzamiento en strike vienen de Baseball-Reference; el resto, de Savant. % persecución = porcentaje de lanzamientos fuera de la zona a los que el bateador hizo swing; % swings fallidos = porcentaje de swings sin contacto; % contacto fuerte = porcentaje de batazos a 95 mph o más. El promedio de MLB es el de 2026.[^22][^25]
+=== 46799e4310
+Efectividad frente a otras métricas
+=== d63091c6cf
+Carrera
+=== 89bcd351ff
+FIP = efectividad calculada solo con ponches, bases por bolas/golpes y jonrones; xERA = efectividad esperada según la calidad del contacto; ERA+ = efectividad ajustada al estadio y la liga, donde 100 es el promedio (más alto es mejor). Como su estadio era el Coors Field, favorable a los bateadores, algunas temporadas con efectividad de 4 y algo tienen ERA+ por encima de 100.[^22][^26]
+=== 7aab205f99
+Métricas de FanGraphs y Baseball Prospectus
+=== 8929fdab1d
+Stuff+ = la calidad del lanzamiento en sí (velocidad, movimiento, soltura, etc.); Location+ = el control de la ubicación; Pitching+ = ambos combinados. En los tres, 100 es el promedio de MLB y más alto es mejor (FanGraphs los tiene solo desde 2020). xFIP = FIP con los jonrones sustituidos por la tasa promedio de la liga. En DRA- y cFIP, 100 es el promedio y {t1}más bajo es mejor{/t1}. fWAR y WARP son las victorias sobre el reemplazo de cada sitio. Su Stuff+ de 2026 fue 103 con los Rockies y 108 con los Brewers.[^27][^28]
+=== 17e2c7fb82
+Según FanGraphs, {t1}su Stuff+ estuvo por debajo del promedio, entre 82 y 93, cada año de 2020 a 2025, pero en 2026 fue 104, por encima de 100 por primera vez{/t1}. Su Location+, en cambio, ha superado 100 todos los años: su control siempre fue bueno. El DRA- de Baseball Prospectus también mejoró mucho, de 147 en 2025 a 91 en 2026, así que las métricas también muestran que “sus lanzamientos mejoraron”.[^27][^28]
+=== 714b3f7ea2
+Stuff+ por lanzamiento en 2026 (FanGraphs)
+=== 93dfc218d9
+Temporada regular (ambos equipos). 100 es el promedio de MLB. El slider y el cambio se lanzaron poco, así que esas cifras son solo orientativas.[^27]
+=== 9c5b50dd98
+{t1}※11{/t1}{t2}{t3}Yahoo Sports (SI, octubre de 2026){/t3}{t4}sports.yahoo.com/articles/antonio-senzatelas-stunning-turnaround-since-140005639.html{/t4}{/t2}
+=== 9ad8632c2d
+{t1}※14{/t1}{t2}{t3}Página del jugador en MLB.com{/t3}{t4}www.mlb.com/player/antonio-senzatela-622608{/t4}{/t2}
+=== 2c3c7d88d4
+{t1}※22{/t1}{t2}{t3}Página del jugador en Baseball Savant (Statcast, 2017–2026){/t3}{t4}baseballsavant.mlb.com/savant-player/antonio-senzatela-622608{/t4}{/t2}
+=== d4ce25e322
+{t1}※24{/t1}{t2}{t3}Baseball Savant Statcast Search (datos lanzamiento por lanzamiento){/t3}{t4}baseballsavant.mlb.com/statcast_search{/t4}{/t2}
+=== 719a7ae0c1
+{t1}※25{/t1}{t2}{t3}Baseball-Reference Pitching Summary (lanzamientos, % de strikes y más){/t3}{t4}www.baseball-reference.com/players/s/senzaan01-pitch.shtml{/t4}{/t2}
+=== 881b771dd0
+{t1}※26{/t1}{t2}{t3}Página del jugador en Baseball-Reference (bWAR, ERA+, FIP){/t3}{t4}www.baseball-reference.com/players/s/senzaan01.shtml{/t4}{/t2}
+=== cc09537455
+{t1}※27{/t1}{t2}{t3}Página del jugador en FanGraphs (Stuff+, Location+, Pitching+, xFIP, fWAR){/t3}{t4}fangraphs.com/players/antonio-senzatela/15488/stats/pitching{/t4}{/t2}
+=== 290df0d0ab
+{t1}※28{/t1}{t2}{t3}Página del jugador en Baseball Prospectus (DRA, DRA-, cFIP, WARP){/t3}{t4}baseballprospectus.com/player/101060/antonio-senzatela/{/t4}{/t2}
+=== 0d01bdb44c
+Cómo cambió el estilo de pitcheo de Antonio Senzatela: de abridor que provoca contacto a relevista con recta de 97 mph de promedio (sitio de fans no oficial).
+=== a44ef3f23a
+Repertorio por temporada (2017–2026). Cifras como en la tabla de abajo
