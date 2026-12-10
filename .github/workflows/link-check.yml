@@ -1,0 +1,18 @@
+# 毎週月曜に外部リンクを確かめます。リンク切れがあるとこのワークフローが失敗し、GitHubから通知が届きます。
+name: リンク切れチェック
+on:
+  schedule:
+    - cron: "41 0 * * 1"   # 日本時間 月曜 9:41
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 外部リンクを確認
+        run: python3 tools/check_links.py

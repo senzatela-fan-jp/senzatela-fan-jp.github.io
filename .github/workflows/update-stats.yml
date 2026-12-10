@@ -1,0 +1,28 @@
+# シーズン中（3〜10月）は毎日、MLB Stats API から成績と直近10登板を取り込みます。
+# 数字が変わったときだけコミットします。手動で動かすときは Actions タブの「Run workflow」から。
+name: 成績の自動更新
+on:
+  schedule:
+    - cron: "17 14 * 3-10 *"   # 日本時間 23:17（米国の試合がほぼ終わった翌朝）
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 成績を取り込む
+        run: python3 tools/update_stats.py
+      - name: 変更があればコミット
+        run: |
+          if git diff --quiet; then echo "変更なし"; exit 0; fi
+          python3 tools/build_sitemap.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/stats.js data/games.js sitemap.xml
+          git commit -m "成績を自動更新（MLB Stats API）"
+          git push

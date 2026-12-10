@@ -41,7 +41,7 @@ window.SITE_DATA.profile = {
   ],
   // トップのヒーローの選手写真（Wikimedia Commons の自由ライセンス画像）。クレジット表示は必須なので消さないでください。
   photo: {
-    src: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Antonio_Senzatela_(47114817704)_(cropped).jpg/960px-Antonio_Senzatela_(47114817704)_(cropped).jpg",
+    src: "assets/img/antonio-senzatela-47114817704-cropped.jpg",
     alt: "コロラド・ロッキーズのユニフォームを着たアントニオ・センザテーラ投手",
     caption: "ロッキーズ時代（2019年ごろ）のセンザテーラ投手",
     author: "Ian D'Andrea",
@@ -52,7 +52,7 @@ window.SITE_DATA.profile = {
   // プロフィール欄の顔写真（選手名鑑風に顔の周りをトリミングして表示）。
   // トリミングの位置・拡大率は assets/style.css の「.headshot-frame img」で調整します。
   headshot: {
-    src: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Antonio_Senzatela_Colorado_Rockies_(33945081480)_(cropped).jpg/960px-Antonio_Senzatela_Colorado_Rockies_(33945081480)_(cropped).jpg",
+    src: "assets/img/antonio-senzatela-colorado-rockies-33945081480-cropped.jpg",
     alt: "アントニオ・センザテーラ投手の顔写真（2017年、ロッキーズ時代）",
     author: "Jeff Warrington",
     license: "CC BY 2.0",
@@ -88,6 +88,8 @@ window.SITE_DATA.season = {
       ERA: "5.14", WHIP: "1.476"
     }
   ],
+  // トップページの成績の下に出すひとこと（シーズン後の話題など。不要なら null）
+  highlight: "ポストシーズンは4登板で自責点0。ブルワーズの球団史上初のワールドシリーズ制覇に貢献しました。2027年もブルワーズでプレーします（1年契約）。",
   sources: [
     { label: "Baseball-Reference 選手ページ", url: "https://www.baseball-reference.com/players/s/senzaan01.shtml" },
     { label: "Baseball-Reference 2026年ゲームログ", url: "https://www.baseball-reference.com/players/gl.fcgi?id=senzaan01&t=p&year=2026" },

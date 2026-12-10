@@ -135,7 +135,6 @@ def excerpts(page):
         label, body = m.group(1), m.group(2)
         body = re.sub(r'href="#', 'href="%s#' % page, body)
         body = re.sub(r"<figure.*?</figure>", "", body, flags=re.S)
-        body = body.replace("<h3>", "<h4>").replace("</h3>", "</h4>")
         for y in years_of(label):
             out.setdefault(y, []).append((label, body.strip()))
     return out
@@ -355,7 +354,7 @@ def page(y, ctx):
         '<li><a href="season-%d.html"%s>%d</a></li>' % (x, ' aria-current="page"' if x == y else "", x) for x in YEARS) + "</ul></nav>"
 
     body = ['<header class="page-head">',
-            '<p class="page-kicker"><b>05</b>Season %d</p>' % y,
+            '<p class="page-kicker"><b>07</b>Season %d</p>' % y,
             '<h1 class="page-title">%d年シーズン</h1>' % y,
             '<p class="page-lead">%s</p>' % esc(lead), "</header>", nav,
             stat_dl(total)]

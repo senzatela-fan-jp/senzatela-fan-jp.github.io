@@ -1,78 +1,110 @@
 # センザテーラ応援サイト（非公式ファンサイト）
 
 ミルウォーキー・ブルワーズのアントニオ・センザテーラ投手を応援する、日本語の**非公式**ファンサイトです。
-**球団・MLB・選手本人とは一切関係ありません。** MLB・球団のロゴやワードマークは使わず、デザインだけスポーツメディア風（どの端末でも白基調。色は濃紺・赤・白・グレー系だけ、見出しは Google Fonts の Oswald）にしています。ヘッダーとフッターに「非公式ファンサイト」と明記しています。
-写真はすべて Wikimedia Commons の自由ライセンス／パブリックドメイン画像で、各写真の下に撮影者・ライセンス・Commons へのリンクを表示しています（選手写真：Ian D'Andrea / CC BY-SA 2.0、Jeff Warrington / CC BY 2.0。経歴ページの球場・街の写真は各キャプション参照）。
-プロフィールの顔写真は `data/stats.js` の `headshot` で、顔の位置（`focusX` / `focusY`）と拡大率（`zoom`）を調整できます。
+**球団・MLB・選手本人とは一切関係ありません。** MLB・球団のロゴやワードマークは使っていません。ヘッダーとフッターに「非公式ファンサイト」と明記しています。
+
+デザインは紙面風（生成りの地に濃紺のアクセント）。見出しは Google Fonts の **Shippori Mincho B1**、数字は **Barlow Condensed**、本文はOSの日本語ゴシックです。
+写真は Wikimedia Commons の自由ライセンス画像を `assets/img/` に保存して配信しています。各写真の下に撮影者・ライセンス・Commons へのリンクを表示しています。
 
 公開URL（GitHub Pages）: https://senzatela-fan-jp.github.io/
 
 ## ページ構成
 
-| ファイル | 内容 |
-| --- | --- |
-| `index.html` | トップ（プロフィール・今季成績） |
-| `biography.html` | 経歴（年表形式。本文は HTML に直接書いています） |
-| `pitching.html` | 投球スタイル（時代ごとの変化。本文は HTML に直接書いています） |
-| `stats.html` | 年度別成績（メジャー・マイナー。表は HTML に直接書いています。出典は Baseball-Reference） |
-| `games.html` | 登板記録（直近10試合） |
-| `news.html` | ニュース・記事一覧 |
-| `videos.html` | おすすめ動画（日本のYouTuberの紹介動画） |
+| ファイル | 内容 | 作り方 |
+| --- | --- | --- |
+| `index.html` | トップ（プロフィール・今季成績・ポストシーズン・最新ニュース） | `data/stats.js` `data/games.js` `data/news.js` から表示 |
+| `biography.html` | 経歴（年表） | HTMLを直接編集 |
+| `personality.html` | 人柄と素顔 | `tools/build_character_places.py` で生成 |
+| `places.html` | 故郷とゆかりの地 | `tools/build_character_places.py` で生成 |
+| `pitching.html` | 投球スタイル | HTMLを直接編集 |
+| `pitching-science.html` | 投球の科学（Statcastのグラフ・360度の投球モーション） | `tools/build_science.py` で生成 |
+| `stats.html` | 年度別成績（メジャー・マイナー） | HTMLを直接編集 |
+| `season-2017.html`〜`season-2026.html` | 年度別のページ | `tools/build_seasons.py` で生成 |
+| `games.html` | 登板記録（直近10試合・ポストシーズン） | `data/games.js` から表示 |
+| `news.html` | ニュース・記事一覧 | `data/news.js` から表示 |
+| `videos.html` | 動画（MLB公式ハイライト・YouTuber） | `data/videos.js` から表示 |
+| `404.html` | 存在しないURLを開いたときのページ | HTMLを直接編集 |
 
-ビルド作業は不要です。HTML/CSS/JavaScript だけで動きます。
+ヘッダー・メニュー・フッターは `assets/app.js` が全ページ共通で差し込みます（メニューの項目は `NAV`）。
 
 ## 更新のしかた
 
-ふだんの更新は `data/` フォルダのファイルを書き換えるだけです。HTML や `assets/` を触る必要はありません。
-
-> **ブラウザに古い内容が残るとき**：各HTMLは `data/news.js?v=20261209b` のように `?v=` 付きで読み込んでいます。更新が反映されないときは、全HTMLの `?v=` の値を新しい日付などに書き換えてください（一括置換でOK）。
+ふだんの更新は `data/` フォルダのファイルを書き換えるだけです。
 GitHub 上でファイルを開き、鉛筆アイコン（Edit）から直接編集して保存（Commit）すれば、数分でサイトに反映されます。
 
 | 更新したいもの | 編集するファイル |
 | --- | --- |
-| プロフィール（選手写真を含む）、今季成績 | `data/stats.js` |
-| 登板記録 | `data/games.js` |
+| プロフィール（写真を含む）、今季成績、トップのひとこと（`highlight`） | `data/stats.js` |
+| 登板記録・ポストシーズン | `data/games.js` |
 | ニュース | `data/news.js` |
-| おすすめ動画 | `data/videos.js` |
+| 動画 | `data/videos.js` |
+| 360度の投球モーションの数値 | `data/motion.js` |
 
-### 成績を更新する（`data/stats.js`）
+> **ブラウザに古い内容が残るとき**：各HTMLは `assets/app.js?v=20261210h` のように `?v=` 付きで読み込んでいます。
+> 全HTMLの `?v=` の値を新しくしてください（例：`sed -i 's/?v=古い値/?v=新しい値/g' *.html`）。そのあと `python3 tools/build_seasons.py` を実行すると年度別ページにも反映されます。
 
-1. `season.total` の数字（登板 `G`、勝 `W`、敗 `L`、セーブ `SV`、投球回 `IP`、奪三振 `SO`、防御率 `ERA` など）を書き換える
-2. 必要なら `splits`（チーム別）も書き換える
-3. `asOf` を確認した日付に変える
-4. `sources` に参照したページを書く
+### 成績と直近10登板（自動更新）
 
-分からない数字は `null` にすると「—」と表示されます。
-数字の確認先の例: [MLB.com 選手ページ](https://www.mlb.com/player/antonio-senzatela-622608)
+シーズン中（3〜10月）は GitHub Actions（`.github/workflows/update-stats.yml`）が毎日 `tools/update_stats.py` を動かし、
+MLB Stats API から今季成績（`data/stats.js` の `season`）と直近10登板（`data/games.js` の `games`）を書き換えてコミットします。
+数字が変わらない日は何もしません。手動で動かすときは GitHub の **Actions → 成績の自動更新 → Run workflow** から。
 
-### 登板を追加する（`data/games.js`）
+手元で確かめるとき：
 
-`window.SITE_DATA.games = [ ... ]` の中に、次のかたまりをコピーして足します（並び順は自動で日付の新しい順になります）。
-数字は Baseball-Reference のゲームログ（https://www.baseball-reference.com/players/gl.fcgi?id=senzaan01&t=p&year=2026 ）で確認してください。
+```sh
+python3 tools/update_stats.py --check   # 書き換えずに差分の有無だけ表示
+python3 tools/update_stats.py           # 書き換える
+```
+
+ポストシーズンの登板（`data/games.js` の `postseason`）は自動更新の対象外です。下の形で手で追加してください。
+トップページのポストシーズンの合計は、この一覧から自動で計算されます。
 
 ```js
 {
-  date: "2026-09-26",
-  opponent: "STL",
+  date: "2026-10-03",
+  round: "NLDS第1戦",
+  opponent: "SD",
   home: true,
   result: "○3-2",
-  decision: "ホールド",
-  IP: "0.1", H: 0, R: 0, ER: 0, HR: 0, BB: 0, SO: 1,
-  pitches: 5,
-  ERA: "4.05"
+  decision: null,
+  IP: "0.2", H: 2, R: 0, ER: 0, HR: 0, BB: 1, SO: 0,
+  pitches: 11,
+  memo: "ひとこと",
+  sources: [{ label: "MLB.com", url: "https://..." }]
 },
 ```
 
-### 経歴・投球スタイル・年度別成績の出典
+分からない数字は `null` にすると「—」と表示されます。
 
-`biography.html` / `pitching.html` / `stats.html` では、本文に出典リンクを直接置かず、
-`<sup class="ref"><a href="#ref-番号">※番号</a></sup>` の小さな番号を付け、ページ末尾の「出典」一覧（`<li id="ref-番号">`）にまとめています。
-同じ出典には同じ番号を使ってください。
+### 360度の投球モーション（`data/motion.js`）
+
+Baseball Savant の Pitcher Arm Angles リーダーボード（CSV）の年ごとの値を入れます。
+`angle`（腕の角度）、`ballX` `ballZ`（ボールのリリース位置、フィート）、`shoulderX` `shoulderZ`（肩の位置）、`extension`、`ffVelo`。
+新しい年を足すと、`assets/motion.js` の `years` に入っている年（いまは2021・2025・2026）だけがボタンに出ます。
+体の動き（脚・胴体・グラブ側の腕・タイミング）は `assets/motion.js` の `buildKF` にある模式のキーフレームです。
+
+### 出典の付け方
+
+本文に出典リンクを直接置かず、`<sup class="ref"><a href="#ref-番号">※番号</a></sup>` の小さな番号を付け、
+ページ末尾の「出典」一覧（`<li id="ref-番号">`）にまとめています。同じ出典には同じ番号を使ってください。
 
 ### ニュース・動画を追加する
 
 `data/news.js` / `data/videos.js` の先頭にあるコメントに書き方があります。
-動画は**実在を確認できたものだけ**を、YouTube の動画ID で登録してください（サムネイルは自動で表示されます。「ここで再生」を押したときだけ YouTube 公式の埋め込みプレーヤーを読み込みます）。
+動画は**実在を確認できたものだけ**を登録してください（「ここで再生」を押したときだけ YouTube 公式の埋め込みプレーヤーを読み込みます）。
+
+## 作成用スクリプト（`tools/`）
+
+| スクリプト | すること |
+| --- | --- |
+| `build_seasons.py` | 年度別ページ（`season-*.html`）を経歴・成績ページから作り直す |
+| `build_science.py` | 投球の科学ページを作り直す。入力は `tools/source/`（Statcastの1球ごとのCSVを必要な列だけにしたもの、回転軸、映像リスト）。手で作った360度モーションの部分は `tools/source/science_motion_section.html` から差し込みます |
+| `build_character_places.py` | 人柄・ゆかりの地ページを作り直す（経歴ページの出典を参照） |
+| `build_sitemap.py` | `sitemap.xml` を全ページ分作り直す |
+| `update_stats.py` | 成績と直近10登板を MLB Stats API から取り込む（自動更新で使用） |
+| `check_links.py` | 外部リンクの切れを確かめる（毎週 GitHub Actions で実行。`.github/workflows/link-check.yml`） |
+
+`tools/source/og.html` は、SNSで共有したときの画像（`assets/og.png`、1200×630）の元データです。
 
 ## 手元で確認する
 
@@ -83,16 +115,16 @@ python3 -m http.server 8000
 
 ## GitHub Pages での公開
 
-リポジトリの **Settings → Pages** で、Source を「Deploy from a branch」、Branch を `main` / `/ (root)` にして保存します。
-`.nojekyll` を置いているので、ファイルはそのまま配信されます。
+**Settings → Pages** で、Source を「Deploy from a branch」、Branch を `main` / `/ (root)` にしています。
+`_config.yml` で `tools/`・`README.md` などを公開対象から外しています（HTMLはそのまま配信されます）。
 
-## 検索エンジン向けファイル
+## 検索エンジン・SNS向け
 
-- `sitemap.xml`：全ページの URL と最終更新日（`lastmod`）。ページを追加・大きく更新したら、ここも書き換えてください。
+- `sitemap.xml`：全ページの URL と最終更新日。ページを追加したら `python3 tools/build_sitemap.py` を実行してください。
 - `robots.txt`：全ページ巡回可。sitemap.xml の場所を書いています。
-- 各ページの `<head>` に、自分自身を指す `<link rel="canonical">` と Google Search Console の確認用タグがあります（確認用タグは消さないでください）。
+- 各ページの `<head>` に canonical、OGP（共有時の画像 `assets/og.png`）、Google Search Console の確認用タグがあります（確認用タグは消さないでください）。
 
 ## 注意
 
-- 成績・記事・動画の権利はそれぞれの出典元に帰属します。
-- 成績は手作業でまとめたものです。正確な数字は公式の記録をご確認ください。
+- 成績・記事・動画・写真の権利はそれぞれの出典元・撮影者に帰属します。
+- 正確な数字は公式の記録をご確認ください。

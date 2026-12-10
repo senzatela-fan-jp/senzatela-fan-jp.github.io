@@ -12,11 +12,13 @@
     { id: "home", href: "index.html", label: "トップ" },
     { id: "bio", href: "biography.html", label: "経歴" },
     { id: "character", href: "personality.html", label: "人柄" },
+    { id: "places", href: "places.html", label: "ゆかりの地" },
     { id: "pitching", href: "pitching.html", label: "投球スタイル" },
+    { id: "science", href: "pitching-science.html", label: "投球の科学" },
     { id: "stats", href: "stats.html", label: "年度別成績" },
     { id: "games", href: "games.html", label: "登板記録" },
     { id: "news", href: "news.html", label: "ニュース" },
-    { id: "videos", href: "videos.html", label: "おすすめ動画" }
+    { id: "videos", href: "videos.html", label: "動画" }
   ];
 
   var DISCLAIMER = "非公式ファンサイト（球団・MLB・選手本人とは無関係）";
@@ -91,6 +93,33 @@
 
     document.body.insertBefore(header, document.body.firstChild);
     document.body.appendChild(footer);
+
+    // キーボード操作向け：本文へスキップ
+    var main = document.querySelector("main");
+    if (main) {
+      if (!main.id) main.id = "main";
+      main.setAttribute("tabindex", "-1");
+      var skip = document.createElement("a");
+      skip.className = "skip-link";
+      skip.href = "#" + main.id;
+      skip.textContent = "本文へスキップ";
+      document.body.insertBefore(skip, header);
+    }
+
+    // スマホ：メニューが横に続くことを端のぼかしで示し、今いるページを見える位置へ
+    var navEl = header.querySelector(".nav"), navBox = header.querySelector("nav");
+    function edges() {
+      var max = navEl.scrollWidth - navEl.clientWidth;
+      navBox.classList.toggle("more-left", navEl.scrollLeft > 4);
+      navBox.classList.toggle("more-right", navEl.scrollLeft < max - 4);
+    }
+    var cur = navEl.querySelector('[aria-current="page"]');
+    if (cur && navEl.scrollWidth > navEl.clientWidth) {
+      navEl.scrollLeft = Math.max(0, cur.parentNode.offsetLeft - (navEl.clientWidth - cur.offsetWidth) / 2);
+    }
+    navEl.addEventListener("scroll", edges, { passive: true });
+    window.addEventListener("resize", edges);
+    edges();
   }
 
   // ---------- トップ ----------
@@ -126,7 +155,9 @@
         '<dl class="statbar-list">' + bar.map(function (x) {
           return '<div class="stat"><dt>' + esc(x[0]) + '<span>' + esc(x[1]) + "</span></dt><dd>" + val(x[2]) + "</dd></div>";
         }).join("") + "</dl>" +
-      "</div></div>";
+      "</div></div>" +
+      (s.highlight ? '<div class="statbar-note"><div class="wrap"><p>' + esc(s.highlight) +
+        ' <a href="games.html#postseason">ポストシーズンの記録 →</a></p></div></div>' : "");
 
     // 選手名鑑風の顔写真（トリミングの位置・拡大率は style.css の .headshot-frame img で調整）
     var hs = p.headshot, headshot = "";
@@ -157,6 +188,23 @@
 
     $("season-title").textContent = s.year + "年シーズン成績";
 
+    // ポストシーズン（data/games.js の postseason を合計）
+    var post = null, ps = (D.postseason || []).filter(function (g) { return String(g.date).slice(0, 4) === String(s.year); });
+    if (ps.length) {
+      var outs = 0, er = 0, so = 0, bb = 0, hr = 0, h = 0;
+      ps.forEach(function (g) {
+        var ip = String(g.IP).split(".");
+        outs += Number(ip[0]) * 3 + Number(ip[1] || 0);
+        er += g.ER || 0; so += g.SO || 0; bb += g.BB || 0; hr += g.HR || 0; h += g.H || 0;
+      });
+      var cnt = function (re) { return ps.filter(function (g) { return re.test(g.decision || ""); }).length; };
+      post = {
+        label: "ポストシーズン", G: ps.length, GS: 0, W: cnt(/^勝/), L: cnt(/^敗/), SV: cnt(/^セーブ\(/),
+        IP: Math.floor(outs / 3) + "." + (outs % 3), SO: so, BB: bb, HR: hr,
+        ERA: outs ? (er * 27 / outs).toFixed(2) : null, WHIP: outs ? ((h + bb) * 3 / outs).toFixed(3) : null
+      };
+    }
+
     var cols = ["G", "GS", "W", "L", "SV", "IP", "SO", "BB", "HR", "ERA", "WHIP"];
     var head = ["", "登板", "先発", "勝", "敗", "S", "投球回", "奪三振", "四球", "被本", "防御率", "WHIP"];
     function row(r, cls) {
@@ -166,6 +214,7 @@
     $("season-table").innerHTML =
       '<table class="stats-table"><thead><tr>' + head.map(function (h) { return '<th scope="col">' + h + "</th>"; }).join("") + "</tr></thead><tbody>" +
       s.splits.map(function (r) { return row(r); }).join("") + row(t, "total") +
+      (post ? row(post, "post") : "") +
       "</tbody></table>";
 
     var notes = s.splits.filter(function (r) { return r.note; })
@@ -285,7 +334,7 @@
         var m = String(n.date).slice(0, 7);
         if (m !== lastMonth) {
           if (lastMonth !== null) html += "</ul>";
-          html += '<h3 class="news-month">' + formatDate(m) + '</h3><ul class="news-list">';
+          html += '<h2 class="news-month">' + formatDate(m) + '</h2><ul class="news-list">';
           lastMonth = m;
         }
         html += newsCard(n);
@@ -421,7 +470,7 @@
   renderLayout();
   enhanceToc();
   backToTop();
-  if (page === "bio" || page === "pitching" || page === "stats" || page === "games") externalLinksInNewTab();
+  if (["bio", "character", "places", "pitching", "science", "stats", "games"].indexOf(page) >= 0) externalLinksInNewTab();
   if (page === "home") renderHome();
   if (page === "games") renderGames();
   if (page === "news") renderNews();

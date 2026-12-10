@@ -80,7 +80,7 @@ strong { color: var(--ink); }
 .nav li { display: flex; }
 .nav a {
   display: flex; align-items: center;
-  padding: 0 13px;
+  padding: 0 10px;
   color: var(--ink-2); text-decoration: none;
   font-size: .88rem; font-weight: 600; letter-spacing: .04em; white-space: nowrap;
   border-bottom: 3px solid transparent; margin-bottom: -1px;
@@ -653,7 +653,7 @@ sup.ref a:hover { text-decoration: underline; }
 .season-metrics div:nth-child(4n+1) { padding-left: 0; border-left: 0; }
 .season-metrics dd { font-family: var(--font-num); font-weight: 600; font-size: 1.15rem; }
 .season-story { padding: 16px 0 6px; border-bottom: 1px solid var(--rule); }
-.season-story h4 { margin: 0 0 6px; font-family: var(--font-head); font-size: 1.12rem; }
+.season-story h3 { margin: 0 0 6px; font-family: var(--font-head); font-size: 1.12rem; }
 .season-story-src { margin: 0 0 4px; font-size: .74rem; font-weight: 700; letter-spacing: .06em; color: var(--muted); }
 .season-story-src a { color: var(--accent); }
 .season-games td:nth-child(2), .season-games td:nth-child(4), .season-games td:nth-child(5) { text-align: left; white-space: nowrap; font-family: var(--font-body); font-size: .86rem; }
@@ -843,3 +843,33 @@ sup.ref a:hover { text-decoration: underline; }
 .motion-svg .m-dir.is-home { fill: var(--accent); }
 .motion-legend { margin: 8px 0 0; font-size: 13px; color: var(--muted); text-align: center; }
 .motion-legend b { color: var(--ink); }
+
+/* 本文へスキップ（フォーカスしたときだけ表示） */
+.skip-link {
+  position: absolute; left: 12px; top: -60px; z-index: 100;
+  padding: 10px 16px; background: var(--ink); color: var(--white);
+  font-weight: 700; text-decoration: none;
+}
+.skip-link:focus { top: 8px; }
+main:focus { outline: none; }
+/* メニューの続きがあることを示す端のぼかし */
+.site-header nav { position: relative; }
+.site-header nav::before, .site-header nav::after {
+  content: ""; position: absolute; top: 0; bottom: 0; width: 36px; pointer-events: none;
+  opacity: 0; transition: opacity .2s;
+}
+.site-header nav::before { left: 0; background: linear-gradient(to right, var(--paper), transparent); }
+.site-header nav::after { right: 0; background: linear-gradient(to left, var(--paper), transparent); }
+.site-header nav.more-left::before, .site-header nav.more-right::after { opacity: 1; }
+
+/* トップ：成績バーの下のひとこと */
+.statbar-note { border-bottom: 1px solid var(--rule); background: var(--paper-2); }
+.statbar-note p { margin: 0; padding: 12px 0; font-size: .92rem; color: var(--ink-2); }
+.statbar-note a { white-space: nowrap; font-weight: 700; }
+.stats-table tr.post td { border-top: 1px solid var(--rule); color: var(--ink-2); }
+/* タップしやすい大きさ（24px以上）を確保 */
+.brand { padding: 5px 0; }
+.season-nav a { display: inline-flex; align-items: center; min-height: 26px; }
+.motion-angle { height: 28px; }
+@media (min-width: 961px) { .brand { flex-direction: column; align-items: flex-start; gap: 3px; } .brand-tag { font-size: .6rem; } }
+@media (min-width: 961px) and (max-width: 1080px) { .nav a { padding: 0 7px; } }
