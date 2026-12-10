@@ -1,6 +1,6 @@
 import json, re
-ROOT = '/home/user/senzatela-fan/'
-S = '/tmp/claude-0/s/438935686307/scratchpad/'
+ROOT = __import__('os').path.dirname(__import__('os').path.dirname(__import__('os').path.abspath(__file__))) + '/'
+S = ROOT + 'tools/source/'
 figs = json.load(open(S + 'figs.json', encoding='utf-8'))
 bio = open(ROOT + 'biography.html', encoding='utf-8').read()
 
@@ -37,17 +37,18 @@ EXTRA = {
     'chourio': ('https://www.mlb.com/news/antonio-senzatela-joins-teammates-from-team-venezuela-on-brewers', 'MLB.com（2026年8月18日）'),
     'statsapi': ('https://statsapi.mlb.com/api/v1/people/622608/stats?stats=gameLog&group=pitching&season=2017', 'MLB Stats API（2017年の登板記録）'),
     'milb': ('https://statsapi.mlb.com/api/v1/people/622608/stats?stats=yearByYear&group=pitching&sportId=11,12,13,14,15,16,17', 'MLB Stats API（マイナー・ウィンターリーグ年度別成績）'),
+    'fc0708': ('https://full-count.jp/2026/07/08/post1987071/', 'Full-Count（2026年7月8日）'),
     'wbc': ('https://statsapi.mlb.com/api/v1/people/622608/stats?stats=gameLog&group=pitching&season=2026&sportId=51&gameType=E,F,D,L,W', 'MLB Stats API（WBC 2026の登板記録）'),
 }
 
 
-def head(fname, title, desc):
+def head(fname, title, desc, page='bio'):
     tpl = open(ROOT + 'games.html', encoding='utf-8').read()
     h = tpl[:tpl.index('<header class="page-head">')]
     h = re.sub(r'<title>.*?</title>', '<title>%s</title>' % title, h)
     h = re.sub(r'(<meta (?:name|property)="(?:og:)?title" content=")[^"]*', lambda m: m.group(1) + title, h)
     h = re.sub(r'(<meta (?:name|property)="(?:og:)?description" content=")[^"]*', lambda m: m.group(1) + desc, h)
-    return h.replace('games.html', fname).replace('data-page="games"', 'data-page="bio"'), re.search(r'\?v=([0-9a-z]+)', tpl).group(1)
+    return h.replace('games.html', fname).replace('data-page="games"', 'data-page="%s"' % page), re.search(r'\?v=([0-9a-z]+)', tpl).group(1)
 
 
 def q(text, who, ref, orig=None):
@@ -59,7 +60,7 @@ def q(text, who, ref, orig=None):
 r = Refs()
 P = f'''
 <header class="page-head">
-<p class="page-kicker"><b>02</b>Character</p>
+<p class="page-kicker"><b>03</b>Character</p>
 <h1 class="page-title">人柄と素顔</h1>
 <p class="page-lead">口数は多くないけれど、マウンドでは負けず嫌い。母を思い、神に感謝し、仲間に「兄弟」と呼ばれる。本人の言葉と、周りの人たちの証言から、センザテーラ投手の人柄を紹介します。</p>
 </header>
@@ -124,9 +125,10 @@ P = f'''
 <h2 class="section" id="japan">日本のファンへ</h2>
 <p class="prose">日本では、2025年の4勝15敗をきっかけにSNSで名前が話題になりました。Full-Countによると、本人はそのことを知っていて、こう話しています。教えてくれたのは、2026年にロッキーズで同僚になった菅野智之投手でした。{r(86)}</p>
 {q("ああ、知ってるよ！ 日本の皆さんが私を好きでいてくれることに心から感謝しています", "2026年5月、Full-Countの取材に", r(86))}
-<p class="prose">5歳上の菅野投手のハードワークを「毎日見習っている」と尊敬し、日本のファンに直接会ってお礼を伝えたい、「いつか絶対に日本で」プレーしたいという夢も語っています。{r(88)}</p>
+<p class="prose">5歳上の菅野投手のハードワークを「毎日見習っている」と尊敬し、日本のファンに直接会ってお礼を伝えたい、「いつか絶対に日本で」プレーしたいという夢も語っています。大谷翔平選手や佐々木朗希投手の名前を挙げて日本の野球のレベルの高さをたたえ、オリックスでプレーする助っ人との交流にも触れていました。{r(88)}</p>
+<p class="prose">同じ時期のインタビューでは、16歳から育ててくれたロッキーズについて「ここの人々が大好き」と話し、2021年の5年延長契約にも迷いはなかったと振り返っています。一方で、今後もロッキーズに残りたいかという問いには、どのユニフォームであってもメジャーで長くプレーし続けたい、と冷静に答えました。その約1か月後に、ブルワーズへのトレードが決まりました。{r('fc0708')}</p>
 '''
-h, ver = head('personality.html', '人柄と素顔｜センザテーラ応援サイト（非公式）', 'アントニオ・センザテーラ投手の人柄：呼び名、母への思い、信仰、仲間との絆、故郷への誇り、日本のファンへの言葉（非公式ファンサイト）。')
+h, ver = head('personality.html', '人柄と素顔｜センザテーラ応援サイト（非公式）', 'アントニオ・センザテーラ投手の人柄：呼び名、母への思い、信仰、仲間との絆、故郷への誇り、日本のファンへの言葉（非公式ファンサイト）。', 'character')
 open(ROOT + 'personality.html', 'w', encoding='utf-8').write(h + P + r.html() + '\n</main>\n<script src="assets/app.js?v=%s"></script>\n</body></html>\n' % ver)
 
 # ======================================================================= ゆかりの地
@@ -181,7 +183,7 @@ places = [
 
 PL = f'''
 <header class="page-head">
-<p class="page-kicker"><b>02</b>Places</p>
+<p class="page-kicker"><b>04</b>Places</p>
 <h1 class="page-title">故郷とゆかりの地</h1>
 <p class="page-lead">ベネズエラのバレンシアで生まれ、ドミニカ共和国でプロ生活を始め、アメリカの小さな町を渡り歩いてメジャーへ。センザテーラ投手の歩みを、土地ごとにたどります。</p>
 </header>
@@ -196,6 +198,6 @@ PL = f'''
 </div>
 <p class="note">写真はWikimedia Commonsのもので、撮影者とライセンスは各写真の下に記載しています。自宅など私生活に関わる場所は載せていません。</p>
 '''
-h, ver = head('places.html', '故郷とゆかりの地｜センザテーラ応援サイト（非公式）', 'アントニオ・センザテーラ投手の故郷バレンシアと、マイナー時代からメジャー、WBC、ワールドシリーズまでのゆかりの地を紹介（非公式ファンサイト）。')
+h, ver = head('places.html', '故郷とゆかりの地｜センザテーラ応援サイト（非公式）', 'アントニオ・センザテーラ投手の故郷バレンシアと、マイナー時代からメジャー、WBC、ワールドシリーズまでのゆかりの地を紹介（非公式ファンサイト）。', 'places')
 open(ROOT + 'places.html', 'w', encoding='utf-8').write(h + PL + r.html() + '\n</main>\n<script src="assets/app.js?v=%s"></script>\n</body></html>\n' % ver)
 print('ok')

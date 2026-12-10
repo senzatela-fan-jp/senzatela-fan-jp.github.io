@@ -1,7 +1,7 @@
 # 投球の科学ページ（pitching-science.html）の生成スクリプト。Baseball Savant の Statcast Search CSV（1球ごと）を S/dl/sc_YYYY.csv に置いて実行します。
 import csv, json, math, random, statistics as st, collections, re, sys
-S = '/tmp/claude-0/s/438935686307/scratchpad/'
-ROOT = '/home/user/senzatela-fan/'
+ROOT = __import__('os').path.dirname(__import__('os').path.dirname(__import__('os').path.abspath(__file__))) + '/'
+S = ROOT + 'tools/source/'
 sci = {int(k): v for k, v in json.load(open(S + 'sci.json')).items()}
 sv = json.load(open(S + 'sv.json'))
 vid = json.load(open(S + 'vid.json'))
@@ -193,7 +193,7 @@ clips21 = '\n'.join(vrow(k, 2021) for k in ['2021FF', '2021SL'])
 ff21, ff25, ff26 = sci[2021]['types']['FF'], sci[2025]['types']['FF'], sci[2026]['types']['FF']
 body = f'''
 <header class="page-head">
-<p class="page-kicker"><b>03</b>Pitching Science</p>
+<p class="page-kicker"><b>06</b>Pitching Science</p>
 <h1 class="page-title">投球の科学</h1>
 <p class="page-lead">MLBの投球追跡システム（Statcast）が記録した1球ごとのデータ、約15,000球をこのサイトで計算し直して、フォームと球の変化を物理の目で読み解きます。投球映像はMLB公式のクリップにリンクしています。</p>
 </header>
@@ -336,7 +336,11 @@ desc = 'アントニオ・センザテーラ投手の投球をStatcastの1球ご
 head = re.sub(r'<title>.*?</title>', '<title>%s</title>' % title, head)
 head = re.sub(r'(<meta (?:name|property)="(?:og:)?title" content=")[^"]*', lambda m: m.group(1) + title, head)
 head = re.sub(r'(<meta (?:name|property)="(?:og:)?description" content=")[^"]*', lambda m: m.group(1) + desc, head)
-head = head.replace('games.html', 'pitching-science.html').replace('data-page="games"', 'data-page="pitching"')
+head = head.replace('games.html', 'pitching-science.html').replace('data-page="games"', 'data-page="science"')
 ver = re.search(r'\?v=([0-9a-z]+)', tpl).group(1)
-open(ROOT + 'pitching-science.html', 'w', encoding='utf-8').write(head + body + '\n</main>\n<script src="assets/app.js?v=%s"></script>\n</body></html>\n' % ver)
+# 手で作った部分（360度の投球モーション）を差し込む
+body = body.replace('<li><a href="#vaa">', '<li><a href="#motion">動きで見る：360度回せる投球モーション</a></li>\n<li><a href="#vaa">', 1)
+body = body.replace('<h2 class="section" id="vaa">', open(S + 'science_motion_section.html', encoding='utf-8').read() + '<h2 class="section" id="vaa">', 1)
+body = re.sub(r'(<li id="ref-4">.*?</li>\n)', lambda m: m.group(1) + open(S + 'science_ref_motion.html', encoding='utf-8').read(), body, count=1, flags=re.S)
+open(ROOT + 'pitching-science.html', 'w', encoding='utf-8').write(head + body + '\n</main>\n<script src="data/motion.js?v=%s"></script>\n<script src="assets/app.js?v=%s"></script>\n<script src="assets/motion.js?v=%s"></script>\n</body></html>\n' % (ver, ver, ver))
 print('ok', [(k, round(mx, 1), round(mz, 1)) for k, mx, mz, u in mean26])
