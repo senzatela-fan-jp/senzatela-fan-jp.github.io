@@ -154,8 +154,48 @@ def changes(lang, s):
 REF_LABEL = [
     (r"^MLB Stats API（試合別記録・シーズン成績）$", {"en": "MLB Stats API (game logs and season stats)", "es": "MLB Stats API (registros por juego y temporada)"}),
     (r"^Baseball-Reference（(\d{4})年の登板記録）$", {"en": "Baseball-Reference ({0} game log)", "es": "Baseball-Reference (registro de juegos de {0})"}),
+    (r"^MLB Stats API（(\d{4})年の登板記録）$", {"en": "MLB Stats API ({0} game log)", "es": "MLB Stats API (registro de juegos de {0})"}),
+    (r"^MLB Stats API（WBC 2026の登板記録）$", {"en": "MLB Stats API (WBC 2026 game log)", "es": "MLB Stats API (registro del Clásico Mundial 2026)"}),
+    (r"^MLB Stats API（マイナー・ウィンターリーグ年度別成績）$", {"en": "MLB Stats API (minor league and winter league stats by year)", "es": "MLB Stats API (números por año en las menores y la liga invernal)"}),
+    (r"^MLB.com球団発表$", {"en": "MLB.com team announcement", "es": "Anuncio del equipo en MLB.com"}),
+    (r"^ロッキーズ球団発表$", {"en": "Rockies announcement", "es": "Anuncio de los Rockies"}),
     (r"^MLB Stats API（WBC・強化試合の記録）$", {"en": "MLB Stats API (WBC and exhibition games)", "es": "MLB Stats API (Clásico Mundial y juegos de exhibición)"}),
 ]
+
+
+LANGNAME = {"en": {"スペイン語": "Spanish", "英語": "English", "日本語": "Japanese", "ベネズエラ": "Venezuela", "アメリカ": "U.S."},
+            "es": {"スペイン語": "en español", "英語": "en inglés", "日本語": "en japonés", "ベネズエラ": "Venezuela", "アメリカ": "EE. UU."}}
+SRC = {
+    "MLB.com スペイン語版": {"en": "MLB.com en Español", "es": "MLB.com en español"},
+    "MLB.com 日本語版": {"en": "MLB.com (Japanese)", "es": "MLB.com (en japonés)"},
+    "MLB.com球団発表": {"en": "MLB.com team announcement", "es": "Anuncio del equipo en MLB.com"},
+    "ロッキーズ球団発表": {"en": "Rockies announcement", "es": "Anuncio de los Rockies"},
+    "ブルワーズ球団発表": {"en": "Brewers announcement", "es": "Anuncio de los Brewers"},
+    "スポーツナビ": {"en": "Sportsnavi", "es": "Sportsnavi"},
+    "日刊スポーツ": {"en": "Nikkan Sports", "es": "Nikkan Sports"},
+    "スポニチ": {"en": "Sponichi", "es": "Sponichi"},
+}
+
+
+def ref_label(lang, s):
+    """出典名「Full-Count（2026年7月8日）」「LVBP.com（2015年12月、スペイン語）」など"""
+    for p, d in REF_LABEL:
+        r = re.match(p, s)
+        if r:
+            return d[lang].format(*r.groups())
+    m = re.match(r"^([^（]+?)（(.+)）$", s)
+    if m and m.group(1).strip() in SRC:
+        m = re.match(r"^(.+?)（(.+)）$", SRC[m.group(1).strip()][lang] + "（" + m.group(2) + "）")
+    if m and not re.search(r"[\u3040-\u30ff\u4e00-\u9fff]", m.group(1)):
+        parts = []
+        for x in m.group(2).split("、"):
+            w = when(lang, x) or LANGNAME[lang].get(x)
+            if w is None:
+                r = re.match(r"^(\d{4})年(\d+)月(\d+)日$", x)
+                return None
+            parts.append(w)
+        return "%s (%s)" % (m.group(1).strip(), ", ".join(parts))
+    return None
 
 
 def rule(lang, key, lookup):
@@ -170,6 +210,15 @@ def rule(lang, key, lookup):
         g = r.groups() if r else None
         return r is not None
 
+    # 球種と割合（グラフの説明）: 4シーム 72.1%
+    if m(r"^(\S+) ([\d.]+%)$") and g[0] in PITCHES[lang]:
+        n = PITCHES[lang][g[0]]
+        return "%s %s" % (n[0].upper() + n[1:], g[1])
+    # パーセンタイルの行: {t1}項目{/t1}{t2}…{/t2}{t4}88{/t4}{t5}62{/t5}
+    if m(r"^\{t1\}([^{]+)\{/t1\}(\{t2\}\{t3\}\{/t3\}\{/t2\}\{t4\}[\d.]+\{/t4\}\{t5\}[\d.]+\{/t5\})$"):
+        lab = lookup(g[0])
+        if lab:
+            return "{t1}%s{/t1}%s" % (lab, g[1])
     if m(r"^(\d{4})年シーズン｜センザテーラ応援サイト（非公式）$"):
         return ("%s season | " if en else "Temporada %s | ") % g[0] + SITE[lang]
     if m(r"^(\d{4})年シーズン$"):
@@ -254,11 +303,7 @@ def rule(lang, key, lookup):
     if m(r"^\{t1\}※(\d+)\{/t1\}\{t2\}\{t3\}(.+?)\{/t3\}\{t4\}(.+?)\{/t4\}\{/t2\}$"):
         lab = lookup(g[1])
         if lab is None:
-            for p, d in REF_LABEL:
-                r = re.match(p, g[1])
-                if r:
-                    lab = d[lang].format(*r.groups())
-                    break
+            lab = ref_label(lang, g[1])
         if lab is None and not re.search(r"[\u3040-\u30ff\u4e00-\u9fff]", g[1]):
             lab = g[1].replace("（", " (").replace("）", ")").replace("、", ", ")
         if lab is not None:
