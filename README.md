@@ -27,6 +27,8 @@
 
 ヘッダー・メニュー・フッターは `assets/app.js` が全ページ共通で差し込みます（メニューの項目は `NAV`）。
 
+英語版は `en/`、スペイン語版は `es/` にあります。どちらも日本語のページから `tools/build_i18n.py` で自動で作るので、**直接編集しないでください**（下の「英語版・スペイン語版」を参照）。
+
 ## 更新のしかた
 
 ふだんの更新は `data/` フォルダのファイルを書き換えるだけです。
@@ -100,11 +102,29 @@ Baseball Savant の Pitcher Arm Angles リーダーボード（CSV）の年ご�
 | `build_seasons.py` | 年度別ページ（`season-*.html`）を経歴・成績ページから作り直す |
 | `build_science.py` | 投球の科学ページを作り直す。入力は `tools/source/`（Statcastの1球ごとのCSVを必要な列だけにしたもの、回転軸、映像リスト）。手で作った360度モーションの部分は `tools/source/science_motion_section.html` から差し込みます |
 | `build_character_places.py` | 人柄・ゆかりの地ページを作り直す（経歴ページの出典を参照） |
-| `build_sitemap.py` | `sitemap.xml` を全ページ分作り直す |
+| `build_i18n.py` | 英語版（`en/`）・スペイン語版（`es/`）と、JSで表示する部分の辞書（`data/i18n.en.js` `data/i18n.es.js`）を作り直す |
+| `build_sitemap.py` | `sitemap.xml` を全ページ分（英語版・スペイン語版を含む）作り直す |
 | `update_stats.py` | 成績と直近10登板を MLB Stats API から取り込む（自動更新で使用） |
 | `check_links.py` | 外部リンクの切れを確かめる（毎週 GitHub Actions で実行。`.github/workflows/link-check.yml`） |
 
 `tools/source/og.html` は、SNSで共有したときの画像（`assets/og.png`、1200×630）の元データです。
+
+## 英語版・スペイン語版
+
+日本語のページが元になっています。日本語のページや `data/*.js` を直したら、次の手順で翻訳版も直します。
+
+1. `python3 tools/build_i18n.py --todo` を実行する。訳がない文は `tools/i18n/todo-en.txt` と `todo-es.txt` に書き出されます（訳がない部分は日本語のまま表示されます）。
+2. 書き出された文の訳を `tools/i18n/en/*.txt`・`tools/i18n/es/*.txt` に、同じ形で追記する。
+
+   ```
+   === 1a2b3c4d5e
+   ここに訳文
+   ```
+
+   `=== ` のあとの10文字は日本語の文から自動で決まる番号です。`{t1}…{/t1}` はリンクや太字、`[^3]` は出典の番号なので、訳文にもそのまま残してください。ページごとの未翻訳は `python3 tools/i18n/show.py en pitching.html` で、原文と訳の対照は `python3 tools/i18n/pair.py en pitching.html` で見られます。
+3. もう一度 `python3 tools/build_i18n.py --todo` を実行し、「未翻訳 0 件」になれば完了です。
+
+チーム名・日付・試合結果・球種割合などの決まった形の文は `tools/i18n_rules.py` が自動で訳します。成績の自動更新（GitHub Actions）でも `build_i18n.py` が動くので、新しい登板の記録は翻訳版にも反映されます。動かすには `pip install beautifulsoup4` が必要です。
 
 ## 手元で確認する
 

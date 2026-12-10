@@ -20,9 +20,11 @@ jobs:
       - name: 変更があればコミット
         run: |
           if git diff --quiet; then echo "変更なし"; exit 0; fi
+          pip install --quiet beautifulsoup4
+          python3 tools/build_i18n.py   # 英語版・スペイン語版の辞書も作り直す
           python3 tools/build_sitemap.py
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/stats.js data/games.js sitemap.xml
+          git add data/stats.js data/games.js data/i18n.en.js data/i18n.es.js en es sitemap.xml
           git commit -m "成績を自動更新（MLB Stats API）"
           git push

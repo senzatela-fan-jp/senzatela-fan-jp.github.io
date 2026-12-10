@@ -1,0 +1,83 @@
+# 英語：経歴（biography.html）後半
+=== 7ea91c8ed0
+Coming after the WBC title in March, the win meant that he, along with the Brewers’ Jackson Chourio and William Contreras, {t1}won both the WBC and the World Series in the same year{/t1}. The last players to win both in the same year were Alex Bregman and Luke Gregerson in 2017 (both with the Astros and Team USA)[^76][^77][^90]. Full-Count also reported the feat in Japanese[^91]. After the championship parade, he, Chourio and Pratt were invited to an NBA Bucks game (at Fiserv Forum), where the home fans gave them a big ovation[^89].
+=== c6358e0ff9
+November 2026
+=== e791058e5f
+Re-signs with the Brewers
+=== 37195b9404
+On November 2 the Brewers declined the 2027 club option ($14 million, no buyout) from his Rockies extension, and he became a free agent[^68][^69][^66]. Some articles put the option at $18 million, but we use $14 million, in line with most reports, including NBC Sports, and the terms of the 2021 contract[^68][^65]. Brewer Fanatic reported that the decision was made expecting to re-sign him on cheaper terms[^63].
+=== 16d261d79d
+Then, {t1}on November 25, he re-signed with the Brewers on a one-year deal{/t1}. According to MLB Trade Rumors, {t2}he will earn $4.75 million, with up to $3 million more in incentives{/t2}. The incentives are tied to starts, not relief appearances: $300,000 each for 5 and 10 starts, and $600,000 each for 15, 20, 25 and 30 starts[^66]. Yahoo Sports noted that these incentives suggest the Brewers may also see him as a candidate for their 2027 rotation[^67]. It was the Brewers’ first free-agent addition of the offseason, and Tyler Black was designated for assignment (DFA) to open a 40-man roster spot[^61][^62]. According to The Athletic, the Brewers plan to have him {t3}prepare as a starter{/t3} in spring training 2027. Still, the club usually has several relievers do the same in camp, and most local media expect him to open the season in the bullpen[^78][^79]. Brewer Fanatic hopes he can complete his “transformation” with the Brewers next season[^63].
+=== cce90f4394
+In Purple Row’s “2026 Rockies player rankings” (the fan site of his former club), he placed {t1}7th{/t1}, credited for a year that included the WBC title, the trade and the World Series championship (published December 3)[^80].
+=== 0c5c4f4ab1
+According to the same article, his career totals with the Rockies are {t1}52 wins (10th in club history), 874 1/3 innings (7th), 145 starts (8th) and 577 strikeouts{/t1}[^80].
+=== f19b37558e
+March 2026
+=== cc456eb23c
+WBC 2026: world champion with Team Venezuela
+=== df68ac00a8
+{t1}loanDepot park (Miami): site of the WBC 2026 final{/t1}{t2}Photo: {t3}Ven-Lib{/t3} / {t4}CC BY-SA 4.0{/t4} ({t5}Wikimedia Commons{/t5}){/t2}
+=== ced060ca04
+March 4, 2026
+=== 05ec3db28a
+Named to Team Venezuela, strong in an exhibition
+=== ca834a1c85
+For the World Baseball Classic (WBC) in March 2026, {t1}he was named to Team Venezuela{/t1}[^47][^48][^49]. In an exhibition game against the Nationals on March 4 (not an official game), he threw 3 scoreless innings with 4 strikeouts[^50].
+=== 78984568dc
+According to MLB.com en Español (February 2026), he said of making the team: {t1}“It’s the country where I was born, and the country I pray for.”{/t1} He had missed the previous tournament in 2023 while recovering from his knee injury[^35]. Looking back on the tournament, CNN en Español called him “one of the pitchers who shone in Venezuela’s bullpen”[^104].
+=== 4a1612f7d0
+March 11, 2026
+=== 89f3697555
+Pitches against the Dominican Republic
+=== 939eb721e1
+In the tournament, {t1}he entered in the 4th inning against the Dominican Republic on March 11 (in Miami) and gave up a three-run home run to Fernando Tatis Jr.{/t1} According to MLB’s official game log, he was the third pitcher, after starter Eduardo Rodríguez and Eduard Bazardo. With Venezuela trailing 4-3 in the top of the 4th, he got Junior Caminero on a ground ball and struck out Julio Rodríguez, then a walk and a hit put runners on first and second, and Tatis Jr. hit a three-run homer to make it 7-3. He finished the inning (1 inning, 2 hits, 3 runs, 1 walk, 1 strikeout, 22 pitches), and José Butto pitched from the 5th[^101]. Venezuela lost 7-5[^51][^52]. It was his only appearance of the tournament.
+=== 5d2c9637d5
+March 17, 2026
+=== a981280459
+Beats the USA in the final to become world champions
+=== a314116d55
+He did not pitch in the March 17 final, a 3-2 win over the United States[^53]. Even so, {t1}he won the title as a member of the team{/t1}[^54].
+=== ea5aa11864
+After the title, he told The Gazette that “I felt like crying.” While listening to the national anthem he thought of his family and the people he knew, and also of the kids he had played youth baseball with[^54][^55].
+=== 57858e1d79
+{t1}{t2}His character has its own page{/t2}His mother, his faith, his bonds with teammates, his words to fans in Japan, his feelings about the Rockies and more →{/t1}
+=== 3a316042e8
+This page was compiled by fans from media reports. See the linked sources for each statement.
+=== e82f2d2d96
+Sources
+=== 938b52262b
+{t1}※8{/t1}{t2}{t3}MLB Stats API (minor league stats by season){/t3}{t4}statsapi.mlb.com/api/v1/people/622608/stats?stats=yearByYear&amp;group=pitching&amp;leagueListId=milb_all{/t4}{/t2}
+=== fd55cf51f9
+{t1}※50{/t1}{t2}{t3}MLB.com video{/t3}{t4}mlb.com/video/antonio-senzatela-tosses-three-scoreless-innings{/t4}{/t2}
+=== 8668a92244
+{t1}※53{/t1}{t2}{t3}Wikipedia: the final{/t3}{t4}en.wikipedia.org/wiki/2026_World_Baseball_Classic_championship{/t4}{/t2}
+=== fae05a64dc
+{t1}※74{/t1}{t2}{t3}Herald-Standard (AP, November 12, 2026){/t3}{t4}heraldstandard.com/sports/local-sports/2026/nov/12/wheeler-alvarez-earn-mlb-comeback-player-of-the-year-awards{/t4}{/t2}
+=== b01b89a030
+{t1}※85{/t1}{t2}{t3}Sentinel Colorado (Associated Press, September 2024){/t3}{t4}sentinelcolorado.com/sports/pro/colorado-rockies/senzatela-returns-from-tommy-john-surgery-pitches-3-innings-in-first-rockies-start-in-16-months/{/t4}{/t2}
+=== 54b7d2522a
+{t1}※101{/t1}{t2}{t3}MLB.com Gameday (game log, Dominican Republic vs. Venezuela, March 11, 2026){/t3}{t4}www.mlb.com/gameday/788101{/t4}{/t2}
+=== d86b754464
+Antonio Senzatela,Senzatela,Milwaukee Brewers,Colorado Rockies,fan site
+=== 693d43abbb
+Antonio Senzatela’s career: from signing in Venezuela through the minors, the Rockies, the move to relief and the trade to the Brewers (unofficial fan site).
+=== 6b1eeb27b1
+Contents
+=== 749a3694eb
+Streets and a park in Valencia
+=== 62d2cfbf9d
+The entrance to McCormick Field
+=== 735d6a0dc9
+Antonio Senzatela pitching in a Rockies uniform (2017)
+=== a3976f8144
+The exterior of Miller Park in Milwaukee
+=== 09097e6060
+Antonio Senzatela in a Colorado Rockies uniform
+=== 1de3b72b69
+Coors Field in Denver
+=== f6521551ae
+Comerica Park in Detroit
+=== 13b7fa51e9
+loanDepot park in Miami

@@ -49,7 +49,7 @@
   function sourceList(sources, title) {
     if (!sources || !sources.length) return "";
     return '<div class="source">' + esc(title || T("出典")) + T("：") + "<ul>" +
-      sources.map(function (s) { return "<li>" + ext(s.url, s.label) + "</li>"; }).join("") +
+      sources.map(function (s) { return "<li>" + ext(s.url, T(s.label)) + "</li>"; }).join("") +
       "</ul></div>";
   }
   function formatDate(d) {
@@ -86,7 +86,7 @@
     return '<li class="news-item lang-' + esc(n.lang) + '">' +
       '<div class="news-meta"><span class="badge lang">' + T({ ja: "日本語", en: "英語", es: "スペイン語" }[n.lang] || n.lang) + "</span>" +
         "<time>" + formatDate(n.date) + "</time>" +
-        '<span class="news-source">' + esc(n.source) + "</span></div>" +
+        '<span class="news-source">' + esc(T(n.source)) + "</span></div>" +
       '<h3><a class="news-link" href="' + esc(n.url) + '" target="_blank" rel="noopener">' + esc(T(n.title)) + "</a></h3>" +
       "<p>" + esc(T(n.summary)) + "</p>" +
       '<span class="news-go" aria-hidden="true">' + T("記事を読む ↗") + "</span></li>";

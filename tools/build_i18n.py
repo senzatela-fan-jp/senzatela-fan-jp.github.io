@@ -174,6 +174,10 @@ def segments(soup):
                     for a in ATTRS:
                         if d.has_attr(a) and has_ja(d[a]):
                             attrs.append((d, a, norm(d[a])))
+            elif not c.find(True) and c.name not in ("svg", "g", "html", "head", "body", "title"):
+                # 分割された親の中の、文字だけの要素（目次の見出し、「一覧へ →」のリンクなど）
+                key, tags = tokenize(c)
+                segs.append((c, norm(key), tags))
             else:
                 visit(c)
     visit(soup)
@@ -265,7 +269,8 @@ def js_strings():
         src = re.sub(r"(?m)([;,{(\[]\s*)//[^\n\"]*$", r"\1", src)
         for m in re.finditer(r'"((?:[^"\\\n]|\\.)*)"', src):
             raw = m.group(1)
-            if not has_ja(raw) or len(raw.strip()) <= 1 and raw not in ("：", "（", "）"):
+            # 「日」「　」は日本語表示のときだけ使う（訳さない）
+            if not has_ja(raw) or raw in ("日", "　"):
                 continue
             try:
                 v = json.loads('"' + raw + '"')
