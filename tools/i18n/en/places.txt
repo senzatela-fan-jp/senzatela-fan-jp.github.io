@@ -97,3 +97,45 @@ Photos are from Wikimedia Commons; the photographer and license are listed under
 Antonio Senzatela’s hometown of Valencia and the places that shaped his career, from the minors to the majors, the WBC and the World Series (unofficial fan site).
 === 6b003beb9c
 Places (in chronological order)
+=== d494d75c5d
+Born in Valencia, Venezuela, he began his pro career in the Dominican Republic and worked his way through small American towns to the majors. Here are the places most closely tied to his journey, along with what each place is like.
+=== 7f6119f25c
+{t1}What is it like?{/t1}The capital of Carabobo state and Venezuela’s third-largest city. According to Encyclopædia Britannica, it is one of the country’s two major industrial centers. South of the city lies the site of the 1821 Battle of Carabobo, which sealed Venezuela’s independence from Spain and is marked by a monument.[^1]
+=== 6808d0bc71
+His hometown, where he was born on January 21, 1995. It is also the hometown of pitcher Félix Hernández and catcher Salvador Pérez.[^2] At 15 he was a skinny kid playing third base here.[^3]
+=== 219618d802
+The local club is the winter league’s Navegantes del Magallanes. He played for them once, in 2015-16, going 1-0 with a 2.82 ERA in five games.[^4][^5] He still says he is “a Magallanes man until I die.”[^6]
+=== 5504db0260
+{t1}What is it like?{/t1}A baseball powerhouse on the Caribbean, where many major league clubs run academies to develop young players. According to MLB.com, the Rockies broke ground in April 2012 on an academy in the town of Boca Chica to serve as the base for their Latin American operations. Their Dominican Summer League team is based there too.[^7]
+=== 00c6c3a7f2
+Where his pro career began after he signed at 16. It is the rookie-level league where young Latin American players get their start; in 2012 he threw 62⅔ innings with a 0.72 ERA.[^8][^4]
+=== 8884ce384e
+{t1}What is it like?{/t1}A hilly city. According to MLB.com, the home ballpark, McCormick Field, opened on April 3, 1924, making it the third-oldest park in the minor leagues, and it sits in a residential neighborhood surrounded by hills. After a 2026 renovation it was renamed HomeTrust Park.[^9]
+=== 5571afd052
+He went 15-2 for the Class A Asheville Tourists. He was the league’s Pitcher of the Month in July, and the team won the league title that year.[^8][^10]
+=== 9088650381
+{t1}What is it like?{/t1}A town in California’s inland Central Valley, a major farming region. Downtown stands an arch built in 1912 that bears the city motto, “Water Wealth Contentment Health.” Film director George Lucas spent his teenage years here, and his movie American Graffiti was based on that time.[^11][^12]
+=== deb5a26d9d
+His breakout year. With the High-A Modesto Nuts he led the league with a 2.51 ERA and was named the California League’s Pitcher of the Year. This is also where he got the nickname “the Silent Assassin.”[^13][^14]
+=== bea5fb32a4
+{t1}What is it like?{/t1}A city about one mile (about 1,600 meters) above sea level. Most seats at Coors Field are green, but the 20th row of the upper deck is purple to mark the one-mile elevation.[^15] The thin, dry air helps batted balls carry, and according to MLB.com, since 2002 the ballpark has kept its baseballs in a humidor, a room held at a constant temperature and humidity, so they don’t dry out and get bouncier.[^16]
+=== 4d04fb41f9
+Home of the Rockies, who developed him from age 16. He pitched for 10 years in this ballpark, known as a hitter’s paradise. He has said, “I love the people here.”[^17] On the day of his trade, he reportedly went around saying goodbye even to the ballpark staff.[^18]
+=== acd733f72c
+{t1}What is it like?{/t1}A beer-brewing city on the shore of Lake Michigan. According to MLB.com, a wave of German immigrants arrived in the mid-1800s, and brewers such as Pabst, Miller, Schlitz and Blatz were founded here, making it America’s brewing capital. The team name, the Brewers, comes from this history.[^19]
+=== 819098c443
+A city with a curious connection. {t1}His major league debut came on April 6, 2017, against the Brewers here in Milwaukee{/t1}.[^20] Nine years later, in August 2026, a trade made him a Brewer, and in October he was part of the franchise’s first World Series title.[^21][^22]
+=== 02c2b8676c
+{t1}What is it like?{/t1}A large city in the southeast of the Florida peninsula. loanDepot park sits in the Little Havana neighborhood, about 2 miles (3 km) west of downtown, on the site of the old Orange Bowl stadium. It has a retractable roof.[^23][^24]
+=== bd72b31d27
+The city where he pitched for Venezuela in the 2026 WBC. He pitched at loanDepot park against the Dominican Republic on March 11, and in the March 17 final Venezuela beat the United States to win its first title.[^25][^26]
+=== ddbeb4350f
+{t1}※1{/t1}{t2}{t3}Encyclopædia Britannica, “Valencia”{/t3}{t4}britannica.com/EBchecked/topic/621984/Valencia{/t4}{/t2}
+=== a5e8ff51e6
+{t1}※9{/t1}{t2}{t3}MLB.com (Asheville ballpark renovations){/t3}{t4}mlb.com/milb/news/asheville-tourists-renovations-baseball-traveler{/t4}{/t2}
+=== 0cc8bc63d4
+{t1}※16{/t1}{t2}{t3}MLB.com (the Coors Field humidor){/t3}{t4}mlb.com/news/rockies-humidor-stories{/t4}{/t2}
+=== 1fe6ea0676
+{t1}※19{/t1}{t2}{t3}MLB.com (origin of the Brewers name){/t3}{t4}mlb.com/news/milwaukee-brewers-team-name-origin{/t4}{/t2}
+=== 7135d482ae
+{t1}※24{/t1}{t2}{t3}Miami Marlins (history of the Orange Bowl site){/t3}{t4}mlb.com/marlins/ballpark/orange-bowl{/t4}{/t2}

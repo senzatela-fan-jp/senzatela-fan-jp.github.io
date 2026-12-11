@@ -111,7 +111,7 @@
   var lblView = el("text", { x: W - 16, y: 24, "text-anchor": "end", "class": "m-view" }, label);
 
   // ---------- 骨格の長さ（身長185cmの体格比） ----------
-  var LEN = { upper: 1.13, fore: 1.24, gfore: 1.0, thigh: 1.49, shin: 1.42 };
+  var LEN = { upper: 1.13, fore: 1.32, gfore: 1.0, thigh: 1.49, shin: 1.42 };
 
   // 3Dの2本骨IK：根元 a から c へ、hint のある側に関節を曲げる
   function ik(a, c, l1, l2, hint) {
@@ -136,6 +136,11 @@
   // 投球動作の研究（Fleisig ほか）で示される典型的な角度をもとにした模式です。
   var ARMS = ["AT", "AG"];
   var TR = 0.64;                      // リリースの時刻（1周を1とした割合）
+  var REL_BEND = 18;                  // リリースの瞬間に残すひじの曲がり（°）
+  // 各局面の時刻。脚上げ・踏み込みはゆっくり、着地→最大外旋→リリース→減速は一気に進む
+  // （実際の投球では着地からリリースまでが一瞬で終わるため。見やすさのため実際の比率より少し長めにしている）
+  var TK = { set: 0.08, lift0: 0.17, peak: 0.31, drift: 0.44, swing: 0.52, plant: 0.585, mer: 0.623,
+    rel: TR, pro: 0.652, decel: 0.676, swing2: 0.745, finish: 0.83 };
   function mixKF(a, b, k) { var o = {}; FIELDS.forEach(function (f) { o[f] = lp(a[f], b[f], k); }); return o; }
   function shoulders(M, u) { u = mul(norm(u), 0.62); return { S: sub(M, u), G: add(M, u) }; }
 
@@ -179,7 +184,7 @@
     var swing = mixKF(drift, plant, 0.55);
     // 腕はほぼ伸びたまま下から後ろへ振り上げる
     swing.hT = add(swing.S, [-0.75, -1.85, -0.55]); swing.eT = add(swing.S, [-0.6, -0.9, -0.75]);
-    m = shoulders([0.06, 4.95, 4.42], [0.7, 0.7, -0.1]);
+    m = shoulders([0.06, 4.95, 4.4], [1, 0.25, -0.35]);   // 胸はほぼ本塁を向き、グラブ側の肩が下がり始める
     var elb = add(m.S, [-0.75, -0.7, 0.3]);
     var mer = {
       P: [0.25, 3.85, 2.62], hu: [0.9, 0.45, 0], S: m.S, G: m.G,
@@ -188,9 +193,17 @@
       hT: add(elb, [0.1, -0.9, 0.75]), eT: elb,
       hG: add(m.G, [0.1, 0.85, -0.65]), eG: add(m.G, [0.45, 0.35, -0.3])
     };
-    var S = [d.shoulderX, ext - 0.35, d.shoulderZ];
+    // 肩の奥行きは実測ではないので、肩から手までの距離がひじを REL_BEND° 曲げた腕の長さになる位置に置く
+    // （肩の左右・高さとボールの位置は実測のまま）
+    var cb = Math.cos(REL_BEND * Math.PI / 180);
+    var reach2 = LEN.upper * LEN.upper + LEN.fore * LEN.fore + 2 * LEN.upper * LEN.fore * cb;
+    var flat2 = Math.pow(d.ballX - d.shoulderX, 2) + Math.pow(d.ballZ - d.shoulderZ, 2);
+    var S = [d.shoulderX, ext - Math.sqrt(Math.max(reach2 - flat2, 0.04)), d.shoulderZ];
     var G = add(S, mul(norm([1.2, 0.25, -0.62]), 1.24));
-    var P = [S[0] + 0.45, S[1] - 1.25, S[2] - 1.58];
+    // 胴体は肩の線と直角になるよう、グラブ側へ傾ける
+    // （横から見て前へ約35°、捕手側から見てグラブ側へ約27°）
+    var P = sub(lp(S, G, 0.5), mul(norm([0.62, 0.84, 1.2]), 1.88));
+
     var rel = {
       P: P, hu: [0.95, 0.3, 0], S: S, G: G,
       aT: [-0.3, 2.75, 0.62], aG: plant.aG, kT: [-0.5, 3.9, 0.6], kG: add(P, [0.0, 1.6, -0.9]),
@@ -223,21 +236,22 @@
     swing2.aT = [-0.55, 4.55, 1.15]; swing2.kT = [-0.6, 5.6, 2.3]; swing2.fT = [-0.1, 1, -0.4];
     // 振り抜いた手はグラブ側のひざの外まで下がってから、構えに戻る
     swing2.hT = add(swing2.S, [1.45, 0.55, -1.85]); swing2.eT = add(swing2.S, [0.5, 0.75, -0.6]);
-    var list = [
-      [0, set], [0.08, set], [0.17, lift0], [0.3, peak], [0.42, drift], [0.49, swing], [0.55, plant],
-      [0.605, mer], [TR, rel], [0.668, pro], [0.7, decel], [0.76, swing2], [0.83, finish], [0.9, finish]
-    ];
+    var KFS = { set: set, lift0: lift0, peak: peak, drift: drift, swing: swing, plant: plant, mer: mer,
+      rel: rel, pro: pro, decel: decel, swing2: swing2, finish: finish };
+    var ORDER = [[0, "set"], [TK.set, "set"], [TK.lift0, "lift0"], [TK.peak, "peak"], [TK.drift, "drift"],
+      [TK.swing, "swing"], [TK.plant, "plant"], [TK.mer, "mer"], [TR, "rel"], [TK.pro, "pro"], [TK.decel, "decel"],
+      [TK.swing2, "swing2"], [TK.finish, "finish"], [0.9, "finish"]];
     // 腕の角度（投げる腕 AT・グラブ側 AG）
     var A = {
       set:    [[36, 0, -51, 128], [22, 62, -48, 108]],   // 胸の前で両手を合わせる
       lift0:  [[36, 0, -51, 129], [22, 62, -48, 110]],
       peak:   [[37, 0, -51, 130], [24, 60, -48, 112]],
-      drift:  [[30, -40, -70, 25], [55, 20, -20, 55]],    // 手がグラブから離れ、下から後ろへ
+      drift:  [[40, 0, -70, 25], [55, 20, -20, 55]],    // 手がグラブから離れ、下から後ろへ
       swing:  [[70, -45, -10, 70], [80, 12, -15, 40]],    // 腕を振り上げる／グラブ側の腕は本塁へ
-      plant:  [[90, -22, 55, 95], [85, 18, -25, 50]],     // 着地：肘は肩の高さ、前腕は上へ
+      plant:  [[90, -22, 90, 95], [85, 18, -25, 50]],     // 着地：肘は肩の高さ、前腕は上へ
       mer:    [[88, 5, 180, 95], [65, 55, -40, 105]],     // 最大外旋：前腕が後ろへ倒れる
       rel:    [[95, 12, 85, 25], [55, 70, -40, 115]],     // リリース：肘はほぼ伸びる
-      pro:    [[92, 40, 40, 22], [50, 75, -40, 115]],
+      pro:    [[96, 35, -20, 3], [50, 75, -40, 115]],
       decel:  [[80, 72, 5, 28], [45, 80, -40, 110]],      // 振り抜き：腕は体の前を横切る
       swing2: [[58, 98, -25, 35], [40, 75, -40, 100]],
       finish: [[30, 62, -45, 80], [30, 58, -40, 85]]      // 守備の構え
@@ -257,28 +271,49 @@
       for (al = 50; al <= 130; al += 5) for (be = -10; be <= 40; be += 5) for (ga = 40; ga <= 130; ga += 10) for (th = 15; th <= 35; th += 10) tryA([al, be, ga, th]);
       var c = best[1];
       for (al = c[0] - 4; al <= c[0] + 4; al += 1) for (be = c[1] - 4; be <= c[1] + 4; be += 1) for (ga = c[2] - 8; ga <= c[2] + 8; ga += 2) for (th = c[3] - 6; th <= c[3] + 6; th += 2) tryA([al, be, ga, th]);
-      A.rel[0] = best[1];
+      // 仕上げ：角度を少しずつ動かして、手を実測位置にぴったり合わせる
+      var cur = best[1].slice(), fk = function (q) { return len(sub(armFK(rel.S, lat, front, up, q, true, LEN.upper, LEN.fore).hand, B)); };
+      var ec = fk(cur);
+      for (var stp = 1; stp > 0.004; stp /= 2) {
+        for (var moved = true, n = 0; moved && n < 200; n++) {
+          moved = false;
+          for (var j = 0; j < 4; j++) for (var sg = -1; sg <= 1; sg += 2) {
+            var q = cur.slice(); q[j] += sg * stp; var e = fk(q);
+            if (e < ec - 1e-9) { cur = q; ec = e; moved = true; }
+          }
+        }
+      }
+      A.rel[0] = cur;
     })();
-    var KN = { 0: "set", 0.08: "set", 0.17: "lift0", 0.3: "peak", 0.42: "drift", 0.49: "swing", 0.55: "plant",
-      0.605: "mer", 0.64: "rel", 0.668: "pro", 0.7: "decel", 0.76: "swing2", 0.83: "finish", 0.9: "finish" };
-    list = list.map(function (k) {
-      var o = {};
-      FIELDS.forEach(function (f) { o[f] = k[1][f]; });
-      var a = A[KN[k[0]]]; o.AT = a[0]; o.AG = a[1];
+    var list = ORDER.map(function (k) {
+      var o = {}, src = KFS[k[1]];
+      FIELDS.forEach(function (f) { o[f] = src[f]; });
+      var a = A[k[1]]; o.AT = a[0]; o.AG = a[1];
       return [k[0], o];
     });
-    // 接線（速度）：前後のキーフレームの差。前後どちらかと同じ値なら止まっている（0）とみなす
-    var same = function (a, b) { var e = 0; for (var j = 0; j < a.length; j++) e += Math.abs(a[j] - b[j]); return e < 1e-6; };
+    // 接線（速度）
     var tan = list.map(function (k, i) {
       var o = {};
       FIELDS.concat(ARMS).forEach(function (f) {
         var n = k[1][f].length, z = []; for (var j = 0; j < n; j++) z.push(0);
         if (i === 0 || i === list.length - 1) { o[f] = z; return; }
         var a = list[i - 1], c = list[i + 1];
-        if (same(a[1][f], k[1][f]) || same(c[1][f], k[1][f])) { o[f] = z; return; }
-        o[f] = k[1][f].map(function (v, j) { return (c[1][f][j] - a[1][f][j]) / (c[0] - a[0]); });
+        // 成分ごとに：前後で向きが変わる（そこが山や谷）か、片側で止まっているなら 0。
+        // それ以外は前後の傾きの平均を、行き過ぎ（オーバーシュート）が出ない大きさまでに抑える
+        o[f] = k[1][f].map(function (v, j) {
+          var d0 = (v - a[1][f][j]) / (k[0] - a[0]), d1 = (c[1][f][j] - v) / (c[0] - k[0]);
+          if (d0 * d1 <= 0) return 0;
+          var m = (c[1][f][j] - a[1][f][j]) / (c[0] - a[0]), lim = 3 * Math.min(Math.abs(d0), Math.abs(d1));
+          return Math.max(-lim, Math.min(lim, m));
+        });
       });
       return o;
+    });
+    // 肩の内旋（腕を内側へひねる動き）はリリースまで加速を続ける
+    // （そのままだと最大外旋とリリースの中ほどで速さが頭打ちになる）
+    list.forEach(function (k, i) {
+      if (k[0] !== TR) return;
+      [2].forEach(function (j) { tan[i].AT[j] = 1.6 * (k[1].AT[j] - list[i - 1][1].AT[j]) / (k[0] - list[i - 1][0]); });
     });
     var KF = { list: list, tan: tan, B: B, D: [0, 0, 0] };
     // リリースの瞬間に手が実測のボール位置に来るよう、ずれ（D）をリリース前後だけ足す
@@ -333,6 +368,7 @@
     var up = norm(sub(lp(S, G, 0.5), p.P));
     var lat = norm(sub(sub(S, G), mul(up, dot(sub(S, G), up))));
     var front = cross(lat, up);
+    p.AT[3] = Math.max(p.AT[3], 2);   // ひじは伸びきったところで止まる（逆には曲がらない）
     var fT = armFK(S, lat, front, up, p.AT, true, LEN.upper, LEN.fore);
     var fG = armFK(G, mul(lat, -1), front, up, p.AG, false, LEN.upper, LEN.gfore);
     // リリースの前後だけ、手を実測のボール位置へ寄せる（肘の向きは角度から求めた位置を手がかりにする）
@@ -427,7 +463,7 @@
   function trailFor(d) {
     if (trailCache[d.year]) return trailCache[d.year];
     var out = [];
-    for (var s = 0.40; s <= 0.745; s += 0.004) out.push([s, pose(d, s).handT]);
+    for (var s = 0.40; s <= 0.745; s += 0.002) out.push([s, pose(d, s).handT]);
     return (trailCache[d.year] = out);
   }
 
@@ -586,7 +622,7 @@
     // ボール
     if (tp < TR) {
       ball.setAttribute("cx", hp[0]); ball.setAttribute("cy", hp[1]);
-      ball.style.opacity = tp < 0.42 ? 0 : fade;  // 構えている間はグラブの中
+      ball.style.opacity = tp < TK.drift ? 0 : fade;  // 構えている間はグラブの中
     } else {
       var k = seg(t, TR, TR + 0.1), q = proj(add(b.B, [0, 16 * k, -1.4 * k]));
       ball.setAttribute("cx", q[0]); ball.setAttribute("cy", q[1]);

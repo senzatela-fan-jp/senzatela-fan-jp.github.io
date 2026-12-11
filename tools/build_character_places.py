@@ -38,6 +38,16 @@ EXTRA = {
     'statsapi': ('https://statsapi.mlb.com/api/v1/people/622608/stats?stats=gameLog&group=pitching&season=2017', 'MLB Stats API（2017年の登板記録）'),
     'milb': ('https://statsapi.mlb.com/api/v1/people/622608/stats?stats=yearByYear&group=pitching&leagueListId=milb_all', 'MLB Stats API（マイナー・ウィンターリーグ年度別成績）'),
     'fc0708': ('https://full-count.jp/2026/07/08/post1987071/', 'Full-Count（2026年7月8日）'),
+    'britannica_valencia': ('https://www.britannica.com/EBchecked/topic/621984/Valencia', 'ブリタニカ百科事典「Valencia」'),
+    'rox_academy': ('https://www.mlb.com/news/rockies-ground-breaking-at-academy-in-dominican-republic/c-28830670', 'MLB.com（2012年4月16日）'),
+    'asheville_park': ('https://www.mlb.com/milb/news/asheville-tourists-renovations-baseball-traveler', 'MLB.com（アッシュビルの球場の改修）'),
+    'modesto_arch': ('https://en.wikipedia.org/wiki/Modesto_Arch', 'Wikipedia「Modesto Arch」'),
+    'modesto': ('https://en.wikipedia.org/wiki/Modesto,_California', 'Wikipedia「Modesto, California」'),
+    'coors': ('https://en.wikipedia.org/wiki/Coors_Field', 'Wikipedia「Coors Field」'),
+    'humidor': ('https://www.mlb.com/news/rockies-humidor-stories', 'MLB.com（クアーズ・フィールドのヒュミドール）'),
+    'brewers_name': ('https://www.mlb.com/news/milwaukee-brewers-team-name-origin', 'MLB.com（ブルワーズの名前の由来）'),
+    'loandepot': ('https://en.wikipedia.org/wiki/LoanDepot_Park', 'Wikipedia「LoanDepot Park」'),
+    'loandepot_ob': ('https://www.mlb.com/marlins/ballpark/orange-bowl', 'マーリンズ球団サイト（オレンジボウル跡地の歴史）'),
     'wbc': ('https://statsapi.mlb.com/api/v1/people/622608/stats?stats=gameLog&group=pitching&season=2026&sportId=51&gameType=E,F,D,L,W', 'MLB Stats API（WBC 2026の登板記録）'),
 }
 
@@ -149,47 +159,43 @@ def place(pid, years, name, sub, body, fig=''):
 
 places = [
     place('valencia', '1995〜', 'バレンシア', 'ベネズエラ・カラボボ州',
-          f'<p>1995年1月21日に生まれた故郷です。ベネズエラ北部の工業都市で、フェリックス・ヘルナンデス投手やサルバドール・ペレス捕手の出身地でもあります。{r(4)}15歳のころは、ここで三塁を守る痩せた少年でした。{r(5)}</p>'
+          f'<p class="place-feature"><b>どんな町？</b>カラボボ州の州都で、ベネズエラ第3の都市。ブリタニカ百科事典によると、国内の二大工業地帯の一つです。町の南では1821年に「カラボボの戦い」があり、ベネズエラのスペインからの独立を決めた場所として記念碑が建っています。{r("britannica_valencia")}</p>'
+          f'<p>1995年1月21日に生まれた故郷です。フェリックス・ヘルナンデス投手やサルバドール・ペレス捕手の出身地でもあります。{r(4)}15歳のころは、ここで三塁を守る痩せた少年でした。{r(5)}</p>'
           f'<p>地元の球団はウィンターリーグのナベガンテス・デル・マガジャネス。2015〜16年に一度だけ在籍し、5試合で1勝0敗、防御率2.82を記録しました。{r("milb", 102)}本人は今も「死ぬまでマガジャネスの男」と話しています。{r(13)}</p>',
           F('Parque_Urb_Prebo_Valencia')),
     place('dominican', '2012〜13', 'ドミニカ共和国', 'ドミニカン・サマーリーグ',
+          f'<p class="place-feature"><b>どんな所？</b>カリブ海に面した野球大国で、多くの大リーグ球団が育成のためのアカデミーを置いています。MLB.comによると、ロッキーズは2012年4月、ボカチカの町で、中南米の活動の拠点となるアカデミーの建設を始めました。ドミニカン・サマーリーグのチームもここを本拠にしています。{r("rox_academy")}</p>'
           f'<p>16歳で契約したあと、プロ生活が始まった場所です。中南米の若手選手が最初に経験するルーキー級のリーグで、2012年は62回2/3を投げて防御率0.72でした。{r(9, "milb")}</p>'),
-    place('pasco', '2013', 'パスコ', 'アメリカ・ワシントン州',
-          f'<p>初めてアメリカで投げた町です。ショートシーズンA級のトライシティ・ダストデビルズで8試合に先発しました。{r(9, "milb")}</p>'),
     place('asheville', '2014', 'アッシュビル', 'アメリカ・ノースカロライナ州',
+          f'<p class="place-feature"><b>どんな町？</b>坂の多い町です。MLB.comによると、本拠地のマコーミック・フィールドは1924年4月3日に開場した、マイナーリーグで3番目に古い球場で、丘に囲まれた住宅街の中にあります。2026年の改修で「ホームトラスト・パーク」と名前が変わりました。{r("asheville_park")}</p>'
           f'<p>A級アッシュビル・ツーリスツで15勝2敗。7月にはリーグの月間最優秀投手に選ばれ、チームはこの年リーグ優勝しました。{r(9, 1)}</p>',
           F('McCormick_Field_entrance.')),
     place('modesto', '2015', 'モデスト', 'アメリカ・カリフォルニア州',
+          f'<p class="place-feature"><b>どんな町？</b>カリフォルニア州の内陸、農業がさかんなセントラル・バレーの町。中心街には1912年に建てられたアーチがあり、町の標語「水・富・満足・健康（Water Wealth Contentment Health）」が掲げられています。映画監督ジョージ・ルーカスが10代を過ごした町で、映画『アメリカン・グラフィティ』はここでの青春がもとになっています。{r("modesto_arch", "modesto")}</p>'
           f'<p>ブレイクの年。ハイA級モデスト・ナッツで防御率2.51のリーグ1位、カリフォルニアリーグ最優秀投手に選ばれました。「サイレント・アサシン」と呼ばれたのもこの町です。{r(10, 11)}</p>'),
-    place('hartford', '2016', 'ハートフォード', 'アメリカ・コネチカット州',
-          f'<p>ダブルA級ハートフォード・ヤードゴーツに所属。肩の故障と母の看病で登板は7試合にとどまりましたが、翌年は3Aを飛ばしてメジャーに上がりました。{r(7, 2)}</p>'),
+    place('denver', '2017〜2026', 'デンバー', 'アメリカ・コロラド州',
+          f'<p class="place-feature"><b>どんな町？</b>標高約1マイル（約1600メートル）の高地にある町です。クアーズ・フィールドの座席はほとんどが緑色ですが、上段の20列目だけは海抜1マイルの高さを示す紫色です。{r("coors")}空気が薄く乾燥しているため打球がよく飛び、ボールが乾いて弾みやすくなるのを防ごうと、MLB.comによると球場では2002年から、温度と湿度を一定に保つ保管庫（ヒュミドール）でボールを管理しています。{r("humidor")}</p>'
+          f'<p>16歳から育ててくれたロッキーズの本拠地。打者有利で知られるこの球場で、10年間投げ続けました。本人は「ここの人々が大好き」と話しています。{r(87)}トレードが決まった日には、球場の職員にまで別れのあいさつをして回ったそうです。{r(42)}</p>',
+          F('Coors_Field_July_2015.jpg')),
     place('milwaukee', '2017・2026', 'ミルウォーキー', 'アメリカ・ウィスコンシン州',
+          f'<p class="place-feature"><b>どんな町？</b>ミシガン湖のほとりにある、ビール造りの町です。MLB.comによると、1800年代半ばにドイツからの移民が多く移り住み、パブスト、ミラー、シュリッツ、ブラッツといった醸造会社が次々に生まれて、アメリカのビール造りの中心地になりました。球団名の「ブルワーズ（醸造する人たち）」も、この歴史に由来します。{r("brewers_name")}</p>'
           f'<p>不思議な縁のある町です。<strong>メジャーデビューは2017年4月6日、このミルウォーキーでのブルワーズ戦</strong>でした。{r("statsapi")}それから9年後の2026年8月、トレードでブルワーズの一員になり、10月には球団初のワールドシリーズ制覇を経験しました。{r(3, 104)}</p>',
           F('Miller_Park_in_Milwaukee,')),
-    place('denver', '2017〜2026', 'デンバー', 'アメリカ・コロラド州',
-          f'<p>16歳から育ててくれたロッキーズの本拠地、クアーズ・フィールドがある町。打者有利で知られるこの球場で、10年間投げ続けました。本人は「ここの人々が大好き」と話しています。{r(87)}トレードが決まった日には、球場の職員にまで別れのあいさつをして回ったそうです。{r(42)}</p>',
-          F('Coors_Field_July_2015.jpg')),
-    place('albuquerque', '2017〜23', 'アルバカーキ', 'アメリカ・ニューメキシコ州',
-          f'<p>ロッキーズ傘下の3A、アルバカーキ・アイソトープスの本拠地。メジャー昇格後、調整やけがからのリハビリで何度も投げた場所です。{r("milb")}</p>'),
-    place('detroit', '2022', 'デトロイト', 'アメリカ・ミシガン州',
-          f'<p>2022年4月23日、コメリカ・パークでの試合で、同じベネズエラ出身のミゲル・カブレラ選手に通算3000本目の安打を許しました。歴史的な一打の相手として名前が残っています。{r(30, 31)}</p>',
-          F('Detroit_Tigers_opening_ga')),
     place('miami', '2026年3月', 'マイアミ', 'アメリカ・フロリダ州',
+          f'<p class="place-feature"><b>どんな町？</b>フロリダ半島の南東にある大都市です。ローンデポ・パークは中心街から西へ約3キロのリトル・ハバナ地区にあり、かつての競技場オレンジボウルの跡地に建てられました。開閉式の屋根があります。{r("loandepot", "loandepot_ob")}</p>'
           f'<p>WBC2026でベネズエラ代表として投げた町。3月11日のドミニカ共和国戦にローンデポ・パークで登板し、3月17日の決勝では、ベネズエラがアメリカを破って初優勝しました。{r("wbc", 54)}</p>',
           F('LOAN_DEPOT_PARK.jpg')),
-    place('stpete', '2026年10月', 'セントピーターズバーグ', 'アメリカ・フロリダ州',
-          f'<p>ワールドシリーズの第3・4戦に登板し、第5戦でブルワーズが優勝を決めた町です。CNNスペイン語版によると、優勝が決まったのは10月28日でした。{r(104)}</p>'),
 ]
 
 PL = f'''
 <header class="page-head">
 <p class="page-kicker"><b>04</b>Places</p>
 <h1 class="page-title">故郷とゆかりの地</h1>
-<p class="page-lead">ベネズエラのバレンシアで生まれ、ドミニカ共和国でプロ生活を始め、アメリカの小さな町を渡り歩いてメジャーへ。センザテーラ投手の歩みを、土地ごとにたどります。</p>
+<p class="page-lead">ベネズエラのバレンシアで生まれ、ドミニカ共和国でプロ生活を始め、アメリカの小さな町を渡り歩いてメジャーへ。センザテーラ投手の歩みに深く関わる土地を、その町の特徴とあわせて紹介します。</p>
 </header>
 
 <ol class="route" aria-label="ゆかりの地（年代順）">
-{''.join('<li><a href="#%s"><b>%s</b>%s</a></li>' % (pid, nm, yr) for pid, nm, yr in [("valencia","バレンシア","1995"),("dominican","ドミニカ共和国","2012"),("pasco","パスコ","2013"),("asheville","アッシュビル","2014"),("modesto","モデスト","2015"),("hartford","ハートフォード","2016"),("milwaukee","ミルウォーキー","2017・2026"),("denver","デンバー","2017〜"),("albuquerque","アルバカーキ","2017〜"),("detroit","デトロイト","2022"),("miami","マイアミ","2026"),("stpete","セントピーターズバーグ","2026")])}
+{''.join('<li><a href="#%s"><b>%s</b>%s</a></li>' % (pid, nm, yr) for pid, nm, yr in [("valencia","バレンシア","1995"),("dominican","ドミニカ共和国","2012"),("asheville","アッシュビル","2014"),("modesto","モデスト","2015"),("denver","デンバー","2017〜"),("milwaukee","ミルウォーキー","2017・2026"),("miami","マイアミ","2026")])}
 </ol>
 
 <h2 class="section" id="places">土地ごとの物語</h2>
