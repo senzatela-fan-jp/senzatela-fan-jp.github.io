@@ -816,19 +816,9 @@ sup.ref a:hover { text-decoration: underline; }
 .motion-svg .m-mound { fill: var(--paper-2); stroke: var(--rule); }
 .motion-svg .m-rubber { stroke: var(--white); stroke-width: 4; }
 .motion-svg .m-body path, .motion-svg .m-body ellipse { stroke: none; }
-.motion-svg .m-body .m-jersey { stroke: #959ba5; stroke-width: 1; stroke-linejoin: round; }
 .motion-svg .m-body path.m-xray { fill: none; stroke: #2d4f86; stroke-width: 1.6; stroke-dasharray: 4 3; opacity: .8; }
 .motion-svg .m-body path.m-placket { fill: none; stroke: #7d838d; stroke-width: 1.4; stroke-linecap: round; }
-.motion-svg .m-jersey { fill: #a9aeb7; }
-.motion-svg .m-pants { fill: #c8cbd1; }
-.motion-svg .m-belt, .motion-svg .m-sock, .motion-svg .m-shoe { fill: #4a4f58; }
-.motion-svg .m-skin { fill: #b89f8a; }
-.motion-svg .m-head { fill: #b89f8a; }
-.motion-svg .m-cap { fill: var(--ink-2); }
-.motion-svg .m-glove { fill: #5b4634; }
-.motion-svg .m-sleeve { fill: #2d4f86; }
-.motion-svg .m-arm { fill: var(--accent); }
-.motion-svg .m-hand { fill: var(--accent); }
+.motion-svg .m-body path.m-belt { fill: none; stroke: #27324a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
 .motion-svg .m-trail { fill: none; stroke: var(--accent); stroke-width: 2; stroke-dasharray: 2 5; opacity: .55; }
 .motion-svg .m-ball { fill: var(--white); stroke: var(--loss); stroke-width: 2; }
 .motion-svg .m-flash { fill: none; stroke: var(--accent); stroke-width: 2; }
@@ -858,8 +848,6 @@ sup.ref a:hover { text-decoration: underline; }
 .motion-views { display: flex; flex-wrap: wrap; gap: 6px; }
 .motion-views button { font-size: .78rem; padding: 5px 10px; min-height: 32px; }
 .motion-svg .m-shadow { fill: #000; fill-opacity: .1; }
-.motion-svg .m-hair { fill: #2f2a27; }
-.motion-svg .m-sole { fill: #2a2d33; }
 .motion-svg .m-placket { stroke: #7d838e; stroke-width: 2; stroke-dasharray: 1 6; stroke-linecap: round; }
 .motion-svg .m-num { font-family: var(--font-num); font-weight: 800; fill: #5d6470; }
 .motion-svg .m-dir { font-size: 12px; font-weight: 700; fill: #9a8f7c; letter-spacing: .08em; }
@@ -917,3 +905,8 @@ html:not([lang="ja"]) {
 }
 html:not([lang="ja"]) .brand-name { letter-spacing: .02em; }
 html:not([lang="ja"]) .nav a { letter-spacing: 0; }
+/* 立体の人形（WebGL）：SVGの地面の上に canvas、その上に補助線・ボールのSVGを重ねる */
+.motion-stage.is-3d { position: relative; }
+.motion-stage.is-3d .motion-canvas, .motion-stage.is-3d .motion-svg-top { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.motion-stage.is-3d .motion-svg-top { pointer-events: none; }
+.motion-stage { touch-action: pan-y; cursor: grab; }

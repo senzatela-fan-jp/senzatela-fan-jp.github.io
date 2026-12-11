@@ -31,7 +31,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Shippori+Mincho+B1:wght@700;800&display=swap">
-<link rel="stylesheet" href="assets/style.css?v=20261211c">
+<link rel="stylesheet" href="assets/style.css?v=20261211d">
 </head>
 <body data-page="science">
 <main class="wrap">
@@ -180,7 +180,7 @@
 <p class="note table-note">横位置は、プレートの中心から三塁側へどれだけ離れた位置でボールを放したか（捕手から見て）。ブルワーズに移った8月を境に約35センチ小さく（一塁側に）なり、腕の角度も4°ほど下がりました。8月は移行期で、ばらつきが大きくなっています。<sup class="ref"><a href="#ref-1">※1</a></sup></p>
 
 <h2 class="section" id="motion">動きで見る：360度回せる投球モーション</h2>
-<p class="prose">Baseball Savantは、リリースの瞬間の<strong>肩とボールの位置</strong>を毎球はかっています。その年ごとの平均値（とエクステンション）に合わせて、立体の骨格モデルを動かしてみました。<strong>図をドラッグ（スマホは左右にスワイプ）するか、下のつまみやボタンで、好きな向きから見られます。</strong>年を切り替えると、2026年は腕が下がり（44.5°→39.4°）、ボールを離す位置が利き腕側（三塁側）へ広がったことが分かります。</p>
+<p class="prose">Baseball Savantは、リリースの瞬間の<strong>肩とボールの位置</strong>を毎球はかっています。その年ごとの平均値（とエクステンション）に合わせて、<strong>実際に計測された投球の動き（モーションキャプチャ）</strong>で人の形のモデルを動かしてみました。<strong>図をドラッグ（スマホは左右にスワイプ）するか、下のつまみやボタンで、好きな向きから見られます。</strong>年を切り替えると、2026年は腕が下がり（44.5°→39.4°）、ボールを離す位置が利き腕側（三塁側）へ広がったことが分かります。</p>
 <div class="motion card" id="motion-box">
 <div class="motion-controls">
 <div class="motion-years" role="group" aria-label="表示する年"></div>
@@ -191,9 +191,9 @@
 <label class="motion-angle-label">向き <input type="range" class="motion-angle" min="0" max="359" step="1" value="0" aria-label="見る向き（度）"></label>
 <div class="motion-views" role="group" aria-label="見る向きを選ぶ"></div>
 </div>
-<p class="motion-legend">見分け方：<b>紺色の腕</b>＝右腕（投げる腕）／<b>茶色のグラブ</b>＝左手／<b>帽子のつばと鼻</b>＝顔の向き／<b>胸のボタンの線</b>＝体の正面／<b>背番号49</b>＝背中側／<b>点線の輪郭</b>＝体の陰に隠れた右腕。体は手前ほど明るく、奥ほど暗く塗っています。地面の文字は球場の方角です。</p>
+<p class="motion-legend">見分け方：<b>赤い輪のボール</b>＝右手（投げる手）／<b>茶色のグラブ</b>＝左手／<b>帽子のつばと鼻</b>＝顔の向き／<b>胸のボタンの線</b>＝体の正面／<b>背番号49</b>＝背中側／<b>青く透けて見える腕</b>（立体で表示できないブラウザでは点線の輪郭）＝体の陰に隠れた右腕／<b>細かい点線</b>＝ボールの通り道。地面の文字は球場の方角です。</p>
 <dl class="motion-values"></dl>
-<p class="note motion-note">【この図について】リリースの瞬間の肩とボールの位置（左右・高さ）と、エクステンション（投手板からどれだけ前で離したか）は Baseball Savant の実測平均です。奥行きの細かい位置、脚・胴体・グラブ側の腕の動き、リリースまでの腕の通り道や各動作のタイミングは、一般的な投球動作の順番（脚上げ→着地→腰が回る→肩が回る→腕がしなる→リリース）に沿ったイメージ（模式）で、本人の体の動きを撮影・計測したものではありません。着地からリリースまでは実際の投球では一瞬で終わるので、脚上げや踏み込みよりずっと速く動かしています（時間の比率は実際どおりではありません）。腕は肩とひじの関節の角度で動かし、リリースの瞬間はひじが少し曲がった形で実測のボール位置に届くようにしています。AIで作った映像でもありません。腕の角度はSavantのリーダーボードの集計値（2026年は39.4°）です。上の「腕の角度とリリース位置」のグラフは1球ごとのデータを自分で平均した値（39.5°）なので、集計のしかたの違いで0.1°ずれています。灰色の細い線は、ほかの2年（年のボタンで切り替え）のリリース時の腕です。データは <code>data/motion.js</code> にまとめています。<sup class="ref"><a href="#ref-5">※5</a></sup></p>
+<p class="note motion-note">【この図について】体の動きは、Driveline Baseball が公開している「The OpenBiomechanics Project」の計測データ（モーションキャプチャ）を使っています。データの説明によると、マイナーリーグの右投手（身長185cm、4シーム、球速91.1マイル）の1球で、身長はセンザテーラ投手と同じですが、<strong>センザテーラ投手本人の体の動きではありません。</strong><sup class="ref"><a href="#ref-6">※6</a></sup>動きの時間の比率は実際のとおりで、ふだんは実際の半分の速さ、「スロー」ではさらにその約3分の1の速さで動かしています。記録はリリースの約0.2秒後で終わるので、そこでゆっくり止めています。本人に合わせているのはリリースの瞬間だけで、肩とボールの位置（左右・高さ）とエクステンション（投手板からどれだけ前で離したか）を Baseball Savant の実測平均に合わせました。そのために、体全体を左右・前後に動かし、肩の高さの差は腰から上を上下させて（足は地面に置いたまま、ひざの曲げで吸収）、ボールの位置は肩から先の腕を少し回して合わせています（着地からリリースへ向けて少しずつ効かせ、リリース後に元へ戻します）。計測データには頭・足先・指先の点がないので、顔と足先の向き、体の太さや服、マウンドの形は、関節の位置をもとに描いた絵です（顔はいつも捕手のほうへ向けています）。立体の人形は 3D描画のライブラリ <a href="https://threejs.org/" target="_blank" rel="noopener noreferrer">three.js</a>（MITライセンス）で描いています。AIで作った映像でもありません。腕の角度はSavantのリーダーボードの集計値（2026年は39.4°）です。上の「腕の角度とリリース位置」のグラフは1球ごとのデータを自分で平均した値（39.5°）なので、集計のしかたの違いで0.1°ずれています。灰色の細い線は、ほかの2年（年のボタンで切り替え）のリリース時の腕です。データは <code>data/motion.js</code>（本人のリリース位置）と <code>data/motion-capture.js</code>（体の動き）にまとめています。<sup class="ref"><a href="#ref-5">※5</a></sup>計測データのライセンスは <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ja" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 4.0</a>（表示・非営利・継承）で、このサイトで1球分を取り出して座標の向きと単位を変え、コマを間引いた <code>data/motion-capture.js</code> も同じライセンスです。</p>
 </div>
 <p class="callout"><a href="https://baseballsavant.mlb.com/leaderboard/pitcher-arm-angles" target="_blank" rel="noopener noreferrer"><b>本家の可視化：Baseball Savant「Pitcher Arm Angles」</b>MLB公式のデータサイトでも、投手のシルエットで腕の角度を比べられます（英語）。センザテーラ投手を検索して、ほかの投手と並べてみてください ↗</a></p>
 
@@ -1334,11 +1334,13 @@
 <li id="ref-3"><span class="ref-num">※3</span><span class="ref-body"><a href="pitching.html#reliever">投球スタイル（2025〜26年オフのフォーム改造）</a><span class="ref-url">このサイト内</span></span></li>
 <li id="ref-4"><span class="ref-num">※4</span><span class="ref-body"><a href="https://baseballsavant.mlb.com/leaderboard/spin-direction-pitches?year=2026&amp;min=10&amp;sort=0&amp;pitch_type=SI&amp;team=">Baseball Savant Spin Axis（回転効率・回転軸）</a><span class="ref-url">baseballsavant.mlb.com/leaderboard/spin-direction-pitches</span></span></li>
 <li id="ref-5"><span class="ref-num">※5</span><span class="ref-body"><a href="https://baseballsavant.mlb.com/leaderboard/pitcher-arm-angles">Baseball Savant Pitcher Arm Angles（肩とボールのリリース位置、2020〜2026年）</a><span class="ref-url">baseballsavant.mlb.com/leaderboard/pitcher-arm-angles</span></span></li>
+<li id="ref-6"><span class="ref-num">※6</span><span class="ref-body"><a href="https://github.com/drivelineresearch/openbiomechanics">Driveline Baseball「The OpenBiomechanics Project」（投球のモーションキャプチャデータ、CC BY-NC-SA 4.0）</a><span class="ref-url">github.com/drivelineresearch/openbiomechanics</span></span></li>
 </ol>
 </section>
 
 </main>
-<script src="data/motion.js?v=20261211c"></script>
-<script src="assets/app.js?v=20261211c"></script>
-<script src="assets/motion.js?v=20261211c"></script>
+<script src="data/motion.js?v=20261211d"></script>
+<script src="data/motion-capture.js?v=20261211d"></script>
+<script src="assets/app.js?v=20261211d"></script>
+<script src="assets/motion.js?v=20261211d"></script>
 </body></html>
