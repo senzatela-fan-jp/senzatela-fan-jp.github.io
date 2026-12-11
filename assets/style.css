@@ -813,6 +813,8 @@ sup.ref a:hover { text-decoration: underline; }
 .motion-svg .m-rubber { stroke: var(--white); stroke-width: 4; }
 .motion-svg .m-body path, .motion-svg .m-body ellipse { stroke: none; }
 .motion-svg .m-body .m-jersey { stroke: #959ba5; stroke-width: 1; stroke-linejoin: round; }
+.motion-svg .m-body path.m-xray { fill: none; stroke: #2d4f86; stroke-width: 1.6; stroke-dasharray: 4 3; opacity: .8; }
+.motion-svg .m-body path.m-placket { fill: none; stroke: #7d838d; stroke-width: 1.4; stroke-linecap: round; }
 .motion-svg .m-jersey { fill: #a9aeb7; }
 .motion-svg .m-pants { fill: #c8cbd1; }
 .motion-svg .m-belt, .motion-svg .m-sock, .motion-svg .m-shoe { fill: #4a4f58; }
