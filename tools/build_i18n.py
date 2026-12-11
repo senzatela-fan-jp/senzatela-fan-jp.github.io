@@ -244,14 +244,15 @@ def add_alternates():
         alt = ['<link rel="alternate" hreflang="ja" href="%s%s">' % (SITE, tail),
                '<link rel="alternate" hreflang="en" href="%sen/%s">' % (SITE, tail),
                '<link rel="alternate" hreflang="es" href="%ses/%s">' % (SITE, tail),
-               '<link rel="alternate" hreflang="x-default" href="%s%s">' % (SITE, tail)]
+               '<link rel="alternate" hreflang="x-default" href="%sen/%s">' % (SITE, tail)]  # どの言語にも当てはまらない人には英語版
         block = "\n".join(alt)
         for path in [os.path.join(ROOT, page)] + [os.path.join(ROOT, l, page) for l in LANGS]:
             if not os.path.exists(path) or page == "404.html":
                 continue
             s = open(path, encoding="utf-8").read()
-            s = re.sub(r'\n<link rel="alternate" hreflang="[^"]+" href="[^"]*">', "", s)
-            s = re.sub(r'(<link rel="canonical"[^>]*>)', lambda m: m.group(1) + "\n" + block, s, count=1)
+            # 属性の並び順が違う書き方（翻訳版は BeautifulSoup が書き出す）にも対応する
+            s = re.sub(r'\n<link [^>]*hreflang="[^"]+"[^>]*>', "", s)
+            s = re.sub(r'(<link [^>]*rel="canonical"[^>]*>)', lambda m: m.group(1) + "\n" + block, s, count=1)
             open(path, "w", encoding="utf-8").write(s)
 
 
