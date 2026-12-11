@@ -97,3 +97,45 @@ Las fotos son de Wikimedia Commons; el autor y la licencia aparecen bajo cada fo
 Valencia, la ciudad natal de Antonio Senzatela, y los lugares que marcaron su carrera, de las menores a las Mayores, el Clásico Mundial y la Serie Mundial (sitio de fans no oficial).
 === 6b003beb9c
 Lugares (en orden cronológico)
+=== d494d75c5d
+Nació en Valencia, Venezuela, empezó su carrera profesional en República Dominicana y fue pasando por pequeñas ciudades de Estados Unidos hasta llegar a las Mayores. Aquí están los lugares más ligados a su camino, junto con cómo es cada uno.
+=== 7f6119f25c
+{t1}¿Cómo es?{/t1}Capital del estado Carabobo y tercera ciudad de Venezuela. Según la Enciclopedia Británica, es uno de los dos grandes centros industriales del país. Al sur de la ciudad se libró en 1821 la Batalla de Carabobo, que selló la independencia de Venezuela frente a España y está recordada con un monumento.[^1]
+=== 6808d0bc71
+Su ciudad natal, donde nació el 21 de enero de 1995. También es la tierra del lanzador Félix Hernández y del receptor Salvador Pérez.[^2] A los 15 años era aquí un chico flaquito que jugaba en tercera base.[^3]
+=== 219618d802
+El equipo local de la liga invernal son los Navegantes del Magallanes. Jugó con ellos una sola vez, en 2015-16, con marca de 1-0 y efectividad de 2.82 en cinco juegos.[^4][^5] Todavía dice que es “magallanero hasta la muerte”.[^6]
+=== 5504db0260
+{t1}¿Cómo es?{/t1}Una potencia beisbolera del Caribe, donde muchos equipos de Grandes Ligas tienen academias para formar a jóvenes peloteros. Según MLB.com, en abril de 2012 los Rockies empezaron a construir en Boca Chica una academia que sería la base de sus operaciones en Latinoamérica. Su equipo de la Liga Dominicana de Verano también tiene allí su sede.[^7]
+=== 00c6c3a7f2
+Donde empezó su carrera profesional tras firmar a los 16 años. Es la liga de nivel novato donde arrancan los jóvenes latinoamericanos; en 2012 lanzó 62⅔ entradas con efectividad de 0.72.[^8][^4]
+=== 8884ce384e
+{t1}¿Cómo es?{/t1}Una ciudad de muchas cuestas. Según MLB.com, su estadio, el McCormick Field, abrió el 3 de abril de 1924, lo que lo convierte en el tercer parque más antiguo de las ligas menores, y está en un barrio residencial rodeado de colinas. Tras la remodelación de 2026 pasó a llamarse HomeTrust Park.[^9]
+=== 5571afd052
+Con los Asheville Tourists de Clase A tuvo marca de 15-2. Fue el Lanzador del Mes de la liga en julio, y el equipo ganó el título de la liga ese año.[^8][^10]
+=== 9088650381
+{t1}¿Cómo es?{/t1}Una ciudad del Valle Central, la gran zona agrícola del interior de California. En el centro hay un arco construido en 1912 con el lema de la ciudad: “Water Wealth Contentment Health” (agua, riqueza, satisfacción, salud). El cineasta George Lucas pasó aquí su adolescencia, y su película American Graffiti se basó en esa época.[^11][^12]
+=== deb5a26d9d
+El año de su despegue. Con los Modesto Nuts de Clase A avanzada lideró la liga con efectividad de 2.51 y fue elegido Lanzador del Año de la Liga de California. Aquí también le pusieron el apodo de “el Asesino Silencioso”.[^13][^14]
+=== bea5fb32a4
+{t1}¿Cómo es?{/t1}Una ciudad a una milla (unos 1,600 metros) sobre el nivel del mar. Casi todos los asientos del Coors Field son verdes, pero la fila 20 del piso superior es morada para marcar la milla de altura.[^15] El aire fino y seco hace que la pelota bateada vuele más, y según MLB.com, desde 2002 el estadio guarda las pelotas en un humidificador (humidor) a temperatura y humedad constantes para que no se resequen y reboten más.[^16]
+=== 4d04fb41f9
+La casa de los Rockies, que lo formaron desde los 16 años. Lanzó 10 años en este estadio, famoso por favorecer a los bateadores. Ha dicho: “Amo a la gente de aquí”.[^17] El día de su cambio, según cuentan, fue a despedirse hasta del personal del estadio.[^18]
+=== acd733f72c
+{t1}¿Cómo es?{/t1}Una ciudad cervecera a orillas del lago Míchigan. Según MLB.com, a mediados del siglo XIX llegó una ola de inmigrantes alemanes y aquí se fundaron cerveceras como Pabst, Miller, Schlitz y Blatz, hasta convertirla en la capital cervecera de Estados Unidos. El nombre del equipo, los Brewers (cerveceros), viene de esa historia.[^19]
+=== 819098c443
+Una ciudad con un vínculo curioso. {t1}Debutó en las Mayores el 6 de abril de 2017, contra los Brewers aquí en Milwaukee{/t1}.[^20] Nueve años después, en agosto de 2026, un cambio lo convirtió en Brewer, y en octubre fue parte del primer título de Serie Mundial de la franquicia.[^21][^22]
+=== 02c2b8676c
+{t1}¿Cómo es?{/t1}Una gran ciudad del sureste de la península de Florida. El loanDepot park está en el barrio de La Pequeña Habana, a unos 3 km al oeste del centro, donde antes estaba el estadio Orange Bowl. Tiene techo retráctil.[^23][^24]
+=== bd72b31d27
+La ciudad donde lanzó con Venezuela en el Clásico Mundial 2026. Lanzó en el loanDepot park contra República Dominicana el 11 de marzo, y en la final del 17 de marzo Venezuela venció a Estados Unidos para ganar su primer título.[^25][^26]
+=== ddbeb4350f
+{t1}※1{/t1}{t2}{t3}Enciclopedia Británica, “Valencia”{/t3}{t4}britannica.com/EBchecked/topic/621984/Valencia{/t4}{/t2}
+=== a5e8ff51e6
+{t1}※9{/t1}{t2}{t3}MLB.com (remodelación del estadio de Asheville, en inglés){/t3}{t4}mlb.com/milb/news/asheville-tourists-renovations-baseball-traveler{/t4}{/t2}
+=== 0cc8bc63d4
+{t1}※16{/t1}{t2}{t3}MLB.com (el humidor del Coors Field, en inglés){/t3}{t4}mlb.com/news/rockies-humidor-stories{/t4}{/t2}
+=== 1fe6ea0676
+{t1}※19{/t1}{t2}{t3}MLB.com (origen del nombre de los Brewers, en inglés){/t3}{t4}mlb.com/news/milwaukee-brewers-team-name-origin{/t4}{/t2}
+=== 7135d482ae
+{t1}※24{/t1}{t2}{t3}Miami Marlins (historia del terreno del Orange Bowl, en inglés){/t3}{t4}mlb.com/marlins/ballpark/orange-bowl{/t4}{/t2}

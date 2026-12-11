@@ -326,12 +326,13 @@ tbody tr.is-hl td, tbody tr.is-hl th { background: var(--accent-soft); }
 .game-head { margin: 0 0 4px; font-size: 1rem; font-weight: 700; color: var(--ink); line-height: 1.6; }
 .game-head .res-w, .game-head .res-l { font-family: var(--font-num); font-size: 1.12rem; margin-left: .5em; }
 .game-venue { font-size: .8rem; font-weight: 400; color: var(--muted); }
-.game-line dd small { font-family: var(--font-body); font-size: .62rem; font-weight: 400; color: var(--muted); display: block; line-height: 1.2; }
+.game-line dd small { font-family: var(--font-body); font-size: .62rem; font-weight: 400; color: var(--muted); display: block; line-height: 1.2; overflow-wrap: anywhere; }
 .game-head .rec { margin-left: .8em; font-size: .82rem; color: var(--accent); }
 .game-memo { margin: 0; font-size: .92rem; line-height: 1.85; }
 .game-line { margin: 0; display: grid; grid-template-columns: repeat(var(--n, 4), minmax(0, 1fr)); align-self: start; border-left: 1px solid var(--rule); }
 .game-line div { padding: 0 0 0 10px; }
-.game-line dt { font-size: .7rem; color: var(--muted); font-weight: 700; line-height: 1.4; }
+.game-line div { min-width: 0; }
+.game-line dt { font-size: .7rem; color: var(--muted); font-weight: 700; line-height: 1.4; overflow-wrap: anywhere; }
 .game-line dd { margin: 0; font-family: var(--font-num); font-weight: 600; font-size: 1.3rem; line-height: 1.2; color: var(--ink); font-variant-numeric: tabular-nums; }
 
 /* 合計の帯 */
@@ -771,6 +772,8 @@ sup.ref a:hover { text-decoration: underline; }
 .place h3 { margin: 0 0 6px; font-family: var(--font-head); font-size: 1.4rem; }
 .place h3 span { margin-left: 12px; font-family: var(--font-body); font-size: .8rem; font-weight: 700; color: var(--muted); letter-spacing: .04em; }
 .place p { margin: 0 0 10px; line-height: 1.9; max-width: 42em; }
+.place p.place-feature { padding: 10px 14px; background: var(--paper-2); border-left: 3px solid var(--accent); font-size: .94rem; line-height: 1.8; }
+.place p.place-feature b { display: block; margin-bottom: 2px; font-family: var(--font-head); font-size: .85rem; letter-spacing: .06em; color: var(--accent); }
 .place .photo { margin-top: 12px; max-width: 640px; }
 @media (max-width: 760px) {
   .traits { grid-template-columns: 1fr 1fr; }
@@ -778,6 +781,7 @@ sup.ref a:hover { text-decoration: underline; }
   .traits li:nth-child(even) { padding-left: 14px; border-left: 1px solid var(--rule); }
   .nicknames div { grid-template-columns: 1fr; gap: 4px; }
   .place { grid-template-columns: 1fr; }
+  .place h3 span { display: block; margin: 2px 0 0; }
   .quote p { font-size: 1.15rem; }
 }
 .callout-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }

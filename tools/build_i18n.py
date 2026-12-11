@@ -64,9 +64,16 @@ def needs_split(el):
     return False
 
 
+class Tags(list):
+    """元のタグの一覧。refs には出典番号ごとのリンク先を記録"""
+    def __init__(self):
+        super().__init__()
+        self.refs = {}
+
+
 def tokenize(el):
     """要素の中身を、タグを {tN} に置き換えた文字列にする。tags には元のタグを記録"""
-    tags = []
+    tags = Tags()
 
     def walk(node):
         out = []
@@ -76,7 +83,11 @@ def tokenize(el):
             if isinstance(c, NavigableString):
                 out.append(str(c).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;"))
             elif is_ref(c):
-                out.append("[^%s]" % re.sub(r"\D", "", c.get_text()))
+                num = re.sub(r"\D", "", c.get_text())
+                a = c if c.name == "a" else c.find("a")
+                if a is not None and a.get("href"):
+                    tags.refs[num] = a["href"]   # 出典リンクの飛び先（別ページの出典を指すこともある）
+                out.append("[^%s]" % num)
             else:
                 tags.append(c)
                 n = len(tags)
@@ -110,7 +121,8 @@ def detok(s, tags, lang):
             return open_tag(t)
         return ("</%s>" % t.name) if m.group(1) else open_tag(t)
     s = re.sub(r"\{(/?)t(\d+)(/?)\}", rep, s)
-    s = re.sub(r"\[\^(\d+)\]", r'<sup class="ref"><a href="#ref-\1">[\1]</a></sup>', s)
+    refs = getattr(tags, "refs", {})
+    s = re.sub(r"\[\^(\d+)\]", lambda m: '<sup class="ref"><a href="%s">[%s]</a></sup>' % (refs.get(m.group(1), "#ref-" + m.group(1)), m.group(1)), s)
     return s
 
 
