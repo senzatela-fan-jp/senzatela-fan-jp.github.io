@@ -103,8 +103,8 @@ Pausa
 Lento
 === 6ad28c35e6
 Vista {t1/}
-=== 538370a1b0
-Cómo leerlo: {t1}brazo azul marino{/t1} = brazo derecho (el de lanzar) / {t2}guante marrón{/t2} = mano izquierda / {t3}la nariz{/t3} = hacia dónde mira / {t4}el número 49{/t4} = la espalda. Las partes más cercanas son más claras y las más lejanas, más oscuras. Las palabras en el suelo indican las direcciones del campo.
+=== d1ef86d02c
+Cómo leerlo: {t1}brazo azul marino{/t1} = brazo derecho (el de lanzar) / {t2}guante marrón{/t2} = mano izquierda / {t3}la visera y la nariz{/t3} = hacia dónde mira / {t4}la línea de botones{/t4} = el frente del cuerpo / {t5}el número 49{/t5} = la espalda / {t6}contorno punteado{/t6} = brazo derecho oculto detrás del cuerpo. Las partes más cercanas son más claras y las más lejanas, más oscuras. Las palabras en el suelo indican las direcciones del campo.
 === ce9ccaf69d
 [Sobre esta figura] La posición del hombro y de la pelota al soltarla (lateral y altura) y la extensión (cuánto por delante de la goma la suelta) son promedios medidos por Baseball Savant. La posición exacta en profundidad, el movimiento de las piernas, el torso y el brazo del guante, la trayectoria del brazo hasta la soltura y el ritmo de cada fase son una ilustración que sigue el orden habitual del pitcheo (levantar la pierna → apoyar → giran las caderas → giran los hombros → latigazo del brazo → soltura). No se filmaron ni midieron del cuerpo del jugador, y no es un video hecho con IA. El ángulo del brazo es el valor del leaderboard de Savant (39.4° en 2026). El gráfico de “Ángulo del brazo y punto de soltura” de arriba usa nuestro propio promedio de los datos lanzamiento por lanzamiento (39.5°), así que difiere en 0.1° por la forma de agregar los datos. Las líneas grises finas muestran su brazo al soltar en los otros dos años (cámbialos con los botones de año). Los datos están en {t1}data/motion.js{/t1}.[^5]
 === 40a50137ee

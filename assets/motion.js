@@ -130,7 +130,11 @@
   // 投球の流れ：セット → 脚上げ → 前へ移動 → 着地（腰が先に開き、肩はまだ閉じる）
   // → 腕がしなる（最大外旋）→ リリース（実測値）→ 減速 → 後ろ脚が前へ → 守備の構え
   // 各フィールドは3D座標。キーフレームの間はなめらかな曲線（エルミート補間）でつなぎ、途中で止まらないようにします。
-  var FIELDS = ["P", "hu", "S", "G", "aT", "aG", "kT", "kG", "fT", "fG", "hT", "eT", "hG", "eG"];
+  var FIELDS = ["P", "hu", "S", "G", "aT", "aG", "kT", "kG", "fT", "fG"];
+  // 腕は関節の角度で動かす（手の位置を直接動かすと、肩や肘が人間には無理な向きに回ることがあるため）
+  // [肩の挙上（0＝腕を下ろす・90＝真横・180＝真上）, 前後の振り（＋＝体の前・−＝背中側）, 肩の回旋（＋＝外旋：前腕が上・後ろへ倒れる）, 肘の曲げ（0＝まっすぐ）]
+  // 投球動作の研究（Fleisig ほか）で示される典型的な角度をもとにした模式です。
+  var ARMS = ["AT", "AG"];
   var TR = 0.64;                      // リリースの時刻（1周を1とした割合）
   function mixKF(a, b, k) { var o = {}; FIELDS.forEach(function (f) { o[f] = lp(a[f], b[f], k); }); return o; }
   function shoulders(M, u) { u = mul(norm(u), 0.62); return { S: sub(M, u), G: add(M, u) }; }
@@ -185,8 +189,8 @@
       hG: add(m.G, [0.1, 0.85, -0.65]), eG: add(m.G, [0.45, 0.35, -0.3])
     };
     var S = [d.shoulderX, ext - 0.35, d.shoulderZ];
-    var G = add(S, mul(norm([1.2, 0.25, -0.35]), 1.24));
-    var P = [S[0] + 0.7, S[1] - 1.25, S[2] - 1.58];
+    var G = add(S, mul(norm([1.2, 0.25, -0.62]), 1.24));
+    var P = [S[0] + 0.45, S[1] - 1.25, S[2] - 1.58];
     var rel = {
       P: P, hu: [0.95, 0.3, 0], S: S, G: G,
       aT: [-0.3, 2.75, 0.62], aG: plant.aG, kT: [-0.5, 3.9, 0.6], kG: add(P, [0.0, 1.6, -0.9]),
@@ -223,26 +227,64 @@
       [0, set], [0.08, set], [0.17, lift0], [0.3, peak], [0.42, drift], [0.49, swing], [0.55, plant],
       [0.605, mer], [TR, rel], [0.668, pro], [0.7, decel], [0.76, swing2], [0.83, finish], [0.9, finish]
     ];
-    // 腕は肩（グラブ側は左肩）からの相対位置で補間する。体と一緒に動き、手は弧を描く
+    // 腕の角度（投げる腕 AT・グラブ側 AG）
+    var A = {
+      set:    [[36, 0, -51, 128], [22, 62, -48, 108]],   // 胸の前で両手を合わせる
+      lift0:  [[36, 0, -51, 129], [22, 62, -48, 110]],
+      peak:   [[37, 0, -51, 130], [24, 60, -48, 112]],
+      drift:  [[30, -40, -70, 25], [55, 20, -20, 55]],    // 手がグラブから離れ、下から後ろへ
+      swing:  [[70, -45, -10, 70], [80, 12, -15, 40]],    // 腕を振り上げる／グラブ側の腕は本塁へ
+      plant:  [[90, -22, 55, 95], [85, 18, -25, 50]],     // 着地：肘は肩の高さ、前腕は上へ
+      mer:    [[88, 5, 180, 95], [65, 55, -40, 105]],     // 最大外旋：前腕が後ろへ倒れる
+      rel:    [[95, 12, 85, 25], [55, 70, -40, 115]],     // リリース：肘はほぼ伸びる
+      pro:    [[92, 40, 40, 22], [50, 75, -40, 115]],
+      decel:  [[80, 72, 5, 28], [45, 80, -40, 110]],      // 振り抜き：腕は体の前を横切る
+      swing2: [[58, 98, -25, 35], [40, 75, -40, 100]],
+      finish: [[30, 62, -45, 80], [30, 58, -40, 85]]      // 守備の構え
+    };
+    // リリースの腕の角度は、その年の実測（肩とボールの位置）にいちばん近くなる組み合わせを探して決める
+    (function () {
+      var up = norm(sub(lp(rel.S, rel.G, 0.5), rel.P));
+      var lat = norm(sub(sub(rel.S, rel.G), mul(up, dot(sub(rel.S, rel.G), up)))), front = cross(lat, up);
+      var best = null;
+      function tryA(a) {
+        // 実測とのずれ＋典型的な角度（肩の挙上100°前後・肘はほぼ伸びる）からの離れ具合
+        var e = len(sub(armFK(rel.S, lat, front, up, a, true, LEN.upper, LEN.fore).hand, B)) +
+          0.0025 * (Math.abs(a[0] - 100) + 0.5 * Math.abs(a[1] - 10) + 0.3 * Math.abs(a[2] - 90) + 0.5 * Math.abs(a[3] - 22));
+        if (!best || e < best[0]) best = [e, a];
+      }
+      var al, be, ga, th;
+      for (al = 50; al <= 130; al += 5) for (be = -10; be <= 40; be += 5) for (ga = 40; ga <= 130; ga += 10) for (th = 15; th <= 35; th += 10) tryA([al, be, ga, th]);
+      var c = best[1];
+      for (al = c[0] - 4; al <= c[0] + 4; al += 1) for (be = c[1] - 4; be <= c[1] + 4; be += 1) for (ga = c[2] - 8; ga <= c[2] + 8; ga += 2) for (th = c[3] - 6; th <= c[3] + 6; th += 2) tryA([al, be, ga, th]);
+      A.rel[0] = best[1];
+    })();
+    var KN = { 0: "set", 0.08: "set", 0.17: "lift0", 0.3: "peak", 0.42: "drift", 0.49: "swing", 0.55: "plant",
+      0.605: "mer", 0.64: "rel", 0.668: "pro", 0.7: "decel", 0.76: "swing2", 0.83: "finish", 0.9: "finish" };
     list = list.map(function (k) {
       var o = {};
       FIELDS.forEach(function (f) { o[f] = k[1][f]; });
-      o.hT = sub(o.hT, o.S); o.eT = sub(o.eT, o.S); o.hG = sub(o.hG, o.G); o.eG = sub(o.eG, o.G);
+      var a = A[KN[k[0]]]; o.AT = a[0]; o.AG = a[1];
       return [k[0], o];
     });
     // 接線（速度）：前後のキーフレームの差。前後どちらかと同じ値なら止まっている（0）とみなす
-    var same = function (a, b) { return Math.abs(a[0] - b[0]) + Math.abs(a[1] - b[1]) + Math.abs(a[2] - b[2]) < 1e-6; };
+    var same = function (a, b) { var e = 0; for (var j = 0; j < a.length; j++) e += Math.abs(a[j] - b[j]); return e < 1e-6; };
     var tan = list.map(function (k, i) {
       var o = {};
-      FIELDS.forEach(function (f) {
-        if (i === 0 || i === list.length - 1) { o[f] = [0, 0, 0]; return; }
+      FIELDS.concat(ARMS).forEach(function (f) {
+        var n = k[1][f].length, z = []; for (var j = 0; j < n; j++) z.push(0);
+        if (i === 0 || i === list.length - 1) { o[f] = z; return; }
         var a = list[i - 1], c = list[i + 1];
-        if (same(a[1][f], k[1][f]) || same(c[1][f], k[1][f])) { o[f] = [0, 0, 0]; return; }
-        o[f] = mul(sub(c[1][f], a[1][f]), 1 / (c[0] - a[0]));
+        if (same(a[1][f], k[1][f]) || same(c[1][f], k[1][f])) { o[f] = z; return; }
+        o[f] = k[1][f].map(function (v, j) { return (c[1][f][j] - a[1][f][j]) / (c[0] - a[0]); });
       });
       return o;
     });
-    return { list: list, tan: tan, B: B };
+    var KF = { list: list, tan: tan, B: B, D: [0, 0, 0] };
+    // リリースの瞬間に手が実測のボール位置に来るよう、ずれ（D）をリリース前後だけ足す
+    kfCache[d.year] = KF;
+    KF.D = sub(B, pose(d, TR, true).handT);
+    return KF;
   }
   var kfCache = {};
   function kfFor(d) { return kfCache[d.year] || (kfCache[d.year] = buildKF(d)); }
@@ -250,15 +292,33 @@
   function herm(p0, p1, m0, m1, dt, s) {
     var s2 = s * s, s3 = s2 * s;
     var h00 = 2 * s3 - 3 * s2 + 1, h10 = s3 - 2 * s2 + s, h01 = -2 * s3 + 3 * s2, h11 = s3 - s2;
-    return [0, 1, 2].map(function (i) { return h00 * p0[i] + h10 * dt * m0[i] + h01 * p1[i] + h11 * dt * m1[i]; });
+    return p0.map(function (v, i) { return h00 * v + h10 * dt * m0[i] + h01 * p1[i] + h11 * dt * m1[i]; });
+  }
+  // ベクトル v を、a を b に重ねる最小の回転で回す
+  function rotMin(a, b, v) {
+    var ax = cross(a, b), sn = len(ax), cs = dot(a, b);
+    if (sn < 1e-6) return cs > 0 ? v : mul(v, -1);
+    var k = mul(ax, 1 / sn);
+    return add(add(mul(v, cs), mul(cross(k, v), sn)), mul(k, dot(k, v) * (1 - cs)));
+  }
+  // 関節の角度から肘と手の位置を求める（順運動学）。right: 投げる腕なら true
+  function armFK(Sh, lat, front, up, ang, right, l1, l2) {
+    var r = Math.PI / 180, al = ang[0] * r, be = ang[1] * r, ga = ang[2] * r, th = ang[3] * r;
+    var ua = norm(add(mul(add(mul(lat, Math.cos(be)), mul(front, Math.sin(be))), Math.sin(al)), mul(up, -Math.cos(al))));
+    var r0 = norm(sub(rotMin(lat, ua, front), mul(ua, dot(rotMin(lat, ua, front), ua))));
+    var r1 = right ? cross(r0, ua) : cross(ua, r0);
+    var rg = add(mul(r0, Math.cos(ga)), mul(r1, Math.sin(ga)));
+    var fd = add(mul(ua, Math.cos(th)), mul(rg, Math.sin(th)));
+    var e = add(Sh, mul(ua, l1));
+    return { elb: e, hand: add(e, mul(fd, l2)), ua: ua, rg: rg };
   }
 
-  function pose(d, t) {
+  function pose(d, t, raw) {
     var K2 = kfFor(d), L = K2.list, p = {};
     var tt = Math.min(t, L[L.length - 1][0]), i = 0;
     while (i < L.length - 2 && tt > L[i + 1][0]) i++;
     var t0 = L[i][0], t1 = L[i + 1][0], dt = t1 - t0, s = dt > 0 ? clamp((tt - t0) / dt) : 0;
-    FIELDS.forEach(function (f) { p[f] = herm(L[i][1][f], L[i + 1][1][f], K2.tan[i][f], K2.tan[i + 1][f], dt, s); });
+    FIELDS.concat(ARMS).forEach(function (f) { p[f] = herm(L[i][1][f], L[i + 1][1][f], K2.tan[i][f], K2.tan[i + 1][f], dt, s); });
     // 肩幅と腰の向きを保つ
     var M = lp(p.S, p.G, 0.5), u = norm(sub(p.G, p.S));
     var S = sub(M, mul(u, 0.62)), G = add(M, mul(u, 0.62));
@@ -269,19 +329,22 @@
     p.aT[2] = Math.max(p.aT[2], 0.26); p.aG[2] = Math.max(p.aG[2], 0.26);
     var lT = ik(hipT, p.aT, LEN.thigh, LEN.shin, p.kT);
     var lG = ik(hipG, p.aG, LEN.thigh, LEN.shin, p.kG);
-    // 手の位置：肩からの向きは補間した値、距離はキーフレーム間で直線的に変える（弧を描く）
-    function arm(f, base) {
-      var a = L[i][1][f], b = L[i + 1][1][f], r = lerp(len(a), len(b), s);
-      return add(base, mul(norm(p[f]), r));
-    }
-    var hT = arm("hT", S), hG = arm("hG", G);
-    if (Math.abs(t - TR) < 1e-4) hT = K2.B;
-    var aT = ik(S, hT, LEN.upper, LEN.fore, add(S, p.eT));
-    var aG = ik(G, hG, LEN.upper, LEN.gfore, add(G, p.eG));
+    // 胴体の向き（右＝投げる腕の側、前＝胸の正面、上＝背骨）
+    var up = norm(sub(lp(S, G, 0.5), p.P));
+    var lat = norm(sub(sub(S, G), mul(up, dot(sub(S, G), up))));
+    var front = cross(lat, up);
+    var fT = armFK(S, lat, front, up, p.AT, true, LEN.upper, LEN.fore);
+    var fG = armFK(G, mul(lat, -1), front, up, p.AG, false, LEN.upper, LEN.gfore);
+    // リリースの前後だけ、手を実測のボール位置へ寄せる（肘の向きは角度から求めた位置を手がかりにする）
+    var w = raw ? 0 : Math.pow(Math.cos(Math.PI / 2 * clamp(t < TR ? (TR - t) / 0.075 : (t - TR) / 0.06)), 2);
+    var hT = add(fT.hand, mul(K2.D, w));
+    if (!raw && Math.abs(t - TR) < 1e-4) hT = K2.B;
+    var aT = ik(S, hT, LEN.upper, LEN.fore, fT.elb);
+    var aG = { joint: fG.elb, end: fG.hand };
     return {
       S: S, G: G, P: p.P, u: u, fwd: fwd, hu: hu, hipT: hipT, hipG: hipG,
       kneeT: lT.joint, ankT: lT.end, kneeG: lG.joint, ankG: lG.end, fT: norm(p.fT), fG: norm(p.fG),
-      elbT: aT.joint, handT: aT.end, elbG: aG.joint, handG: aG.end, B: K2.B
+      elbT: aT.joint, handT: aT.end, elbG: aG.joint, handG: aG.end, B: K2.B, D: K2.D, AT: p.AT, up: up, front: front, rgT: fT.rg, rgG: fG.rg
     };
   }
 
@@ -326,7 +389,8 @@
         add(mul(ay, rb * Math.sin(ph) * Math.sin(th)), mul(az, rc * Math.cos(ph)))))));
     }
     pts.push(proj(add(center, mul(az, rc))), proj(add(center, mul(az, -rc))));
-    return { d: smoothClosed(hull(pts)), z: proj(center)[2] };
+    var hp2 = hull(pts);
+    return { d: smoothClosed(hp2), z: proj(center)[2], pts: hp2 };
   }
 
   // ---------- 1コマ描画 ----------
@@ -374,6 +438,8 @@
     if (t > 0.9 && t <= 0.95) fade = 1 - seg(t, 0.9, 0.95);
     else if (t > 0.95) { fade = seg(t, 0.95, 1); tp = 0; }
     var b = pose(d, tp);
+    // ほかの年のリリース位置はリリース前後だけはっきり見せる（体から離れて浮いて見えないように）
+    gGhost.style.opacity = (0.15 + 0.85 * (1 - seg(Math.abs(tp - TR), 0.03, 0.09))).toFixed(2);
     parts = [];
     var cam = camDir(), f = b.fwd;
     var mid = lp(b.S, b.G, 0.5);
@@ -394,37 +460,53 @@
     shadow.setAttribute("d", smoothClosed(hull(sh)));
     shadow.style.opacity = fade;
 
-    // ---- マネキン風の人形：一色のなめらかな体。手前ほど明るく、奥ほど暗く塗って立体感を出す ----
+    // ---- マネキン風の人形。手前ほど明るく、奥ほど暗く塗り、各部に輪郭線を付けて重なりを見分けやすくする ----
     var zc = proj(mid)[2];
     function lit(z) { return clamp((z - zc) / 1.4 * 0.5 + 0.5); }
-    function gray(z, dk) { return "hsl(216,8%," + (56 + 24 * lit(z) - (dk || 0)).toFixed(1) + "%)"; }
-    function navy(z) { return "hsl(217,48%," + (28 + 20 * lit(z)).toFixed(1) + "%)"; }
-    function shape(d, z, fill, bias) { parts.push({ z: z + (bias || 0), html: '<path d="' + d + '" fill="' + fill + '"/>' }); }
-    function seg3(a, c, w1, w2, color, bias) {
-      var A = proj(a), C = proj(c), z = (A[2] + C[2]) / 2;
-      shape(capsule(A, C, w1, w2), z, color === "navy" ? navy(z) : gray(z), bias);
+    var C = {
+      gray: function (z, dk) { return [216, 8, 56 + 24 * lit(z) - (dk || 0)]; },
+      navy: function (z) { return [217, 48, 27 + 20 * lit(z)]; },
+      skin: function (z) { return [26, 22, 60 + 18 * lit(z)]; },
+      glove: function (z) { return [24, 30, 30 + 12 * lit(z)]; }
+    };
+    function hsl(c, dl) { return "hsl(" + c[0] + "," + c[1] + "%," + Math.max(5, c[2] + (dl || 0)).toFixed(1) + "%)"; }
+    function shape(d, z, c, bias) {
+      parts.push({ z: z + (bias || 0), html: '<path d="' + d + '" fill="' + hsl(c) + '" style="stroke:' + hsl(c, -20) + ';stroke-width:1.1;stroke-linejoin:round"/>' });
     }
-    function joint(p3, r, color) {
+    function seg3(a, c, w1, w2, col, bias) {
+      var A = proj(a), Cc = proj(c), z = (A[2] + Cc[2]) / 2;
+      shape(capsule(A, Cc, w1, w2), z, C[col || "gray"](z), bias);
+      return [A, Cc];
+    }
+    function joint(p3, r, col, bias) {
       var q = proj(p3);
-      shape(circleD(q, r * K), q[2], color === "navy" ? navy(q[2] - 0.3) : gray(q[2], 7), 0.004);
+      shape(circleD(q, r * K), q[2], C[col || "gray"](q[2], 6), bias === undefined ? 0.004 : bias);
     }
+    function perp(v, n) { var w = sub(v, mul(n, dot(v, n))); return len(w) < 1e-6 ? null : norm(w); }
     // 脚
     [[b.hipT, b.kneeT, b.ankT, b.fT], [b.hipG, b.kneeG, b.ankG, b.fG]].forEach(function (L) {
-      seg3(L[0], L[1], 0.52, 0.38);
-      seg3(L[1], L[2], 0.36, 0.25);
+      seg3(L[0], L[1], 0.54, 0.38);
+      seg3(L[1], L[2], 0.37, 0.24);
       joint(L[1], 0.19);
       var heel = add(add(L[2], mul(L[3], -0.16)), [0, 0, -0.14]);
       var toe = add(add(L[2], mul(L[3], 0.72)), [0, 0, -0.2]);
-      var A = proj(heel), C = proj(toe), z = (A[2] + C[2]) / 2;
-      shape(capsule(A, C, 0.3, 0.2), z, gray(z, 22));
+      var A = proj(heel), Cc = proj(toe), z = (A[2] + Cc[2]) / 2;
+      shape(capsule(A, Cc, 0.3, 0.2), z, C.gray(z, 26));
     });
-    // 骨盤（腰の向き）と胸（肩の向き）を別々に回す
+    // 骨盤・おなか・胸を別々に置き、腰と肩の向きの違い（ひねり）が見えるようにする
     var pv = blob(add(b.P, mul(spine, 0.1)), pside, pf, spine, 0.56, 0.4, 0.42);
-    shape(pv.d, pv.z, gray(pv.z, 4));
+    shape(pv.d, pv.z, C.gray(pv.z, 4));
     var cc = lp(waist, mid, 0.58);
+    var ab = blob(lp(b.P, cc, 0.5), lp(pside, side, 0.5), lp(pf, f, 0.5), spine, 0.5, 0.36, 0.42);
+    shape(ab.d, ab.z, C.gray(ab.z, 2));
     var ch = blob(cc, side, f, spine, 0.74, 0.44, 0.88);
-    shape(ch.d, ch.z, gray(ch.z));
+    shape(ch.d, ch.z, C.gray(ch.z));
     var facing = dot(f, cam);
+    // 胸側：ユニフォームの前立て（ボタンの線）。体の正面が見えるときだけ
+    if (facing > 0.1) {
+      var pl = [add(add(cc, mul(f, 0.43)), mul(spine, 0.62)), add(add(cc, mul(f, 0.45)), mul(spine, 0.1)), add(add(cc, mul(f, 0.4)), mul(spine, -0.55))].map(proj);
+      parts.push({ z: ch.z + 0.03, html: '<path class="m-placket" d="M' + pts2d(pl).join(" L") + '" opacity="' + Math.min(1, (facing - 0.1) * 4).toFixed(2) + '"/>' });
+    }
     // 背中側：背番号49（背中が見えるときだけ）
     if (facing < -0.12) {
       var bc = add(add(cc, mul(f, -0.45)), mul(spine, 0.1));
@@ -433,30 +515,67 @@
         [ex[0], ex[1], ey[0], ey[1], o[0], o[1]].map(function (v) { return v.toFixed(2); }).join(" ") + ')" opacity="' +
         Math.min(1, (-facing - 0.12) * 4).toFixed(2) + '">49</text>' });
     }
-    // 首・頭：頭は卵形、鼻の出っ張りで顔の向きが分かる
-    seg3(add(mid, mul(spine, 0.08)), add(mid, mul(spine, 0.42)), 0.26, 0.24);
+    // 首・頭・帽子：つばの向きで顔の向きが分かる
+    seg3(add(mid, mul(spine, 0.08)), add(mid, mul(spine, 0.42)), 0.27, 0.25);
     var hd = norm(sub([0, 1, -0.06], mul(spine, dot([0, 1, -0.06], spine))));
     var hs = norm(cross(hd, spine));
     var hc = add(mid, mul(spine, 0.74));
     var head = blob(hc, hs, hd, spine, 0.28, 0.31, 0.36);
-    shape(head.d, head.z, gray(head.z));
-    var nose = blob(add(add(hc, mul(hd, 0.3)), mul(spine, -0.03)), hs, hd, spine, 0.07, 0.09, 0.1);
-    shape(nose.d, nose.z, gray(nose.z, 8), 0.02);
-    // グラブ側の腕（左）
-    seg3(b.G, b.elbG, 0.36, 0.28);
-    seg3(b.elbG, lp(b.elbG, b.handG, 0.85), 0.27, 0.2);
-    joint(b.G, 0.2); joint(b.elbG, 0.15);
-    var gp = proj(b.handG);
-    shape(circleD(gp, 0.3 * K), gp[2], "#6a5240", 0.01);
-    // 投げる腕（右）は紺で強調
-    seg3(b.S, b.elbT, 0.36, 0.28, "navy");
-    seg3(b.elbT, lp(b.elbT, b.handT, 0.9), 0.27, 0.2, "navy");
-    joint(b.S, 0.2, "navy"); joint(b.elbT, 0.15, "navy");
-    var hp = proj(lp(b.elbT, b.handT, 0.94));
-    shape(circleD(hp, 0.13 * K), hp[2], navy(hp[2]), 0.01);
+    shape(head.d, head.z, C.skin(head.z));
+    var nose = blob(add(add(hc, mul(hd, 0.3)), mul(spine, -0.06)), hs, hd, spine, 0.06, 0.08, 0.09);
+    shape(nose.d, nose.z, C.skin(nose.z), 0.02);
+    var cap = blob(add(hc, mul(spine, 0.12)), hs, hd, spine, 0.3, 0.33, 0.27);
+    shape(cap.d, head.z, C.navy(cap.z), 0.01);
+    var brim = blob(add(add(hc, mul(hd, 0.33)), mul(spine, 0.08)), hs, hd, spine, 0.25, 0.22, 0.035);
+    shape(brim.d, brim.z, C.navy(brim.z - 0.4), 0.03);
+    // 腕：肩（三角筋）・上腕・肘・前腕・手を順に描く
+    function drawArm(Sh, E, H, col, isGlove) {
+      var fd = norm(sub(H, E)), ua = norm(sub(E, Sh));
+      var wr = lp(E, H, 0.66);
+      joint(Sh, 0.22, col, 0.002);
+      var up3 = seg3(Sh, E, 0.38, 0.28, col);
+      joint(E, 0.15, col);
+      var lo3 = seg3(E, wr, 0.28, 0.2, col);
+      var segs = [[Sh, E, 0.38, 0.28], [E, wr, 0.28, 0.2]];
+      if (isGlove) {
+        // グラブ：手のひらほどの大きさの楕円の板
+        var a2 = perp([0, 0, 1], fd) || perp([1, 0, 0], fd), a3 = cross(fd, a2);
+        var gl = blob(add(wr, mul(fd, 0.3)), fd, a2, a3, 0.42, 0.3, 0.16);
+        shape(gl.d, gl.z, C.glove(gl.z), 0.012);
+        return { segs: segs, tip: add(wr, mul(fd, 0.3)) };
+      }
+      // 手：指先までの手のひらと親指
+      var tip = add(H, mul(fd, 0.08));
+      seg3(wr, tip, 0.22, 0.17, "skin", 0.01);
+      var th = perp(mul(ua, -1), fd) || perp([0, 0, 1], fd);
+      var tb = add(wr, mul(fd, 0.1));
+      seg3(tb, add(tb, add(mul(fd, 0.12), mul(th, 0.15))), 0.09, 0.07, "skin", 0.012);
+      segs.push([wr, tip, 0.22, 0.17]);
+      return { segs: segs, tip: H };
+    }
+    drawArm(b.G, b.elbG, b.handG, "gray", true);
+    var armT = drawArm(b.S, b.elbT, b.handT, "navy", false);
+    var hp = proj(b.handT);
+
+    // 投げる腕が体の後ろに隠れたときは、点線で輪郭を重ねて位置が分かるようにする
+    var xr = [];
+    function inside(q, poly) {
+      var c = false;
+      for (var i = 0, j = poly.length - 1; i < poly.length; j = i++) {
+        if ((poly[i][1] > q[1]) !== (poly[j][1] > q[1]) && q[0] < (poly[j][0] - poly[i][0]) * (q[1] - poly[i][1]) / (poly[j][1] - poly[i][1]) + poly[i][0]) c = !c;
+      }
+      return c;
+    }
+    armT.segs.forEach(function (sgm) {
+      var A = proj(sgm[0]), Bq = proj(sgm[1]), z = (A[2] + Bq[2]) / 2;
+      if (z > ch.z - 0.05) return;
+      var m2 = [(A[0] + Bq[0]) / 2, (A[1] + Bq[1]) / 2];
+      if (!(inside(m2, ch.pts) || inside(A, ch.pts) || inside(Bq, ch.pts) || inside(m2, ab.pts))) return;
+      xr.push('<path class="m-xray" d="' + capsule(A, Bq, sgm[2], sgm[3]) + '"/>');
+    });
 
     parts.sort(function (a, c) { return a.z - c.z; });
-    gBody.innerHTML = parts.map(function (p) { return p.html; }).join("");
+    gBody.innerHTML = parts.map(function (p) { return p.html; }).join("") + xr.join("");
     gBody.style.opacity = fade;
 
     // 手の通り道
