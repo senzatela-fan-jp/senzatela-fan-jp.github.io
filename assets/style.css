@@ -910,3 +910,28 @@ html:not([lang="ja"]) .nav a { letter-spacing: 0; }
 .motion-stage.is-3d .motion-canvas, .motion-stage.is-3d .motion-svg-top { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
 .motion-stage.is-3d .motion-svg-top { pointer-events: none; }
 .motion-stage { touch-action: pan-y; cursor: grab; }
+
+/* 投球の科学：フォームの効率の判定表 */
+.verdict-table { table-layout: fixed; width: 100%; }
+.verdict-table th, .verdict-table td, .verdict-table tr > :nth-child(2) { white-space: normal; font-family: var(--font-body); text-align: left; vertical-align: top; line-height: 1.75; font-size: .88rem; }
+.verdict-table thead th:first-child, .verdict-table tbody th { white-space: normal; width: 7.5em; font-family: var(--font-body); font-weight: 700; }
+.verdict-table td:nth-child(2) { width: 40%; }
+.verdict-table td:nth-child(3) { width: 33%; }
+.verdict-table td:last-child strong { font-family: var(--font-head); font-weight: 700; }
+@media (max-width: 720px) {
+  .verdict-table, .verdict-table tbody, .verdict-table tr, .verdict-table th, .verdict-table td { display: block; width: auto !important; }
+  .verdict-table thead { display: none; }
+  .verdict-table tr { padding: 12px 0; border-bottom: 1px solid var(--rule); }
+  .verdict-table tbody th { font-size: 1rem; padding: 0 0 4px; border: 0; }
+  .verdict-table td { padding: 4px 0; border: 0; }
+  .verdict-table td::before { display: block; font-size: .72rem; font-weight: 700; color: var(--muted); letter-spacing: .04em; }
+  .verdict-table td:nth-child(2)::before { content: "研究でわかっていること"; }
+  .verdict-table td:nth-child(3)::before { content: "彼のデータ"; }
+  .verdict-table td:nth-child(4)::before { content: "判定"; }
+  :lang(en) .verdict-table td:nth-child(2)::before { content: "What research shows"; }
+  :lang(en) .verdict-table td:nth-child(3)::before { content: "His data"; }
+  :lang(en) .verdict-table td:nth-child(4)::before { content: "Verdict"; }
+  :lang(es) .verdict-table td:nth-child(2)::before { content: "Qué dice la investigación"; }
+  :lang(es) .verdict-table td:nth-child(3)::before { content: "Sus datos"; }
+  :lang(es) .verdict-table td:nth-child(4)::before { content: "Veredicto"; }
+}
