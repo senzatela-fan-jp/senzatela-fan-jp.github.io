@@ -227,3 +227,180 @@ Cómo leerlo: {t1}pelota con aro rojo{/t1} = mano derecha (la de lanzar) / {t2}g
 [Sobre esta figura] El movimiento del cuerpo usa datos de captura de movimiento publicados por "The OpenBiomechanics Project" de Driveline Baseball. Según la descripción de los datos, es un lanzamiento de un derecho de ligas menores (185 cm de estatura, recta de cuatro costuras, 91,1 mph). Tiene la misma estatura que Senzatela, pero {t1}no es el movimiento del cuerpo del propio Senzatela.{/t1}[^6] Las proporciones de tiempo son las reales: normalmente se reproduce a la mitad de la velocidad real, y "Lento" la reduce a cerca de un tercio de eso. La grabación termina unos 0,2 segundos después de soltar la pelota, así que el movimiento se detiene suavemente ahí. Solo el momento de la soltura se ajusta a Senzatela: la posición del hombro y de la pelota (lateral y altura) y la extensión (cuánto por delante de la goma la suelta) se fijan en los promedios medidos por Baseball Savant. Para eso, todo el cuerpo se desplaza a los lados y hacia adelante o atrás, la diferencia de altura del hombro se compensa subiendo o bajando todo lo que está por encima de la cadera (los pies siguen en el suelo y las rodillas se doblan para absorberla), y la pelota llega a su posición girando un poco el brazo desde el hombro (el ajuste aumenta poco a poco desde que el pie toca el suelo hasta la soltura y se deshace después). Los datos no tienen puntos para la cabeza, la punta de los pies ni los dedos, así que la dirección de la cara y de los pies, el grosor del cuerpo, la ropa y la forma del montículo están dibujados a partir de las posiciones de las articulaciones (la cara siempre mira hacia el receptor). La figura en 3D está dibujada con la biblioteca de gráficos 3D {t2}three.js{/t2} (licencia MIT). Tampoco es un video hecho con IA. El ángulo del brazo es el valor de la tabla de Savant (39,4° en 2026). El gráfico "Ángulo del brazo y punto de soltura" de arriba es mi propio promedio de los datos lanzamiento por lanzamiento (39,5°), así que hay 0,1° de diferencia por la forma de calcularlo. Las líneas grises finas son el brazo al soltar en los otros dos años (se cambian con los botones de año). Los datos están en {t3}data/motion.js{/t3} (sus posiciones de soltura) y {t4}data/motion-capture.js{/t4} (el movimiento del cuerpo).[^5] Los datos de medición tienen la licencia {t5}CC BY-NC-SA 4.0{/t5} (atribución, no comercial, compartir igual). Este sitio extrajo un lanzamiento, cambió la dirección de los ejes y las unidades y redujo los fotogramas; el archivo resultante {t6}data/motion-capture.js{/t6} tiene la misma licencia.
 === a100166d44
 {t1}※6{/t1}{t2}{t3}Driveline Baseball, "The OpenBiomechanics Project" (datos de captura de movimiento de lanzamientos, CC BY-NC-SA 4.0){/t3}{t4}github.com/drivelineresearch/openbiomechanics{/t4}{/t2}
+
+=== 3d1246b9c7
+{t1}¿Es eficiente esta mecánica? Comparación con la investigación{/t1}
+
+=== 4169f14101
+{t1}Comparada con la investigación, su mecánica se volvió más eficiente.{/t1}Una recta más rápida que antes de la cirugía, un punto de lanzamiento más estable y un ángulo de brazo asociado con menos lesiones: los cambios que la investigación considera "buenos" coinciden. Pero no hay mediciones de cómo pasa la fuerza de las piernas al brazo, y la mayor velocidad probablemente aumenta la carga sobre el codo ({t2}detalles{/t2}).
+
+=== 4fd6c5a784
+¿Es eficiente esta mecánica? Comparación con la investigación
+
+=== 7f74851246
+En la investigación sobre el pitcheo, una mecánica "eficiente" es la que permite {t1}lanzar fuerte, igual cada vez, sin cargar el codo y el hombro más de lo necesario{/t1}. Por eso comparé sus datos con los resultados de artículos de medicina y ciencias del deporte desde tres ángulos: (1) la velocidad (potencia), (2) cuánto varía cada lanzamiento (repetibilidad) y (3) los factores ligados a la carga en el codo y el hombro.
+
+=== dfd9efa8be
+Primero, los límites. Statcast solo mide {t1}la pelota y la posición del hombro y la mano al soltarla{/t1}. Cómo pasa la fuerza del tren inferior al brazo (la cadena cinética) y la fuerza real sobre el codo solo se pueden conocer con captura de movimiento. Sus datos de captura no son públicos, así que los veredictos solo cubren "lo que se puede leer de la pelota y la posición del brazo".
+
+=== 4c2f0209d7
+Veredicto por aspecto
+
+=== 2318b53e51
+Aspecto
+
+=== 146abf8f82
+Qué dice la investigación
+
+=== 0e03dc6a62
+Sus datos
+
+=== b6cb2164d8
+Veredicto
+
+=== 86cfaabd8b
+Velocidad tras la cirugía
+
+=== 15e86fa81f
+Según Lansdown y colaboradores, la recta de 80 lanzadores de MLB operados de Tommy John bajó de un promedio de 91.3 mph a 90.6 mph.[^7] En el estudio de Mastroianni y colaboradores, el 28.1% volvió a su nivel en todas las métricas clave tras tres temporadas, y ser abridor fue el factor que más dificultó un regreso completo.[^8]
+
+=== 773c25cdf9
+Su recta de cuatro costuras promedió 94.3 mph en 2022, antes de la cirugía, y 97.3 mph en 2026: unas 3 mph más. Según Baseball Savant, su velocidad está en el 12% superior de MLB (percentil 88).[^1][^2]
+
+=== 663823807f
+{t1}Una recuperación muy por encima del promedio de los estudios{/t1}
+
+=== 252db2a188
+Repetibilidad del punto de lanzamiento
+
+=== a27e9e2315
+Según Dillon y colaboradores, 6 de 7 lanzadores (86%) que se lesionaron el ligamento del codo en un solo lanzamiento mostraron más desviación de su mecánica habitual en las 5 rectas previas. Entre los lanzadores de comparación, 1 de 14 (7%) mostró lo mismo.[^9]
+
+=== 68b9ddcd66
+La dispersión de su punto de lanzamiento dentro de un juego (recta de cuatro costuras, desviación estándar) bajó de 5.9 cm en horizontal y 4.4 cm en altura en 2025 a 4.7 cm y 3.3 cm en 2026.[^1]
+
+=== 9eabe25b77
+{t1}Mejoró{/t1}
+
+=== eb8c6c2e4a
+Según Dillon y colaboradores (927 lanzadores de MLB, 2020–25), por cada 10.9° más de ángulo de brazo (más cerca de por encima del hombro), los días en la lista de lesionados por hombro y codo fueron 1.09 veces más. Los días de lesión de codo fueron máximos entre 45° y 57°.[^10] En cambio, Lipa y colaboradores no hallaron relación entre el ángulo de brazo medido en video y el riesgo de cirugía Tommy John.[^11]
+
+=== a1965a2ab4
+Su ángulo fue de 45.4° en 2022 y 46.3° en 2024, dentro del rango con más días de lesión de codo. En 2026 fue de 39.5°, y de 36–37° tras el cambio a los Cerveceros: "tres cuartos" (33.5–44.4°) según la clasificación del estudio.[^1]
+
+=== e09c29e03a
+{t1}Se movió hacia el rango asociado con menos carga, aunque los estudios no coinciden{/t1}
+
+=== e0f284560b
+Posición horizontal de lanzamiento
+
+=== fe9ea41970
+Según Portney y colaboradores, los lanzadores operados de Tommy John soltaban la pelota 12.2 cm más afuera (hacia el lado del brazo) que los de comparación en el año previo a la cirugía. Cada 10 cm más afuera se estimó que elevaba en un 5% aproximadamente la probabilidad de cirugía.[^12]
+
+=== 5894252962
+Su recta de cuatro costuras salía a 64 cm del centro de la goma hacia tercera en 2025 y a 87 cm con los Rockies en 2026, lo más abierto de su carrera. Tras el cambio a los Cerveceros, todas sus rectas, incluidas la sinker y la cutter, volvieron a 53–56 cm.[^1]
+
+=== 35b3e793fb
+{t1}Se abrió al inicio del año y volvió hacia adentro tras el cambio{/t1}
+
+=== ec2d267c60
+La extensión es cuánto por delante de la goma se suelta la pelota. Cuanto más cerca del bateador, más rápida parece frente a su velocidad real (la "velocidad percibida" de Statcast).[^1]
+
+=== 947acfabf9
+En 2026 fue de 6.3 pies (unos 1.9 m). Según Baseball Savant, eso está en el 30% inferior de MLB (percentil 30). Su velocidad percibida es apenas unas 0.2 mph mayor que la real, así que casi no gana nada.[^1][^2]
+
+=== 27b155b3dc
+{t1}Algo más corta que el promedio: hay margen{/t1}
+
+=== acd910bd8b
+Tren inferior y cadena cinética
+
+=== 27baaddbab
+Los lanzadores con una zancada de al menos el 80% de su estatura lanzan más fuerte sin más carga en el codo.[^13] Los que estiran la rodilla delantera para frenar el cuerpo lanzan más fuerte.[^14] Los que alcanzan su velocidad máxima en el orden rodilla → pelvis → tronco → brazo lanzan más fuerte sin más carga en el brazo.[^15]
+
+=== b8a41e6dfe
+No hay datos medidos. Para su estatura de 185 cm, la referencia de zancada en la investigación es de 148 cm (80%)[^13] a 157 cm (85%)[^16]. Después de rehacer su mecánica para usar más el tren inferior, su recta con el mismo número de lanzamientos subió unas 1.8 mph, lo que encaja con un buen uso del tren inferior.
+
+=== 3ee672d999
+{t1}No se puede juzgar (los indicios son positivos){/t1}
+
+=== 3f47fd0778
+El costo de más velocidad
+
+=== dd4a166584
+Según Mastroianni y colaboradores, los lanzadores operados de Tommy John tendían a lanzar sus rectas y otros envíos más rápido que los de comparación.[^17] El cálculo con datos públicos de abajo también muestra que quienes lanzan más fuerte cargan más el codo.
+
+=== af74749a41
+Su recta de cuatro costuras promedia 97.3 mph: la más rápida de su carrera, con un codo que ya pasó por cirugía.[^1]
+
+=== 21bdc09dbd
+{t1}Una advertencia{/t1}
+
+=== 1ae4322ae9
+Sus datos son de temporada regular. La dispersión del lanzamiento es el promedio, en juegos con 5 o más rectas de cuatro costuras, de la desviación estándar de cada juego. El ángulo de brazo y la velocidad son los mismos valores de "Ángulo de brazo y punto de lanzamiento" más arriba. Las cifras de los estudios provienen del resumen de cada artículo. Todo esto son tendencias que aparecen juntas (correlaciones), no prueba de causa y efecto.
+
+=== 5ce6dc0228
+Comprobación con datos públicos: movimientos ligados a la velocidad
+
+=== acdaea0206
+Comprobé si los resultados de la investigación también aparecen en datos de medición que cualquiera puede usar. Con los datos de captura de movimiento publicados por Driveline Baseball de 100 lanzadores, sobre todo universitarios (promediados por lanzador), este sitio calculó la correlación de cada medida con la velocidad.[^6] Cuanto más cerca de 1, más fuerte la relación; 0 significa que no hay relación.
+
+=== ed7d86e1c5
+Medida del movimiento
+
+=== d9badb438f
+Correlación con la velocidad
+
+=== 0e08943ff4
+Relación
+
+=== 7728b81966
+Cuánto rota el hombro hacia atrás (rotación externa máxima)
+
+=== d55be023c2
+Sí
+
+=== 4634b3c75c
+Velocidad de rotación del tronco (máx.)
+
+=== a2710bbf83
+Separación cadera-hombros (máx.)
+
+=== 685b881b41
+Cuánto se estira la rodilla delantera
+
+=== 29a96b4bde
+Longitud de zancada (relativa a la estatura)
+
+=== 83a2dee953
+Poco clara
+
+=== 8c625c8ccb
+Velocidad de rotación de la pelvis (máx.)
+
+=== 1a2e920ba7
+No
+
+=== d5809c1567
+Fuerza sobre el codo (torque en varo)
+
+=== ef2a2dd856
+Sí (mayor con más velocidad)
+
+=== 3c6219399c
+Con 100 lanzadores, una correlación de 0.20 o más se consideró difícil de explicar por azar (estadísticamente significativa al 5%). El grupo es de 75 universitarios, 12 de ligas independientes, 7 de secundaria y 6 de ligas menores, sin lanzadores de MLB. La última fila es la correlación entre la velocidad y la fuerza sobre el codo (torque en varo).[^6]
+
+=== 9ba91f6bde
+La rotación del tronco, la separación cadera-hombros y el freno de la rodilla delantera, es decir, {t1}el uso del centro del cuerpo y del tren inferior{/t1}, están ligados a la velocidad. Al mismo tiempo, los datos muestran con claridad que quienes lanzan más fuerte también cargan más el codo. Velocidad y carga van juntas, así que la eficiencia es cuestión de "qué tan fuerte se puede lanzar con la misma carga".
+
+=== 838719b5c3
+Conclusión
+
+=== 1dd30d0645
+{t1}Hasta donde muestran la pelota y la posición del brazo, su mecánica de 2026 es más eficiente que la de 2025.{/t1} Su velocidad supera en unas 3 mph la de antes de la cirugía, su punto de lanzamiento varía menos y su ángulo de brazo bajó al rango asociado con menos lesiones. Hasta aquí, los cambios que la investigación considera "buenos" coinciden.
+
+=== c0381fb614
+Hay dos puntos a vigilar. Uno es que, antes del cambio, su punto de lanzamiento se abrió mucho hacia el lado (volvió hacia adentro tras el cambio). El otro es que la mayor velocidad probablemente implica más fuerza sobre el codo. Su extensión es más corta que el promedio de MLB, lo que deja margen para sumar velocidad percibida. Si la fuerza pasa de verdad de forma eficiente del tren inferior al brazo no se puede juzgar sin una captura de movimiento como la que tienen los equipos.
+
+=== 31a9f22f0a
+Esta sección es la lectura de este sitio a partir de resúmenes de artículos publicados y datos públicos. No es algo que él, su equipo o los autores de los artículos hayan dicho sobre él, ni un diagnóstico médico.

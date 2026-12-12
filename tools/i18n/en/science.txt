@@ -227,3 +227,180 @@ How to read it: {t1}ball with a red ring{/t1} = right hand (throwing hand) / {t2
 [About this figure] The body movement uses motion-capture data published by Driveline Baseball's "The OpenBiomechanics Project." According to the data's description, it is one pitch by a minor-league right-hander (185 cm tall, four-seam fastball, 91.1 mph). He is the same height as Senzatela, but {t1}this is not Senzatela's own body movement.{/t1}[^6] The timing ratios are the real ones: normally it plays at half the real speed, and "Slow" makes it about one third of that again. The recording ends about 0.2 seconds after release, so the motion eases to a stop there. Only the moment of release is matched to Senzatela: the shoulder and ball positions (side to side and height) and the extension (how far in front of the rubber he lets go) are set to Baseball Savant's measured averages. To do this, the whole body is shifted sideways and forward or back, the difference in shoulder height is made up by moving everything above the hips up or down (the feet stay on the ground and the knees bend to absorb it), and the ball position is reached by turning the arm slightly at the shoulder (the adjustment builds up gradually from foot strike to release and goes back after release). The data has no points for the head, toes or fingertips, so the direction of the face and feet, the body's thickness and clothing, and the shape of the mound are drawn from the joint positions (the face is always turned toward the catcher). The 3D figure is drawn with the 3D graphics library {t2}three.js{/t2} (MIT License). It is not an AI-generated video either. The arm angle is the leaderboard value from Savant (39.4° in 2026). The "Arm angle and release point" chart above is my own average of pitch-by-pitch data (39.5°), so the two differ by 0.1° because of how they are calculated. The thin gray lines are the arm at release in the other two years (switch with the year buttons). The data is kept in {t3}data/motion.js{/t3} (his release positions) and {t4}data/motion-capture.js{/t4} (the body movement).[^5] The measurement data is licensed under {t5}CC BY-NC-SA 4.0{/t5} (attribution, non-commercial, share-alike). This site took out one pitch, changed the axis directions and units, and thinned out the frames; the resulting {t6}data/motion-capture.js{/t6} is under the same license.
 === a100166d44
 {t1}※6{/t1}{t2}{t3}Driveline Baseball, "The OpenBiomechanics Project" (pitching motion-capture data, CC BY-NC-SA 4.0){/t3}{t4}github.com/drivelineresearch/openbiomechanics{/t4}{/t2}
+
+=== 3d1246b9c7
+{t1}Is this delivery efficient? Checking it against research{/t1}
+
+=== 4169f14101
+{t1}Checked against research, the delivery has become more efficient.{/t1}A faster fastball than before surgery, a tighter release point, and an arm angle linked to fewer injuries: the changes research calls "good" all line up. But there is no measurement of how force moves from his legs to his arm, and the higher velocity most likely puts more load on the elbow ({t2}details{/t2}).
+
+=== 4fd6c5a784
+Is this delivery efficient? Checking it against research
+
+=== 7f74851246
+In pitching research, an "efficient" delivery is one that {t1}throws hard, the same way every time, without adding more load on the elbow and shoulder than needed{/t1}. So I compared his data with the findings of medical and sports-science papers from three angles: (1) how hard he throws (output), (2) how much each pitch varies (repeatability), and (3) the factors tied to elbow and shoulder load.
+
+=== dfd9efa8be
+First, the limits. Statcast measures only {t1}the ball and the positions of the shoulder and hand at release{/t1}. How force passes from the lower body to the arm (the kinetic chain), and the actual force on the elbow, can only be known with motion capture. His motion-capture data is not public, so the verdicts here only cover "what can be read from the ball and the arm position."
+
+=== 4c2f0209d7
+Verdict by point
+
+=== 2318b53e51
+Point
+
+=== 146abf8f82
+What research shows
+
+=== 0e03dc6a62
+His data
+
+=== b6cb2164d8
+Verdict
+
+=== 86cfaabd8b
+Velocity after surgery
+
+=== 15e86fa81f
+According to Lansdown et al., the fastball of 80 MLB pitchers who had Tommy John surgery dropped from an average of 91.3 mph to 90.6 mph.[^7] In the study by Mastroianni et al., 28.1% of pitchers were back to form in every key metric after three seasons, and being a starting pitcher was the strongest factor against a full return.[^8]
+
+=== 773c25cdf9
+His four-seam average was 94.3 mph in 2022, before surgery, and 97.3 mph in 2026, about 3 mph faster. According to Baseball Savant, his velocity is in the top 12% of MLB (88th percentile).[^1][^2]
+
+=== 663823807f
+{t1}A recovery far above the research average{/t1}
+
+=== 252db2a188
+Release repeatability
+
+=== a27e9e2315
+According to Dillon et al., 6 of 7 pitchers (86%) who hurt the elbow ligament on a single pitch showed larger deviation from their usual delivery over the 5 fastballs just before. Among the comparison pitchers, 1 of 14 (7%) showed the same pattern.[^9]
+
+=== 68b9ddcd66
+The spread of his release point within a game (four-seamer, standard deviation) shrank from 5.9 cm side to side and 4.4 cm in height in 2025 to 4.7 cm and 3.3 cm in 2026.[^1]
+
+=== 9eabe25b77
+{t1}Improved{/t1}
+
+=== eb8c6c2e4a
+According to Dillon et al. (927 MLB pitchers, 2020–25), for every 10.9° higher arm angle (closer to overhand), days on the injured list for the shoulder and elbow were 1.09 times higher. Elbow injured-list days peaked between 45° and 57°.[^10] On the other hand, Lipa et al. found no link between arm angle measured from game video and the risk of Tommy John surgery.[^11]
+
+=== a1965a2ab4
+His arm angle was 45.4° in 2022 and 46.3° in 2024, inside the range linked to the most elbow injury days. In 2026 it was 39.5°, and 36–37° after the trade to the Brewers: "three-quarters" (33.5–44.4°) in the study's grouping.[^1]
+
+=== e09c29e03a
+{t1}Moved toward the range linked to less load, though studies disagree{/t1}
+
+=== e0f284560b
+Horizontal release point
+
+=== fe9ea41970
+According to Portney et al., pitchers who had Tommy John surgery released the ball 12.2 cm farther out (toward the arm side) than comparison pitchers in the year before surgery. Each 10 cm farther out was estimated to raise the odds of surgery by about 5%.[^12]
+
+=== 5894252962
+His four-seam release was 64 cm toward third base from the center of the rubber in 2025 and 87 cm with the Rockies in 2026, the widest of his career. After the trade to the Brewers, all of his fastballs, including the sinker and cutter, came back to 53–56 cm.[^1]
+
+=== 35b3e793fb
+{t1}Widened early in the year, moved back in after the trade{/t1}
+
+=== ec2d267c60
+Extension is how far in front of the rubber the ball is released. The closer to the batter, the faster the pitch feels than its actual speed (Statcast's "perceived velocity").[^1]
+
+=== 947acfabf9
+In 2026 it was 6.3 feet (about 1.9 m). According to Baseball Savant, that is in the bottom 30% of MLB (30th percentile). His perceived velocity is only about 0.2 mph above his actual velocity, so he gains almost nothing.[^1][^2]
+
+=== 27b155b3dc
+{t1}A bit shorter than average: room to grow{/t1}
+
+=== acd910bd8b
+Lower body and kinetic chain
+
+=== 27baaddbab
+Pitchers whose stride is 80% of their height or longer throw harder without more elbow load.[^13] Pitchers who straighten the front knee to stop the body (bracing) throw harder.[^14] Pitchers who reach peak speed in the order knee → pelvis → trunk → arm throw harder without more load on the arm.[^15]
+
+=== b8a41e6dfe
+No measurement data. For his height of 185 cm, the stride guidelines in the research are 148 cm (80%)[^13] to 157 cm (85%)[^16]. After he rebuilt his delivery to use the lower body more, his fastball at the same pitch count got about 1.8 mph faster, which fits with good use of the lower body.
+
+=== 3ee672d999
+{t1}Can't be judged (the indirect evidence is positive){/t1}
+
+=== 3f47fd0778
+The cost of more velocity
+
+=== dd4a166584
+According to Mastroianni et al., pitchers who had Tommy John surgery tended to throw their four-seamers and other pitches harder than comparison pitchers.[^17] The public-data calculation below also shows that harder throwers put more force on the elbow.
+
+=== af74749a41
+His four-seamer averages 97.3 mph: the fastest of his career, thrown with an elbow that has been through surgery.[^1]
+
+=== 21bdc09dbd
+{t1}A caution{/t1}
+
+=== 1ae4322ae9
+His data is regular season. Release spread is the average, over games with 5 or more four-seamers, of the standard deviation within each game. Arm angle and velocity are the same values as in "Arm angle and release point" above. The research figures come from each paper's abstract. All of these are tendencies seen together (correlations), not proof of cause and effect.
+
+=== 5ce6dc0228
+Checking with public data: movements linked to velocity
+
+=== acdaea0206
+I checked whether the research findings also appear in measurement data that anyone can use. With the motion-capture data published by Driveline Baseball for 100 pitchers, mostly college players (averaged per pitcher), this site calculated the correlation of each measure with velocity.[^6] The closer a correlation is to 1, the stronger the link; 0 means no link.
+
+=== ed7d86e1c5
+Movement measure
+
+=== d9badb438f
+Correlation with velocity
+
+=== 0e08943ff4
+Link
+
+=== 7728b81966
+How far the shoulder rotates back (max external rotation)
+
+=== d55be023c2
+Yes
+
+=== 4634b3c75c
+Trunk rotation speed (max)
+
+=== a2710bbf83
+Hip-shoulder separation (max)
+
+=== 685b881b41
+How much the front knee straightens
+
+=== 29a96b4bde
+Stride length (relative to height)
+
+=== 83a2dee953
+Unclear
+
+=== 8c625c8ccb
+Pelvis rotation speed (max)
+
+=== 1a2e920ba7
+None
+
+=== d5809c1567
+Force on the elbow (varus torque)
+
+=== ef2a2dd856
+Yes (higher with more velocity)
+
+=== 3c6219399c
+With 100 pitchers, a correlation of about 0.20 or more was treated as hard to explain by chance (statistically significant at the 5% level). The group is 75 college, 12 independent-league, 7 high-school and 6 minor-league pitchers, with no MLB pitchers. The last row is the correlation between velocity and the force on the elbow (varus torque).[^6]
+
+=== 9ba91f6bde
+Trunk rotation, hip-shoulder separation and front-knee bracing, in short {t1}how the core and lower body are used{/t1}, are linked to velocity. At the same time, the data clearly shows that harder throwers also put more force on the elbow. Speed and load come together, so efficiency is a question of "how hard can you throw for the same load."
+
+=== 838719b5c3
+Conclusion
+
+=== 1dd30d0645
+{t1}As far as the ball and arm position show, his 2026 delivery is more efficient than in 2025.{/t1} His velocity is about 3 mph above his pre-surgery level, his release varies less, and his arm angle has come down into the range linked to fewer injuries. So far, the changes research calls "good" all line up.
+
+=== c0381fb614
+There are two concerns. One is that before the trade his release spread far out to the side (it came back in after the trade). The other is that the higher velocity most likely means more force on the elbow. His extension is shorter than the MLB average, leaving room to add perceived velocity. Whether force really passes efficiently from his lower body to his arm cannot be judged without motion capture like the teams have.
+
+=== 31a9f22f0a
+This section is this site's reading of published paper abstracts and public data. It is not something he, his team or the papers' authors said about him, and it is not a medical diagnosis.

@@ -31,7 +31,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Shippori+Mincho+B1:wght@700;800&display=swap">
-<link rel="stylesheet" href="assets/style.css?v=20261211d">
+<link rel="stylesheet" href="assets/style.css?v=20261211e">
 </head>
 <body data-page="science">
 <main class="wrap">
@@ -54,6 +54,7 @@
 <li><a href="#spin">回転効率と縫い目の効果</a></li>
 <li><a href="#movement">変化量マップ：2021年と2026年</a></li>
 <li><a href="#fatigue">球速は疲れで落ちるのか</a></li>
+<li><a href="#efficiency">このフォームは効率的か：研究と照らし合わせる</a></li>
 <li><a href="#method">データと計算方法</a></li>
 </ol>
 </nav>
@@ -65,6 +66,7 @@
 <li><strong>4シームの進入角が、キャリアでいちばん「平ら」になった。</strong>2026年は-4.54°で、それまでの−5.2〜−5.9°より水平に近い角度です。低いリリースと、ホップ成分（縦変化）の増加が重なった結果で、高めの速球で空振りを取りやすい性質です。</li>
 <li><strong>シンカーは「回転では説明できない」動きをしている。</strong>回転軸から予想される方向より、実際の変化の向きが約1時間ぶん（30°）ずれていて、縫い目が空気の流れを変える効果が働いていると考えられます。カッターは逆向きに1時間15分ずれています。</li>
 <li><strong>球速アップは「短いイニングだから」だけではない。</strong>先発だった2025年も、試合の1〜15球目の速球は平均95.2マイル。2026年の1〜15球目は96.9マイルで、同じ条件で比べても約1.8マイル速くなっています。</li>
+<li><strong>研究と照らし合わせると、フォームの効率は上がった。</strong>手術前より速い球、小さくなったリリースのぶれ、故障の少ないとされる腕の角度と、研究で「良い方向」とされる変化がそろっています。ただし下半身から腕への力の受け渡しは計測データがなく、球速が上がったぶん肘の負担も増えていると考えられます（<a href="#efficiency">詳しくはこちら</a>）。</li>
 </ol>
 <p class="note">いずれもこのサイトによるデータの計算と読み取りで、本人や球団が説明したものではありません。本人の話や報道は<a href="pitching.html">投球スタイル</a>のページにまとめています。<sup class="ref"><a href="#ref-1">※1</a></sup><sup class="ref"><a href="#ref-2">※2</a></sup></p>
 
@@ -1317,6 +1319,51 @@
 <p class="note table-note">単位はmph。レギュラーシーズン。該当する速球が25球未満の欄は「—」。<sup class="ref"><a href="#ref-1">※1</a></sup></p>
 <p class="prose">先発時代も、90球近くまで投げて落ちる球速は0.5マイル前後で、もともとスタミナで球速が落ちにくい投手でした。そして2026年は、<strong>試合の最初の15球で比べても2025年より約1.8マイル速い</strong>。短いイニングで全力を出せることに加えて、フォーム改造そのものが球速を押し上げたと読み取れます。なお、先発時代（2017〜2025年）の打順の巡目別の被wOBAは、1巡目0.368・2巡目0.358・3巡目0.374で、巡目が進んでも極端には打たれていませんでした。<sup class="ref"><a href="#ref-1">※1</a></sup></p>
 
+<h2 class="section" id="efficiency">このフォームは効率的か：研究と照らし合わせる</h2>
+<p class="prose">投球の研究でいう「効率的なフォーム」とは、<strong>肘や肩への負担をなるべく増やさずに、速い球を、毎回同じように投げられる</strong>フォームのことです。そこで、①球の速さ（出力）、②投げるたびのぶれ（再現性）、③肘・肩への負担につながる要素、の3つの面から、彼のデータを医学・スポーツ科学の論文の結果と照らし合わせました。</p>
+<p class="prose">先に限界を書いておきます。Statcastがはかっているのは<strong>ボールと、リリースの瞬間の肩・手の位置</strong>だけです。下半身から腕へ力がどう受け渡されているか（運動連鎖）や、肘にかかる力そのものは、モーションキャプチャーで計測しないと分かりません。彼のその計測データは公開されていないため、ここでの判定は「ボールと腕の位置から読み取れる範囲」に限られます。</p>
+
+<h3 class="sub-title">観点ごとの判定</h3>
+<div class="table-scroll">
+<table class="data-table verdict-table">
+<thead><tr><th scope="col">観点</th><th scope="col">研究でわかっていること</th><th scope="col">彼のデータ</th><th scope="col">判定</th></tr></thead>
+<tbody>
+<tr><th scope="row">手術後の球速</th><td>Lansdownらの研究によると、トミー・ジョン手術を受けたメジャーの投手80人の速球は、平均91.3マイルから90.6マイルに下がりました。<sup class="ref"><a href="#ref-7">※7</a></sup> Mastroianniらの研究では、3シーズン後に主な指標がすべて元に戻った投手は28.1%で、先発投手であることが戻りにくさの最も強い要因でした。<sup class="ref"><a href="#ref-8">※8</a></sup></td><td>4シームの平均は、手術前の2022年が94.3マイル、2026年は97.3マイルで、約3マイル速くなりました。Baseball Savantによると、球速はメジャーの上位12%（88パーセンタイル）です。<sup class="ref"><a href="#ref-1">※1</a></sup><sup class="ref"><a href="#ref-2">※2</a></sup></td><td><strong>研究の平均を大きく上回る回復</strong></td></tr>
+<tr><th scope="row">リリースの再現性</th><td>Dillonらの研究によると、1球で肘の靱帯を痛めた7人のうち6人（86%）は、直前の速球5球でいつもの投げ方からのぶれが大きくなっていました。比べた投手で同じ傾向があったのは14人中1人（7%）です。<sup class="ref"><a href="#ref-9">※9</a></sup></td><td>同じ試合の中でのリリース位置のばらつき（4シーム、標準偏差）は、2025年の横5.9cm・高さ4.4cmから、2026年は横4.7cm・高さ3.3cmに小さくなりました。<sup class="ref"><a href="#ref-1">※1</a></sup></td><td><strong>良くなった</strong></td></tr>
+<tr><th scope="row">腕の角度</th><td>Dillonらの研究（2020〜25年のメジャー投手927人）によると、腕の角度が10.9°上がる（上手投げに近づく）ごとに、肩・肘の故障者リスト日数は1.09倍になっていました。肘の故障者リスト日数は45〜57°で最も多くなっています。<sup class="ref"><a href="#ref-10">※10</a></sup> 一方、Lipaらの研究では、試合映像ではかった腕の角度とトミー・ジョン手術のリスクに関係は見られませんでした。<sup class="ref"><a href="#ref-11">※11</a></sup></td><td>2022年は45.4°、2024年は46.3°で、肘の故障日数が多いとされる範囲に入っていました。2026年は39.5°、ブルワーズ移籍後は36〜37°で、研究の分け方でいう「スリークォーター」（33.5〜44.4°）です。<sup class="ref"><a href="#ref-1">※1</a></sup></td><td><strong>負担が小さいとされる方向へ変化。ただし研究の結論は一致していない</strong></td></tr>
+<tr><th scope="row">リリースの横の位置</th><td>Portneyらの研究によると、トミー・ジョン手術を受けた投手は、手術前の年のリリースが比べた投手より平均12.2cm外側（利き腕側）でした。外側へ10cm広がるごとに、手術を受ける見込みが約5%高くなると推定されています。<sup class="ref"><a href="#ref-12">※12</a></sup></td><td>4シームのリリースは、2025年はプレートの中心から64cm、2026年のロッキーズ時代は87cm三塁側で、キャリアで最も外側でした。ブルワーズ移籍後は、シンカー・カッターを含む速球系がいずれも53〜56cmに戻っています。<sup class="ref"><a href="#ref-1">※1</a></sup></td><td><strong>前半は外側に広がり、移籍後に内側へ</strong></td></tr>
+<tr><th scope="row">エクステンション</th><td>エクステンションは、プレートからどれだけ前でボールを放したかの距離です。打者に近いほど、実際の球速より速く感じられます（Statcastの「体感球速」）。<sup class="ref"><a href="#ref-1">※1</a></sup></td><td>2026年は6.3フィート（約1.9m）で、Baseball Savantによるとメジャーで下から30%（30パーセンタイル）です。体感球速と実際の球速の差は0.2マイルほどで、ほとんど上乗せされていません。<sup class="ref"><a href="#ref-1">※1</a></sup><sup class="ref"><a href="#ref-2">※2</a></sup></td><td><strong>平均よりやや短く、伸びしろがある</strong></td></tr>
+<tr><th scope="row">下半身と運動連鎖</th><td>踏み出し幅が身長の80%以上の投手は、肘の負担を増やさずに球が速い。<sup class="ref"><a href="#ref-13">※13</a></sup> 踏み出した脚の膝を伸ばして体を止める（ブレーキをかける）投手ほど球が速い。<sup class="ref"><a href="#ref-14">※14</a></sup> 膝→骨盤→胴体→腕の順に最大速度を迎える投手は球が速く、腕への負担は増えていない。<sup class="ref"><a href="#ref-15">※15</a></sup></td><td>計測データがありません。身長185cmの彼に当てはめると、研究の目安の踏み出し幅は148cm（80%）<sup class="ref"><a href="#ref-13">※13</a></sup>〜157cm（85%）<sup class="ref"><a href="#ref-16">※16</a></sup>です。下半身を使うフォームに作り替えたあと、同じ球数で比べた速球が約1.8マイル速くなったことは、下半身がうまく使えていることと矛盾しません。</td><td><strong>判定できない（状況証拠は前向き）</strong></td></tr>
+<tr><th scope="row">球速アップの代償</th><td>Mastroianniらの研究によると、トミー・ジョン手術を受けた投手は、比べた投手より4シームなどの球速が速い傾向がありました。<sup class="ref"><a href="#ref-17">※17</a></sup> 下の公開データの計算でも、球が速い投手ほど肘にかかる力は大きくなっています。</td><td>4シームは平均97.3マイル。手術を経験した肘で、キャリアで最も速い球を投げています。<sup class="ref"><a href="#ref-1">※1</a></sup></td><td><strong>注意点</strong></td></tr>
+</tbody>
+</table>
+</div>
+<p class="note table-note">彼のデータはレギュラーシーズン。リリースのばらつきは、4シームを5球以上投げた試合ごとの標準偏差の平均です。腕の角度と球速は上の「腕の角度とリリース位置」と同じ値です。研究の数値は各論文の要旨によります。いずれも「一緒に見られる傾向（相関）」で、原因と結果を示したものではありません。</p>
+
+<h3 class="sub-title">公開データで確かめる：球速と関係する動き</h3>
+<p class="prose">研究の結果が、だれでも使える計測データでも見られるかを確かめました。Driveline Baseballが公開している、大学生を中心とする投手100人のモーションキャプチャーデータ（1人あたりの平均値）で、球速との相関係数をこのサイトで計算しています。<sup class="ref"><a href="#ref-6">※6</a></sup> 相関係数は1に近いほど関係が強く、0なら関係がありません。</p>
+<div class="table-scroll">
+<table class="stats-table data-table sticky1">
+<thead><tr><th scope="col">動きの指標</th><th scope="col">球速との相関</th><th scope="col">関係</th></tr></thead>
+<tbody>
+<tr><th scope="row">肩が後ろへ回る角度（最大外旋）</th><td>0.36</td><td>あり</td></tr>
+<tr><th scope="row">胴体の回転の速さ（最大）</th><td>0.33</td><td>あり</td></tr>
+<tr><th scope="row">腰と肩のひねりの差（最大）</th><td>0.30</td><td>あり</td></tr>
+<tr><th scope="row">踏み出した膝が伸びる量</th><td>0.23</td><td>あり</td></tr>
+<tr><th scope="row">踏み出し幅（身長比）</th><td>0.16</td><td>はっきりしない</td></tr>
+<tr><th scope="row">骨盤の回転の速さ（最大）</th><td>0.01</td><td>なし</td></tr>
+<tr><th scope="row">肘にかかる力（内反トルク）</th><td>0.47</td><td>あり（速いほど大きい）</td></tr>
+</tbody>
+</table>
+</div>
+<p class="note table-note">100人のデータで、相関係数がおよそ0.20以上なら偶然では説明しにくい（統計的に有意、5%水準）とみなしました。対象は大学生75人、独立リーグ12人、高校生7人、マイナー6人で、メジャーの投手は含まれていません。最後の行は球速と肘にかかる力（内反トルク）の相関です。<sup class="ref"><a href="#ref-6">※6</a></sup></p>
+<p class="prose">胴体の回転、腰と肩のひねりの差、膝のブレーキといった<strong>体の中心と下半身の使い方</strong>が、球速と結びついています。一方で、球が速い投手ほど肘にかかる力も大きいことも、はっきり出ました。速さと負担はセットで、効率とは「同じ負担でどれだけ速く投げられるか」の問題だということです。</p>
+
+<h3 class="sub-title">結論</h3>
+<p class="prose"><strong>ボールと腕の位置から見える範囲では、2026年のフォームは2025年より効率が上がったと言えます。</strong>球速は手術前を約3マイル上回り、リリースのぶれは小さくなり、腕の角度は故障の少ないとされる範囲に下がりました。ここまでは、研究で「良い方向」とされる変化がそろっています。</p>
+<p class="prose">気になる点は2つです。1つは、移籍前のリリースが外側へ大きく広がっていたこと（移籍後は内側に戻りました）。もう1つは、球速が上がったぶん肘にかかる力も大きくなっていると考えられることです。エクステンションはメジャーの平均より短く、体感球速を上乗せできる余地が残っています。下半身から腕への力の受け渡しが本当に効率的かどうかは、球団が持っているようなモーションキャプチャーの計測がなければ判定できません。</p>
+<p class="note">この節は、公開されている論文の要旨とデータをもとにしたこのサイトの読み取りです。本人や球団、論文の著者が彼について述べたものではなく、医学的な診断でもありません。</p>
+
 <h2 class="section" id="method">データと計算方法</h2>
 <ul class="method">
 <li>1球ごとのデータは Baseball Savant の Statcast Search（2017〜2026年、レギュラーシーズン、計14,823球）を使い、このサイトで集計しました。</li>
@@ -1335,12 +1382,23 @@
 <li id="ref-4"><span class="ref-num">※4</span><span class="ref-body"><a href="https://baseballsavant.mlb.com/leaderboard/spin-direction-pitches?year=2026&amp;min=10&amp;sort=0&amp;pitch_type=SI&amp;team=">Baseball Savant Spin Axis（回転効率・回転軸）</a><span class="ref-url">baseballsavant.mlb.com/leaderboard/spin-direction-pitches</span></span></li>
 <li id="ref-5"><span class="ref-num">※5</span><span class="ref-body"><a href="https://baseballsavant.mlb.com/leaderboard/pitcher-arm-angles">Baseball Savant Pitcher Arm Angles（肩とボールのリリース位置、2020〜2026年）</a><span class="ref-url">baseballsavant.mlb.com/leaderboard/pitcher-arm-angles</span></span></li>
 <li id="ref-6"><span class="ref-num">※6</span><span class="ref-body"><a href="https://github.com/drivelineresearch/openbiomechanics">Driveline Baseball「The OpenBiomechanics Project」（投球のモーションキャプチャデータ、CC BY-NC-SA 4.0）</a><span class="ref-url">github.com/drivelineresearch/openbiomechanics</span></span></li>
+<li id="ref-7"><span class="ref-num">※7</span><span class="ref-body"><a href="https://pubmed.ncbi.nlm.nih.gov/26535301/">Lansdown DA, Feeley BT. The Effect of Ulnar Collateral Ligament Reconstruction on Pitch Velocity in Major League Baseball Pitchers. Orthop J Sports Med. 2014;2(2).</a><span class="ref-url">pubmed.ncbi.nlm.nih.gov/26535301</span></span></li>
+<li id="ref-8"><span class="ref-num">※8</span><span class="ref-body"><a href="https://pubmed.ncbi.nlm.nih.gov/39741491/">Mastroianni MA, et al. Return to Performance After Ulnar Collateral Ligament Surgery in Major League Baseball Pitchers. Am J Sports Med. 2025;53(1):104-114.</a><span class="ref-url">pubmed.ncbi.nlm.nih.gov/39741491</span></span></li>
+<li id="ref-9"><span class="ref-num">※9</span><span class="ref-body"><a href="https://pubmed.ncbi.nlm.nih.gov/41426271/">Dillon MR, et al. Using Pitch-Tracking Metrics to Identify Warning Signs Immediately Prior to Acute Ulnar Collateral Ligament Injuries in Major League Baseball Players. Orthop J Sports Med. 2025;13(12).</a><span class="ref-url">pubmed.ncbi.nlm.nih.gov/41426271</span></span></li>
+<li id="ref-10"><span class="ref-num">※10</span><span class="ref-body"><a href="https://pubmed.ncbi.nlm.nih.gov/42662095/">Dillon MR, et al. Sidearm Deliveries Are Associated With Lower Shoulder and Elbow Injury Burden and a Favorable Performance Profile in Major League Baseball: A Cohort Study of 927 Pitchers (2020-2025). Orthop J Sports Med. 2026;14(8).</a><span class="ref-url">pubmed.ncbi.nlm.nih.gov/42662095</span></span></li>
+<li id="ref-11"><span class="ref-num">※11</span><span class="ref-body"><a href="https://pubmed.ncbi.nlm.nih.gov/40041841/">Lipa D, et al. Major League Baseball Pitchers' Arm Angles Measured on Game Videos Were Not Associated With an Increased Risk of Ulnar Collateral Ligament Injury. Arthrosc Sports Med Rehabil. 2024;7(1):100979.</a><span class="ref-url">pubmed.ncbi.nlm.nih.gov/40041841</span></span></li>
+<li id="ref-12"><span class="ref-num">※12</span><span class="ref-body"><a href="https://pubmed.ncbi.nlm.nih.gov/30815499/">Portney DA, et al. Influence of Pitching Release Location on Ulnar Collateral Ligament Reconstruction Risk Among Major League Baseball Pitchers. Orthop J Sports Med. 2019;7(2).</a><span class="ref-url">pubmed.ncbi.nlm.nih.gov/30815499</span></span></li>
+<li id="ref-13"><span class="ref-num">※13</span><span class="ref-body"><a href="https://pubmed.ncbi.nlm.nih.gov/34240663/">Manzi JE, et al. The association of stride length to ball velocity and elbow varus torque in professional pitchers. J Sports Sci. 2021;39(23):2658-2664.</a><span class="ref-url">pubmed.ncbi.nlm.nih.gov/34240663</span></span></li>
+<li id="ref-14"><span class="ref-num">※14</span><span class="ref-body"><a href="https://pubmed.ncbi.nlm.nih.gov/35297732/">Dowling B, et al. The relationship among lead knee extension, fastball velocity and elbow torque in professional baseball pitchers. Sports Biomech. 2024;23(12):2664-2674.</a><span class="ref-url">pubmed.ncbi.nlm.nih.gov/35297732</span></span></li>
+<li id="ref-15"><span class="ref-num">※15</span><span class="ref-body"><a href="https://pubmed.ncbi.nlm.nih.gov/34896252/">Manzi JE, et al. Joint and segment sequencing and its relationship to ball velocity and throwing arm kinetics in professional pitchers. J Shoulder Elbow Surg. 2022;31(5):1026-1034.</a><span class="ref-url">pubmed.ncbi.nlm.nih.gov/34896252</span></span></li>
+<li id="ref-16"><span class="ref-num">※16</span><span class="ref-body"><a href="https://pubmed.ncbi.nlm.nih.gov/35465789/">Diffendaffer AZ, et al. The Clinician's Guide to Baseball Pitching Biomechanics. Sports Health. 2023;15(2):274-281.</a><span class="ref-url">pubmed.ncbi.nlm.nih.gov/35465789</span></span></li>
+<li id="ref-17"><span class="ref-num">※17</span><span class="ref-body"><a href="https://pubmed.ncbi.nlm.nih.gov/40230317/">Mastroianni MA, et al. Pitch-Specific Advanced Analytic and Pitch-Tracking Risk Factors for Ulnar Collateral Ligament Injuries in Major League Baseball Pitchers. Am J Sports Med. 2025;53(6):1440-1449.</a><span class="ref-url">pubmed.ncbi.nlm.nih.gov/40230317</span></span></li>
 </ol>
 </section>
 
 </main>
-<script src="data/motion.js?v=20261211d"></script>
-<script src="data/motion-capture.js?v=20261211d"></script>
-<script src="assets/app.js?v=20261211d"></script>
-<script src="assets/motion.js?v=20261211d"></script>
+<script src="data/motion.js?v=20261211e"></script>
+<script src="data/motion-capture.js?v=20261211e"></script>
+<script src="assets/app.js?v=20261211e"></script>
+<script src="assets/motion.js?v=20261211e"></script>
 </body></html>

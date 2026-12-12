@@ -219,6 +219,7 @@ body = f'''
 <li><strong>4シームの進入角が、キャリアでいちばん「平ら」になった。</strong>2026年は{ff26["vaa"]:.2f}°で、それまでの−5.2〜−5.9°より水平に近い角度です。低いリリースと、ホップ成分（縦変化）の増加が重なった結果で、高めの速球で空振りを取りやすい性質です。</li>
 <li><strong>シンカーは「回転では説明できない」動きをしている。</strong>回転軸から予想される方向より、実際の変化の向きが約1時間ぶん（30°）ずれていて、縫い目が空気の流れを変える効果が働いていると考えられます。カッターは逆向きに1時間15分ずれています。</li>
 <li><strong>球速アップは「短いイニングだから」だけではない。</strong>先発だった2025年も、試合の1〜15球目の速球は平均95.2マイル。2026年の1〜15球目は96.9マイルで、同じ条件で比べても約1.8マイル速くなっています。</li>
+<li><strong>研究と照らし合わせると、フォームの効率は上がった。</strong>手術前より速い球、小さくなったリリースのぶれ、故障の少ないとされる腕の角度と、研究で「良い方向」とされる変化がそろっています。ただし下半身から腕への力の受け渡しは計測データがなく、球速が上がったぶん肘の負担も増えていると考えられます（<a href="#efficiency">詳しくはこちら</a>）。</li>
 </ol>
 <p class="note">いずれもこのサイトによるデータの計算と読み取りで、本人や球団が説明したものではありません。本人の話や報道は<a href="pitching.html">投球スタイル</a>のページにまとめています。{R(1, 2)}</p>
 
@@ -342,5 +343,9 @@ ver = re.search(r'\?v=([0-9a-z]+)', tpl).group(1)
 body = body.replace('<li><a href="#vaa">', '<li><a href="#motion">動きで見る：360度回せる投球モーション</a></li>\n<li><a href="#vaa">', 1)
 body = body.replace('<h2 class="section" id="vaa">', open(S + 'science_motion_section.html', encoding='utf-8').read() + '<h2 class="section" id="vaa">', 1)
 body = re.sub(r'(<li id="ref-4">.*?</li>\n)', lambda m: m.group(1) + open(S + 'science_ref_motion.html', encoding='utf-8').read(), body, count=1, flags=re.S)
+# 手で作った部分（フォームの効率の検証）を差し込む
+body = body.replace('<li><a href="#method">', '<li><a href="#efficiency">このフォームは効率的か：研究と照らし合わせる</a></li>\n<li><a href="#method">', 1)
+body = body.replace('<h2 class="section" id="method">', open(S + 'science_efficiency_section.html', encoding='utf-8').read() + '\n<h2 class="section" id="method">', 1)
+body = body.replace('</ol>\n</section>', open(S + 'science_ref_efficiency.html', encoding='utf-8').read() + '</ol>\n</section>', 1)
 open(ROOT + 'pitching-science.html', 'w', encoding='utf-8').write(head + body + '\n</main>\n<script src="data/motion.js?v=%s"></script>\n<script src="data/motion-capture.js?v=%s"></script>\n<script src="assets/app.js?v=%s"></script>\n<script src="assets/motion.js?v=%s"></script>\n</body></html>\n' % (ver, ver, ver, ver))
 print('ok', [(k, round(mx, 1), round(mz, 1)) for k, mx, mz, u in mean26])
