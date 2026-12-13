@@ -147,3 +147,33 @@ Exhibition (not an official game)
 Pool play
 === c432fb3cc2
 Not included in his season stats. The tournament is covered on the {t1}Biography page{/t1}.[^6]
+=== 0eb889472f
+{t1}{t2}Biography{/t2}{t3}From signing in Venezuela to a world title and a new contract{/t3}{/t1}
+=== 73828f3e2d
+For 2026, the table shows each team separately (COL = Rockies, MIL = Brewers) and the combined total (2026 total). Career totals are regular-season stats through the end of the 2026 season and do not include the postseason ({t1}see the table below{/t1}). Source: [^1]{t2/}In innings pitched, “.1” means one-third of an inning and “.2” two-thirds (e.g. 134.2 = 134⅔ innings).{t3/}Abbreviations: WHIP = walks plus hits per inning pitched; K/9 = strikeouts per nine innings; K/BB = strikeouts divided by walks.
+=== 0a7e659398
+Starting vs. relieving
+=== 2463071741
+The same pitcher can post very different numbers as a starter and as a reliever. We added up his official MLB stats (MLB Stats API) split into “games started” and “relief appearances,” season by season[^7].
+=== cff82feeac
+Role
+=== 31abc7037a
+Strikeout rate (K%)
+=== db1694e5bb
+Walk rate (BB%)
+=== c3d6d6f793
+HR per 9 IP
+=== 8d6685c9aa
+Starter (2017–2025)
+=== d1700fceff
+Reliever (2017–2018)
+=== f36ddc912c
+Reliever (2025–2026)
+=== 770f951111
+Regular season only. Strikeout rate (K%) = strikeouts ÷ batters faced; walk rate (BB%) = walks ÷ batters faced. Unlike per-nine-inning figures (K/9), these show how often a strikeout or walk happens per batter. “Reliever (2025–2026)” includes the six games after his move to the bullpen in late August 2025, plus one relief appearance on June 6 of that year. The three rows add up to his career totals (235 games, 895⅓ innings, 506 earned runs).
+=== ad2e5a4994
+His ERA, home-run rate and strikeout rate are all better as a reliever than as a starter. But he has pitched only about one-eighth as many innings in relief, so the comparison should be read with care. For what changed when he moved to the bullpen, see the {t1}pitching style{/t1} page.
+=== 4633710f9b
+In 2018 he started Game 1 of the National League Division Series (Oct. 4, vs. the Brewers) and got no decision. Details of his four 2026 outings are on the {t1}game log{/t1} page. Source: [^7]
+=== ff78b1fc2b
+{t1}※7{/t1}{t2}{t3}MLB Stats API (season stats as starter and reliever; postseason stats){/t3}{t4}statsapi.mlb.com/api/v1/people/622608/stats{/t4}{/t2}

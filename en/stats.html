@@ -32,9 +32,10 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&amp;family=Shippori+Mincho+B1:wght@700;800&amp;display=swap" rel="stylesheet"/>
-<link href="../assets/style.css?v=20261211e" rel="stylesheet"/>
+<link href="../assets/style.css?v=20261213b" rel="stylesheet"/>
 </head>
 <body data-page="stats">
+<!--pre--><a class="skip-link" href="#main">Skip to main content</a><header class="site-header"><div class="wrap"><div class="site-title"><a class="brand" href="index.html" aria-label="センザテーラ応援サイト（非公式ファンサイト）トップページへ"><span class="brand-name">Senzatela Fan Site</span><span class="brand-tag">Unofficial fan site</span></a><ul class="lang-switch" aria-label="Language"><li><a href="../stats.html" hreflang="ja" lang="ja">日本語</a></li><li><span aria-current="true" lang="en">English</span></li><li><a href="../es/stats.html" hreflang="es" lang="es">Español</a></li></ul></div><nav aria-label="メインメニュー" class=""><ul class="nav"><li><a href="index.html">Home</a></li><li><a href="biography.html">Biography</a></li><li><a href="personality.html">Character</a></li><li><a href="places.html">Places</a></li><li><a href="pitching.html">Pitching style</a></li><li><a href="pitching-science.html">Pitching Science</a></li><li><a href="stats.html" aria-current="page">Stats by year</a></li><li><a href="games.html">Game log</a></li><li><a href="news.html">News</a></li><li><a href="videos.html">Videos</a></li></ul></nav></div></header><!--/pre-->
 <main class="wrap bio">
 <noscript><p class="card">Note: this is an unofficial fan site with no connection to any team or MLB.</p></noscript>
 <header class="page-head">
@@ -79,7 +80,7 @@
 </tbody>
 </table>
 </div>
-<p class="note table-note">For 2026, the table shows each team separately (COL = Rockies, MIL = Brewers) and the combined total (2026 total). Career totals are through the end of the 2026 season. Source: <sup class="ref"><a href="#ref-1">[1]</a></sup><br/>Abbreviations: WHIP = walks plus hits per inning pitched; K/9 = strikeouts per nine innings; K/BB = strikeouts divided by walks.</p>
+<p class="note table-note">For 2026, the table shows each team separately (COL = Rockies, MIL = Brewers) and the combined total (2026 total). Career totals are regular-season stats through the end of the 2026 season and do not include the postseason (<a href="#postseason">see the table below</a>). Source: <sup class="ref"><a href="#ref-1">[1]</a></sup><br/>In innings pitched, “.1” means one-third of an inning and “.2” two-thirds (e.g. 134.2 = 134⅔ innings).<br/>Abbreviations: WHIP = walks plus hits per inning pitched; K/9 = strikeouts per nine innings; K/BB = strikeouts divided by walks.</p>
 <div class="card chart-card">
 <p class="chart-title">MLB ERA by year</p>
 <div aria-label="ERA by year: 2017 4.68, 2018 4.38, 2019 6.71, 2020 3.44, 2021 4.42, 2022 5.07, 2023 4.70, 2024 6.57, 2025 6.65, 2026 4.05" class="hbar" role="img">
@@ -96,6 +97,33 @@
 </div>
 <p class="note" style="margin:10px 0 0">Shorter bars are better (the axis runs from 0 to 8.00). Red marks 2020, his best ERA, and 2026, his second best (both teams combined, after the move to relief). 2023 and 2024 were seasons with few appearances.</p>
 </div>
+<h2 class="section" id="role">Starting vs. relieving</h2>
+<p class="note">The same pitcher can post very different numbers as a starter and as a reliever. We added up his official MLB stats (MLB Stats API) split into “games started” and “relief appearances,” season by season<sup class="ref"><a href="#ref-7">[7]</a></sup>.</p>
+<div class="table-scroll">
+<table class="stats-table">
+<thead><tr><th scope="col">Role</th><th scope="col">G</th><th scope="col">IP</th><th scope="col">ERA</th><th scope="col">WHIP</th><th scope="col">Strikeout rate (K%)</th><th scope="col">Walk rate (BB%)</th><th scope="col">HR per 9 IP</th></tr></thead>
+<tbody>
+<tr><th scope="row">Starter (2017–2025)</th><td>145</td><td>759.0</td><td>5.29</td><td>1.53</td><td>14.3%</td><td>7.2%</td><td>1.19</td></tr>
+<tr><th scope="row">Reliever (2017–2018)</th><td>26</td><td>41.0</td><td>4.39</td><td>1.22</td><td>21.4%</td><td>8.1%</td><td>0.44</td></tr>
+<tr><th scope="row">Reliever (2025–2026)</th><td>64</td><td>95.1</td><td>3.78</td><td>1.38</td><td>18.0%</td><td>8.5%</td><td>0.85</td></tr>
+<tr class="total"><th scope="row">Career</th><td>235</td><td>895.1</td><td>5.09</td><td>1.50</td><td>15.0%</td><td>7.4%</td><td>1.12</td></tr>
+</tbody>
+</table>
+</div>
+<p class="note table-note">Regular season only. Strikeout rate (K%) = strikeouts ÷ batters faced; walk rate (BB%) = walks ÷ batters faced. Unlike per-nine-inning figures (K/9), these show how often a strikeout or walk happens per batter. “Reliever (2025–2026)” includes the six games after his move to the bullpen in late August 2025, plus one relief appearance on June 6 of that year. The three rows add up to his career totals (235 games, 895⅓ innings, 506 earned runs).</p>
+<p class="note">His ERA, home-run rate and strikeout rate are all better as a reliever than as a starter. But he has pitched only about one-eighth as many innings in relief, so the comparison should be read with care. For what changed when he moved to the bullpen, see the <a href="pitching.html">pitching style</a> page.</p>
+<h2 class="section" id="postseason">Postseason</h2>
+<div class="table-scroll">
+<table class="stats-table">
+<thead><tr><th scope="col">Year</th><th scope="col">Team</th><th scope="col">G</th><th scope="col">GS</th><th scope="col">IP</th><th scope="col">H</th><th scope="col">R</th><th scope="col">ER</th><th scope="col">BB</th><th scope="col">SO</th><th scope="col">HR</th><th scope="col">ERA</th></tr></thead>
+<tbody>
+<tr><th scope="row">2018</th><td><span class="team team-col">COL</span></td><td>1</td><td>1</td><td>5.0</td><td>3</td><td>2</td><td>2</td><td>2</td><td>1</td><td>1</td><td>3.60</td></tr>
+<tr><th scope="row">2026</th><td><span class="team team-mil">MIL</span></td><td>4</td><td>0</td><td>4.1</td><td>3</td><td>2</td><td>0</td><td>2</td><td>3</td><td>0</td><td>0.00</td></tr>
+<tr class="total"><th scope="row">Career</th><td>—</td><td>5</td><td>1</td><td>9.1</td><td>6</td><td>4</td><td>2</td><td>4</td><td>4</td><td>1</td><td>1.93</td></tr>
+</tbody>
+</table>
+</div>
+<p class="note table-note">In 2018 he started Game 1 of the National League Division Series (Oct. 4, vs. the Brewers) and got no decision. Details of his four 2026 outings are on the <a href="games.html#postseason">game log</a> page. Source: <sup class="ref"><a href="#ref-7">[7]</a></sup></p>
 <h2 class="section" id="minors">Minor leagues</h2>
 <p class="note">Year-by-year stats from MLB’s official records (MLB Stats API)<sup class="ref"><a href="#ref-5">[5]</a></sup>. For how he was rated at the time and where he ranked in his league, we referred to Purple Row<sup class="ref"><a href="#ref-2">[2]</a></sup>, the club’s announcement<sup class="ref"><a href="#ref-3">[3]</a></sup> and BR Bullpen<sup class="ref"><a href="#ref-4">[4]</a></sup>, among others. In 2013 he pitched for two teams: the Dominican Summer League (DSL) club and Tri-City.</p>
 <h3 class="table-title">Before reaching the majors (2012–2016)</h3>
@@ -153,9 +181,11 @@
 <li id="ref-4"><span class="ref-num">[4]</span><span class="ref-body"><a href="https://www.baseball-reference.com/bullpen/Antonio_Senzatela">BR Bullpen</a><span class="ref-url">baseball-reference.com/bullpen/Antonio_Senzatela</span></span></li>
 <li id="ref-5"><span class="ref-num">[5]</span><span class="ref-body"><a href="https://statsapi.mlb.com/api/v1/people/622608/stats?stats=yearByYear&amp;group=pitching&amp;leagueListId=milb_all">MLB Stats API (minor league and winter league stats by year)</a><span class="ref-url">statsapi.mlb.com/api/v1/people/622608/stats</span></span></li>
 <li id="ref-6"><span class="ref-num">[6]</span><span class="ref-body"><a href="https://elemergente.com/2025/03/antonio-senzatela-se-alista-en-el-magallanes-soy-magallanero-muerte.html">El Emergente (March 2025, Spanish)</a><span class="ref-url">elemergente.com/2025/03/antonio-senzatela-se-alista-en-el-magallanes-soy-magallanero-muerte.html</span></span></li>
+<li id="ref-7"><span class="ref-num">[7]</span><span class="ref-body"><a href="https://statsapi.mlb.com/api/v1/people/622608/stats?stats=statSplits&amp;sitCodes=sp,rp&amp;group=pitching&amp;season=2026">MLB Stats API (season stats as starter and reliever; postseason stats)</a><span class="ref-url">statsapi.mlb.com/api/v1/people/622608/stats</span></span></li>
 </ol>
 </section>
 </main>
-<script src="../data/i18n.en.js?v=20261211e"></script>
-<script src="../assets/app.js?v=20261211e"></script>
+<!--pre--><footer class="site-footer"><div class="wrap"><nav aria-label="フッターメニュー"><ul class="footer-nav"><li><a href="index.html">Home</a></li><li><a href="biography.html">Biography</a></li><li><a href="personality.html">Character</a></li><li><a href="places.html">Places</a></li><li><a href="pitching.html">Pitching style</a></li><li><a href="pitching-science.html">Pitching Science</a></li><li><a href="stats.html">Stats by year</a></li><li><a href="games.html">Game log</a></li><li><a href="news.html">News</a></li><li><a href="videos.html">Videos</a></li></ul></nav><p>Team and player names are used for descriptive purposes only. No team logos are shown. Rights to stats, articles, videos and photos belong to their respective sources and photographers.</p><p>Stats are compiled by hand from the sources listed on each page. For the latest official numbers, please check <a href="https://www.mlb.com/player/antonio-senzatela-622608" target="_blank" rel="noopener noreferrer">his MLB.com player page</a>.</p><p class="disclaimer">Unofficial fan site (not affiliated with any team, MLB or the player)</p></div></footer><!--/pre-->
+<script src="../data/i18n.en.js?v=20261213b"></script>
+<script src="../assets/app.js?v=20261213b"></script>
 </body></html>

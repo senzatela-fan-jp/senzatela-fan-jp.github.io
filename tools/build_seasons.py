@@ -357,7 +357,7 @@ def page(y, ctx):
             '<p class="page-kicker"><b>07</b>Season %d</p>' % y,
             '<h1 class="page-title">%d年シーズン</h1>' % y,
             '<p class="page-lead">%s</p>' % esc(lead), "</header>", nav,
-            stat_dl(total)]
+            stat_dl(total), '<div class="reel" data-reel="%d"></div>' % y]
     if len(teams) > 1:
         body.append('<p class="note">' + "／".join(
             "%s：%d試合 %d勝%d敗 %dセーブ 防御率%s" % (n, st["gamesPlayed"], st["wins"], st["losses"], st["saves"], st["era"]) for n, st in lines if n != "合計") + "</p>")
@@ -418,7 +418,7 @@ def page(y, ctx):
     body.append('<section class="refs" id="refs" aria-label="出典"><h2 class="section">出典</h2><ol class="ref-list">' + "".join(
         '<li id="ref-%d"><span class="ref-num">※%d</span><span class="ref-body"><a href="%s">%s</a><span class="ref-url">%s</span></span></li>' % (
             i + 1, i + 1, esc(u), esc(l), esc(re.sub(r"^https?://(www\.)?", "", u))) for i, (l, u) in enumerate(refs)) + "</ol></section>")
-    return h + "\n".join(body) + '\n</main>\n<script src="assets/app.js?v=%s"></script>\n</body></html>\n' % v
+    return h + "\n".join(body) + '\n</main>\n<script src="data/videos.js?v=%s"></script>\n<script src="assets/app.js?v=%s"></script>\n</body></html>\n' % (v, v)
 
 
 def head_template(ver):

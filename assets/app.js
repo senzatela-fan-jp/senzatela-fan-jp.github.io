@@ -20,18 +20,31 @@
   function asset(u) { return LANG !== "ja" && u && !/^(https?:|\/|\.\.\/)/.test(u) ? "../" + u : u; }
   var LOCALE = { ja: "ja-JP", en: "en-US", es: "es-ES" }[LANG] || "ja-JP";
 
+  // desc はトップページの案内カードと同じ説明文（各ページ末尾の「関連ページ」にも使う）
   var NAV = [
     { id: "home", href: "index.html", label: "トップ" },
-    { id: "bio", href: "biography.html", label: "経歴" },
-    { id: "character", href: "personality.html", label: "人柄" },
-    { id: "places", href: "places.html", label: "ゆかりの地" },
-    { id: "pitching", href: "pitching.html", label: "投球スタイル" },
-    { id: "science", href: "pitching-science.html", label: "投球の科学" },
-    { id: "stats", href: "stats.html", label: "年度別成績" },
-    { id: "games", href: "games.html", label: "登板記録" },
-    { id: "news", href: "news.html", label: "ニュース" },
-    { id: "videos", href: "videos.html", label: "動画" }
+    { id: "bio", href: "biography.html", label: "経歴", desc: "ベネズエラでの契約から世界一・再契約までの歩み" },
+    { id: "character", href: "personality.html", label: "人柄", desc: "呼び名、母への思い、仲間との絆、日本のファンへの言葉" },
+    { id: "places", href: "places.html", label: "ゆかりの地", desc: "バレンシアからミルウォーキーまで、土地ごとの物語" },
+    { id: "pitching", href: "pitching.html", label: "投球スタイル", desc: "打たせて取る先発からリリーフへ、投球内容の変化" },
+    { id: "science", href: "pitching-science.html", label: "投球の科学", desc: "腕の角度・進入角・回転効率などのデータ分析と投球映像" },
+    { id: "stats", href: "stats.html", label: "年度別成績", desc: "メジャー・マイナーの年度ごとの成績と、2017〜2026年のシーズン別ページ" },
+    { id: "games", href: "games.html", label: "登板記録", desc: "試合ごとの登板内容とポストシーズン" },
+    { id: "news", href: "news.html", label: "ニュース", desc: "日本語・英語・スペイン語の記事リンク集" },
+    { id: "videos", href: "videos.html", label: "動画", desc: "センザテーラ投手を紹介している日本のYouTuberの動画" }
   ];
+  // 各ページの末尾に出す「関連ページ」
+  var RELATED = {
+    bio: ["character", "places", "stats", "pitching"],
+    character: ["bio", "places", "videos"],
+    places: ["bio", "character", "news"],
+    pitching: ["science", "stats", "games"],
+    science: ["pitching", "stats", "games"],
+    stats: ["games", "pitching", "bio"],
+    games: ["stats", "news", "pitching"],
+    news: ["games", "bio", "videos"],
+    videos: ["news", "pitching", "character"]
+  };
 
   var DISCLAIMER = "非公式ファンサイト（球団・MLB・選手本人とは無関係）";
 
@@ -85,7 +98,7 @@
   function newsCard(n) {
     return '<li class="news-item lang-' + esc(n.lang) + '">' +
       '<div class="news-meta"><span class="badge lang">' + T({ ja: "日本語", en: "英語", es: "スペイン語" }[n.lang] || n.lang) + "</span>" +
-        "<time>" + formatDate(n.date) + "</time>" +
+        "<time datetime=\"" + esc(n.date) + "\">" + formatDate(n.date) + "</time>" +
         '<span class="news-source">' + esc(T(n.source)) + "</span></div>" +
       '<h3><a class="news-link" href="' + esc(n.url) + '" target="_blank" rel="noopener">' + esc(T(n.title)) + "</a></h3>" +
       "<p>" + esc(T(n.summary)) + "</p>" +
@@ -135,6 +148,21 @@
 
     document.body.insertBefore(header, document.body.firstChild);
     document.body.appendChild(footer);
+
+    // 関連ページ（出典欄があればその前、なければ本文の最後）
+    var mainEl = document.querySelector("main");
+    if (mainEl && RELATED[page]) {
+      var rel = document.createElement("nav");
+      rel.className = "related";
+      rel.setAttribute("aria-label", T("関連ページ"));
+      rel.innerHTML = '<h2 class="section">' + T("関連ページ") + '</h2><ul class="site-nav-cards">' +
+        RELATED[page].map(function (id) {
+          var n = NAV.filter(function (x) { return x.id === id; })[0];
+          return '<li><a href="' + n.href + '"><strong>' + T(n.label) + "</strong><span>" + T(n.desc) + "</span></a></li>";
+        }).join("") + "</ul>";
+      var refs = mainEl.querySelector(".refs");
+      if (refs) mainEl.insertBefore(rel, refs); else mainEl.appendChild(rel);
+    }
 
     // キーボード操作向け：本文へスキップ
     var main = document.querySelector("main");
@@ -258,6 +286,7 @@
       '<table class="stats-table"><thead><tr>' + head.map(function (h) { return '<th scope="col">' + h + "</th>"; }).join("") + "</tr></thead><tbody>" +
       s.splits.map(function (r) { return row(r); }).join("") + row(t, "total") +
       (post ? row(post, "post") : "") +
+      (s.career ? row(s.career, "total career") : "") +
       "</tbody></table>";
 
     var notes = s.splits.filter(function (r) { return r.note; })
@@ -550,6 +579,47 @@
     });
   }
 
+
+  // ---------- 写真で見る（MLB公式映像のサムネイル） ----------
+  // <div class="reel" data-reel="2017"></div> → その年の写真
+  // <div class="reel" data-reel="動画ID 動画ID …"></div> → 指定した順に表示
+  // 使うのは data/videos.js で still: true の映像だけです。
+  function renderReels() {
+    var boxes = document.querySelectorAll(".reel[data-reel]");
+    if (!boxes.length) return;
+    var all = (D.officialVideos || []).concat(D.officialTeamMoments || []).filter(function (v) { return v.still; });
+    function key(v) { return v.youtube || v.slug; }
+    Array.prototype.forEach.call(boxes, function (box) {
+      var spec = box.getAttribute("data-reel").trim(), list;
+      if (/^\d{4}$/.test(spec)) list = all.filter(function (v) { return v.date.slice(0, 4) === spec; });
+      else list = spec.split(/\s+/).map(function (k) { return all.filter(function (v) { return key(v) === k; })[0]; }).filter(Boolean);
+      if (!list.length) { box.remove(); return; }
+      box.classList.add("reel-n" + Math.min(list.length, 6));
+      box.innerHTML = list.map(function (v, i) {
+        var isYt = !!v.youtube;
+        var url = isYt ? "https://www.youtube.com/watch?v=" + encodeURIComponent(v.youtube) : "https://www.mlb.com/video/" + encodeURIComponent(v.slug);
+        var big = isYt ? "https://i.ytimg.com/vi/" + encodeURIComponent(v.youtube) + "/maxresdefault.jpg" : String(v.thumb).replace("w_640,h_360", "w_1280,h_720");
+        var small = isYt ? "https://i.ytimg.com/vi/" + encodeURIComponent(v.youtube) + "/hqdefault.jpg" : v.thumb;
+        return '<figure class="reel-item' + (i === 0 ? " reel-lead" : "") + '">' +
+          '<a href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">' +
+            '<img src="' + esc(big) + '" data-fallback="' + esc(small) + '" alt="' + esc(T(v.title)) + '" width="1280" height="720" loading="lazy" decoding="async" referrerpolicy="no-referrer">' +
+            '<span class="reel-play" aria-hidden="true">▶</span></a>' +
+          '<figcaption><span class="reel-date">' + formatDate(v.date) + "</span>" + esc(T(v.title)) + "</figcaption></figure>";
+      }).join("") +
+        '<p class="reel-credit">' + T("写真はMLB公式映像のサムネイルです（権利はMLBに帰属）。クリックすると映像が開きます。") + "</p>";
+      Array.prototype.forEach.call(box.querySelectorAll("img"), function (img) {
+        img.addEventListener("load", function () {
+          // YouTube は高画質版がないとき 120×90 の灰色画像を返すので、標準画質に切り替える
+          if (img.naturalWidth <= 120 && img.dataset.fallback && img.src !== img.dataset.fallback) img.src = img.dataset.fallback;
+        });
+        img.addEventListener("error", function () {
+          if (img.dataset.fallback && img.src !== img.dataset.fallback) img.src = img.dataset.fallback;
+          else img.closest("figure").remove();
+        });
+      });
+    });
+  }
+
   // 目次：「年代　見出し」を年代チップ＋見出しに分けてカード表示
   function enhanceToc() {
     Array.prototype.forEach.call(document.querySelectorAll(".toc a"), function (a) {
@@ -573,7 +643,22 @@
     onScroll();
   }
 
+  // JavaScript なしでも読めるように tools/prerender.js が書き込んだ内容（<!--pre-->〜<!--/pre-->）を、
+  // ここで取り除いてから描き直す
+  function clearPrerendered() {
+    var walker = document.createTreeWalker(document.documentElement, NodeFilter.SHOW_COMMENT), marks = [], n;
+    while ((n = walker.nextNode())) if (n.nodeValue === "pre") marks.push(n);
+    marks.forEach(function (start) {
+      var node = start.nextSibling;
+      while (node && !(node.nodeType === 8 && node.nodeValue === "/pre")) { var next = node.nextSibling; node.parentNode.removeChild(node); node = next; }
+      if (node) node.parentNode.removeChild(node);
+      start.parentNode.removeChild(start);
+    });
+  }
+
+  clearPrerendered();
   renderLayout();
+  renderReels();
   enhanceToc();
   chartTips();
   backToTop();

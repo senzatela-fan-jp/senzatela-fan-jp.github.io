@@ -225,12 +225,16 @@ window.SITE_DATA.videos = [
  *   original : MLB 側の英語タイトル
  *   thumb    : MLB.com の映像だけ。MLB公式のサムネイル画像
  *   duration : 長さ（分:秒）
+ *   still    : true にすると、サムネイルを各ページの「写真で見る」欄に使います。
+ *              本人がはっきり写っていて、球団ロゴや文字が大きく入っていない
+ *              サムネイルだけに付けてください。
  * officialTeamMoments は、所属チームの節目の映像（本人が映っているとは限りません）。
  */
 window.SITE_DATA.officialVideosVerified = "2026-12-09";
 window.SITE_DATA.officialVideos = [
   {
     "youtube": "wT4saXgNXDw",
+    "still": true,
     "date": "2017-04-06",
     "title": "メジャーデビュー：5回無失点・6奪三振",
     "original": "COL@MIL: Senzatela fans six in strong MLB debut",
@@ -239,6 +243,7 @@ window.SITE_DATA.officialVideos = [
   },
   {
     "youtube": "U4a166Bo1_A",
+    "still": true,
     "date": "2017-04-11",
     "title": "メジャー初勝利",
     "original": "SD@COL: Senzatela goes seven strong for first win",
@@ -247,6 +252,7 @@ window.SITE_DATA.officialVideos = [
   },
   {
     "youtube": "qwxH9SrcjL0",
+    "still": true,
     "date": "2017-04-27",
     "title": "グラウンドで母を思う",
     "original": "WSH@COL: Senzatela remembers mother on the field",
@@ -255,6 +261,7 @@ window.SITE_DATA.officialVideos = [
   },
   {
     "youtube": "RK6G_tR6rW4",
+    "still": true,
     "date": "2017-05-03",
     "title": "メジャー初ヒット",
     "original": "COL@SD: Senzatela collects his first Major League hit",
@@ -263,6 +270,7 @@ window.SITE_DATA.officialVideos = [
   },
   {
     "youtube": "Ott__7uSh1Q",
+    "still": true,
     "date": "2017-05-20",
     "title": "メジャー初打点（2打点）",
     "original": "COL@CIN: Senzatela drives in first two career runs",
@@ -271,6 +279,7 @@ window.SITE_DATA.officialVideos = [
   },
   {
     "youtube": "BLSCmPJKXAY",
+    "still": true,
     "date": "2017-05-26",
     "title": "カージナルス相手に8回無失点",
     "original": "STL@COL: Senzatela tosses eight scoreless innings",
@@ -311,6 +320,7 @@ window.SITE_DATA.officialVideos = [
   },
   {
     "slug": "steven-matz-in-play-run-s-to-antonio-senzatela",
+    "still": true,
     "date": "2019-09-16",
     "title": "打者センザテーラ、同点の2点タイムリー",
     "original": "Senzatela's 2-run single",
@@ -320,6 +330,7 @@ window.SITE_DATA.officialVideos = [
   },
   {
     "slug": "senzatela-s-11th-win-of-19",
+    "still": true,
     "date": "2019-09-27",
     "title": "2019年の11勝目",
     "original": "Senzatela's 11th win of '19",
@@ -329,6 +340,7 @@ window.SITE_DATA.officialVideos = [
   },
   {
     "slug": "antonio-senzatela-s-shutout-start",
+    "still": true,
     "date": "2020-08-29",
     "title": "7回無失点のパドレス戦",
     "original": "Antonio Senzatela's shutout start",
@@ -363,6 +375,7 @@ window.SITE_DATA.officialVideos = [
   },
   {
     "slug": "senzatela-s-8-scoreless-innings",
+    "still": true,
     "date": "2021-04-07",
     "title": "クアーズ・フィールドで8回無失点",
     "original": "Senzatela's 8 scoreless innings",
@@ -372,6 +385,7 @@ window.SITE_DATA.officialVideos = [
   },
   {
     "slug": "antonio-senzatela-s-amazing-start",
+    "still": true,
     "date": "2021-08-29",
     "title": "ドジャース相手に7回2安打無失点",
     "original": "Antonio Senzatela's amazing start",
@@ -398,6 +412,7 @@ window.SITE_DATA.officialVideos = [
   },
   {
     "slug": "rhys-hoskins-called-out-on-strikes-mjyknq",
+    "still": true,
     "date": "2025-06-28",
     "title": "通算500奪三振",
     "original": "Antonio Senzatela records 500th career strikeout",
@@ -407,6 +422,7 @@ window.SITE_DATA.officialVideos = [
   },
   {
     "slug": "antonio-senzatela-in-play-out-s-to-christian-walker-x2667",
+    "still": true,
     "date": "2026-04-07",
     "title": "メジャー初セーブ",
     "original": "Antonio Senzatela seals the Rockies' 5-1 win",
@@ -416,6 +432,7 @@ window.SITE_DATA.officialVideos = [
   },
   {
     "slug": "antonio-senzatela-s-great-jumping-throw",
+    "still": true,
     "date": "2026-05-13",
     "title": "ジャンピングスローの好守備",
     "original": "Antonio Senzatela's great jumping throw",
@@ -425,6 +442,7 @@ window.SITE_DATA.officialVideos = [
   },
   {
     "slug": "brandon-marsh-grounds-out-pitcher-antonio-senzatela-to-first-baseman-jake",
+    "still": true,
     "date": "2026-09-24",
     "title": "ブルワーズ球団初のシーズン100勝",
     "original": "Brewers secure first 100-win regular season",
@@ -434,6 +452,7 @@ window.SITE_DATA.officialVideos = [
   },
   {
     "slug": "jonny-deluca-strikes-out-swinging-nrvvma",
+    "still": true,
     "date": "2026-10-26",
     "title": "ワールドシリーズ第3戦：デルーカから三振",
     "original": "Antonio Senzatela strikes out Jonny DeLuca",
@@ -443,6 +462,7 @@ window.SITE_DATA.officialVideos = [
   },
   {
     "slug": "antonio-senzatela-sends-game-4-to-the-12th",
+    "still": true,
     "date": "2026-10-27",
     "title": "ワールドシリーズ第4戦：延長12回へつなぐ",
     "original": "Antonio Senzatela sends Game 4 to the 12th",

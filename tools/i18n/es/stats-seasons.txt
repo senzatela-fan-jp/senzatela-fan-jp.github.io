@@ -147,3 +147,33 @@ Exhibición (no es un juego oficial)
 Primera ronda
 === c432fb3cc2
 No se incluye en sus números de la temporada. El torneo se cuenta en la {t1}página de biografía{/t1}.[^6]
+=== 0eb889472f
+{t1}{t2}Biografía{/t2}{t3}De su firma en Venezuela al título mundial y un nuevo contrato{/t3}{/t1}
+=== 73828f3e2d
+Para 2026 la tabla muestra cada equipo por separado (COL = Rockies, MIL = Brewers) y el total combinado (Total 2026). Los totales de carrera son de temporada regular hasta el final de 2026 y no incluyen la postemporada ({t1}ver la tabla de abajo{/t1}). Fuente: [^1]{t2/}En entradas lanzadas, “.1” significa un tercio de entrada y “.2” dos tercios (p. ej., 134.2 = 134⅔ entradas).{t3/}Abreviaturas: WHIP = boletos más hits por entrada lanzada; K/9 = ponches por cada nueve entradas; K/BB = ponches entre boletos.
+=== 0a7e659398
+Abridor vs. relevista
+=== 2463071741
+Un mismo lanzador puede tener números muy distintos como abridor y como relevista. Sumamos, temporada por temporada, sus estadísticas oficiales de MLB (MLB Stats API) divididas en “aperturas” y “salidas como relevista”[^7].
+=== cff82feeac
+Rol
+=== 31abc7037a
+Tasa de ponches (K%)
+=== db1694e5bb
+Tasa de boletos (BB%)
+=== c3d6d6f793
+HR por 9 entradas
+=== 8d6685c9aa
+Abridor (2017–2025)
+=== d1700fceff
+Relevista (2017–2018)
+=== f36ddc912c
+Relevista (2025–2026)
+=== 770f951111
+Solo temporada regular. Tasa de ponches (K%) = ponches ÷ bateadores enfrentados; tasa de boletos (BB%) = boletos ÷ bateadores enfrentados. A diferencia de las cifras por nueve entradas (K/9), muestran con qué frecuencia hay un ponche o un boleto por bateador. “Relevista (2025–2026)” incluye los seis juegos tras su paso al bullpen a finales de agosto de 2025, más una salida como relevista el 6 de junio de ese año. Las tres filas suman sus totales de carrera (235 juegos, 895⅓ entradas, 506 carreras limpias).
+=== ad2e5a4994
+Su efectividad, su tasa de jonrones y su tasa de ponches son mejores como relevista que como abridor. Pero como relevista ha lanzado solo una octava parte de las entradas, así que la comparación debe leerse con cuidado. Para ver qué cambió al pasar al bullpen, consulta la página de {t1}estilo de pitcheo{/t1}.
+=== 4633710f9b
+En 2018 abrió el Juego 1 de la Serie Divisional de la Liga Nacional (4 de octubre, ante los Brewers) y no tuvo decisión. Los detalles de sus cuatro salidas de 2026 están en la página del {t1}registro de juegos{/t1}. Fuente: [^7]
+=== ff78b1fc2b
+{t1}※7{/t1}{t2}{t3}MLB Stats API (estadísticas por temporada como abridor y relevista; postemporada){/t3}{t4}statsapi.mlb.com/api/v1/people/622608/stats{/t4}{/t2}

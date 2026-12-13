@@ -41,6 +41,7 @@ BLOCK = {"p", "li", "h1", "h2", "h3", "h4", "h5", "h6", "td", "th", "figcaption"
          "svg", "g", "text", "title", "desc", "label", "button", "select", "option", "noscript", "form"}
 SEG_ALWAYS = {"title", "text", "desc", "option", "button", "label", "summary"}
 VOID = {"br", "img", "wbr", "hr", "input"}
+PRE = re.compile(r"<!--pre-->.*?<!--/pre-->\n?", re.S)
 ATTRS = ("alt", "title", "aria-label", "placeholder", "data-tip")
 
 
@@ -207,6 +208,8 @@ def build(lang, tr, missing):
     os.makedirs(outdir, exist_ok=True)
     for page in pages():
         src = open(os.path.join(ROOT, page), encoding="utf-8").read()
+        # tools/prerender.js が書き込んだ「JavaScript なしでも読める版」は翻訳の対象外（あとで各言語で作り直す）
+        src = PRE.sub("", src)
         soup = BeautifulSoup(src, "html.parser")
         segs, attrs = segments(soup)
         for el, key, tags in segs:
