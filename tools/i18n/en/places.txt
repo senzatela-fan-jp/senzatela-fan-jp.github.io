@@ -139,3 +139,31 @@ The city where he pitched for Venezuela in the 2026 WBC. He pitched at loanDepot
 {t1}※19{/t1}{t2}{t3}MLB.com (origin of the Brewers name){/t3}{t4}mlb.com/news/milwaukee-brewers-team-name-origin{/t4}{/t2}
 === 7135d482ae
 {t1}※24{/t1}{t2}{t3}Miami Marlins (history of the Orange Bowl site){/t3}{t4}mlb.com/marlins/ballpark/orange-bowl{/t4}{/t2}
+=== a5f5449edb
+{t1}Valencia Cathedral: the cathedral in the heart of Valencia, his hometown{/t1}{t2}Photo: Diegoept / {t3}CC BY-SA 4.0{/t3} ({t4}Wikimedia Commons{/t4}){/t2}
+=== a54e7b1658
+{t1}The beach at Boca Chica (Dominican Republic): the town where the Rockies built their academy for Latin America{/t1}{t2}Photo: -wuppertaler / {t3}CC BY 4.0{/t3} ({t4}Wikimedia Commons{/t4}){/t2}
+=== 4547046df8
+{t1}Asheville seen from Beaucatcher Mountain: a town surrounded by the Blue Ridge Mountains{/t1}{t2}Photo: Bill McMannis / {t3}CC BY 2.0{/t3} ({t4}Wikimedia Commons{/t4}){/t2}
+=== 99e080def6
+{t1}The Modesto Arch: built in 1912, it carries the city's motto, “Water, Wealth, Contentment, Health”{/t1}{t2}Photo: Carl Skaggs / public domain ({t3}Wikimedia Commons{/t3}){/t2}
+=== 3ff598a694
+{t1}Denver: the downtown skyline seen from a wildlife refuge on the edge of the city{/t1}{t2}Photo: USFWS Mountain-Prairie / {t3}CC BY 2.0{/t3} ({t4}Wikimedia Commons{/t4}){/t2}
+=== 34c5156671
+{t1}The Milwaukee Art Museum and downtown on the shore of Lake Michigan{/t1}{t2}Photo: Michael Barera / {t3}CC BY-SA 4.0{/t3} ({t4}Wikimedia Commons{/t4}){/t2}
+=== 6ed5891eca
+{t1}Calle Ocho (8th Street) in Little Havana: the main street of the neighborhood where loanDepot park stands{/t1}{t2}Photo: Sharon Hahn Darlin / {t3}CC BY 2.0{/t3} ({t4}Wikimedia Commons{/t4}){/t2}
+=== dcb423b5a4
+Valencia Cathedral
+=== 9b8081dde4
+The beach at Boca Chica
+=== 870fa3c1e0
+Asheville seen from a mountain above the town
+=== e8582b8d3d
+The Modesto Arch
+=== 3f81b9095a
+Denver's downtown towers seen from the outskirts
+=== bcfd00105a
+The Milwaukee Art Museum and downtown on Lake Michigan
+=== 45fd7dba13
+A rooster statue on Calle Ocho in Little Havana

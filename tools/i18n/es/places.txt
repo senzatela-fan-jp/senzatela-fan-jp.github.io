@@ -139,3 +139,31 @@ La ciudad donde lanzó con Venezuela en el Clásico Mundial 2026. Lanzó en el l
 {t1}※19{/t1}{t2}{t3}MLB.com (origen del nombre de los Brewers, en inglés){/t3}{t4}mlb.com/news/milwaukee-brewers-team-name-origin{/t4}{/t2}
 === 7135d482ae
 {t1}※24{/t1}{t2}{t3}Miami Marlins (historia del terreno del Orange Bowl, en inglés){/t3}{t4}mlb.com/marlins/ballpark/orange-bowl{/t4}{/t2}
+=== a5f5449edb
+{t1}Catedral de Valencia: la catedral en el centro de Valencia, su ciudad natal{/t1}{t2}Foto: Diegoept / {t3}CC BY-SA 4.0{/t3} ({t4}Wikimedia Commons{/t4}){/t2}
+=== a54e7b1658
+{t1}La playa de Boca Chica (República Dominicana): el pueblo donde los Rockies construyeron su academia para Latinoamérica{/t1}{t2}Foto: -wuppertaler / {t3}CC BY 4.0{/t3} ({t4}Wikimedia Commons{/t4}){/t2}
+=== 4547046df8
+{t1}Asheville vista desde Beaucatcher Mountain: un pueblo rodeado por las montañas Blue Ridge{/t1}{t2}Foto: Bill McMannis / {t3}CC BY 2.0{/t3} ({t4}Wikimedia Commons{/t4}){/t2}
+=== 99e080def6
+{t1}El Arco de Modesto: construido en 1912, lleva el lema de la ciudad, “Agua, riqueza, satisfacción, salud”{/t1}{t2}Foto: Carl Skaggs / dominio público ({t3}Wikimedia Commons{/t3}){/t2}
+=== 3ff598a694
+{t1}Denver: los rascacielos del centro vistos desde un refugio de vida silvestre en las afueras{/t1}{t2}Foto: USFWS Mountain-Prairie / {t3}CC BY 2.0{/t3} ({t4}Wikimedia Commons{/t4}){/t2}
+=== 34c5156671
+{t1}El Museo de Arte de Milwaukee y el centro, a orillas del lago Michigan{/t1}{t2}Foto: Michael Barera / {t3}CC BY-SA 4.0{/t3} ({t4}Wikimedia Commons{/t4}){/t2}
+=== 6ed5891eca
+{t1}La Calle Ocho en la Pequeña Habana: la calle principal del barrio donde está el loanDepot park{/t1}{t2}Foto: Sharon Hahn Darlin / {t3}CC BY 2.0{/t3} ({t4}Wikimedia Commons{/t4}){/t2}
+=== dcb423b5a4
+Catedral de Valencia
+=== 9b8081dde4
+La playa de Boca Chica
+=== 870fa3c1e0
+Asheville vista desde una montaña sobre el pueblo
+=== e8582b8d3d
+El Arco de Modesto
+=== 3f81b9095a
+Los rascacielos de Denver vistos desde las afueras
+=== bcfd00105a
+El Museo de Arte de Milwaukee y el centro junto al lago Michigan
+=== 45fd7dba13
+Una estatua de gallo en la Calle Ocho de la Pequeña Habana

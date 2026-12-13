@@ -147,6 +147,37 @@ r = Refs()
 F = lambda k: figs[k]
 
 
+def PH(src, alt, cap, author, author_url, file_url, lic, lic_url=None):
+    """ゆかりの地の写真（Wikimedia Commons の画像を直接表示。土地ごとに別の写真で、経歴ページとは使い回さない）"""
+    who = f'<a href="{author_url}">{author}</a> / ' if author_url else (f'{author} / ' if author else '')
+    licence = f'<a href="{lic_url}">{lic}</a>' if lic_url else lic
+    return (f'<figure class="photo photo-wide">\n<img src="{src}" alt="{alt}" width="1280" height="853" loading="lazy" decoding="async" referrerpolicy="no-referrer">\n'
+            f'<figcaption><span class="cap">{cap}</span><span class="credit">Photo: {who}{licence}（<a href="{file_url}">Wikimedia Commons</a>）</span></figcaption>\n</figure>')
+
+
+CBYSA4 = ('CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0/')
+CBY4 = ('CC BY 4.0', 'https://creativecommons.org/licenses/by/4.0/')
+CBY2 = ('CC BY 2.0', 'https://creativecommons.org/licenses/by/2.0/')
+C = 'https://commons.wikimedia.org/wiki/File:'
+T = 'https://upload.wikimedia.org/wikipedia/commons/thumb/'
+PHOTOS = {
+    'valencia': PH(T + '0/00/CatedraldeValencia.JPG/1280px-CatedraldeValencia.JPG', 'バレンシア大聖堂',
+                   'バレンシア大聖堂：生まれ故郷バレンシアの中心部に建つ大聖堂', 'Diegoept', '', C + 'CatedraldeValencia.JPG', *CBYSA4),
+    'dominican': PH(T + 'a/ae/DOM_Boca_Chica%2C_Playa_Boca_Chica_0007.jpg/1280px-DOM_Boca_Chica%2C_Playa_Boca_Chica_0007.jpg', 'ボカチカの浜辺',
+                    'ボカチカの浜辺（ドミニカ共和国）：ロッキーズが中南米の拠点となるアカデミーを置いた町', '-wuppertaler', '', C + 'DOM_Boca_Chica,_Playa_Boca_Chica_0007.jpg', *CBY4),
+    'asheville': PH(T + 'd/dd/Asheville_Skyline_from_Beaucatcher_Mountain%2C_August_2023_-_1.jpg/1280px-Asheville_Skyline_from_Beaucatcher_Mountain%2C_August_2023_-_1.jpg', '山の上から見たアッシュビルの街並み',
+                    'ボーキャッチャー山から見たアッシュビルの街：ブルーリッジ山脈に囲まれた町', 'Bill McMannis', '', C + 'Asheville_Skyline_from_Beaucatcher_Mountain,_August_2023_-_1.jpg', *CBY2),
+    'modesto': PH(T + '0/01/Modesto_Arch.JPG/1280px-Modesto_Arch.JPG', 'モデストのアーチ',
+                  'モデストのアーチ：1912年に建てられ、町の標語「水・富・満足・健康」が掲げられています', 'Carl Skaggs', '', C + 'Modesto_Arch.JPG', 'パブリックドメイン'),
+    'denver': PH(T + 'b/bb/Denver_Skyline_%2815242286069%29.jpg/1280px-Denver_Skyline_%2815242286069%29.jpg', '郊外から見たデンバーの高層ビル群',
+                 'デンバーの街並み：郊外の野生生物保護区から見た高層ビル群', 'USFWS Mountain-Prairie', '', C + 'Denver_Skyline_(15242286069).jpg', *CBY2),
+    'milwaukee': PH(T + 'd/dd/Milwaukee_August_2024_2_%28skyline_and_Milwaukee_Art_Museum%29.jpg/1280px-Milwaukee_August_2024_2_%28skyline_and_Milwaukee_Art_Museum%29.jpg', 'ミシガン湖畔のミルウォーキー美術館と街並み',
+                    'ミシガン湖畔のミルウォーキー美術館と中心街', 'Michael Barera', '', C + 'Milwaukee_August_2024_2_(skyline_and_Milwaukee_Art_Museum).jpg', *CBYSA4),
+    'miami': PH(T + 'b/b4/Calle_Ocho%2C_Little_Havana%2C_Miami%2C_Florida_2021_-_Gallo_de_Calle_Ocho.jpg/960px-Calle_Ocho%2C_Little_Havana%2C_Miami%2C_Florida_2021_-_Gallo_de_Calle_Ocho.jpg', 'リトル・ハバナのカジェ・オチョにあるニワトリの像',
+                'リトル・ハバナのカジェ・オチョ（8番通り）：ローンデポ・パークのある地区の目抜き通り', 'Sharon Hahn Darlin', '', C + 'Calle_Ocho,_Little_Havana,_Miami,_Florida_2021_-_Gallo_de_Calle_Ocho.jpg', *CBY2),
+}
+
+
 def place(pid, years, name, sub, body, fig=''):
     return f'''<article class="place" id="{pid}">
 <p class="place-years">{years}</p>
@@ -163,29 +194,31 @@ places = [
           f'<p class="place-feature"><b>どんな町？</b>カラボボ州の州都で、ベネズエラ第3の都市。ブリタニカ百科事典によると、国内の二大工業地帯の一つです。町の南では1821年に「カラボボの戦い」があり、ベネズエラのスペインからの独立を決めた場所として記念碑が建っています。{r("britannica_valencia")}</p>'
           f'<p>1995年1月21日に生まれた故郷です。フェリックス・ヘルナンデス投手やサルバドール・ペレス捕手の出身地でもあります。{r(4)}15歳のころは、ここで三塁を守る痩せた少年でした。{r(5)}</p>'
           f'<p>地元の球団はウィンターリーグのナベガンテス・デル・マガジャネス。2015〜16年に一度だけ在籍し、5試合で1勝0敗、防御率2.82を記録しました。{r("milb", 102)}本人は今も「死ぬまでマガジャネスの男」と話しています。{r(13)}</p>',
-          F('Parque_Urb_Prebo_Valencia')),
+          PHOTOS['valencia']),
     place('dominican', '2012〜13', 'ドミニカ共和国', 'ドミニカン・サマーリーグ',
           f'<p class="place-feature"><b>どんな所？</b>カリブ海に面した野球大国で、多くの大リーグ球団が育成のためのアカデミーを置いています。MLB.comによると、ロッキーズは2012年4月、ボカチカの町で、中南米の活動の拠点となるアカデミーの建設を始めました。ドミニカン・サマーリーグのチームもここを本拠にしています。{r("rox_academy")}</p>'
-          f'<p>16歳で契約したあと、プロ生活が始まった場所です。中南米の若手選手が最初に経験するルーキー級のリーグで、2012年は62回2/3を投げて防御率0.72でした。{r(9, "milb")}</p>'),
+          f'<p>16歳で契約したあと、プロ生活が始まった場所です。中南米の若手選手が最初に経験するルーキー級のリーグで、2012年は62回2/3を投げて防御率0.72でした。{r(9, "milb")}</p>',
+          PHOTOS['dominican']),
     place('asheville', '2014', 'アッシュビル', 'アメリカ・ノースカロライナ州',
           f'<p class="place-feature"><b>どんな町？</b>坂の多い町です。MLB.comによると、本拠地のマコーミック・フィールドは1924年4月3日に開場した、マイナーリーグで3番目に古い球場で、丘に囲まれた住宅街の中にあります。2026年の改修で「ホームトラスト・パーク」と名前が変わりました。{r("asheville_park")}</p>'
           f'<p>A級アッシュビル・ツーリスツで15勝2敗。7月にはリーグの月間最優秀投手に選ばれ、チームはこの年リーグ優勝しました。{r(9, 1)}</p>',
-          F('McCormick_Field_entrance.')),
+          PHOTOS['asheville']),
     place('modesto', '2015', 'モデスト', 'アメリカ・カリフォルニア州',
           f'<p class="place-feature"><b>どんな町？</b>カリフォルニア州の内陸、農業がさかんなセントラル・バレーの町。中心街には1912年に建てられたアーチがあり、町の標語「水・富・満足・健康（Water Wealth Contentment Health）」が掲げられています。映画監督ジョージ・ルーカスが10代を過ごした町で、映画『アメリカン・グラフィティ』はここでの青春がもとになっています。{r("modesto_arch", "modesto")}</p>'
-          f'<p>ブレイクの年。ハイA級モデスト・ナッツで防御率2.51のリーグ1位、カリフォルニアリーグ最優秀投手に選ばれました。「サイレント・アサシン」と呼ばれたのもこの町です。{r(10, 11)}</p>'),
+          f'<p>ブレイクの年。ハイA級モデスト・ナッツで防御率2.51のリーグ1位、カリフォルニアリーグ最優秀投手に選ばれました。「サイレント・アサシン」と呼ばれたのもこの町です。{r(10, 11)}</p>',
+          PHOTOS['modesto']),
     place('denver', '2017〜2026', 'デンバー', 'アメリカ・コロラド州',
           f'<p class="place-feature"><b>どんな町？</b>標高約1マイル（約1600メートル）の高地にある町です。クアーズ・フィールドの座席はほとんどが緑色ですが、上段の20列目だけは海抜1マイルの高さを示す紫色です。{r("coors")}空気が薄く乾燥しているため打球がよく飛び、ボールが乾いて弾みやすくなるのを防ごうと、MLB.comによると球場では2002年から、温度と湿度を一定に保つ保管庫（ヒュミドール）でボールを管理しています。{r("humidor")}</p>'
           f'<p>16歳から育ててくれたロッキーズの本拠地。打者有利で知られるこの球場で、10年間投げ続けました。本人は「ここの人々が大好き」と話しています。{r(87)}トレードが決まった日には、球場の職員にまで別れのあいさつをして回ったそうです。{r(42)}</p>',
-          F('Coors_Field_July_2015.jpg')),
+          PHOTOS['denver']),
     place('milwaukee', '2017・2026', 'ミルウォーキー', 'アメリカ・ウィスコンシン州',
           f'<p class="place-feature"><b>どんな町？</b>ミシガン湖のほとりにある、ビール造りの町です。MLB.comによると、1800年代半ばにドイツからの移民が多く移り住み、パブスト、ミラー、シュリッツ、ブラッツといった醸造会社が次々に生まれて、アメリカのビール造りの中心地になりました。球団名の「ブルワーズ（醸造する人たち）」も、この歴史に由来します。{r("brewers_name")}</p>'
           f'<p>不思議な縁のある町です。<strong>メジャーデビューは2017年4月6日、このミルウォーキーでのブルワーズ戦</strong>でした。{r("statsapi")}それから9年後の2026年8月、トレードでブルワーズの一員になり、10月には球団初のワールドシリーズ制覇を経験しました。{r(3, 104)}</p>',
-          F('Miller_Park_in_Milwaukee,')),
+          PHOTOS['milwaukee']),
     place('miami', '2026年3月', 'マイアミ', 'アメリカ・フロリダ州',
           f'<p class="place-feature"><b>どんな町？</b>フロリダ半島の南東にある大都市です。ローンデポ・パークは中心街から西へ約3キロのリトル・ハバナ地区にあり、かつての競技場オレンジボウルの跡地に建てられました。開閉式の屋根があります。{r("loandepot", "loandepot_ob")}</p>'
           f'<p>WBC2026でベネズエラ代表として投げた町。3月11日のドミニカ共和国戦にローンデポ・パークで登板し、3月17日の決勝では、ベネズエラがアメリカを破って初優勝しました。{r("wbc", 54)}</p>',
-          F('LOAN_DEPOT_PARK.jpg')),
+          PHOTOS['miami']),
 ]
 
 PL = f'''
