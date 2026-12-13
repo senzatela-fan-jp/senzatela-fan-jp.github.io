@@ -177,3 +177,13 @@ Su efectividad, su tasa de jonrones y su tasa de ponches son mejores como relevi
 En 2018 abrió el Juego 1 de la Serie Divisional de la Liga Nacional (4 de octubre, ante los Brewers) y no tuvo decisión. Los detalles de sus cuatro salidas de 2026 están en la página del {t1}registro de juegos{/t1}. Fuente: [^7]
 === ff78b1fc2b
 {t1}※7{/t1}{t2}{t3}MLB Stats API (estadísticas por temporada como abridor y relevista; postemporada){/t3}{t4}statsapi.mlb.com/api/v1/people/622608/stats{/t4}{/t2}
+=== e2cc119823
+Torneos internacionales
+=== 97ff78ea3b
+Torneo
+=== d873d27b1c
+Equipo
+=== 99cc45b5e9
+Estadísticas de juegos oficiales del Clásico Mundial de Béisbol 2026. Tuvo una salida, el 11 de marzo ante República Dominicana en la primera ronda (Miami), con 22 lanzamientos. Venezuela venció a Estados Unidos en la final del 17 de marzo y se coronó campeona, pero él no lanzó en la final. Además, en un juego de exhibición ante los Nationals el 4 de marzo (no incluido en las estadísticas oficiales), lanzó tres entradas en blanco con dos hits y cuatro ponches. No participó en el torneo anterior, en 2023, porque se recuperaba de una lesión. Fuente: [^8] La historia completa del torneo está en la página de {t1}biografía{/t1}. Sus números en la liga invernal venezolana (LVBP) están en la sección “Ligas menores”, más abajo.
+=== 1f2125fcc8
+{t1}※8{/t1}{t2}{t3}MLB Stats API (registro de juegos del Clásico Mundial 2026){/t3}{t4}statsapi.mlb.com/api/v1/people/622608/stats{/t4}{/t2}

@@ -82,7 +82,8 @@
 
   var byYear = {};
   D.forEach(function (d) { byYear[d.year] = d; });
-  var years = [2021, 2025, 2026].filter(function (y) { return byYear[y]; });
+  // けがで長く休んでいた年（data/motion.js で rest: true）は除く
+  var years = D.filter(function (d) { return !d.rest; }).map(function (d) { return d.year; }).sort();
   var current = years[years.length - 1];
 
   // ---------- SVG ----------

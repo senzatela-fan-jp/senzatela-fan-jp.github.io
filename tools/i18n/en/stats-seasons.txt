@@ -177,3 +177,13 @@ His ERA, home-run rate and strikeout rate are all better as a reliever than as a
 In 2018 he started Game 1 of the National League Division Series (Oct. 4, vs. the Brewers) and got no decision. Details of his four 2026 outings are on the {t1}game log{/t1} page. Source: [^7]
 === ff78b1fc2b
 {t1}※7{/t1}{t2}{t3}MLB Stats API (season stats as starter and reliever; postseason stats){/t3}{t4}statsapi.mlb.com/api/v1/people/622608/stats{/t4}{/t2}
+=== e2cc119823
+International tournaments
+=== 97ff78ea3b
+Tournament
+=== d873d27b1c
+Team
+=== 99cc45b5e9
+Official-game stats from the 2026 World Baseball Classic (WBC). He made one appearance, on March 11 against the Dominican Republic in the first round (Miami), throwing 22 pitches. Venezuela beat the United States in the March 17 final to win the title, but he did not pitch in the final. In addition, in a March 4 exhibition against the Nationals (not included in official stats), he threw three scoreless innings, allowing two hits and striking out four. He did not take part in the previous tournament in 2023 because he was recovering from an injury. Source: [^8] The full story of the tournament is on the {t1}biography{/t1} page. His Venezuelan winter league (LVBP) stats are in the “Minor leagues” section below.
+=== 1f2125fcc8
+{t1}※8{/t1}{t2}{t3}MLB Stats API (WBC 2026 game log){/t3}{t4}statsapi.mlb.com/api/v1/people/622608/stats{/t4}{/t2}

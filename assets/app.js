@@ -24,13 +24,13 @@
   var NAV = [
     { id: "home", href: "index.html", label: "トップ" },
     { id: "bio", href: "biography.html", label: "経歴", desc: "ベネズエラでの契約から世界一・再契約までの歩み" },
-    { id: "character", href: "personality.html", label: "人柄", desc: "呼び名、母への思い、仲間との絆、日本のファンへの言葉" },
-    { id: "places", href: "places.html", label: "ゆかりの地", desc: "バレンシアからミルウォーキーまで、土地ごとの物語" },
-    { id: "pitching", href: "pitching.html", label: "投球スタイル", desc: "打たせて取る先発からリリーフへ、投球内容の変化" },
-    { id: "science", href: "pitching-science.html", label: "投球の科学", desc: "腕の角度・進入角・回転効率などのデータ分析と投球映像" },
     { id: "stats", href: "stats.html", label: "年度別成績", desc: "メジャー・マイナーの年度ごとの成績と、2017〜2026年のシーズン別ページ" },
     { id: "games", href: "games.html", label: "登板記録", desc: "試合ごとの登板内容とポストシーズン" },
+    { id: "pitching", href: "pitching.html", label: "投球スタイル", desc: "打たせて取る先発からリリーフへ、投球内容の変化" },
+    { id: "science", href: "pitching-science.html", label: "投球の科学", desc: "腕の角度・進入角・回転効率などのデータ分析と投球映像" },
     { id: "news", href: "news.html", label: "ニュース", desc: "日本語・英語・スペイン語の記事リンク集" },
+    { id: "character", href: "personality.html", label: "人柄", desc: "呼び名、母への思い、仲間との絆、日本のファンへの言葉" },
+    { id: "places", href: "places.html", label: "ゆかりの地", desc: "バレンシアからミルウォーキーまで、土地ごとの物語" },
     { id: "videos", href: "videos.html", label: "動画", desc: "センザテーラ投手を紹介している日本のYouTuberの動画" }
   ];
   // 各ページの末尾に出す「関連ページ」

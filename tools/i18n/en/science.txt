@@ -404,3 +404,5 @@ There are two concerns. One is that before the trade his release spread far out 
 
 === 31a9f22f0a
 This section is this site's reading of published paper abstracts and public data. It is not something he, his team or the papers' authors said about him, and it is not a medical diagnosis.
+=== e68bbec91c
+【Years available】2020–2022, 2025 and 2026. Baseball Savant has published arm-angle (shoulder position) measurements only since 2020, so 2017–2019 cannot be shown. 2023 and 2024 are left out because injuries kept him off the mound for almost all of those seasons (five games in the two years combined).

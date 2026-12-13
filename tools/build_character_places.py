@@ -70,7 +70,7 @@ def q(text, who, ref, orig=None):
 r = Refs()
 P = f'''
 <header class="page-head">
-<p class="page-kicker"><b>03</b>Character</p>
+<p class="page-kicker"><b>08</b>Character</p>
 <h1 class="page-title">人柄と素顔</h1>
 <p class="page-lead">口数は多くないけれど、マウンドでは負けず嫌い。母を思い、神に感謝し、仲間に「兄弟」と呼ばれる。本人の言葉と、周りの人たちの証言から、センザテーラ投手の人柄を紹介します。</p>
 </header>
@@ -190,7 +190,7 @@ places = [
 
 PL = f'''
 <header class="page-head">
-<p class="page-kicker"><b>04</b>Places</p>
+<p class="page-kicker"><b>09</b>Places</p>
 <h1 class="page-title">故郷とゆかりの地</h1>
 <p class="page-lead">ベネズエラのバレンシアで生まれ、ドミニカ共和国でプロ生活を始め、アメリカの小さな町を渡り歩いてメジャーへ。センザテーラ投手の歩みに深く関わる土地を、その町の特徴とあわせて紹介します。</p>
 </header>

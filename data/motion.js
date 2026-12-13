@@ -10,6 +10,7 @@
  *   shoulderX/shoulderZ: リリースの瞬間の投球側の肩の位置
  *   extension  : エクステンション（プレートからどれだけ前で離したか、フィート）
  *   ffVelo     : 4シームの平均球速（mph）
+ *   rest       : true の年は、けがで投げていない期間が長い年（登板がごく少ない）。図の年の切り替えには出しません。
  * 新しい年を足すときは、同じ形で1行追加してください。
  */
 window.SITE_DATA = window.SITE_DATA || {};
@@ -51,6 +52,7 @@ window.SITE_DATA.motion = [
   },
   {
     "year": 2023,
+    "rest": true,
     "pitches": 120,
     "angle": 41.4,
     "ballX": -1.992,
@@ -62,6 +64,7 @@ window.SITE_DATA.motion = [
   },
   {
     "year": 2024,
+    "rest": true,
     "pitches": 218,
     "angle": 46.3,
     "ballX": -1.777,

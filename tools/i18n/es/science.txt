@@ -404,3 +404,5 @@ Hay dos puntos a vigilar. Uno es que, antes del cambio, su punto de lanzamiento 
 
 === 31a9f22f0a
 Esta sección es la lectura de este sitio a partir de resúmenes de artículos publicados y datos públicos. No es algo que él, su equipo o los autores de los artículos hayan dicho sobre él, ni un diagnóstico médico.
+=== e68bbec91c
+【Años disponibles】2020–2022, 2025 y 2026. Baseball Savant publica mediciones del ángulo del brazo (posición del hombro) solo desde 2020, así que 2017–2019 no se pueden mostrar. Se omiten 2023 y 2024 porque las lesiones casi no le dejaron lanzar esas temporadas (cinco juegos entre los dos años).
