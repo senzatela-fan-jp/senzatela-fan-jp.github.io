@@ -16,7 +16,7 @@
   --white: #fff;
   --ink: #16181d;          /* 文字・太罫 */
   --ink-2: #3d424b;        /* 本文 */
-  --muted: #6d717a;        /* 注記 */
+  --muted: #5c6068;        /* 注記 */
   --rule: #d8d3c8;         /* 細罫 */
   --accent: #173a6e;       /* 紺：リンク・強調 */
   --accent-soft: #e3e8f1;
@@ -68,7 +68,7 @@ strong { color: var(--ink); }
 }
 .brand-name { font-family: var(--font-head); font-weight: 800; font-size: 1.12rem; letter-spacing: .06em; white-space: nowrap; }
 .brand-tag {
-  font-family: var(--font-num); font-weight: 600; font-size: .68rem; letter-spacing: .18em;
+  font-family: var(--font-num); font-weight: 600; font-size: .75rem; letter-spacing: .18em;
   color: var(--muted); white-space: nowrap; text-transform: uppercase;
 }
 .site-header nav { min-width: 0; align-self: stretch; display: flex; }
@@ -162,7 +162,7 @@ h3 { color: var(--ink); }
   object-fit: cover; object-position: center top; background: var(--paper-2);
   filter: grayscale(.15) contrast(1.02);
 }
-.player-photo figcaption { padding-top: 8px; font-size: .68rem; line-height: 1.5; color: var(--muted); }
+.player-photo figcaption { padding-top: 8px; font-size: .75rem; line-height: 1.5; color: var(--muted); }
 .player-photo .credit { display: block; overflow-wrap: anywhere; }
 
 /* 今季成績の帯（ボックススコア風） */
@@ -225,7 +225,7 @@ h3 { color: var(--ink); }
   object-fit: cover; object-position: 50% 0%;
   transform: scale(1.7); transform-origin: 43% 0%;
 }
-.headshot figcaption { margin-top: 8px; font-size: .68rem; line-height: 1.5; color: var(--muted); }
+.headshot figcaption { margin-top: 8px; font-size: .75rem; line-height: 1.5; color: var(--muted); }
 .headshot .credit { overflow-wrap: anywhere; }
 
 /* サイト内の案内（索引） */
@@ -327,7 +327,7 @@ tbody tr.is-hl td, tbody tr.is-hl th { background: var(--accent-soft); }
 .game-head { margin: 0 0 4px; font-size: 1rem; font-weight: 700; color: var(--ink); line-height: 1.6; }
 .game-head .res-w, .game-head .res-l { font-family: var(--font-num); font-size: 1.12rem; margin-left: .5em; }
 .game-venue { font-size: .8rem; font-weight: 400; color: var(--muted); }
-.game-line dd small { font-family: var(--font-body); font-size: .62rem; font-weight: 400; color: var(--muted); display: block; line-height: 1.2; overflow-wrap: anywhere; }
+.game-line dd small { font-family: var(--font-body); font-size: .75rem; font-weight: 400; color: var(--muted); display: block; line-height: 1.2; overflow-wrap: anywhere; }
 .game-head .rec { margin-left: .8em; font-size: .82rem; color: var(--accent); }
 .game-memo { margin: 0; font-size: .92rem; line-height: 1.85; }
 .game-line { margin: 0; display: grid; grid-template-columns: repeat(var(--n, 4), minmax(0, 1fr)); align-self: start; border-left: 1px solid var(--rule); }
@@ -570,13 +570,13 @@ sup.ref a:hover { text-decoration: underline; }
   .page-head { padding: 32px 0 22px; }
   .player-hero-inner { grid-template-columns: minmax(0, 1fr) 120px; gap: 18px; padding-top: 28px; padding-bottom: 22px; }
   .player-meta { font-size: .84rem; }
-  .player-photo figcaption { font-size: .58rem; }
+  .player-photo figcaption { font-size: .75rem; }
   .statbar .wrap { display: block; }
   .statbar-title { border-right: 0; border-bottom: 1px solid var(--rule); padding: 10px 0; font-size: .85rem; }
   .stat { padding: 10px 4px 10px 8px; }
   .stat:first-child { padding-left: 0; }
   .stat dd { font-size: 1.75rem; }
-  .stat dt { font-size: .66rem; }
+  .stat dt { font-size: .75rem; }
   .stat dt span { display: none; }
   .highlights { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .hl-card { padding: 12px 14px 16px; border-top: 1px solid var(--rule); }
@@ -818,7 +818,7 @@ sup.ref a:hover { text-decoration: underline; }
 }
 .video-date { font-size: .78rem !important; font-weight: 700; letter-spacing: .08em; color: var(--accent); font-variant-numeric: tabular-nums; }
 .official-grid + h2 { margin-top: 56px; }
-.video-src { margin-left: 10px; padding-left: 10px; border-left: 1px solid var(--line, #c9c3b8); color: var(--muted, #6b655c); font-weight: 500; letter-spacing: .04em; }
+.video-src { margin-left: 10px; padding-left: 10px; border-left: 1px solid var(--line, #c9c3b8); color: var(--muted, #5c6068); font-weight: 500; letter-spacing: .04em; }
 
 /* 投球モーションの模式アニメーション（pitching-science.html） */
 .motion { padding: 18px 18px 14px; margin: 8px 0 18px; }
@@ -905,7 +905,7 @@ main:focus { outline: none; }
 .brand { padding: 5px 0; }
 .season-nav a { display: inline-flex; align-items: center; min-height: 26px; }
 .motion-angle { height: 28px; }
-@media (min-width: 961px) { .brand { flex-direction: column; align-items: flex-start; gap: 3px; } .brand-tag { font-size: .6rem; } }
+@media (min-width: 961px) { .brand { flex-direction: column; align-items: flex-start; gap: 3px; } .brand-tag { font-size: .75rem; } }
 @media (min-width: 961px) and (max-width: 1080px) { .nav a { padding: 0 7px; } }
 
 /* =============================================================
