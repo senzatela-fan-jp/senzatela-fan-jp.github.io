@@ -420,3 +420,30 @@ Population, climate and other figures are the values given in each item's source
 {t1}※31{/t1}{t2}{t3}English Wikipedia, "Miami"{/t3}{t4}en.wikipedia.org/wiki/Miami{/t4}{/t2}
 === 1944d66144
 {t1}※33{/t1}{t2}{t3}Marlins official site (history of the Orange Bowl site){/t3}{t4}mlb.com/marlins/ballpark/orange-bowl{/t4}{/t2}
+
+=== 97596a5d68
+Home of the Rockies, the club that raised him from age 16. The thin air helps the ball carry, so according to MLB.com the ballpark has stored its baseballs in a humidor at constant temperature and humidity since 2002.[^24] He pitched in this hitter-friendly park for ten years. He has said, "I love the people here."[^25] On the day he was traded, he went around saying goodbye even to the ballpark staff.[^26]
+
+=== 7c4b574dc2
+A city on the western shore of Lake Michigan, where three rivers meet. In the late 19th and early 20th centuries it became a center of German-American culture.[^27]
+
+=== 9ed2e7edff
+Near the Great Lakes the weather changes quickly: winters are cold and snowy, summers hot and humid. July, the warmest month, averages 22.9 °C; January, the coldest, averages −4.4 °C.[^27]
+
+=== c83d31d4d2
+Waves of German immigrants arrived in the 1840s and 1850s and the city grew. Breweries such as Miller, Pabst and Schlitz made it famous for beer, and Miller is still brewed here.[^27] According to MLB.com, the team name "Brewers" comes from this history.[^32] The city holds German Fest every July and Oktoberfest every October, as well as Polish Fest.[^33]
+
+=== 6704091a3b
+A town with a curious bond. {t1}His major league debut came on April 6, 2017, against the Brewers here in Milwaukee{/t1}.[^34] Nine years later, in August 2026, he was traded to the Brewers, and in October he won the club's first World Series.[^35][^36]
+
+=== d74d2799ec
+A major city on Biscayne Bay in southeastern Florida, bordered by the Everglades to the west. With deep ties to Latin America, it is the most important city in the U.S. for Spanish-language media.[^37]
+
+=== b19504521a
+The warm Gulf Stream offshore keeps the climate warm all year. May to October is hot and wet, with almost daily thundershowers; November to April is warm and dry.[^37]
+
+=== 794c8e61d4
+Miami was incorporated on July 28, 1896, with just over 300 residents. It is noted as the only major U.S. city founded by a woman. After the 1959 Cuban Revolution, many Cubans settled here.[^37]
+
+=== 014c5c2eb1
+The city where he pitched for Venezuela in the 2026 WBC. He appeared against the Dominican Republic at loanDepot park on March 11, and in the March 17 final Venezuela beat the United States for its first title.[^44][^45]

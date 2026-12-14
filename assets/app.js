@@ -31,19 +31,25 @@
     { id: "news", href: "news.html", label: "ニュース", desc: "日本語・英語・スペイン語の記事リンク集" },
     { id: "character", href: "personality.html", label: "人柄", desc: "呼び名、母への思い、仲間との絆、日本のファンへの言葉" },
     { id: "places", href: "places.html", label: "ゆかりの地", desc: "バレンシアからミルウォーキーまで、土地ごとの物語" },
+    { id: "album", href: "album.html", label: "アルバム", desc: "生まれ故郷から世界一まで、写真でたどる歩み" },
+    { id: "music", href: "music.html", label: "登場曲", desc: "球場で流れた歴代の登場曲と、その原曲" },
+    { id: "gear", href: "gear.html", label: "道具", desc: "グラブやスパイクなど、試合で使ってきた道具" },
     { id: "videos", href: "videos.html", label: "動画", desc: "センザテーラ投手を紹介している日本のYouTuberの動画" }
   ];
   // 各ページの末尾に出す「関連ページ」
   var RELATED = {
     bio: ["character", "places", "stats", "pitching"],
-    character: ["bio", "places", "videos"],
-    places: ["bio", "character", "news"],
+    character: ["bio", "album", "music", "gear"],
+    places: ["bio", "album", "character"],
     pitching: ["science", "stats", "games"],
     science: ["pitching", "stats", "games"],
     stats: ["games", "pitching", "bio"],
     games: ["stats", "news", "pitching"],
     news: ["games", "bio", "videos"],
-    videos: ["news", "pitching", "character"]
+    videos: ["news", "pitching", "character"],
+    album: ["bio", "places", "character"],
+    music: ["character", "gear", "videos"],
+    gear: ["music", "character", "pitching"]
   };
 
   var DISCLAIMER = "非公式ファンサイト（球団・MLB・選手本人とは無関係）";
@@ -493,8 +499,13 @@
         "</div></article>";
     }).join("");
 
-    // 再生ボタンを押したときだけ埋め込みプレーヤーを読み込む
-    document.querySelector("main").addEventListener("click", function (e) {
+  }
+
+  // 再生ボタン（.video-play）を押したときだけ YouTube の埋め込みプレーヤーを読み込む（動画ページ・登場曲ページ）
+  function lazyPlayers() {
+    var main = document.querySelector("main");
+    if (!main || !main.querySelector(".video-play")) return;
+    main.addEventListener("click", function (e) {
       var btn = e.target.closest(".video-play");
       if (!btn) return;
       var iframe = document.createElement("iframe");
@@ -663,9 +674,10 @@
   enhanceToc();
   chartTips();
   backToTop();
-  if (["bio", "character", "places", "pitching", "science", "stats", "games"].indexOf(page) >= 0) externalLinksInNewTab();
+  if (["bio", "character", "places", "pitching", "science", "stats", "games", "album", "music", "gear"].indexOf(page) >= 0) externalLinksInNewTab();
   if (page === "home") renderHome();
   if (page === "games") renderGames();
   if (page === "news") renderNews();
   if (page === "videos") renderVideos();
+  lazyPlayers();
 })();

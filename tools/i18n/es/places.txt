@@ -420,3 +420,30 @@ La población, el clima y otros datos son los que indica la fuente de cada apart
 {t1}※31{/t1}{t2}{t3}Wikipedia en inglés, «Miami»{/t3}{t4}en.wikipedia.org/wiki/Miami{/t4}{/t2}
 === 1944d66144
 {t1}※33{/t1}{t2}{t3}Sitio oficial de los Marlins (historia del terreno del Orange Bowl, en inglés){/t3}{t4}mlb.com/marlins/ballpark/orange-bowl{/t4}{/t2}
+
+=== 97596a5d68
+Casa de los Rockies, el club que lo formó desde los 16 años. El aire enrarecido hace volar la pelota, así que, según MLB.com, desde 2002 el estadio guarda las pelotas en un humidor a temperatura y humedad constantes.[^24] Lanzó diez años en este parque favorable a los bateadores. Ha dicho: «Quiero mucho a la gente de aquí».[^25] El día de su cambio, fue a despedirse hasta del personal del estadio.[^26]
+
+=== 7c4b574dc2
+Una ciudad en la orilla oeste del lago Míchigan, donde confluyen tres ríos. A finales del siglo XIX y principios del XX se convirtió en un centro de la cultura germano-estadounidense.[^27]
+
+=== 9ed2e7edff
+Junto a los Grandes Lagos el tiempo cambia rápido: inviernos fríos y nevados, veranos calurosos y húmedos. Julio, el mes más cálido, promedia 22,9 °C; enero, el más frío, −4,4 °C.[^27]
+
+=== c83d31d4d2
+Oleadas de inmigrantes alemanes llegaron en las décadas de 1840 y 1850 y la ciudad creció. Cerveceras como Miller, Pabst y Schlitz la hicieron famosa, y Miller todavía elabora aquí.[^27] Según MLB.com, el nombre «Brewers» (cerveceros) viene de esa historia.[^32] La ciudad celebra el German Fest cada julio y el Oktoberfest cada octubre, además del Polish Fest.[^33]
+
+=== 6704091a3b
+Una ciudad con un vínculo curioso. {t1}Debutó en Grandes Ligas el 6 de abril de 2017, contra los Brewers aquí en Milwaukee{/t1}.[^34] Nueve años después, en agosto de 2026, pasó a los Brewers en un cambio, y en octubre ganó la primera Serie Mundial del club.[^35][^36]
+
+=== d74d2799ec
+Una gran ciudad a orillas de la bahía de Biscayne, en el sureste de Florida, limitada al oeste por los Everglades. Con fuertes lazos con Latinoamérica, es la ciudad más importante de Estados Unidos para los medios en español.[^37]
+
+=== b19504521a
+La cálida corriente del Golfo, frente a la costa, mantiene el clima templado todo el año. De mayo a octubre es caluroso y lluvioso, con tormentas casi diarias; de noviembre a abril es cálido y seco.[^37]
+
+=== 794c8e61d4
+Miami se constituyó como ciudad el 28 de julio de 1896, con poco más de 300 habitantes. Se la considera la única gran ciudad de Estados Unidos fundada por una mujer. Tras la Revolución cubana de 1959, muchos cubanos se establecieron aquí.[^37]
+
+=== 014c5c2eb1
+La ciudad donde lanzó con Venezuela en el Clásico Mundial 2026. Lanzó en el loanDepot park contra República Dominicana el 11 de marzo, y en la final del 17 de marzo Venezuela venció a Estados Unidos para ganar su primer título.[^44][^45]

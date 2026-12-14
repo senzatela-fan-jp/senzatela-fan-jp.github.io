@@ -5,7 +5,7 @@ import glob, os, subprocess, datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://senzatela-fan-jp.github.io/"
 SKIP = {"404.html"}
-ORDER = ["index.html", "biography.html", "personality.html", "places.html", "pitching.html", "pitching-science.html",
+ORDER = ["index.html", "biography.html", "personality.html", "places.html", "album.html", "music.html", "gear.html", "pitching.html", "pitching-science.html",
          "stats.html", "games.html", "news.html", "videos.html"]
 
 

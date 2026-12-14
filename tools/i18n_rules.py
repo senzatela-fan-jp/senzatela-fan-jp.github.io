@@ -210,6 +210,14 @@ def rule(lang, key, lookup):
         g = r.groups() if r else None
         return r is not None
 
+    # 「<b>1555</b>年」のような年だけの欄
+    if m(r"^\{t1\}(\d{4})\{/t1\}年$"):
+        return "{t1}%s{/t1}" % g[0]
+    # 写真のクレジット（Photo: 撮影者 / ライセンス（Wikimedia Commons））
+    if k.startswith("Photo: ") and re.sub(r"[（）]|パブリックドメイン", "", k) and not re.search(r"[\u3040-\u30ff\u4e00-\u9fff]", re.sub(r"[（）]|パブリックドメイン", "", k)):
+        out = k.replace("パブリックドメイン", "Public domain" if en else "Dominio público").replace("（", " (").replace("）", ")")
+        return out if en else "Foto: " + out[len("Photo: "):]
+
     # 球種名だけ（表やグラフの凡例）
     def cap(x):
         return x[0].upper() + x[1:]

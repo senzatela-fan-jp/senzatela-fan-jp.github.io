@@ -250,6 +250,7 @@ h3 { color: var(--ink); }
 .photo .credit { display: block; font-size: .7rem; overflow-wrap: anywhere; }
 .photo-wide img, .photo-land img { height: clamp(220px, 32vw, 380px); object-fit: cover; }
 .photo-portrait img { height: auto; }
+.era > .photo-portrait, .home-photo, .prose-photo { max-width: 440px; }
 .photo-pair { display: grid; grid-template-columns: minmax(0, 280px) minmax(0, 1fr); gap: 18px; align-items: start; margin: 4px 0 8px; }
 .photo-pair .photo-portrait img,
 .photo-pair .photo-land img { height: 400px; object-fit: cover; object-position: center top; }
@@ -796,6 +797,28 @@ sup.ref a:hover { text-decoration: underline; }
 .place-topic li b { color: var(--ink); }
 .place-tie { margin-top: 14px; }
 .place-tie h4 { margin: 0 0 6px; font-size: .78rem; font-weight: 700; letter-spacing: .1em; color: var(--muted); }
+
+/* 人柄：仲のいい選手 */
+.friends { display: grid; gap: 0; margin: 8px 0 28px; border-top: 2px solid var(--ink); }
+.friend { padding: 18px 0 6px; border-bottom: 1px solid var(--rule); }
+.friend-role { margin: 0 0 2px; font-size: .76rem; font-weight: 700; letter-spacing: .08em; color: var(--accent); }
+.friend h4 { margin: 0 0 8px; font-family: var(--font-head); font-size: 1.18rem; }
+.friend > p { margin: 0 0 10px; max-width: 44em; line-height: 1.85; }
+.friend .quote { margin: 12px 0 16px; }
+.friend .quote p { font-size: 1.1rem; }
+
+/* 写真つきの項目（食べもの・見どころ） */
+.place-topic-wide { grid-column: 1 / -1; }
+.place-topic ul.pitems { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 18px 18px; margin: 8px 0 12px; }
+.place-topic .pitems li { padding: 0; margin: 0; display: flex; flex-direction: column; }
+.place-topic .pitems li::before { content: none; }
+.pitem figure { margin: 0 0 8px; }
+.pitem img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: var(--paper-2); }
+.place .pitem p.credit, .pitem .credit { display: block; margin-top: 6px; font-size: .75rem; line-height: 1.45; color: var(--muted); overflow-wrap: anywhere; }
+.pitem .credit a { color: inherit; }
+.pitem b { display: block; margin-bottom: 2px; font-family: var(--font-head); font-size: .98rem; }
+.place .pitem p { margin: 0; font-size: .88rem; line-height: 1.7; }
+@media (max-width: 480px) { .place-topic ul.pitems { grid-template-columns: 1fr 1fr; gap: 16px 12px; } .place .pitem p { font-size: .84rem; } }
 @media (max-width: 760px) { .place-topics { grid-template-columns: 1fr; } }
 @media (max-width: 760px) {
   .traits { grid-template-columns: 1fr 1fr; }
@@ -986,3 +1009,40 @@ html:not([lang="ja"]) .nav a { letter-spacing: 0; }
   .reel-lead figcaption { font-size: .86rem; }
 }
 @media (prefers-reduced-motion: reduce) { .reel-item img { transition: none; } }
+
+/* =============================================================
+   アルバム・登場曲・道具
+   ============================================================= */
+.album { list-style: none; margin: 18px 0 32px; padding: 0; counter-reset: alb; }
+.album-item { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 26px; align-items: start; padding: 28px 0; border-top: 1px solid var(--rule); }
+.album-item:first-child { border-top: 2px solid var(--ink); }
+.album-item figure { margin: 0; }
+.album-item img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; background: var(--paper-2); }
+.album-me img { aspect-ratio: 4 / 5; object-position: center top; max-height: 560px; }
+.album-me { grid-template-columns: minmax(0, .8fr) minmax(0, 1fr); }
+.album-when { margin: 0 0 4px; font-family: var(--font-num); font-weight: 700; font-size: .9rem; letter-spacing: .08em; color: var(--accent); }
+.album-text h3 { margin: 0 0 10px; font-family: var(--font-head); font-size: 1.4rem; line-height: 1.4; }
+.album-text p { margin: 0 0 10px; line-height: 1.85; }
+.album-text .album-more { font-size: .86rem; }
+.album-text p.credit { display: block; margin-top: 10px; font-size: .75rem; line-height: 1.5; color: var(--muted); overflow-wrap: anywhere; }
+.album-text .credit a { color: inherit; }
+@media (max-width: 760px) {
+  .album-item, .album-me { grid-template-columns: 1fr; gap: 14px; padding: 22px 0; }
+  .album-me img { max-height: 480px; }
+}
+.song-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 1fr)); }
+.song-years { margin: 10px 0 2px; font-family: var(--font-num); font-weight: 700; font-size: .82rem; letter-spacing: .06em; color: var(--accent); }
+.song-card h3 { margin: 0; font-size: 1.35rem; }
+.song-kana { margin: 2px 0 10px; font-size: .84rem; color: var(--muted); }
+.gear { margin: 10px 0 24px; border-top: 2px solid var(--ink); }
+.gear-year { padding: 20px 0 8px; border-bottom: 1px solid var(--rule); }
+.gear-when { margin: 0 0 12px; font-size: .9rem; color: var(--muted); }
+.gear-when b { margin-right: 12px; font-family: var(--font-num); font-size: 1.5rem; color: var(--ink); }
+.gear-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); gap: 0 24px; margin: 0 0 12px; }
+.gear-list div { padding: 10px 0; border-top: 1px solid var(--rule); }
+.gear-list dt { font-size: .74rem; font-weight: 700; letter-spacing: .1em; color: var(--accent); }
+.gear-list dd { margin: 2px 0 0; }
+.gear-list dd b { display: block; font-family: var(--font-head); font-size: 1.06rem; }
+.gear-list dd span { display: block; font-size: .86rem; color: var(--ink-2); line-height: 1.6; }
+.song-table th, .song-table td { text-align: left; }
+.song-table td:last-child, .song-table th:last-child { text-align: center; }

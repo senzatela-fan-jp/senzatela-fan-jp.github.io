@@ -11,7 +11,7 @@
  * - 書き込んだ部分は <!--pre--> 〜 <!--/pre--> で囲みます。
  *   ・ブラウザで JavaScript が動くと、app.js がこの部分を消してから最新のデータで描き直します。
  *   ・tools/build_i18n.py は、この部分を翻訳の対象にしません（英語版・スペイン語版でも同じように作り直します）。
- * - data/*.js やページを直したら、いつもの手順（build_seasons → build_science → build_character_places
+ * - data/*.js やページを直したら、いつもの手順（build_seasons → build_science → build_character_places → build_extras
  *   → build_i18n → build_sitemap）のあとに、このスクリプトを最後に実行してください。
  * - 何度実行しても同じ結果になります（前回書き込んだ部分は消してから書き直します）。
  *

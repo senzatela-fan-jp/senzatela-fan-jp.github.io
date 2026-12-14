@@ -16,6 +16,9 @@
 | `biography.html` | 経歴（年表） | HTMLを直接編集 |
 | `personality.html` | 人柄と素顔 | `tools/build_character_places.py` で生成 |
 | `places.html` | 故郷とゆかりの地 | `tools/build_character_places.py` で生成 |
+| `album.html` | 写真で見る歩み（アルバム） | `tools/build_extras.py` で生成 |
+| `music.html` | 歴代の登場曲 | `tools/build_extras.py` で生成 |
+| `gear.html` | 使ってきた道具 | `tools/build_extras.py` で生成 |
 | `pitching.html` | 投球スタイル | HTMLを直接編集 |
 | `pitching-science.html` | 投球の科学（Statcastのグラフ・360度の投球モーション） | `tools/build_science.py` で生成 |
 | `stats.html` | 年度別成績（メジャー・マイナー） | HTMLを直接編集 |
@@ -102,6 +105,7 @@ Baseball Savant の Pitcher Arm Angles リーダーボード（CSV）の年ご�
 | `build_seasons.py` | 年度別ページ（`season-*.html`）を経歴・成績ページから作り直す |
 | `build_science.py` | 投球の科学ページを作り直す。入力は `tools/source/`（Statcastの1球ごとのCSVを必要な列だけにしたもの、回転軸、映像リスト）。手で作った360度モーションの部分は `tools/source/science_motion_section.html` から差し込みます |
 | `build_character_places.py` | 人柄・ゆかりの地ページを作り直す（経歴ページの出典を参照） |
+| `build_extras.py` | アルバム・登場曲・道具ページを作り直す（写真は `tools/source/commons_photos.json`） |
 | `build_i18n.py` | 英語版（`en/`）・スペイン語版（`es/`）と、JSで表示する部分の辞書（`data/i18n.en.js` `data/i18n.es.js`）を作り直す |
 | `build_sitemap.py` | `sitemap.xml` を全ページ分（英語版・スペイン語版を含む）作り直す |
 | `update_stats.py` | 成績と直近10登板を MLB Stats API から取り込む（自動更新で使用） |
