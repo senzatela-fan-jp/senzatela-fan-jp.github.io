@@ -218,6 +218,7 @@
           '<p class="player-team"><b>#49</b> ' + esc(T(p.team)) + "</p>" +
           '<h1 class="player-name"><span class="en">' + esc(p.nameEn) + "</span>" +
             (LANG === "ja" ? '<span class="ja">' + esc(p.nameJa) + "</span>" : "") + "</h1>" +
+          (LANG === "ja" && p.nameVariants ? '<p class="player-alias">別表記：' + p.nameVariants.map(esc).join("、") + "</p>" : "") +
           '<p class="player-meta">' + esc(T(p.position)) + "</p>" +
         "</div>" + photo +
       "</div>" +

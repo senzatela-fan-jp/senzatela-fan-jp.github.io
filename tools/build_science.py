@@ -191,6 +191,87 @@ clips26 = '\n'.join(vrow(k, 2026) for k in ['FF', 'SI', 'FC', 'CU', 'CH', 'SL'])
 clips21 = '\n'.join(vrow(k, 2021) for k in ['2021FF', '2021SL'])
 
 ff21, ff25, ff26 = sci[2021]['types']['FF'], sci[2025]['types']['FF'], sci[2026]['types']['FF']
+
+# ---------------- 成績との関係（Statcast の結果データ：S/outcomes/sc_YYYY.csv） ----------------
+# Baseball Savant の Statcast Search CSV（レギュラーシーズン）から、結果に関わる列だけを残したもの。
+SWG = {'swinging_strike', 'swinging_strike_blocked', 'foul_tip'}
+SWING = SWG | {'foul', 'hit_into_play', 'foul_bunt', 'missed_bunt', 'bunt_foul_tip'}
+KEV = {'strikeout', 'strikeout_double_play'}
+
+
+def orows(y):
+    with open(S + 'outcomes/sc_%d.csv' % y, encoding='utf-8') as f:
+        out = []
+        for r in csv.DictReader(f):
+            r['team'] = r['home_team'] if r['inning_topbot'] == 'Top' else r['away_team']
+            out.append(r)
+        return out
+
+
+def outcome(rs):
+    """投球のまとまりから、結果の指標を計算する（率は%、wOBAは小数）"""
+    pa = [r for r in rs if r['events']]
+    sw = sum(r['description'] in SWING for r in rs)
+    wh = sum(r['description'] in SWG for r in rs)
+    bip = [r for r in rs if r['type'] == 'X']
+    xw = [fl(r['estimated_woba_using_speedangle']) for r in bip]
+    xw = [x for x in xw if x is not None]
+    wv = [fl(r['woba_value']) for r in pa]
+    wv = [x for x in wv if x is not None]
+    xpa = [fl(r['estimated_woba_using_speedangle']) if r['type'] == 'X' else fl(r['woba_value']) for r in pa]
+    xpa = [x for x in xpa if x is not None]
+    return dict(
+        n=len(rs), pa=len(pa),
+        k=100 * sum(r['events'] in KEV for r in pa) / len(pa) if pa else None,
+        bb=100 * sum(r['events'] == 'walk' for r in pa) / len(pa) if pa else None,
+        whiff=100 * wh / sw if sw else None,
+        csw=100 * sum(r['description'] in SWG | {'called_strike'} for r in rs) / len(rs) if rs else None,
+        woba=sum(wv) / len(wv) if wv else None,
+        xwoba=sum(xpa) / len(xpa) if xpa else None,
+        xwcon=sum(xw) / len(xw) if xw else None,
+        gb=100 * sum(r['bb_type'] == 'ground_ball' for r in bip) / len(bip) if bip else None,
+        rv=-sum(fl(r['delta_run_exp']) or 0 for r in rs),
+        bip=len(bip))
+
+
+O = {y: orows(y) for y in (2021, 2025, 2026)}
+oc = {y: outcome(O[y]) for y in O}
+oc_col = outcome([r for r in O[2026] if r['team'] == 'COL'])
+oc_mil = outcome([r for r in O[2026] if r['team'] == 'MIL'])
+oc_pt = {y: {pt: outcome([r for r in O[y] if r['pitch_type'] == pt]) for pt in ('FF', 'SI', 'FC', 'SL', 'CU', 'CH')} for y in O}
+
+
+def ff_high(y):
+    ff = [r for r in O[y] if r['pitch_type'] == 'FF']
+    hi = [r for r in ff if r['zone'] in ('1', '2', '3', '11', '12')]
+    sw = sum(r['description'] in SWING for r in hi)
+    return 100 * len(hi) / len(ff), 100 * sum(r['description'] in SWG for r in hi) / sw
+
+
+ffh = {y: ff_high(y) for y in O}
+
+
+def pc(v, d=1):
+    return '—' if v is None else ('%.' + str(d) + 'f%%') % v
+
+
+def w3(v):
+    return '—' if v is None else ('%.3f' % v).lstrip('0') if v < 1 else '%.3f' % v
+
+
+res_rows = []
+for lab, o in [('2021年（先発）', oc[2021]), ('2025年（主に先発）', oc[2025]), ('2026年（救援）', oc[2026]), ('　うちロッキーズ', oc_col), ('　うちブルワーズ', oc_mil)]:
+    res_rows.append('<tr><th scope="row">%s</th><td>%d</td><td>%s</td><td>%s</td><td>%s</td><td>%s</td><td>%s</td><td>%s</td></tr>' % (
+        lab, o['pa'], pc(o['k']), pc(o['bb']), pc(o['whiff']), pc(o['csw']), w3(o['woba']), w3(o['xwoba'])))
+
+PTN = {'FF': '4シーム', 'SI': 'シンカー', 'FC': 'カッター', 'CU': 'カーブ', 'CH': 'チェンジアップ', 'SL': 'スライダー'}
+pt_rows = []
+for pt in ('FF', 'FC', 'SI', 'CU', 'CH'):
+    a, b = oc_pt[2025][pt], oc_pt[2026][pt]
+    pt_rows.append('<tr><th scope="row">%s</th><td>%d</td><td>%s</td><td>%s</td><td>%s</td><td>%s</td><td>%+.1f</td></tr>' % (
+        PTN[pt], b['n'], pc(a['whiff']) + ' → ' + pc(b['whiff']) if a['n'] >= 100 else '— → ' + pc(b['whiff']),
+        w3(b['woba']), w3(b['xwcon']), pc(b['gb']), b['rv']))
+
 body = f'''
 <header class="page-head">
 <p class="page-kicker"><b>06</b>Pitching Science</p>
@@ -201,27 +282,28 @@ body = f'''
 <nav class="toc card" aria-label="目次">
 <strong>目次</strong>
 <ol>
-<li><a href="#findings">わかったこと</a></li>
+<li><a href="#findings">分析の要点</a></li>
 <li><a href="#video">投球映像で見るフォーム</a></li>
 <li><a href="#arm">腕の角度とリリース位置</a></li>
 <li><a href="#vaa">4シームの「進入角」</a></li>
 <li><a href="#spin">回転効率と縫い目の効果</a></li>
 <li><a href="#movement">変化量マップ：2021年と2026年</a></li>
 <li><a href="#fatigue">球速は疲れで落ちるのか</a></li>
+<li><a href="#results">分析と成績の対応</a></li>
 <li><a href="#method">データと計算方法</a></li>
 </ol>
 </nav>
 
-<h2 class="section" id="findings">わかったこと</h2>
+<h2 class="section" id="findings">分析の要点</h2>
 <ol class="findings">
-<li><strong>腕の位置が下がった。</strong>腕の角度（Statcastの「アームアングル」）は2024年の46.3°から2026年は39.5°に下がり、記録がある2020年以降で最も低くなりました。ブルワーズ移籍後はさらに下がって36〜37°です。</li>
-<li><strong>移籍後、リリースの位置が約35センチ一塁側へ移った。</strong>ロッキーズ時代の2026年6〜7月と、ブルワーズでの9月を比べた数字です。プレートを踏む位置を変えたのか、腕の通り道が変わったのかは、データだけでは断定できません。</li>
-<li><strong>4シームの進入角が、キャリアでいちばん「平ら」になった。</strong>2026年は{ff26["vaa"]:.2f}°で、それまでの−5.2〜−5.9°より水平に近い角度です。低いリリースと、ホップ成分（縦変化）の増加が重なった結果で、高めの速球で空振りを取りやすい性質です。</li>
-<li><strong>シンカーは「回転では説明できない」動きをしている。</strong>回転軸から予想される方向より、実際の変化の向きが約1時間ぶん（30°）ずれていて、縫い目が空気の流れを変える効果が働いていると考えられます。カッターは逆向きに1時間15分ずれています。</li>
-<li><strong>球速アップは「短いイニングだから」だけではない。</strong>先発だった2025年も、試合の1〜15球目の速球は平均95.2マイル。2026年の1〜15球目は96.9マイルで、同じ条件で比べても約1.8マイル速くなっています。</li>
-<li><strong>研究と照らし合わせると、フォームの効率は上がった。</strong>手術前より速い球、小さくなったリリースのぶれ、故障の少ないとされる腕の角度と、研究で「良い方向」とされる変化がそろっています。ただし下半身から腕への力の受け渡しは計測データがなく、球速が上がったぶん肘の負担も増えていると考えられます（<a href="#efficiency">詳しくはこちら</a>）。</li>
+<li><strong>腕の角度の低下：記録のある2020年以降で最低。</strong>Statcastのアームアングルは2024年の46.3°から2026年は39.5°となり、ブルワーズ移籍後は36〜37°です。<span class="finding-result"><b>成績との対応</b>奪三振率は2025年の{oc[2025]["k"]:.1f}%から2026年は{oc[2026]["k"]:.1f}%、全球種の空振り率（スイングに対する空振りの割合）は{oc[2025]["whiff"]:.1f}%から{oc[2026]["whiff"]:.1f}%に上昇しました。</span></li>
+<li><strong>移籍後のリリース位置の移動：約35センチ一塁側へ。</strong>ロッキーズ時代の2026年6〜7月とブルワーズでの9月の比較です。プレートを踏む位置の変更か、腕の軌道の変化かは、データからは特定できません。<span class="finding-result"><b>成績との対応</b>移籍後は奪三振率が{oc_col["k"]:.1f}%から{oc_mil["k"]:.1f}%に下がり、四球率は{oc_col["bb"]:.1f}%から{oc_mil["bb"]:.1f}%に上がりました。被xwOBAも{w3(oc_col["xwoba"])}から{w3(oc_mil["xwoba"])}に悪化しており、レギュラーシーズンの範囲では、この変化が成績を押し上げたとは言えません（ブルワーズでの打席数は{oc_mil["pa"]}で、標本は小さめです）。</span></li>
+<li><strong>4シームの進入角：キャリアで最も水平に。</strong>2026年は{ff26["vaa"]:.2f}°で、それまでの−5.2〜−5.9°を上回ります。リリースの低下と縦変化（ホップ成分）の増加が重なった結果です。<span class="finding-result"><b>成績との対応</b>4シームの空振り率は{oc_pt[2025]["FF"]["whiff"]:.1f}%から{oc_pt[2026]["FF"]["whiff"]:.1f}%に倍増しました。高めへの配球も4シームの{ffh[2025][0]:.0f}%から{ffh[2026][0]:.0f}%に増え、高めの空振り率は{ffh[2025][1]:.1f}%から{ffh[2026][1]:.1f}%に上がっています。</span></li>
+<li><strong>シンカー：回転では説明できない変化。</strong>回転軸から予測される方向と実際の変化の向きが約1時間（30°）ずれており、縫い目による空気の流れの変化（シーム・シフテッド・ウェイク）が働いていると考えられます。カッターは逆向きに1時間15分のずれです。<span class="finding-result"><b>成績との対応</b>2026年のシンカーは打球の{oc_pt[2026]["SI"]["gb"]:.1f}%がゴロでした。カッターは被wOBA{w3(oc_pt[2026]["FC"]["woba"])}で、球種別の失点抑止（下の表）が最も大きい球種です。</span></li>
+<li><strong>球速の上昇：救援への転向だけでは説明できない。</strong>先発だった2025年も、試合の1〜15球目の速球は平均95.2マイル。2026年の同じ条件では96.9マイルで、約1.8マイル速くなっています。<span class="finding-result"><b>成績との対応</b>被wOBAは2025年の{w3(oc[2025]["woba"])}から2026年は{w3(oc[2026]["woba"])}へ、被xwOBAは{w3(oc[2025]["xwoba"])}から{w3(oc[2026]["xwoba"])}へ改善しました。</span></li>
+<li><strong>フォームの効率：研究に照らすと改善。</strong>手術前を上回る球速、小さくなったリリースのばらつき、故障の少ないとされる腕の角度と、研究で好ましいとされる変化がそろっています。ただし下半身から腕への力の受け渡しは計測データがなく、球速の上昇に伴い肘の負担も増えていると考えられます（<a href="#efficiency">詳細</a>）。</li>
 </ol>
-<p class="note">いずれもこのサイトによるデータの計算と読み取りで、本人や球団が説明したものではありません。本人の話や報道は<a href="pitching.html">投球スタイル</a>のページにまとめています。{R(1, 2)}</p>
+<p class="note">いずれもStatcastのデータをこのサイトで集計・解釈したもので、本人や球団の説明ではありません。成績の数字はレギュラーシーズンのものです。本人の話や報道は<a href="pitching.html">投球スタイル</a>のページにまとめています。{R(1, 2)}</p>
 
 <h2 class="section" id="video">投球映像で見るフォーム</h2>
 <p class="prose">MLBの公式データサイト Baseball Savant で公開されている、1球ごとの映像へのリンクです。センター方向のカメラから投球フォームが見られます。各球種の中から、変化量がその年の平均にいちばん近い「典型的な1球」を選びました。{R(2)}</p>
@@ -233,7 +315,7 @@ body = f'''
 <ul class="clips">
 {clips21}
 </ul>
-<p class="note">リンク先はMLB公式のBaseball Savant（英語）です。映像の権利はMLBに帰属し、このサイトには埋め込んでいません。2021年と2026年の映像を並べると、腕の高さとリリースの位置の違いが分かりやすいはずです。</p>
+<p class="note">リンク先はMLB公式のBaseball Savant（英語）です。映像の権利はMLBに帰属し、このサイトには埋め込んでいません。2021年と2026年の映像を比べると、腕の高さとリリース位置の違いを確認できます。</p>
 
 <h2 class="section" id="arm">腕の角度とリリース位置</h2>
 <p class="prose">Statcastの「アームアングル」は、リリースの瞬間の腕の角度を、肩と手の位置から計算した数字です（0°が真横、90°が真上）。彼は2025〜26年のオフに下半身を使うフォームへ作り替えており{R(3)}、2026年の腕の角度は<strong>39.5°で、記録がある2020年以降でいちばん低い</strong>数字になりました。</p>
@@ -308,11 +390,42 @@ body = f'''
 </table>
 </div>
 <p class="note table-note">単位はmph。レギュラーシーズン。該当する速球が25球未満の欄は「—」。{R(1)}</p>
-<p class="prose">先発時代も、90球近くまで投げて落ちる球速は0.5マイル前後で、もともとスタミナで球速が落ちにくい投手でした。そして2026年は、<strong>試合の最初の15球で比べても2025年より約1.8マイル速い</strong>。短いイニングで全力を出せることに加えて、フォーム改造そのものが球速を押し上げたと読み取れます。なお、先発時代（2017〜2025年）の打順の巡目別の被wOBAは、1巡目{tto[1][0]:.3f}・2巡目{tto[2][0]:.3f}・3巡目{tto[3][0]:.3f}で、巡目が進んでも極端には打たれていませんでした。{R(1)}</p>
+<p class="prose">先発時代も、90球近くまで投げて落ちる球速は0.5マイル前後で、もともとスタミナで球速が落ちにくい投手でした。そして2026年は、<strong>試合の最初の15球で比べても2025年より約1.8マイル速い</strong>。短いイニングで出力を上げられることに加え、フォーム改造そのものが球速の上昇に寄与したと考えられます。なお、先発時代（2017〜2025年）の打順の巡目別の被wOBAは、1巡目{tto[1][0]:.3f}・2巡目{tto[2][0]:.3f}・3巡目{tto[3][0]:.3f}で、巡目が進んでも極端には打たれていませんでした。{R(1)}</p>
+
+<h2 class="section" id="results">分析と成績の対応</h2>
+<p class="prose">ここまでの変化が、実際の打者との対戦結果にどう表れたかを、同じStatcastの1球ごとのデータで集計しました。数字はすべてレギュラーシーズンです。{R(1)}</p>
+<div class="table-scroll">
+<table class="stats-table data-table sticky1">
+<thead><tr><th scope="col">シーズン</th><th scope="col">打席</th><th scope="col">奪三振率</th><th scope="col">四球率</th><th scope="col">空振り率</th><th scope="col">CSW%</th><th scope="col">被wOBA</th><th scope="col">被xwOBA</th></tr></thead>
+<tbody>
+{chr(10).join(res_rows)}
+</tbody>
+</table>
+</div>
+<p class="note table-note">奪三振率・四球率は打席に対する割合。空振り率はスイングに対する空振りの割合。CSW%は全投球に対する見逃しストライクと空振りの割合。wOBAは打者の総合的な出塁・長打力を表す指標で、低いほど投手に有利です。被xwOBAは打球の速度と角度から計算した「期待値」で、守備や運の影響を除いた打たれ方の目安です。2026年のロッキーズ／ブルワーズは、投げたときの所属で分けています。{R(1)}</p>
+
+<h3 class="sub-title">2026年の球種別の結果</h3>
+<div class="table-scroll">
+<table class="stats-table data-table sticky1">
+<thead><tr><th scope="col">球種</th><th scope="col">投球数</th><th scope="col">空振り率<br>2025→2026</th><th scope="col">被wOBA</th><th scope="col">打球の被xwOBA</th><th scope="col">ゴロ率</th><th scope="col">失点抑止</th></tr></thead>
+<tbody>
+{chr(10).join(pt_rows)}
+</tbody>
+</table>
+</div>
+<p class="note table-note">失点抑止は、各投球の前後での得点期待値の変化（Statcastのdelta_run_exp）を合計し、投手側から見た値にしたものです。プラスほど失点を防いだことを表します。スライダーは2026年の投球数が21球のため省きました。2025年のカッター（42球）とシンカー（12球）は投球数が少ないため、空振り率の比較を省いています。{R(1)}</p>
+
+<h3 class="sub-title">考察</h3>
+<ul class="method">
+<li><strong>三振の増加は、4シームの変化によるところが大きい。</strong>進入角が水平に近づいた4シームを高めに集めたことで、4シームの空振り率は{oc_pt[2025]["FF"]["whiff"]:.1f}%から{oc_pt[2026]["FF"]["whiff"]:.1f}%になりました。一方、4シームの被wOBAは{w3(oc_pt[2026]["FF"]["woba"])}、打球の被xwOBAは{w3(oc_pt[2026]["FF"]["xwcon"])}と、当てられた場合の打球は強いままです。空振りを奪う球ではあるものの、単独で打者を抑え込む球にはなっていません。</li>
+<li><strong>失点を最も防いだのは、新しく加えたカッター。</strong>2026年の投球の3分の1を占め、被wOBA{w3(oc_pt[2026]["FC"]["woba"])}、失点抑止{oc_pt[2026]["FC"]["rv"]:+.1f}と、球種別で最も良い数字です。回転効率が低く、変化が小さい分、4シームと見分けにくいことが、打球を弱くしていると考えられます。</li>
+<li><strong>シンカーはゴロを打たせる役割。</strong>縫い目の効果で大きく沈みながら食い込む軌道により、打球の{oc_pt[2026]["SI"]["gb"]:.1f}%がゴロでした。被wOBAは{w3(oc_pt[2026]["SI"]["woba"])}ですが、打球の被xwOBAは{w3(oc_pt[2026]["SI"]["xwcon"])}と低く、打球の質の面では抑えています。</li>
+<li><strong>移籍後の数字の悪化は、リリース位置の移動と時期が重なる。</strong>ブルワーズでは奪三振率・四球率・被xwOBAのいずれも悪化しました。打席数が{oc_mil["pa"]}と少なく、相手打線の違いなども含むため、リリース位置の変化が原因とは断定できません。なお、ポストシーズンでは4試合・計4回1/3を自責点0に抑えています（<a href="games.html#postseason">登板記録</a>）。</li>
+</ul>
 
 <h2 class="section" id="method">データと計算方法</h2>
 <ul class="method">
-<li>1球ごとのデータは Baseball Savant の Statcast Search（2017〜2026年、レギュラーシーズン、計{sum(sci[y]["n"] for y in range(2017, 2027)):,}球）を使い、このサイトで集計しました。</li>
+<li>1球ごとのデータは Baseball Savant の Statcast Search（2017〜2026年、レギュラーシーズン、計{sum(sci[y]["n"] for y in range(2017, 2027)):,}球）を使い、このサイトで集計しました。「分析と成績の対応」の数字は、同じデータの結果の列（打席の結果、打球の速度・角度からの期待値、得点期待値の変化）から計算しています。</li>
 <li>進入角は、各球の初速度（vy0・vz0）と加速度（ay・az）から、ホームベースの前端（本塁から17インチ）を通過する瞬間の角度を計算しています。</li>
 <li>回転効率・回転軸は、Baseball Savant の Spin Axis データ（Hawk-Eyeによる実測）によります。</li>
 <li>腕の角度は Statcast の「Arm Angle」（2020年以降）。リリース位置・高さは release_pos_x / release_pos_z の平均です。</li>

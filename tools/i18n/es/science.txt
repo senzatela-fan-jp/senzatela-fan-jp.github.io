@@ -406,3 +406,70 @@ Hay dos puntos a vigilar. Uno es que, antes del cambio, su punto de lanzamiento 
 Esta sección es la lectura de este sitio a partir de resúmenes de artículos publicados y datos públicos. No es algo que él, su equipo o los autores de los artículos hayan dicho sobre él, ni un diagnóstico médico.
 === e68bbec91c
 【Años disponibles】2020–2022, 2025 y 2026. Baseball Savant publica mediciones del ángulo del brazo (posición del hombro) solo desde 2020, así que 2017–2019 no se pueden mostrar. Se omiten 2023 y 2024 porque las lesiones casi no le dejaron lanzar esas temporadas (cinco juegos entre los dos años).
+
+=== 43461f63da
+{t1}Puntos clave del análisis{/t1}
+=== 0ea5db992c
+{t1}Relación entre el análisis y los resultados{/t1}
+=== 4944951d67
+Puntos clave del análisis
+=== 0dd8505167
+{t1}Ángulo del brazo más bajo: el mínimo desde que hay registros (2020).{/t1}El ángulo del brazo de Statcast bajó de 46,3° en 2024 a 39,5° en 2026, y a 36–37° tras el cambio a Milwaukee.{t2}{t3}Efecto en los resultados{/t3}Su porcentaje de ponches subió del 11,8 % en 2025 al 19,3 % en 2026, y su porcentaje de swings fallados en todos sus lanzamientos, del 18,1 % al 23,5 %.{/t2}
+=== 2b035562c1
+{t1}Punto de soltado tras el cambio: unos 35 cm hacia primera base.{/t1}Compara junio–julio de 2026 con Colorado y septiembre con Milwaukee. Los datos no permiten saber si cambió su posición en la goma o la trayectoria del brazo.{t2}{t3}Efecto en los resultados{/t3}Tras el cambio, su porcentaje de ponches bajó del 21,0 % al 15,2 % y el de boletos subió del 6,8 % al 9,8 %. Su xwOBA permitido también empeoró de .294 a .348, así que en la temporada regular este cambio no mejoró sus resultados (solo 92 apariciones al plato con Milwaukee, una muestra pequeña).{/t2}
+=== 7256e50fc7
+{t1}Ángulo de llegada de la recta: el más plano de su carrera.{/t1}En 2026 fue de -4,54°, más plano que su rango anterior de −5,2° a −5,9°. Es el resultado de un soltado más bajo y más movimiento vertical inducido.{t2}{t3}Efecto en los resultados{/t3}El porcentaje de swings fallados con su recta se duplicó con creces, del 12,9 % al 28,6 %. También lanzó más rectas por la parte alta (del 49 % al 72 %), y los swings fallados contra esas rectas altas subieron del 21,3 % al 32,4 %.{/t2}
+=== 2ca2f6c8e2
+{t1}Sinker: un movimiento que el giro por sí solo no explica.{/t1}Su movimiento real se desvía cerca de una hora (30°) de la dirección que predice el eje de giro, señal del efecto de las costuras (seam-shifted wake). El cutter se desvía 1 hora y 15 minutos en sentido contrario.{t2}{t3}Efecto en los resultados{/t3}En 2026, el 78,6 % de las bolas en juego contra su sinker fueron rodados. El cutter dejó a los bateadores en .275 de wOBA y fue el lanzamiento que más carreras evitó (ver la tabla de abajo).{/t2}
+=== 82f165ba49
+{t1}Más velocidad: no se explica solo por el paso al bullpen.{/t1}Como abridor en 2025, sus rectas en los lanzamientos 1–15 de cada juego promediaron 95,2 mph. En las mismas condiciones en 2026 promediaron 96,9 mph, unas 1,8 mph más.{t2}{t3}Efecto en los resultados{/t3}Su wOBA permitido mejoró de .414 en 2025 a .320 en 2026, y su xwOBA de .395 a .310.{/t2}
+=== fd3698cd1b
+{t1}Eficiencia de la mecánica: mejor según la investigación.{/t1}Velocidad superior a la de antes de la operación, un punto de soltado más estable y un ángulo de brazo asociado a menos lesiones: todo apunta en la dirección que la investigación considera favorable. Sin embargo, no hay datos sobre cómo pasa la energía de las piernas al brazo, y la mayor velocidad probablemente implica más carga en el codo ({t2}detalles{/t2}).
+=== 32af0a7ec3
+Todo esto es un cálculo e interpretación propios de este sitio a partir de datos de Statcast, no una explicación del jugador ni del equipo. Los resultados son de temporada regular. Sus propias palabras y las noticias están en la página {t1}Estilo de pitcheo{/t1}.[^1][^2]
+=== 82984434e3
+Los enlaces llevan a Baseball Savant de MLB (en inglés). Los videos pertenecen a MLB y no están incrustados en este sitio. Al comparar los videos de 2021 y 2026 se aprecia la diferencia en la altura del brazo y el punto de soltado.
+=== 47ceaea204
+Incluso como abridor, su velocidad bajaba solo unas 0,5 mph hacia el lanzamiento 90: nunca fue un lanzador que perdiera velocidad por el cansancio. Y en 2026, {t1}incluso en los primeros 15 lanzamientos de cada juego fue unas 1,8 mph más rápido que en 2025{/t1}. Además de poder darlo todo en salidas cortas, la reforma de su mecánica probablemente contribuyó al aumento de velocidad. Como abridor (2017–2025), su wOBA permitido por vuelta al orden fue de 0.368 en la primera, 0.358 en la segunda y 0.374 en la tercera, sin un deterioro marcado.[^1]
+=== d8561a0e30
+Relación entre el análisis y los resultados
+=== 3da9362b50
+¿Cómo se reflejaron estos cambios en sus resultados contra los bateadores? Los calculamos con los mismos datos de Statcast lanzamiento por lanzamiento. Todas las cifras son de temporada regular.[^1]
+=== 1839816e32
+Temporada
+=== df656762c5
+AP
+=== d119216f17
+% de boletos
+=== d41161938e
+wOBA permitido
+=== 42f3de4cdf
+Con Colorado
+=== 2e89db242e
+Con Milwaukee
+=== 8174882a48
+Los porcentajes de ponches y boletos son por aparición al plato. El de swings fallados es fallos por swing. CSW% es strikes cantados más swings fallados por lanzamiento. El wOBA mide el valor ofensivo total del bateador; cuanto más bajo, mejor para el lanzador. El xwOBA es el valor esperado según la velocidad y el ángulo de salida, una guía de la calidad del contacto sin el efecto de la defensa y la suerte. En 2026 se separa Colorado/Milwaukee según el equipo con el que lanzó.[^1]
+=== c7c49b6d1f
+Resultados por tipo de lanzamiento, 2026
+=== c8a4d37b2b
+Swings fallados{t1/}2025→2026
+=== 8d4c2624e2
+xwOBA en contacto
+=== 5ab20bf51e
+Carreras evitadas
+=== 06c2deafbe
+Las carreras evitadas son la suma del cambio en la expectativa de carreras antes y después de cada lanzamiento (delta_run_exp de Statcast), desde el lado del lanzador; positivo significa carreras evitadas. Se omite el slider porque lanzó solo 21 en 2026. El cutter (42 lanzamientos) y el sinker (12) de 2025 son muy pocos para comparar los swings fallados.[^1]
+=== df7e49b885
+Análisis
+=== 527428bb34
+{t1}El aumento de ponches viene sobre todo de la nueva recta.{/t1}Al lanzar su recta más plana por la parte alta, sus swings fallados subieron del 12,9 % al 28,6 %. Aun así, permitió .356 de wOBA y .386 de xwOBA en contacto: cuando la conectan, la golpean fuerte. Es un lanzamiento para fallar swings, pero no domina a los bateadores por sí solo.
+=== 1e8175a3c0
+{t1}El lanzamiento que más carreras evitó fue su nuevo cutter.{/t1}Fue un tercio de sus lanzamientos de 2026, permitió .275 de wOBA y evitó +7,4 carreras, lo mejor de todos sus lanzamientos. Su baja eficiencia de giro y su movimiento moderado probablemente lo hacen difícil de distinguir de la recta, lo que debilita el contacto.
+=== 13ca532e84
+{t1}La función del sinker es provocar rodados.{/t1}Con una trayectoria que cae y se mete gracias al efecto de las costuras, el 78,6 % de las bolas en juego fueron rodados. Permitió .356 de wOBA, pero su xwOBA en contacto fue de solo .310, así que limitó la calidad del contacto.
+=== 3dabe33a36
+{t1}El bajón tras el cambio coincide con el desplazamiento del punto de soltado.{/t1}Con Milwaukee empeoraron sus porcentajes de ponches y boletos y su xwOBA. Con solo 92 apariciones al plato y rivales distintos, no se puede afirmar que el cambio en el soltado sea la causa. En la postemporada no permitió carreras limpias en 4 1/3 entradas en cuatro juegos ({t2}Registro de juegos{/t2}).
+=== 4ad57d8a4b
+Lo que dice la investigación
+=== 46114e94df
+Los datos lanzamiento por lanzamiento proceden de Statcast Search de Baseball Savant (2017–2026, temporada regular, 14.823 lanzamientos), calculados por este sitio. Las cifras de «Relación entre el análisis y los resultados» se calculan con las columnas de resultados de los mismos datos (resultado de la aparición al plato, valores esperados según velocidad y ángulo de salida, y cambio en la expectativa de carreras).
