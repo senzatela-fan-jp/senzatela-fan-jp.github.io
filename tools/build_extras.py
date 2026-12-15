@@ -107,13 +107,12 @@ def album():
         cards.append(f'''<li class="{cls}">
 <figure><img src="{src(f)}" alt="{title}" width="{c['w']}" height="{c['h']}" loading="lazy" decoding="async" referrerpolicy="no-referrer"></figure>
 <div class="album-text"><p class="album-when">{when}</p><h3>{title}</h3><p>{text}</p>
-<p class="album-more"><a href="biography.html#{anchor}">経歴で詳しく →</a></p>
+<p class="album-more"><a href="biography.html#{anchor}">経歴で詳しく読む</a></p>
 <p class="credit">{credit(f)}</p></div>
 </li>''')
     me = sum(1 for a in ALBUM if a[4])
     body = f'''
 <header class="page-head">
-<p class="page-kicker"><b>11</b>Album</p>
 <h1 class="page-title">写真で見る歩み</h1>
 <p class="page-lead">ベネズエラのバレンシアで生まれ、16歳でプロの世界へ。マイナーの町を渡り歩き、メジャー、WBC、そしてワールドシリーズへ。センザテーラ投手の人生を、写真でたどるアルバムです。</p>
 </header>
@@ -173,7 +172,6 @@ def music():
 </article>''')
     body = f'''
 <header class="page-head">
-<p class="page-kicker"><b>12</b>Walk-up Songs</p>
 <h1 class="page-title">歴代の登場曲</h1>
 <p class="page-lead">マウンドに向かうとき、球場に流れる曲。センザテーラ投手が選んできたのは、スペイン語の明るいラテン音楽でした。報道などで確認できた登場曲と、その原曲を紹介します。</p>
 </header>
@@ -230,7 +228,6 @@ def gear():
 </section>''')
     body = f'''
 <header class="page-head">
-<p class="page-kicker"><b>13</b>Gear</p>
 <h1 class="page-title">使ってきた道具</h1>
 <p class="page-lead">グラブ、スパイク、ソックス。試合で身につけてきた道具には、その時々の思いが込められていました。道具の専門メディアが伝えた情報から紹介します。</p>
 </header>

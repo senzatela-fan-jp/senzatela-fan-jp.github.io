@@ -92,7 +92,6 @@ def q(text, who, ref, orig=None):
 r = Refs()
 P = f'''
 <header class="page-head">
-<p class="page-kicker"><b>08</b>Character</p>
 <h1 class="page-title">人柄と素顔</h1>
 <p class="page-lead">口数は多くないけれど、マウンドでは負けず嫌い。母を思い、神に感謝し、仲間に「兄弟」と呼ばれる。本人の言葉と、周りの人たちの証言から、センザテーラ投手の人柄を紹介します。</p>
 </header>
@@ -228,7 +227,7 @@ def place(pid, years, name, sub, lead, facts, topics, tie, fig=''):
     tie    : センザテーラ投手との縁（段落HTML）"""
     dl = ''.join(f'<div><dt>{k}</dt><dd>{v}</dd></div>' for k, v in facts)
     topics = [t for t in topics if 'pitems' not in t[2]] + [t for t in topics if 'pitems' in t[2]]  # 文章の欄を先に2列で、写真つきの欄はあとに全幅で
-    tp = '\n'.join(f'<section class="place-topic{" place-topic-wide" if "pitems" in body else ""}"><h4><span>{en}</span>{h}</h4>\n{body}\n</section>' for h, en, body in topics)
+    tp = '\n'.join(f'<section class="place-topic{" place-topic-wide" if "pitems" in body else ""}"><h4>{h}</h4>\n{body}\n</section>' for h, en, body in topics)
     return f'''<article class="place" id="{pid}">
 <p class="place-years">{years}</p>
 <div class="place-body">
@@ -409,7 +408,6 @@ places = [
 
 PL = f'''
 <header class="page-head">
-<p class="page-kicker"><b>09</b>Places</p>
 <h1 class="page-title">故郷とゆかりの地</h1>
 <p class="page-lead">ベネズエラのバレンシアで生まれ、ドミニカ共和国でプロ生活を始め、アメリカの小さな町を渡り歩いてメジャーへ。センザテーラ投手の歩みに深く関わる7つの土地を、気候・食べもの・歴史・見どころとあわせて紹介します。旅の下調べにもどうぞ。</p>
 </header>

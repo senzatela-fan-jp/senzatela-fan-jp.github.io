@@ -130,7 +130,7 @@
         '<div class="site-title">' +
           '<a class="brand" href="index.html" aria-label="' + esc(T("センザテーラ応援サイト（非公式ファンサイト）トップページへ")) + '">' +
             '<span class="brand-name">' + T("センザテーラ応援サイト") + "</span>" +
-            '<span class="brand-tag">Unofficial fan site</span>' +
+            '<span class="brand-tag">' + T("非公式ファンサイト") + '</span>' +
           "</a>" + switcher + "</div>" +
         '<nav aria-label="' + esc(T("メインメニュー")) + '"><ul class="nav">' +
           NAV.map(function (n) {
@@ -235,7 +235,7 @@
         }).join("") + "</dl>" +
       "</div></div>" +
       (s.highlight ? '<div class="statbar-note"><div class="wrap"><p>' + esc(T(s.highlight)) +
-        ' <a href="games.html#postseason">' + T("ポストシーズンの記録 →") + "</a></p></div></div>" : "");
+        ' <a href="games.html#postseason">' + T("ポストシーズンの記録") + "</a></p></div></div>" : "");
 
     // 選手名鑑風の顔写真（トリミングの位置・拡大率は style.css の .headshot-frame img で調整）
     var hs = p.headshot, headshot = "";
@@ -261,7 +261,7 @@
         }).join("") +
       "</dl></div>" +
       '<div class="profile-intro">' + (p.intro || []).map(function (t) { return "<p>" + esc(T(t)) + "</p>"; }).join("") + "</div>" +
-      '<p class="profile-more"><a href="biography.html">' + T("詳しい経歴はこちら →") + "</a>" +
+      '<p class="profile-more"><a href="biography.html">' + T("経歴を詳しく読む") + "</a>" +
         '<span class="note">' + T("プロフィールの出典は経歴ページの「出典」にまとめています。") + "</span></p>";
 
     $("season-title").textContent = T("{y}年シーズン成績").replace("{y}", s.year);

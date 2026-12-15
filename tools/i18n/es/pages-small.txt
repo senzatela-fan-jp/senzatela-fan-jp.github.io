@@ -136,3 +136,55 @@ Todas las noticias →
 Sitio de fans de Senzatela | Sitio no oficial de Antonio Senzatela
 === f79161f3b7
 Sitio no oficial en japonés para apoyar al lanzador de los Brewers Antonio Senzatela. Perfil y estadísticas de la temporada.
+
+# 2026-12 デザイン調整
+=== 0841d6e7c1
+{t1}Más en la biografía{/t1}
+=== 574f362e1b
+{t1}{t2}Personalidad{/t2}Apodos, su madre, la fe, la amistad y sus palabras para los aficionados de Japón{/t1}{t3}{t4}Su tierra y sus lugares{/t4}De Valencia a Milwaukee, la historia de cada lugar{/t3}
+=== b1877fe548
+{t1}{t2}Su personalidad tiene su propia página{/t2}Su madre, la fe, la amistad, sus palabras para los aficionados de Japón, lo que siente por los Rockies y más{/t1}
+=== 94e226f2b0
+{t1}2026.3{/t1}{t2}Campeón del Clásico{/t2}{t3}Ganó el Clásico Mundial con la selección de Venezuela.{/t3}
+=== 73be7c2b5a
+{t1}2026.8{/t1}{t2}Cambiado a los Brewers{/t2}{t3}Tras 15 años con los Rockies, fue cambiado el 3 de agosto.{/t3}
+=== 6318f64b75
+{t1}2026.10{/t1}{t2}Campeón de la Serie Mundial{/t2}{t3}Cero carreras limpias en cuatro salidas de postemporada; ayudó al primer título del club.{/t3}
+=== 609b795284
+{t1}2026.11{/t1}{t2}Renovó con los Brewers{/t2}{t3}Un contrato de un año lo mantiene en Milwaukee en 2027.{/t3}
+=== 98ac2e21ed
+Nació en Valencia, Venezuela, y firmó con los Rockies a los 16 años. Recorrió los pueblos de las ligas menores y en 2026 llegó a lo más alto en el Clásico Mundial y en la Serie Mundial.
+=== 8392c5fcb7
+El álbum recorre en fotos su camino, desde su ciudad natal hasta el título mundial.
+=== a6b6e16c4d
+{t1}Ver el álbum{/t1}
+=== dc0fd8941b
+Todas las noticias
+=== 51d8b61171
+{t1}{t2}Ciencia del pitcheo{/t2}Análisis lanzamiento por lanzamiento del ángulo del brazo, el punto de soltada, el ángulo de entrada, la eficiencia de giro y más. Allí también está el video oficial de MLB de cada lanzamiento.{/t1}
+=== 5ca998e517
+Cultura e historia
+=== b68f1b5535
+Comida
+=== c33a6b99b6
+Qué ver
+=== 9588b5afc3
+Historia del pueblo
+=== 18ba3cc19b
+Isla del béisbol
+=== 6e82f8a420
+Cultura
+=== 1b7926cb1b
+Comida y campo
+=== 4dbf90e9ed
+{t1}Estadísticas por temporada{/t1}
+=== e1d420359b
+{t1}{t2}Video de la mecánica{/t2}Un «lanzamiento típico» de cada tipo en video oficial de MLB (Baseball Savant). También se pueden comparar sus mecánicas de 2021 y 2026.{/t1}
+=== 99fa3fc44f
+{t1}{t2}Animación de la mecánica{/t2}Un brazo modelo se mueve según las posiciones del hombro y la pelota medidas por Baseball Savant. Compara 2021, 2025 y 2026.{/t1}
+=== d7a1b65e9d
+Sitio no oficial de aficionados
+=== f76db75737
+Récord en postemporada
+=== 2fc24c8046
+Leer la biografía completa

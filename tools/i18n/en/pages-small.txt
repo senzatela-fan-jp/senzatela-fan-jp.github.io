@@ -136,3 +136,55 @@ All news →
 Senzatela Fan Site | Antonio Senzatela Unofficial Fan Site
 === f79161f3b7
 A Japanese-language unofficial fan site supporting Brewers pitcher Antonio Senzatela. Profile and this season's stats.
+
+# 2026-12 デザイン調整
+=== 0841d6e7c1
+{t1}Read more in the biography{/t1}
+=== 574f362e1b
+{t1}{t2}Character{/t2}Nicknames, his mother, faith, friendships and words for fans in Japan{/t1}{t3}{t4}Hometown and places{/t4}From Valencia to Milwaukee, the story of each place{/t3}
+=== b1877fe548
+{t1}{t2}His character has its own page{/t2}His mother, faith, friendships, words for fans in Japan, his feelings about the Rockies and more{/t1}
+=== 94e226f2b0
+{t1}2026.3{/t1}{t2}WBC champions{/t2}{t3}He won the World Baseball Classic as a member of Team Venezuela.{/t3}
+=== 73be7c2b5a
+{t1}2026.8{/t1}{t2}Traded to the Brewers{/t2}{t3}After 15 years with the Rockies, he was traded on August 3.{/t3}
+=== 6318f64b75
+{t1}2026.10{/t1}{t2}World Series champion{/t2}{t3}No earned runs in four postseason outings, helping the club to its first title.{/t3}
+=== 609b795284
+{t1}2026.11{/t1}{t2}Re-signed with the Brewers{/t2}{t3}A one-year deal keeps him in Milwaukee for 2027.{/t3}
+=== 98ac2e21ed
+Born in Valencia, Venezuela, he signed with the Rockies at 16. He worked his way through minor-league towns, and in 2026 he reached the top in both the WBC and the World Series.
+=== 8392c5fcb7
+The album follows his path from his hometown to the world title in photos.
+=== a6b6e16c4d
+{t1}See the album{/t1}
+=== dc0fd8941b
+All news
+=== 51d8b61171
+{t1}{t2}Pitching science{/t2}Pitch-by-pitch analysis of arm angle, release point, approach angle, spin efficiency and more. Official MLB video of each pitch type is there too.{/t1}
+=== 5ca998e517
+Culture and history
+=== b68f1b5535
+Food
+=== c33a6b99b6
+Sights
+=== 9588b5afc3
+Town history
+=== 18ba3cc19b
+Baseball island
+=== 6e82f8a420
+Culture
+=== 1b7926cb1b
+Food and farming
+=== 4dbf90e9ed
+{t1}Year-by-year stats{/t1}
+=== e1d420359b
+{t1}{t2}Pitching motion video{/t2}A "typical pitch" of each pitch type in official MLB video (Baseball Savant). You can also compare his 2021 and 2026 deliveries.{/t1}
+=== 99fa3fc44f
+{t1}{t2}Animated pitching motion{/t2}A model arm swings along the shoulder and ball positions measured by Baseball Savant. Compare 2021, 2025 and 2026.{/t1}
+=== d7a1b65e9d
+Unofficial fan site
+=== f76db75737
+Postseason record
+=== 2fc24c8046
+Read the full biography

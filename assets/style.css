@@ -68,8 +68,8 @@ strong { color: var(--ink); }
 }
 .brand-name { font-family: var(--font-head); font-weight: 800; font-size: 1.12rem; letter-spacing: .06em; white-space: nowrap; }
 .brand-tag {
-  font-family: var(--font-num); font-weight: 600; font-size: .75rem; letter-spacing: .18em;
-  color: var(--muted); white-space: nowrap; text-transform: uppercase;
+  font-size: .75rem; letter-spacing: .04em;
+  color: var(--muted); white-space: nowrap;
 }
 .site-header nav { min-width: 0; align-self: stretch; display: flex; }
 .nav {
@@ -93,6 +93,7 @@ strong { color: var(--ink); }
    ============================================================= */
 main.wrap { padding-bottom: 88px; }
 .page-head { padding: 52px 0 4px; }
+.crumb { margin: 0 0 10px; font-size: .86rem; }
 .page-kicker {
   margin: 0 0 14px;
   font-family: var(--font-num); font-weight: 600; font-size: .9rem; letter-spacing: .2em; text-transform: uppercase;
@@ -195,7 +196,7 @@ h3 { color: var(--ink); }
 .hl-card + .hl-card { border-left: 1px solid var(--rule); }
 .hl-date { font-family: var(--font-num); font-weight: 700; font-size: 1.3rem; color: var(--accent); line-height: 1.2; }
 .hl-card strong { font-family: var(--font-head); font-weight: 800; font-size: 1.12rem; line-height: 1.45; color: var(--ink); }
-.hl-card span:last-child { font-size: .84rem; color: var(--muted); line-height: 1.7; }
+.hl-card span:last-child { font-size: .86rem; color: var(--ink-2); line-height: 1.75; }
 
 .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
 .section-head h2.section { flex: 1; }
@@ -235,7 +236,7 @@ h3 { color: var(--ink); }
   display: grid; grid-template-columns: 9em 1fr auto; gap: 16px; align-items: baseline;
   padding: 12px 0; color: var(--ink-2); text-decoration: none;
 }
-.site-nav-cards a::after { content: "→"; color: var(--muted); }
+.site-nav-cards a::after { content: none; }
 .site-nav-cards a:hover strong { text-decoration: underline; }
 .site-nav-cards strong { font-family: var(--font-head); font-weight: 800; color: var(--ink); font-size: 1.02rem; }
 .site-nav-cards span { font-size: .88rem; color: var(--muted); }
@@ -559,11 +560,15 @@ sup.ref a:hover { text-decoration: underline; }
 /* =============================================================
    レスポンシブ
    ============================================================= */
+/* ヘッダーは全幅で2段：1段目にサイト名と言語、2段目にメニュー（項目が多いので1行に収める） */
+.site-header .wrap { flex-direction: column; align-items: stretch; gap: 0; padding-top: 10px; }
+.site-header nav { margin: 6px -11px 0; border-top: 1px solid var(--rule); }
+.nav { flex: 1; justify-content: space-between; }
+.nav a { padding: 10px 11px; }
+:root { --header-h: 96px; }
 @media (max-width: 960px) {
-  .site-header .wrap { flex-direction: column; align-items: stretch; gap: 0; padding-top: 10px; }
-  .site-header nav { margin: 6px -24px 0; padding: 0 12px; border-top: 1px solid var(--rule); }
-  .nav a { padding: 10px 11px; }
-  :root { --header-h: 96px; }
+  .site-header nav { margin: 6px -24px 0; padding: 0 12px; }
+  .nav { justify-content: flex-start; }
 }
 @media (max-width: 760px) {
   .wrap { padding: 0 16px; }
@@ -723,9 +728,9 @@ sup.ref a:hover { text-decoration: underline; }
   .clip:nth-child(even) a { padding-left: 0; }
 }
 .callout { margin: 8px 0 0; }
-.callout a { display: block; padding: 14px 16px; border: 1px solid var(--ink); border-left-width: 4px; color: var(--ink); text-decoration: none; font-size: .9rem; line-height: 1.7; }
-.callout a:hover { background: #efece4; }
-.callout b { display: block; font-family: var(--font-head); font-size: 1.1rem; }
+.callout a { display: block; padding: 12px 0 14px; border-top: 2px solid var(--ink); border-bottom: 1px solid var(--rule); color: var(--ink-2); text-decoration: none; font-size: .9rem; line-height: 1.75; }
+.callout b { display: block; margin-bottom: 2px; font-family: var(--font-head); font-size: 1.08rem; color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.callout a:hover b { text-decoration-thickness: 2px; }
 .chart .leader { stroke: var(--muted); stroke-width: 1; }
 .chart .pt-hit { cursor: pointer; outline: none; }
 .chart .pt-hit.on .dot, .chart .pt-hit.on .mean { stroke: var(--ink); stroke-width: 2.5; }
@@ -829,7 +834,7 @@ sup.ref a:hover { text-decoration: underline; }
   .place h3 span { display: block; margin: 2px 0 0; }
   .quote p { font-size: 1.15rem; }
 }
-.callout-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.callout-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0 28px; }
 @media (max-width: 640px) { .callout-pair { grid-template-columns: 1fr; } }
 
 /* MLB公式ハイライト（videos.html） */
@@ -928,8 +933,6 @@ main:focus { outline: none; }
 .brand { padding: 5px 0; }
 .season-nav a { display: inline-flex; align-items: center; min-height: 26px; }
 .motion-angle { height: 28px; }
-@media (min-width: 961px) { .brand { flex-direction: column; align-items: flex-start; gap: 3px; } .brand-tag { font-size: .75rem; } }
-@media (min-width: 961px) and (max-width: 1080px) { .nav a { padding: 0 7px; } }
 
 /* =============================================================
    言語の切り替え・英語版／スペイン語版
@@ -941,10 +944,6 @@ main:focus { outline: none; }
 .lang-switch a { color: var(--muted); text-decoration: none; }
 .lang-switch a:hover { color: var(--ink); text-decoration: underline; }
 .lang-switch [aria-current] { color: var(--ink); font-weight: 700; }
-@media (min-width: 961px) {
-  .site-title { flex-direction: column; align-items: flex-start; gap: 0; }
-  .lang-switch a, .lang-switch span { min-height: 22px; }
-}
 html:not([lang="ja"]) {
   --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --font-head: "Shippori Mincho B1", Georgia, "Times New Roman", serif;
@@ -1046,3 +1045,44 @@ html:not([lang="ja"]) .nav a { letter-spacing: 0; }
 .gear-list dd span { display: block; font-size: .86rem; color: var(--ink-2); line-height: 1.6; }
 .song-table th, .song-table td { text-align: left; }
 .song-table td:last-child, .song-table th:last-child { text-align: center; }
+
+/* トップ：写真とアルバムへの案内を横に並べる */
+.home-album { display: grid; grid-template-columns: minmax(0, 440px) minmax(0, 1fr); gap: 36px; align-items: end; }
+.home-album .home-photo { margin: 0; }
+.home-album-text { padding-bottom: 46px; max-width: 26em; }
+.home-album-text p { margin: 0 0 12px; line-height: 1.9; }
+.home-album-link { font-weight: 700; }
+@media (max-width: 760px) {
+  .home-album { grid-template-columns: 1fr; gap: 16px; }
+  .home-album-text { padding-bottom: 0; }
+}
+/* トップの写真：大きめに。スマホでは写真説明を名前の下に全幅で置く */
+.player-hero-inner { grid-template-columns: minmax(0, 1fr) 290px; }
+@media (max-width: 760px) {
+  .player-hero-inner { grid-template-columns: minmax(0, 1fr) 124px; row-gap: 10px; }
+  .player-photo { display: contents; }
+  .player-photo img { grid-column: 2; grid-row: 1; align-self: start; }
+  .player-photo figcaption { grid-column: 1 / -1; grid-row: 2; padding-top: 0; }
+  .player-photo .credit { display: inline; margin-left: .6em; }
+}
+/* 本文中の縦長写真は大きくしすぎない */
+.prose-photo.photo-portrait { max-width: 340px; }
+/* 道具：種類・名前・説明を1行ずつの表のように並べる */
+.gear-list { display: block; margin: 0 0 14px; }
+.gear-list div { display: grid; grid-template-columns: 6em minmax(0, 1fr); gap: 0 18px; align-items: baseline; padding: 12px 0; }
+.gear-list dt { letter-spacing: .04em; font-size: .82rem; }
+.gear-list dd { margin: 0; }
+.gear-list dd b { display: inline; margin-right: 10px; }
+.gear-list dd span { display: inline; }
+@media (max-width: 560px) {
+  .gear-list div { grid-template-columns: 1fr; }
+  .gear-list dd b, .gear-list dd span { display: block; }
+}
+@media (min-width: 961px) { html:not([lang="ja"]) .nav a { padding: 10px 7px; font-size: .84rem; } }
+@media (min-width: 961px) { .nav { flex-wrap: wrap; overflow: visible; } }
+html[lang="es"] .nav { justify-content: flex-start; }
+/* 広い画面では、本文の右の余白に縦長写真を置く */
+@media (min-width: 1000px) {
+  .prose-photo.photo-portrait { float: right; width: 260px; margin: 4px 0 20px 24px; }
+  h2.section { clear: both; }
+}
