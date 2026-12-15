@@ -635,3 +635,95 @@ Vallenato is a popular folk music from Colombia’s Caribbean region. Its three 
 {t1}[12]{/t1}{t2}{t3}English Wikipedia, "Jorge Celedón"{/t3}{t4}en.wikipedia.org/wiki/Jorge_Celed%C3%B3n{/t4}{/t2}
 === 0e7c85bca0
 Antonio Senzatela’s walk-up songs year by year (Pegaito Suavecito, Esta Vida), with the stories behind them and the official videos (unofficial fan site).
+
+# 2026-12 登場曲2018年・道具2024/2026年の追加
+=== a465369b0c
+No report names his glove or cleat brands (special uniforms from these years are listed under “Gear by occasion” below)
+=== a08fc76c6d
+{t1}August 2024{/t1}The Spokane uniform from his rehab outings
+=== 7552a26370
+Uniform
+=== 176102d71c
+{t1}Spokane Indians “Cafecitos”{/t1}{t2}No. 49. Worn in a game, then signed and put up in a charity auction{/t2}
+=== e0c276393c
+On his way back from Tommy John surgery, he made rehab appearances in August 2024 for the minor league Spokane Indians (High-A). According to MLB’s game logs, he pitched on August 18 against Vancouver (2⅓ innings) and on August 23 against Hillsboro (3 innings).[^4]
+=== d6ba3732dc
+The official MiLB auction listed the special “Cafecitos” (Spanish for “little coffees”) jersey he wore there, No. 49 and signed.[^5]
+=== d5da277ad1
+{t1}July 4, 2026{/t1}The Stars and Stripes uniform for America’s 250th
+=== 7683b01710
+{t1}Stars and Stripes jersey{/t1}{t2}A special design for July 4, marking 250 years of the United States{/t2}
+=== 4900a225b6
+On July 4, 2026, the Rockies played the Giants in Stars and Stripes uniforms marking 250 years of the United States. Senzatela pitched one inning in relief in that game.[^6]
+=== 4a0b534173
+The jersey he wore that day was put up in the official Rockies auction.[^6]
+=== 3d742cdc3e
+This comes from Baseball Gear Magazine. The magazine says it identified the gear from a single Instagram photo dated April 8, and lists only what is visible in it.[^7]
+=== 373cc296db
+According to the magazine, Nike describes the cleat’s mesh windows on the upper as borrowed from the Huarache basketball shoe, with React foam in the midsole.[^7]
+=== 0146b2cc11
+For more on his feelings for his mother, see the {t1}Personality{/t1} page.
+=== 8b1cb3c2a6
+{t1}※4{/t1}{t2}{t3}MLB.com player page (2024 game log){/t3}{t4}mlb.com/player/antonio-senzatela-622608{/t4}{/t2}
+=== 2dc3398323
+{t1}※5{/t1}{t2}{t3}Official MiLB auction, “#49 Antonio Senzatela (Rockies) Game Used &amp; Autographed Spokane Indians Cafecitos Jersey”{/t3}{t4}milbauctions.com/49-antonio-senzatela-rockies-size-2xl-game-used--autographed/isynmv1/aucd/5323220{/t4}{/t2}
+=== 47dcbeb475
+{t1}※6{/t1}{t2}{t3}Official Rockies auction, “Antonio Senzatela Game Used Stars and Stripes Jersey Worn for America 250 7/4/2026”{/t3}{t4}rockies.auctions.mlb.com/antonio-senzatela-game-used-stars-and-stripes-jersey/isynmv1/aucd/6336527{/t4}{/t2}
+=== d9c1370f90
+We list only walk-up songs reported by local media or walk-up song databases. For years with no article or list naming his song, we do not fill the gap with guesses; we mark it “no article or list” and note what was happening that year. The original videos are from the artists’ official channels and load only when you press “Play here.”
+=== 3e73e62c4f
+No article or list names his song (he made 25 starts this year)
+=== 6b6d0a849e
+No article or list names his song (a 60-game season without fans because of COVID-19)
+=== 99712abefc
+No article or list names his song (he tore the ACL in his knee in August)
+=== 3fd7007bb3
+No article or list names his song (after returning in May, an elbow injury led to Tommy John surgery)
+=== 7608bdb92c
+No article or list names his song (he pitched in only 3 major league games, in September)
+=== 682f167428
+In his rookie year of 2017 it was “Pegaito Suavecito”; from his second year, 2018, it was “Esta Vida.” Every year on record since then (2018, 2021 and 2026) it was “Esta Vida,” and in 2026 he kept the same song with both the Rockies and the Brewers.
+=== acd73a2e59
+Original: the video “{t1}Elvis Crespo, Fito Blanko | Pegaito Suavecito (Video Oficial){/t1}” on the artist’s official channel[^11]
+=== d58745b3a3
+Tropical urban, merengue[^8][^9]
+=== 941395fc53
+No. 1 on Billboard’s Latin chart in November 2012[^8]
+=== fa54c9f692
+The song was originally by Fito Blanko, a Panamanian-Canadian singer. According to English Wikipedia, it held No. 1 on South Florida radio for almost a month in the summer of 2012, and the re-release featuring Elvis Crespo became Blanko’s first No. 1 on Billboard’s Latin chart in November 2012.[^8]
+=== 5508284df7
+Elvis Crespo is a merengue singer, born in New York to Puerto Rican parents. His 1998 song “Suavemente” was a huge hit, and in 2000 he won the Grammy for Best Merengue Performance. Merengue is a music and dance born in the Dominican Republic.[^9][^10]
+=== 6a7159a710
+Original: the video “{t1}Esta Vida - Jorge Celedón l Video Oficial{/t1}” on the artist’s official channel[^14]
+=== 109f85c0cc
+2018, 2021, 2026 (Rockies and Brewers)
+=== dac0ace5a9
+Vallenato (Colombian music)[^12]
+=== 9d0ab15c7f
+“This life”[^3]
+=== e1aa62d985
+By his second major league season, 2018, he had already switched to this song. A 2018 list of Rockies walk-up songs, compiled by Arapahoe Libraries in Colorado from MLB.com’s walk-up page, includes “Antonio Senzatela: Esta Vida.”[^2]
+=== e342a7cff8
+He was still using it in 2021. Purple Row called it “so fun and upbeat. ‘Esta Vida’ means ‘this life’ in English, and it makes you want to count your blessings.”[^3]
+=== 2351e9759d
+In 2026 it appeared on local radio station KBCO’s list of Rockies walk-up songs, and after his August move to the Brewers, walk-up song databases still list the same song. In every year on record (2018, 2021 and 2026), this was his song.[^5][^6][^7]
+=== 7f770ac74f
+Jorge Celedón is a Colombian vallenato singer. He teamed up with accordionist Jimmy Zambrano in 1998, and in 2007 their album “Son... Para El Mundo” won a Latin Grammy (Cumbia/Vallenato).[^13]
+=== 37368e22b8
+Vallenato is a folk music born in Colombia’s Caribbean region. Its three traditional instruments are the accordion, the caja (a small drum) and the guacharaca (a scraped percussion instrument).[^12]
+=== 6afcd3e436
+{t1}※2{/t1}{t2}{t3}Arapahoe Libraries (Colorado), staff-created list “2018 Colorado Rockies Walk-Up Songs” (based on MLB.com’s walk-up page){/t3}{t4}arapahoelibraries.bibliocommons.com/list/share/667967369/1278095534{/t4}{/t2}
+=== 01c97fd84c
+{t1}※7{/t1}{t2}{t3}WalkUpDB, “Milwaukee Brewers” (checked December 2026){/t3}{t4}walkupdb.com/teams/18{/t4}{/t2}
+=== 3e237dd9de
+{t1}※8{/t1}{t2}{t3}English Wikipedia, “Fito Blanko”{/t3}{t4}en.wikipedia.org/wiki/Fito_Blanko{/t4}{/t2}
+=== 6577e0c0c6
+{t1}※9{/t1}{t2}{t3}English Wikipedia, “Elvis Crespo”{/t3}{t4}en.wikipedia.org/wiki/Elvis_Crespo{/t4}{/t2}
+=== f3bd4fd742
+{t1}※10{/t1}{t2}{t3}English Wikipedia, “Merengue music”{/t3}{t4}en.wikipedia.org/wiki/Merengue_music{/t4}{/t2}
+=== e2f72b590f
+{t1}※12{/t1}{t2}{t3}English Wikipedia, “Vallenato”{/t3}{t4}en.wikipedia.org/wiki/Vallenato{/t4}{/t2}
+=== a277f4d3ce
+{t1}※13{/t1}{t2}{t3}English Wikipedia, “Jorge Celedón”{/t3}{t4}en.wikipedia.org/wiki/Jorge_Celed%C3%B3n{/t4}{/t2}
+=== d5de5e5797
+Antonio Senzatela’s walk-up songs over the years (Pegaito Suavecito in 2017, Esta Vida from 2018), with the story behind each song and the official original videos (unofficial fan site).

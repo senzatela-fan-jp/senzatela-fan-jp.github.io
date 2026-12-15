@@ -167,6 +167,7 @@ def album():
 REFS_MUSIC = {
     'pr2017': ('https://www.purplerow.com/2017/4/27/15429166/colorado-rockies-walk-up-music-rankings-ox-tracks', 'Purple Row（2017年4月27日）'),
     'pr2021': ('https://www.purplerow.com/2021/4/12/22377745/colorado-rockies-walk-up-songs-music-blackmon-gray-tapia-cron-story-mcmahon-nunez-senzatela', 'Purple Row（2021年4月12日）'),
+    'lib2018': ('https://arapahoelibraries.bibliocommons.com/list/share/667967369/1278095534', 'アラパホ図書館（コロラド州）の職員作成リスト「2018 Colorado Rockies Walk-Up Songs」（MLB.comの登場曲ページをもとに作成）'),
     'pr2025': ('https://www.purplerow.com/2025/6/13/24445657/the-2025-colorado-rockies-walk-up-songs-kris-bryant-ezequiel-tovar-ryan-mcmahon', 'Purple Row（2025年6月13日）'),
     'kbco2026': ('https://kbco.iheart.com/content/2026-04-03-here-are-the-rockies-walk-up-songs-for-2026-jordans-is-pink-pony-club/', 'KBCO（2026年4月3日、WalkUpDBのデータを引用）'),
     'walkuppro': ('https://walkuppro.com/teams/brewers/', 'WalkUpPro「Milwaukee Brewers」（2026年12月に確認）'),
@@ -182,13 +183,13 @@ REFS_MUSIC = {
 # 年ごとの表：(年, 球団, 曲ID または None, 出典キー, 補足)
 YEARS = [
     ('2017年', 'ロッキーズ', 'pegaito', ('pr2017',), ''),
-    ('2018年', 'ロッキーズ', None, (), ''),
-    ('2019年', 'ロッキーズ', None, (), ''),
-    ('2020年', 'ロッキーズ', None, (), ''),
+    ('2018年', 'ロッキーズ', 'estavida', ('lib2018',), ''),
+    ('2019年', 'ロッキーズ', None, (), '曲名を伝える記事・名簿なし（この年は25試合に先発）'),
+    ('2020年', 'ロッキーズ', None, (), '曲名を伝える記事・名簿なし（新型コロナの影響で無観客・60試合の短縮シーズン）'),
     ('2021年', 'ロッキーズ', 'estavida', ('pr2021',), ''),
-    ('2022年', 'ロッキーズ', None, (), ''),
-    ('2023年', 'ロッキーズ', None, (), ''),
-    ('2024年', 'ロッキーズ', None, (), ''),
+    ('2022年', 'ロッキーズ', None, (), '曲名を伝える記事・名簿なし（8月に膝の前十字靱帯を断裂）'),
+    ('2023年', 'ロッキーズ', None, (), '曲名を伝える記事・名簿なし（5月に復帰後、肘のけがでトミー・ジョン手術）'),
+    ('2024年', 'ロッキーズ', None, (), '曲名を伝える記事・名簿なし（メジャーでの登板は9月の3試合）'),
     ('2025年', 'ロッキーズ', None, ('pr2025',), 'Purple Rowの一覧では「曲が分からない選手」として名前が挙がっています'),
     ('2026年', 'ロッキーズ', 'estavida', ('kbco2026',), ''),
     ('2026年', 'ブルワーズ', 'estavida', ('walkuppro', 'walkupdb'), ''),
@@ -204,11 +205,12 @@ SONGS = [
       ('エルビス・クレスポはメレンゲの歌手で、ニューヨークでプエルトリコ人の両親のもとに生まれました。1998年の「Suavemente」が大ヒットし、2000年にはグラミー賞の最優秀メレンゲ・パフォーマンス賞を受けています。メレンゲは、ドミニカ共和国で生まれた音楽とダンスです。', ('wp_crespo', 'wp_merengue'))],
      '7ddBc_Jxbw0', 'Elvis Crespo, Fito Blanko | Pegaito Suavecito (Video Oficial)', 'yt_pegaito'),
     ('estavida', 'Esta Vida', 'エスタ・ビダ', 'ホルヘ・セレドン、ジミー・サンブラーノ',
-     [('使った年', '2021年、2026年（ロッキーズ・ブルワーズ）', ()),
+     [('使った年', '2018年、2021年、2026年（ロッキーズ・ブルワーズ）', ()),
       ('ジャンル', 'バジェナート（コロンビアの音楽）', ('wp_vallenato',)),
       ('曲名の意味', '「この人生」', ('pr2021',))],
-     [('2021年に使っていた曲です。Purple Rowは「とても楽しく明るい曲。『Esta Vida』は英語で『この人生』という意味で、自分たちの幸運をかみしめたくなる」と紹介しています。', ('pr2021',)),
-      ('2026年も、ロッキーズの登場曲として地元ラジオ局KBCOの一覧に載り、8月にブルワーズへ移ってからも、登場曲のデータベースに同じ曲が載っています。確認できた範囲では、2021年と2026年に使っていた曲です。', ('kbco2026', 'walkuppro', 'walkupdb')),
+     [('メジャー2年目の2018年には、もうこの曲に替えていました。コロラド州のアラパホ図書館が、MLB.comの登場曲ページをもとに作った2018年のロッキーズの登場曲リストに「Antonio Senzatela: Esta Vida」と載っています。', ('lib2018',)),
+      ('2021年もこの曲でした。Purple Rowは「とても楽しく明るい曲。『Esta Vida』は英語で『この人生』という意味で、自分たちの幸運をかみしめたくなる」と紹介しています。', ('pr2021',)),
+      ('2026年も、ロッキーズの登場曲として地元ラジオ局KBCOの一覧に載り、8月にブルワーズへ移ってからも、登場曲のデータベースに同じ曲が載っています。記録が残っている2018年、2021年、2026年は、いずれもこの曲です。', ('kbco2026', 'walkuppro', 'walkupdb')),
       ('ホルヘ・セレドンはコロンビアのバジェナート歌手です。1998年にアコーディオン奏者ジミー・サンブラーノと組み、2007年には二人のアルバム「Son... Para El Mundo」でラテン・グラミー賞（クンビア／バジェナート部門）を受けました。', ('wp_celedon',)),
       ('バジェナートは、コロンビアのカリブ海地方で生まれた民衆音楽です。伝統的な楽器は、アコーディオン、カハ（小さな太鼓）、グアチャラカ（こすって鳴らす打楽器）の3つです。', ('wp_vallenato',))],
      'BudVsICXxF8', 'Esta Vida - Jorge Celedón l Video Oficial', 'yt_estavida'),
@@ -224,7 +226,7 @@ def music():
             t, a = names[sid]
             rows.append(f'<tr><td>{year}</td><td>{team}</td><td class="left"><a href="#{sid}" lang="es">{t}</a></td><td class="left">{a}</td><td>{r(*refs)}</td></tr>')
         else:
-            msg = note or '確認できる資料が見つかっていません'
+            msg = note
             rows.append(f'<tr class="song-none"><td>{year}</td><td>{team}</td><td class="left" colspan="2">{msg}</td><td>{r(*refs) if refs else "—"}</td></tr>')
     songs = []
     for sid, title, kana, artist, facts, paras, vid, vtitle, vref in SONGS:
@@ -249,7 +251,7 @@ def music():
 <p class="page-lead">マウンドに向かうとき、球場に流れる曲。センザテーラ投手が選んできたのは、メレンゲの歌手が加わったヒット曲と、コロンビアのバジェナート。どちらもスペイン語の明るいラテン音楽です。報道や登場曲のデータベースで確認できた曲と、その原曲、曲の背景を紹介します。</p>
 </header>
 
-<p class="note">登場曲は、地元メディアや登場曲のデータベースが伝えたものだけを載せています。資料が見つからない年は、推測で埋めずに「見つかっていません」と書いています。原曲の動画はアーティストの公式チャンネルのもので、「ここで再生」を押したときだけ読み込みます。</p>
+<p class="note">登場曲は、地元メディアや登場曲のデータベースが伝えたものだけを載せています。曲名を伝える記事や名簿が残っていない年は、推測で埋めずに「記事・名簿なし」とし、その年の状況を添えています。原曲の動画はアーティストの公式チャンネルのもので、「ここで再生」を押したときだけ読み込みます。</p>
 
 <h2 class="section" id="list">年ごとの登場曲</h2>
 <div class="table-scroll">
@@ -258,12 +260,12 @@ def music():
 <tbody>{''.join(rows)}</tbody>
 </table>
 </div>
-<p class="note">確認できた範囲では、2017年は「Pegaito Suavecito」、2021年と2026年は「Esta Vida」です。2026年はロッキーズでもブルワーズでも同じ曲でした。</p>
+<p class="note">メジャー1年目の2017年は「Pegaito Suavecito」、2年目の2018年からは「Esta Vida」。記録のある2018年・2021年・2026年はすべて「Esta Vida」で、2026年はロッキーズでもブルワーズでも同じ曲でした。</p>
 
 <h2 class="section" id="songs">曲の紹介と原曲</h2>
 {chr(10).join(songs)}
 '''
-    h, ver = head('music.html', '歴代の登場曲｜センザテーラ応援サイト（非公式）', 'アントニオ・センザテーラ投手の歴代の登場曲（Pegaito Suavecito、Esta Vida）を年ごとに整理し、曲の背景と原曲の公式動画を紹介（非公式ファンサイト）。', 'music')
+    h, ver = head('music.html', '歴代の登場曲｜センザテーラ応援サイト（非公式）', 'アントニオ・センザテーラ投手の歴代の登場曲（2017年のPegaito Suavecito、2018年からのEsta Vida）を年ごとに整理し、曲の背景と原曲の公式動画を紹介（非公式ファンサイト）。', 'music')
     open(ROOT + 'music.html', 'w', encoding='utf-8').write(h + body + foot(ver, r))
 
 
@@ -272,6 +274,9 @@ REFS_GEAR = {
     'wpw2017': ('https://www.whatproswear.com/baseball/news/antonio-senzatela-not-what-he-wears-but-why/', 'What Pros Wear（2017年5月20日）'),
     'pw2017': ('https://www.mlb.com/news/breakdown-of-rockies-players-weekend-nicknames-c250358110', 'MLB.com（2017年8月24日）'),
     'pw2018': ('https://www.mlb.com/news/2018-mlb-players-weekend-nicknames-c289419008', 'MLB.com（2018年8月8日）'),
+    'au2024': ('https://www.milbauctions.com/49-antonio-senzatela-rockies-size-2xl-game-used--autographed/isynmv1/aucd/5323220', 'MiLB公式オークション「#49 Antonio Senzatela (Rockies) Game Used & Autographed Spokane Indians Cafecitos Jersey」'),
+    'au2026': ('https://rockies.auctions.mlb.com/antonio-senzatela-game-used-stars-and-stripes-jersey/isynmv1/aucd/6336527', 'ロッキーズ公式オークション「Antonio Senzatela Game Used Stars and Stripes Jersey Worn for America 250 7/4/2026」'),
+    'gl2024': ('https://www.mlb.com/player/antonio-senzatela-622608', 'MLB.com 選手ページ（2024年の試合記録）'),
     'bgm2026': ('https://www.baseballgearmagazine.com/players/antonio-senzatela/', 'Baseball Gear Magazine（2026年7月3日）'),
 }
 # (アンカー, 年, 場面, [(種類, 道具, 説明)], [(本文, 出典キー)])
@@ -292,6 +297,16 @@ GEAR = [
      [('プレイヤーズ・ウィークエンドは、選手が名前の代わりに好きなニックネームを背中に入れて戦う週末です。MLB.comによると、2017年の背中は「SENZ」。記念のパッチには「Dios y Mi Familia（神と家族）」と入れました。', ('pw2017',)),
       ('同じ記事で彼は、野球選手ではなかった両親が自分の野球好きを応援してくれたこと、大工だった祖父が毎日のように球場の裏へ連れて行って投げてくれ、「いつも自信を持て」と言ってくれたことを話しています。', ('pw2017',)),
       ('2018年のプレイヤーズ・ウィークエンドでは、背中のニックネームは「SENZE」でした。', ('pw2018',))]),
+    ('y2024', '2024年8月', 'リハビリ登板で着たスポケーンのユニフォーム', [
+        ('ユニフォーム', 'スポケーン・インディアンス「Cafecitos（カフェシートス）」', '背番号49。試合で着用し、サイン入りでチャリティー・オークションに出されました'),
+     ],
+     [('トミー・ジョン手術からの復帰に向けて、2024年8月にはマイナーのスポケーン・インディアンス（ハイA）でリハビリ登板をしました。MLBの試合記録では、8月18日のバンクーバー戦（2回1/3）と8月23日のヒルズボロ戦（3回）に投げています。', ('gl2024',)),
+      ('MiLB公式オークションには、このとき着た「Cafecitos（スペイン語で『小さなコーヒー』）」の特別ユニフォームが、背番号49・サイン入りで出品されていました。', ('au2024',))]),
+    ('july4', '2026年7月4日', 'アメリカ建国250年の星条旗ユニフォーム', [
+        ('ユニフォーム', 'Stars and Stripes（星条旗）ジャージー', 'アメリカ建国250年を記念した7月4日の特別仕様'),
+     ],
+     [('2026年7月4日、ロッキーズはジャイアンツ戦で、アメリカ建国250年を記念した星条旗デザインのユニフォームを着ました。センザテーラ投手はこの試合にリリーフで1回を投げています。', ('au2026',)),
+      ('このとき着た本人のユニフォームは、ロッキーズ公式オークションに出品されました。', ('au2026',))]),
     ('y2026', '2026年', '4月8日の時点', [
         ('グラブ', '44 Pro（フォーティーフォー・プロ）', ''),
         ('スパイク', 'ナイキ アルファ・ハラチ・エリート 4 Low', ''),
@@ -326,7 +341,7 @@ def gear():
 <thead><tr><th>時期</th><th class="left">グラブ</th><th class="left">スパイク</th><th>出典</th></tr></thead>
 <tbody>
 <tr><td>2017年5月</td><td class="left">ウィルソン A2K D33</td><td class="left">ナイキ アルファ・ハラチ 2KFilth Mid</td><td>{r('wpw2017')}</td></tr>
-<tr class="song-none"><td>2018〜2025年</td><td class="left" colspan="2">確認できる資料が見つかっていません</td><td>—</td></tr>
+<tr class="song-none"><td>2018〜2025年</td><td class="left" colspan="2">グラブ・スパイクの銘柄を伝える記事なし（この間の特別ユニフォームは下の「場面ごとの道具」に）</td><td>—</td></tr>
 <tr><td>2026年4月</td><td class="left">44 Pro</td><td class="left">ナイキ アルファ・ハラチ・エリート 4 Low</td><td>{r('bgm2026')}</td></tr>
 </tbody>
 </table>
@@ -337,7 +352,7 @@ def gear():
 <div class="gear">
 {chr(10).join(blocks)}
 </div>
-<p class="note">ほかの年の道具は、確認できる資料が見つかりしだい追加します。母への思いについては<a href="personality.html#mother">人柄</a>のページもご覧ください。</p>
+<p class="note">母への思いについては<a href="personality.html#mother">人柄</a>のページもご覧ください。</p>
 '''
     h, ver = head('gear.html', '使ってきた道具｜センザテーラ応援サイト（非公式）', 'アントニオ・センザテーラ投手が試合で使ってきたグラブやスパイク、プレイヤーズ・ウィークエンドのユニフォームを紹介（非公式ファンサイト）。', 'gear')
     open(ROOT + 'gear.html', 'w', encoding='utf-8').write(h + body + foot(ver, r))
