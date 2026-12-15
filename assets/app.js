@@ -182,20 +182,26 @@
       document.body.insertBefore(skip, header);
     }
 
-    // スマホ：メニューが横に続くことを端のぼかしで示し、今いるページを見える位置へ
-    var navEl = header.querySelector(".nav"), navBox = header.querySelector("nav");
-    function edges() {
-      var max = navEl.scrollWidth - navEl.clientWidth;
-      navBox.classList.toggle("more-left", navEl.scrollLeft > 4);
-      navBox.classList.toggle("more-right", navEl.scrollLeft < max - 4);
+    // 狭い画面：メニューは「メニュー」ボタンで開閉する（どのページでも同じ見た目にするため、横スクロールはしない）
+    var navBox = header.querySelector("nav"), titleBox = header.querySelector(".site-title");
+    if (navBox && titleBox && !header.querySelector(".nav-toggle")) {
+      navBox.id = navBox.id || "site-nav";
+      var tg = document.createElement("button");
+      tg.type = "button"; tg.className = "nav-toggle";
+      tg.setAttribute("aria-controls", navBox.id); tg.setAttribute("aria-expanded", "false");
+      tg.textContent = T("メニュー");
+      titleBox.appendChild(tg);
+      var setOpen = function (open) {
+        header.classList.toggle("nav-open", open);
+        tg.setAttribute("aria-expanded", open ? "true" : "false");
+        tg.textContent = open ? T("閉じる") : T("メニュー");
+      };
+      tg.addEventListener("click", function () { setOpen(!header.classList.contains("nav-open")); });
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && header.classList.contains("nav-open")) { setOpen(false); tg.focus(); }
+      });
+      document.documentElement.classList.add("js-nav");
     }
-    var cur = navEl.querySelector('[aria-current="page"]');
-    if (cur && navEl.scrollWidth > navEl.clientWidth) {
-      navEl.scrollLeft = Math.max(0, cur.parentNode.offsetLeft - (navEl.clientWidth - cur.offsetWidth) / 2);
-    }
-    navEl.addEventListener("scroll", edges, { passive: true });
-    window.addEventListener("resize", edges);
-    edges();
   }
 
   // ---------- トップ ----------

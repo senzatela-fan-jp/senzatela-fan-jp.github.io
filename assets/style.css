@@ -251,7 +251,7 @@ h3 { color: var(--ink); }
 .photo .credit { display: block; font-size: .7rem; overflow-wrap: anywhere; }
 .photo-wide img, .photo-land img { height: clamp(220px, 32vw, 380px); object-fit: cover; }
 .photo-portrait img { height: auto; }
-.era > .photo-portrait, .home-photo, .prose-photo { max-width: 440px; }
+.era > .photo-portrait, .prose-photo { max-width: 440px; }
 .photo-pair { display: grid; grid-template-columns: minmax(0, 280px) minmax(0, 1fr); gap: 18px; align-items: start; margin: 4px 0 8px; }
 .photo-pair .photo-portrait img,
 .photo-pair .photo-land img { height: 400px; object-fit: cover; object-position: center top; }
@@ -1046,16 +1046,6 @@ html:not([lang="ja"]) .nav a { letter-spacing: 0; }
 .song-table th, .song-table td { text-align: left; }
 .song-table td:last-child, .song-table th:last-child { text-align: center; }
 
-/* トップ：写真とアルバムへの案内を横に並べる */
-.home-album { display: grid; grid-template-columns: minmax(0, 440px) minmax(0, 1fr); gap: 36px; align-items: end; }
-.home-album .home-photo { margin: 0; }
-.home-album-text { padding-bottom: 46px; max-width: 26em; }
-.home-album-text p { margin: 0 0 12px; line-height: 1.9; }
-.home-album-link { font-weight: 700; }
-@media (max-width: 760px) {
-  .home-album { grid-template-columns: 1fr; gap: 16px; }
-  .home-album-text { padding-bottom: 0; }
-}
 /* トップの写真：大きめに。スマホでは写真説明を名前の下に全幅で置く */
 .player-hero-inner { grid-template-columns: minmax(0, 1fr) 290px; }
 @media (max-width: 760px) {
@@ -1086,3 +1076,67 @@ html[lang="es"] .nav { justify-content: flex-start; }
   .prose-photo.photo-portrait { float: right; width: 260px; margin: 4px 0 20px 24px; }
   h2.section { clear: both; }
 }
+
+/* =============================================================
+   メニュー：横スクロールはやめ、どのページでも同じ並び
+   ・広い画面：1行（入りきらない言語は折り返す）
+   ・タブレット：折り返して全項目を表示
+   ・スマホ：「メニュー」ボタンで全項目を開く
+   ============================================================= */
+.site-header nav::before, .site-header nav::after { display: none; }
+.nav { flex-wrap: wrap; overflow: visible; }
+.nav-toggle { display: none; }
+@media (max-width: 960px) {
+  .nav { justify-content: flex-start; }
+  .nav a { padding: 9px 10px; }
+}
+@media (max-width: 760px) {
+  .site-header .wrap { position: relative; }
+  .js-nav .nav-toggle {
+    display: inline-flex; align-items: center; position: absolute; right: 16px; top: 10px;
+    min-height: 36px; padding: 0 14px;
+    font: inherit; font-size: .86rem; font-weight: 700; color: var(--ink);
+    background: transparent; border: 1px solid var(--ink); cursor: pointer;
+  }
+  .js-nav .nav-toggle:hover { background: var(--paper-2); }
+  .js-nav .site-header nav { display: none; }
+  .js-nav .site-header.nav-open nav { display: block; padding-bottom: 10px; }
+  .js-nav .site-header .wrap { padding-bottom: 10px; }
+  .js-nav .site-header.nav-open .wrap { padding-bottom: 0; }
+  .nav { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .nav li { display: block; border-bottom: 1px solid var(--rule); }
+  .nav a { padding: 12px 6px; margin: 0; border-bottom: 0; border-left: 3px solid transparent; }
+  .nav a[aria-current="page"] { border-left-color: var(--ink); border-bottom: 0; background: var(--paper-2); }
+  :root { --header-h: 72px; }
+}
+@media (max-width: 760px) { html:not([lang="ja"]) .nav { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 761px) and (max-width: 960px) { :root { --header-h: 140px; } }
+
+/* アルバム：写真のない出来事は年表の1行として */
+.album-line { grid-template-columns: 9em minmax(0, 1fr); gap: 20px; padding: 18px 0; background: none; }
+.album-line .album-when { margin-top: 4px; }
+.album-line h3 { margin: 0 0 4px; font-family: var(--font-head); font-size: 1.12rem; line-height: 1.5; color: var(--ink); }
+.album-line p { margin: 0 0 6px; max-width: var(--measure); line-height: 1.85; }
+@media (max-width: 760px) { .album-line { grid-template-columns: 1fr; gap: 2px; padding: 16px 0; } }
+
+/* 登場曲：年表の空欄の年は薄く */
+.song-table tr.song-none td { color: var(--muted); font-size: .86rem; }
+.song-table td a[lang] { font-weight: 700; }
+/* 登場曲：曲ごとの紹介 */
+.song { margin: 0 0 44px; padding-top: 14px; border-top: 2px solid var(--ink); }
+.song > h3 { margin: 0; font-family: var(--font-head); font-size: clamp(1.4rem, 2.6vw, 1.8rem); line-height: 1.3; color: var(--ink); }
+.song .song-kana { margin: 4px 0 18px; }
+.song-cols { display: grid; grid-template-columns: minmax(0, 400px) minmax(0, 1fr); gap: 32px; align-items: start; }
+.song-media .links { margin-top: 10px; }
+.song-media .note { margin: 8px 0 0; }
+.song-facts { margin: 14px 0 0; border-top: 1px solid var(--ink); }
+.song-facts div { display: grid; grid-template-columns: 6.5em minmax(0, 1fr); gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--rule); font-size: .88rem; }
+.song-facts dt { font-weight: 700; color: var(--ink); }
+.song-facts dd { margin: 0; }
+.song-body p { margin: 0 0 14px; max-width: var(--measure); line-height: 1.95; }
+@media (max-width: 760px) { .song-cols { grid-template-columns: 1fr; gap: 18px; } }
+
+/* 道具 */
+h3.gear-when { margin: 0 0 12px; font-family: var(--font-body); font-weight: 400; }
+.gear-year .prose p { margin: 0 0 10px; }
+.song-media .links { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; }
