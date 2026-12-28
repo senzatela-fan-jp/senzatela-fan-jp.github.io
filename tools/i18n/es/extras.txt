@@ -1425,3 +1425,149 @@ En la foto en la que lanza ante los Filis en Filadelfia el 18 de mayo de 2019, l
 {t1}※7{/t1}{t2}{t3}Wikimedia Commons, «Antonio Senzatela Colorado Rockies (33945081480).jpg» (tomada el 27 de abril de 2017; Jeff Warrington; CC BY 2.0){/t3}{t4}commons.wikimedia.org/wiki/File:Antonio_Senzatela_Colorado_Rockies_(33945081480).jpg{/t4}{/t2}
 === a47c76318b
 {t1}※8{/t1}{t2}{t3}Wikimedia Commons, «Antonio Senzatela (47114817704).jpg» (tomada el 18 de mayo de 2019; Ian D'Andrea; CC BY-SA 2.0){/t3}{t4}commons.wikimedia.org/wiki/File:Antonio_Senzatela_(47114817704).jpg{/t4}{/t2}
+
+# 年度別の推移・先発と救援・球種（案A、2026-12）
+=== dd794ecf61
+Evolución año por año
+
+=== be371a6be6
+Ver estadísticas por año
+
+=== 4d3c0d0f26
+{t1}Los gráficos de ponches y boletos por nueve entradas, y la comparación entre abridor y relevista, están en «Estadísticas por año»{/t1}
+
+=== 4dfedc53cf
+{t1}Esta temporada{/t1}{t2}Tablas por equipo, postemporada y totales en las mayores{/t2}
+
+=== f3730980e7
+{t1}Perfil{/t1}{t2}Fecha de nacimiento, lugar de origen, contrato, premios y más{/t2}
+
+=== 7da424f652
+Guía del sitio
+
+=== efea080dab
+Estadísticas año por año en las mayores y las menores. Los gráficos muestran la tendencia y las tablas, los detalles. En el teléfono, las tablas se desplazan de lado (las columnas de año y equipo quedan fijas).
+
+=== 76ea1f68f8
+{t1}Evolución{/t1}{t2}Abridor y relevista{/t2}{t3}Velocidad y lanzamientos{/t3}{t4}Tabla por año{/t4}{t5}Páginas por temporada{/t5}{t6}Menores e internacional{/t6}
+
+=== 54037fedcd
+Efectividad, ponches y boletos a lo largo de los años
+
+=== c29df855a1
+Las tres medidas usan unidades distintas, así que cada una tiene su propio gráfico en lugar de compartir una escala.
+
+=== 52bbc846f1
+Abridor y relevista
+
+=== 8a0c91961f
+Velocidad y lanzamientos
+
+=== ad602bf57b
+Uso de cada lanzamiento y velocidad promedio de la recta de cuatro costuras en los años con datos de Statcast. La clasificación de lanzamientos es de Baseball Savant.
+
+=== 860345dc57
+Estadísticas por año en las mayores
+
+=== 38e7b08fcd
+En esta página
+
+=== 6703aac466
+Temporada regular {y}
+
+=== 4606390fbb
+Fuente: 
+
+=== cf4cec4e84
+ (consultado el {d})
+
+=== 697c2e3073
+{m} por año
+
+=== 2f69c7e754
+{y}: {m} {v} ({ip} IP)
+
+=== 1870e55c3f
+En {y} lanzó los {g} juegos como relevista, con {k} ponches por cada nueve entradas.
+
+=== 361c59021f
+En {y} lanzó en {g} juegos ({gs} como abridor), con {k} ponches por cada nueve entradas.
+
+=== 4f6980799c
+Es su cifra más alta en una temporada de al menos 20 entradas.
+
+=== c71b0797ac
+Carreras limpias por nueve entradas. Menos es mejor
+
+=== 376e35a1b7
+Ponches por nueve entradas. Más es mejor
+
+=== ef005600d7
+Boletos por nueve entradas. Menos es mejor
+
+=== 654cd4fc1d
+Los puntos huecos son años con menos de 20 entradas (menos fiables que los demás). Toca un punto para ver la cifra.
+
+=== 14823b7178
+Menos es mejor
+
+=== 16b87e47ce
+Porcentaje de ponches (K%)
+
+=== f6492c91b7
+Parte de los bateadores enfrentados que se poncharon. Más es mejor
+
+=== 8880065cc4
+Porcentaje de boletos (BB%)
+
+=== 9b497f3979
+Parte de los bateadores enfrentados que recibieron boleto. Menos es mejor
+
+=== 867728a707
+Jonrones permitidos (por nueve entradas)
+
+=== c77f4d1bff
+{r} ({a}–{b})
+
+=== aa3c1d970c
+{ip} IP
+
+=== 45a476a5ab
+{y}: 
+
+=== 657aeb3109
+{y}: recta de cuatro costuras, promedio {v} mph
+
+=== a6fd1bca88
+Ver las cifras por lanzamiento en una tabla
+
+=== 99b7e32974
+Arriba el porcentaje de uso; abajo la velocidad promedio (mph).
+
+=== ce08e11fb0
+Uso de lanzamientos (%)
+
+=== 99fbe49022
+Velocidad promedio de la recta de cuatro costuras (mph)
+
+=== d6c97b7bc1
+{a}: {va} → {b}: {vb}
+
+=== dfd7053c72
+El eje vertical va de 90 a 100 mph.
+
+=== dc9fae8874
+MLB Stats API (por año y como abridor o relevista, temporada regular)
+
+
+=== 4ce1d0871f
+Ponches por 9 entradas (K/9)
+
+=== a26a09cd64
+Boletos por 9 entradas (BB/9)
+
+=== 0e722d2a96
+Como abridor ({a}–{b})
+
+=== a2fd1bab6d
+Como relevista ({a}–{b})

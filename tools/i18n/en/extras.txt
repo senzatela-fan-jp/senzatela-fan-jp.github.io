@@ -1425,3 +1425,149 @@ In the photo of him pitching against the Phillies in Philadelphia on May 18, 201
 {t1}※7{/t1}{t2}{t3}Wikimedia Commons, “Antonio Senzatela Colorado Rockies (33945081480).jpg” (taken April 27, 2017; Jeff Warrington; CC BY 2.0){/t3}{t4}commons.wikimedia.org/wiki/File:Antonio_Senzatela_Colorado_Rockies_(33945081480).jpg{/t4}{/t2}
 === a47c76318b
 {t1}※8{/t1}{t2}{t3}Wikimedia Commons, “Antonio Senzatela (47114817704).jpg” (taken May 18, 2019; Ian D'Andrea; CC BY-SA 2.0){/t3}{t4}commons.wikimedia.org/wiki/File:Antonio_Senzatela_(47114817704).jpg{/t4}{/t2}
+
+# 年度別の推移・先発と救援・球種（案A、2026-12）
+=== dd794ecf61
+Year-by-year trends
+
+=== be371a6be6
+See year-by-year stats
+
+=== 4d3c0d0f26
+{t1}Strikeout and walk rate charts, plus starter vs. reliever comparison, are on the “Year-by-Year Stats” page{/t1}
+
+=== 4dfedc53cf
+{t1}This season{/t1}{t2}Tables by team, postseason and MLB career totals{/t2}
+
+=== f3730980e7
+{t1}Profile{/t1}{t2}Birth date, hometown, contract, awards and more{/t2}
+
+=== 7da424f652
+Site guide
+
+=== efea080dab
+Year-by-year stats in the majors and minors. Use the charts to see the overall picture and the tables to check the details. On phones, tables scroll sideways (the year and team columns stay fixed).
+
+=== 76ea1f68f8
+{t1}Trends{/t1}{t2}Starter vs. reliever{/t2}{t3}Velocity and pitch mix{/t3}{t4}Yearly table{/t4}{t5}Season pages{/t5}{t6}Minors and international{/t6}
+
+=== 54037fedcd
+ERA, strikeout rate and walk rate over the years
+
+=== c29df855a1
+The three measures use different units, so each gets its own chart instead of sharing one scale.
+
+=== 52bbc846f1
+Starter vs. reliever
+
+=== 8a0c91961f
+Velocity and pitch mix
+
+=== ad602bf57b
+Pitch mix and average four-seam velocity for each year with Statcast data. Pitch classification is by Baseball Savant.
+
+=== 860345dc57
+MLB year-by-year stats
+
+=== 38e7b08fcd
+On this page
+
+=== 6703aac466
+{y} regular season
+
+=== 4606390fbb
+Source: 
+
+=== cf4cec4e84
+ (retrieved {d})
+
+=== 697c2e3073
+{m} by year
+
+=== 2f69c7e754
+{y}: {m} {v} ({ip} IP)
+
+=== 1870e55c3f
+In {y} he pitched all {g} games in relief, striking out {k} batters per nine innings.
+
+=== 361c59021f
+In {y} he pitched in {g} games ({gs} starts), striking out {k} batters per nine innings.
+
+=== 4f6980799c
+That is his highest in any season with at least 20 innings.
+
+=== c71b0797ac
+Earned runs per nine innings. Lower is better
+
+=== 376e35a1b7
+Strikeouts per nine innings. Higher is better
+
+=== ef005600d7
+Walks per nine innings. Lower is better
+
+=== 654cd4fc1d
+Hollow dots mark years with fewer than 20 innings (less reliable than the others). Tap a dot to see the number.
+
+=== 14823b7178
+Lower is better
+
+=== 16b87e47ce
+Strikeout rate (K%)
+
+=== f6492c91b7
+Share of batters faced who struck out. Higher is better
+
+=== 8880065cc4
+Walk rate (BB%)
+
+=== 9b497f3979
+Share of batters faced who walked. Lower is better
+
+=== 867728a707
+Home runs allowed (per nine innings)
+
+=== c77f4d1bff
+{r} ({a}–{b})
+
+=== aa3c1d970c
+{ip} IP
+
+=== 45a476a5ab
+{y}: 
+
+=== 657aeb3109
+{y}: four-seam average {v} mph
+
+=== a6fd1bca88
+Show the pitch numbers as a table
+
+=== 99b7e32974
+Top line is usage, bottom line is average velocity (mph).
+
+=== ce08e11fb0
+Pitch mix (%)
+
+=== 99fbe49022
+Average four-seam velocity (mph)
+
+=== d6c97b7bc1
+{a}: {va} → {b}: {vb}
+
+=== dfd7053c72
+The vertical axis runs from 90 to 100 mph.
+
+=== dc9fae8874
+MLB Stats API (by year and starter/reliever, regular season)
+
+
+=== 4ce1d0871f
+Strikeouts per 9 (K/9)
+
+=== a26a09cd64
+Walks per 9 (BB/9)
+
+=== 0e722d2a96
+As a starter ({a}–{b})
+
+=== a2fd1bab6d
+In relief ({a}–{b})

@@ -12,7 +12,7 @@
 
 | ファイル | 内容 | 作り方 |
 | --- | --- | --- |
-| `index.html` | トップ（プロフィール・今季成績・ポストシーズン・最新ニュース） | `data/stats.js` `data/games.js` `data/news.js` から表示 |
+| `index.html` | トップ（今季成績・年度別の推移グラフ・プロフィール） | `data/stats.js` `data/career.js` から表示 |
 | `biography.html` | 経歴（年表） | HTMLを直接編集 |
 | `personality.html` | 人柄と素顔 | `tools/build_character_places.py` で生成 |
 | `places.html` | 故郷とゆかりの地 | `tools/build_character_places.py` で生成 |
@@ -21,7 +21,7 @@
 | `gear.html` | 使ってきた道具 | `tools/build_extras.py` で生成 |
 | `pitching.html` | 投球スタイル | HTMLを直接編集 |
 | `pitching-science.html` | 投球の科学（Statcastのグラフ・360度の投球モーション） | `tools/build_science.py` で生成 |
-| `stats.html` | 年度別成績（メジャー・マイナー） | HTMLを直接編集 |
+| `stats.html` | 年度別成績（推移グラフ・先発と救援・球種と球速・メジャーとマイナーの表） | 表はHTMLを直接編集。グラフは `data/career.js` から表示 |
 | `season-2017.html`〜`season-2026.html` | 年度別のページ | `tools/build_seasons.py` で生成 |
 | `games.html` | 登板記録（直近10試合・ポストシーズン） | `data/games.js` から表示 |
 | `news.html` | ニュース・記事一覧 | `data/news.js` から表示 |
@@ -41,6 +41,7 @@ GitHub 上でファイルを開き、鉛筆アイコン（Edit）から直接編
 | --- | --- |
 | プロフィール（写真を含む）、今季成績、トップのひとこと（`highlight`） | `data/stats.js` |
 | 登板記録・ポストシーズン | `data/games.js` |
+| 年度別の推移グラフ・先発と救援の比較・球種と球速（トップと年度別成績ページ） | `data/career.js`（`tools/build_career.py` が作るので手で直さない） |
 | ニュース | `data/news.js` |
 | 動画 | `data/videos.js` |
 | 360度の投球モーションの数値 | `data/motion.js` |
@@ -107,6 +108,7 @@ Baseball Savant の Pitcher Arm Angles リーダーボード（CSV）の年ご�
 | `build_character_places.py` | 人柄・ゆかりの地ページを作り直す（経歴ページの出典を参照） |
 | `build_extras.py` | アルバム・登場曲・道具ページを作り直す（写真は `tools/source/commons_photos.json`） |
 | `build_i18n.py` | 英語版（`en/`）・スペイン語版（`es/`）と、JSで表示する部分の辞書（`data/i18n.en.js` `data/i18n.es.js`）を作り直す |
+| `build_career.py` | `data/career.js` を作り直す。MLB Stats API（年度別成績・先発/救援別）と Baseball Savant（球種の割合と球速）から取得。取れなかった球種データは前回の値を残す。自動更新でも毎回実行 |
 | `build_sitemap.py` | `sitemap.xml` を全ページ分（英語版・スペイン語版を含む）作り直す |
 | `update_stats.py` | 成績と直近10登板を MLB Stats API から取り込む（自動更新で使用） |
 | `check_links.py` | 外部リンクの切れを確かめる（毎週 GitHub Actions で実行。`.github/workflows/link-check.yml`） |
