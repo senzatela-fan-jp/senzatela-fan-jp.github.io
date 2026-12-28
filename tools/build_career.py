@@ -138,6 +138,26 @@ def arsenal(years, old):
     return out
 
 
+def appearances(rows, old):
+    """1試合ずつの [アウト数, 先発なら1, 負け投手なら1] を年ごとに（トップの登板の線）。
+    登板数・投球回が年度別成績と合わない年は、前回の値を残す。"""
+    out = {}
+    for r in rows:
+        y = r["year"]
+        try:
+            d = json.loads(fetch(API + "/people/%d/stats?stats=gameLog&group=pitching&season=%d&gameType=R" % (PID, y)))
+            sp = sorted(d["stats"][0]["splits"], key=lambda s: s["date"])
+            a = [[outs(s["stat"]["inningsPitched"]), int(s["stat"]["gamesStarted"]), int(s["stat"]["losses"])] for s in sp]
+            if len(a) != r["G"] or sum(x[0] for x in a) != outs(r["IP"]) or sum(x[1] for x in a) != r["GS"]:
+                raise ValueError("年度別成績と合いません")
+            out[str(y)] = a
+        except Exception as e:
+            if str(y) in old:
+                out[str(y)] = old[str(y)]
+            print("登板 %d: %s（前回の値を使います）" % (y, e), file=sys.stderr)
+    return out
+
+
 def load_old():
     if not os.path.exists(OUT):
         return {}
@@ -155,6 +175,7 @@ def main():
         "seasons": rows,
         "roles": roles(years),
         "arsenal": arsenal(years, old.get("arsenal", {})),
+        "apps": appearances(rows, old.get("apps", {})),
     }
     same = old and all(old.get(k) == new[k] for k in new)
     if same:
@@ -173,6 +194,7 @@ def main():
                     "url": "https://baseballsavant.mlb.com/leaderboard/pitch-arsenals?year=%d&min=1&type=n_&hand=" % years[-1]},
     }
     body = json.dumps(new, ensure_ascii=False, indent=1)
+    body = re.sub(r"\[\s*(\d+),\s*(\d+),\s*(\d+)\s*\]", r"[\1,\2,\3]", body)  # 登板の3つ組は1行に
     open(OUT, "w", encoding="utf-8").write(
         "/*\n * メジャー全シーズンの年度別成績・先発/救援別・球種別データ（グラフ用）\n"
         " * tools/build_career.py が自動で作るファイルです（直接編集しないでください）。\n */\n"

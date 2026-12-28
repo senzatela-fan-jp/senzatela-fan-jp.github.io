@@ -7,7 +7,7 @@ sv = json.load(open(S + 'sv.json'))
 vid = json.load(open(S + 'vid.json'))
 sched = json.load(open(S + 'gl/sched.json'))
 JP = {'FF': '4シーム', 'SI': 'シンカー', 'FC': 'カッター', 'SL': 'スライダー', 'CU': 'カーブ', 'CH': 'チェンジアップ'}
-COL = {'FF': '#c23b2e', 'SI': '#e0932b', 'FC': '#9a4f16', 'SL': '#c9b53c', 'CU': '#3b8fb8', 'CH': '#4c9a58'}
+COL = {'FF': '#1f4e99', 'SI': '#d9731a', 'FC': '#2f8f6a', 'SL': '#8a5cc7', 'CU': '#3d8fc4', 'CH': '#c2416b'}  # assets/app.js の PITCH_COLORS と同じ
 TEAM = {'San Diego Padres': 'パドレス', 'Miami Marlins': 'マーリンズ', 'San Francisco Giants': 'ジャイアンツ', 'Los Angeles Dodgers': 'ドジャース',
         'Pittsburgh Pirates': 'パイレーツ', 'New York Mets': 'メッツ', 'Texas Rangers': 'レンジャーズ'}
 PLAYER = {'Manny Machado': 'マニー・マチャド', 'Rafael Devers': 'ラファエル・デバース', 'Shohei Ohtani': '大谷翔平', 'Oneil Cruz': 'オニール・クルーズ',

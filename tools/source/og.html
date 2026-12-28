@@ -1,13 +1,18 @@
 <!doctype html><html lang="ja"><head><meta charset="utf-8">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic&family=Klee+One:wght@600&display=swap">
 <style>
-html,body{margin:0}
-body{width:1200px;height:630px;background:#ffc91f;color:#0f2557;font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;position:relative;overflow:hidden}
-.title{position:absolute;left:50px;top:150px;font-family:"Dela Gothic One";font-weight:400;font-size:180px;line-height:1.1;white-space:nowrap}
-.name{position:absolute;left:62px;top:400px;font-size:42px}
-.foot{position:absolute;left:0;right:0;bottom:0;padding:18px 62px 20px;background:#0f2557;color:#fff;font-size:25px}
+/* 共有用の画像。下の線は data/career.js の全登板（トップの図と同じ） */
+body{margin:0;width:1200px;height:630px;background:#fff;color:#22302a;font-family:"BIZ UDPGothic",sans-serif;position:relative;overflow:hidden}
+.t{position:absolute;left:52px;top:36px;font:600 158px/1.15 "Klee One"}
+.n{position:absolute;left:62px;top:228px;font-size:30px}
+svg{position:absolute;left:62px;top:300px;width:1076px;height:240px;border-bottom:3px solid #2f6b4f}
+.f{position:absolute;left:62px;bottom:28px;font-size:24px;color:#2f6b4f}
 </style></head><body>
-<div class="title">センザテーラ</div>
-<div class="name">応援サイト　アントニオ・センザテーラ投手</div>
-<div class="foot">非公式ファンサイト（球団・MLB・選手本人とは無関係）</div>
-</body></html>
+<div class="t">センザテーラ</div><div class="n">応援サイト　アントニオ・センザテーラ投手</div>
+<svg preserveAspectRatio="none"></svg>
+<div class="f">非公式ファンサイト（球団・MLB・選手本人とは無関係）</div>
+<script src="../../data/career.js"></script><script>
+var a=SITE_DATA.career.apps,g=[];Object.keys(a).sort().forEach(function(y){g=g.concat(a[y])});
+var s=document.querySelector("svg");s.setAttribute("viewBox","0 0 "+g.length+" 27");
+s.innerHTML=g.map(function(x,i){return '<rect x="'+(i+.2)+'" y="'+(27-x[0])+'" width=".6" height="'+x[0]+'" fill="'+(x[2]?"#c23a2b":"#22302a")+'"/>'}).join("");
+</script></body></html>

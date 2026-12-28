@@ -3,7 +3,7 @@
 ミルウォーキー・ブルワーズのアントニオ・センザテーラ投手を応援する、日本語の**非公式**ファンサイトです。
 **球団・MLB・選手本人とは一切関係ありません。** MLB・球団のロゴやワードマークは使っていません。ヘッダーとフッターに「非公式ファンサイト」と明記しています。
 
-デザインは球場の横断幕がもとです。黄・紺・白の面で見せ、赤は負けと注意だけに使います。名前とページの題は Google Fonts の **Dela Gothic One**、見出しは **Zen Kaku Gothic New**、本文と数字はOSのゴシックです。色と書体は `assets/style.css` の先頭にまとめてあります。
+デザインはスコアブックがもとです。緑の罫線に鉛筆で書き込んだ記録用紙の見た目で、赤は負けだけに使います。目立たせるのはトップの「全登板の線」（`data/career.js` の `apps`、1試合1本）だけです。題と記録の数字は Google Fonts の **Klee One**、章見出しは **Zen Kaku Gothic New**、本文は **BIZ UDPGothic** です。色・書体・文字の大きさ・余白は `assets/style.css` の先頭の変数にまとめてあります。
 写真は Wikimedia Commons の自由ライセンス画像を `assets/img/` に保存して配信しています。各写真の下に撮影者・ライセンス・Commons へのリンクを表示しています。
 
 公開URL（GitHub Pages）: https://senzatela-fan-jp.github.io/

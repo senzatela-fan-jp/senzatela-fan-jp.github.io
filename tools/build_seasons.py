@@ -348,7 +348,7 @@ def page(y, ctx):
     def stat_dl(st):
         items = [("登板", st["gamesPlayed"]), ("先発", st["gamesStarted"]), ("勝敗", "%d-%d" % (st["wins"], st["losses"])),
                  ("セーブ", st["saves"]), ("ホールド", st["holds"]), ("投球回", st["inningsPitched"]), ("防御率", st["era"]), ("奪三振", st["strikeOuts"])]
-        return '<dl class="totals">' + "".join("<div><dt>%s</dt><dd>%s</dd></div>" % (a, b) for a, b in items) + "</dl>"
+        return '<dl class="totals">' + "".join("<div%s><dt>%s</dt><dd>%s</dd></div>" % (' class="key"' if a in ("登板", "勝敗", "防御率", "奪三振") else "", a, b) for a, b in items) + "</dl>"
 
     nav = '<nav class="season-nav" aria-label="シーズンを選ぶ"><a href="stats.html">年度別成績</a><ul>' + "".join(
         '<li><a href="season-%d.html"%s>%d</a></li>' % (x, ' aria-current="page"' if x == y else "", x) for x in YEARS) + "</ul></nav>"

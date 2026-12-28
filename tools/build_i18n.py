@@ -210,7 +210,7 @@ def build(lang, tr, missing):
         src = open(os.path.join(ROOT, page), encoding="utf-8").read()
         # tools/prerender.js が書き込んだ「JavaScript なしでも読める版」は翻訳の対象外（あとで各言語で作り直す）
         src = PRE.sub("", src)
-        soup = BeautifulSoup(src, "html.parser")
+        soup = BeautifulSoup(re.sub(r"<wbr\s*/?>", "", src), "html.parser")  # 日本語の折り返し位置の印は訳に関係しない
         segs, attrs = segments(soup)
         for el, key, tags in segs:
             t = get_tr(lang, tr, key)

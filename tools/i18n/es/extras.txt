@@ -1611,3 +1611,13 @@ Su recta de cuatro costuras promedió {va} mph en {a} y {vb} mph en {b}.
 
 === d78615d2cd
 Ver también el uso de cada lanzamiento
+
+# 2026-12 全登板の線（スコアブック）
+=== db2cee93c8
+Sus {n} juegos en Grandes Ligas ({s} aperturas, {r} relevos). Cada línea es un juego; su largo indica cuánto lanzó, y el rojo marca una derrota.
+
+=== fd7c95f937
+{y}: {g} juegos
+
+=== 5ebfdd342b
+{i} IP

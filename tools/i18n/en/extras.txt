@@ -1611,3 +1611,13 @@ His four-seam fastball averaged {va} mph in {a} and {vb} mph in {b}.
 
 === d78615d2cd
 See the pitch mix too
+
+# 2026-12 全登板の線（スコアブック）
+=== db2cee93c8
+All {n} of his MLB games ({s} starts, {r} in relief). Each line is one game; its length is how long he pitched, and red marks a loss.
+
+=== fd7c95f937
+{y}: {g} games
+
+=== 5ebfdd342b
+{i} IP

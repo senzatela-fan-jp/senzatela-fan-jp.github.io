@@ -203,12 +203,51 @@
   }
 
   // ---------- トップ ----------
+  // メジャーの全登板を、1試合1本の線で並べる（data/career.js の apps。長さ＝投げた回数、赤＝負け投手）
+  // 広い画面は1列、スマホは年ごとの行。最後の先発のあと（短い線が続く所）の上に写真を置く
+  function appearanceLog() {
+    var apps = (D.career || {}).apps, none = { html: "", tail: 0, tailH: 0, over: false };
+    if (!apps) return none;
+    var years = Object.keys(apps).sort(), all = [];
+    years.forEach(function (y) { apps[y].forEach(function (g) { all.push(g); }); });
+    if (!all.length) return none;
+    var n = all.length, top = 27, last = -1, starts = 0;          // 上端は9回（27アウト）
+    all.forEach(function (g, i) { top = Math.max(top, g[0]); if (g[1]) { last = i; starts++; } });
+    var tailMax = Math.max.apply(null, all.slice(last + 1).map(function (g) { return g[0]; }).concat([0]));
+    function bars(list, from, lost) {
+      return list.map(function (g, i) {
+        return !!g[2] === lost ? "M" + (from + i + 0.2).toFixed(1) + " " + top + "v-" + Math.max(g[0], 0.4) + "h.6v" + Math.max(g[0], 0.4) + "z" : "";
+      }).join("");
+    }
+    function svg(list, w, label) {
+      return '<svg viewBox="0 0 ' + w + " " + top + '" preserveAspectRatio="none"' + (label ? ' role="img" aria-label="' + esc(label) + '"' : ' aria-hidden="true"') + ">" +
+        '<path class="g" d="' + bars(list, 0, false) + '"/><path class="l" d="' + bars(list, 0, true) + '"/></svg>';
+    }
+    var text = T("メジャーで投げた{n}試合（先発{s}、救援{r}）。1本の線が1試合で、長さは投げた回数、赤は負け投手になった試合。")
+      .replace("{n}", n).replace("{s}", starts).replace("{r}", n - starts);
+    var pos = 0, wide = "", rows = "", most = Math.max.apply(null, years.map(function (y) { return apps[y].length; }));
+    years.forEach(function (y) {
+      var k = apps[y].length, few = k / n < 0.03, label = T("{y}年：{g}試合").replace("{y}", y).replace("{g}", k);
+      wide += '<a href="season-' + y + '.html" class="log-year' + (few ? " is-few" : "") + '" style="left:' + (100 * pos / n).toFixed(3) + "%;width:" + (100 * k / n).toFixed(3) + '%" aria-label="' + esc(label) + '"><span>' + (few ? y.slice(2) : y) + "</span></a>";
+      rows += '<li><a href="season-' + y + '.html" aria-label="' + esc(label) + '"><b>' + y + "</b>" + svg(apps[y], most) + "</a></li>";
+      pos += k;
+    });
+    return {
+      tail: ((n - last - 1) / n).toFixed(4), tailH: (tailMax / top).toFixed(4),
+      over: (n - last - 1) / n >= 0.2 && tailMax / top <= 0.6,
+      html: '<div class="log"><div class="log-wide"><div class="log-field">' + svg(all, n, text) +
+          [3, 6, 9].map(function (i) { return '<i style="bottom:' + (100 * i * 3 / top).toFixed(2) + '%"><span>' + T("{i}回").replace("{i}", i) + "</span></i>"; }).join("") +
+        "</div>" + wide + "</div>" + '<ol class="log-rows">' + rows + "</ol>" +
+        '<p class="log-note">' + text + "</p></div>"
+    };
+  }
+
   function renderHome() {
     var p = D.profile, s = D.season;
     if (!p || !s) return;
 
     var t = s.total;
-    // 黄色い面に名前、右に画面の端まで届く写真
+    var log = appearanceLog();
     var ph = p.photo;
     var photo = ph ?
       '<figure class="player-photo">' +
@@ -218,14 +257,14 @@
           T("（") + ext(ph.sourceUrl, "Wikimedia Commons") + T("）") + "</span>" +
         "</figcaption></figure>"
       : "";
-    var big = LANG === "ja" ? p.nameJa.split(/・/)[1].match(/.{1,3}/g) : p.nameEn.split(" ");
+    var big = LANG === "ja" ? [p.nameJa.split(/・/)[1]] : p.nameEn.split(" ");
     $("hero").innerHTML =
-      '<div class="player-hero-inner"><div class="player-id">' +
-        '<h1 class="player-name"><span class="big">' + big.map(function (w) { return "<span>" + esc(w) + "</span>"; }).join("") + "</span>" +
+      '<div class="wrap player-hero-inner' + (log.over ? " photo-over" : "") + '" style="--tail:' + log.tail + ";--tail-h:" + log.tailH + '"><div class="player-id">' +
+        '<h1 class="player-name"><span class="big">' + big.map(function (w) { return "<span>" + esc(w) + "</span>"; }).join(" ") + "</span>" +
           (LANG === "ja" ? '<span class="full">' + esc(p.nameJa) + ' <span class="nb" lang="en">' + esc(p.nameEn) + "</span></span>" : "") + "</h1>" +
         '<p class="player-team"><span class="nb">' + esc(T(p.team)) + '</span> <span class="nb">' + esc(T(p.position)) + '</span> <span class="nb">' + T("背番号49") + "</span></p>" +
         (LANG === "ja" && p.nameVariants ? '<p class="player-alias">別表記：' + p.nameVariants.map(esc).join("、") + "</p>" : "") +
-      "</div>" + photo + "</div>";
+      "</div>" + photo + log.html + "</div>";
     // 今季の成績の前に添える一文（最初の文は renderCareer が data/career.js から入れる）
     $("season-highlight").innerHTML = s.highlight ? esc(T(s.highlight)) + ' <a href="games.html#postseason">' + T("ポストシーズンの記録") + "</a>" : "";
 
@@ -544,7 +583,7 @@
         [T("失点"), sum.R], [T("自責点"), sum.ER], [T("与四球"), sum.BB], [T("奪三振"), sum.SO], [T("球数"), sum.pitches]];
       var sm = D.postseasonSummary;
       $("postseason-summary").innerHTML =
-        '<dl class="totals">' + tot.map(function (x) { return "<div><dt>" + x[0] + "</dt><dd>" + x[1] + "</dd></div>"; }).join("") + "</dl>" +
+        '<dl class="totals">' + tot.map(function (x, i) { return "<div" + ([0, 1, 4, 6].indexOf(i) >= 0 ? ' class="key"' : "") + "><dt>" + x[0] + "</dt><dd>" + x[1] + "</dd></div>"; }).join("") + "</dl>" +
         (sm ? '<p class="prose">' + esc(T(sm.text)) + "</p>" : "");
     }
 
@@ -606,7 +645,7 @@
                      : "https://www.mlb.com/video/" + encodeURIComponent(v.slug);
       var thumb = isYt ? "https://i.ytimg.com/vi/" + encodeURIComponent(v.youtube) + "/hqdefault.jpg" : v.thumb;
       var where = isYt ? T("YouTube（MLB公式チャンネル）") : "MLB.com";
-      return '<article class="video-card official-card">' +
+      return '<article class="video-card official-card' + (v.lead ? " is-lead" : "") + '">' +
         '<div class="video-frame">' +
           '<a class="video-thumb" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer" aria-label="' + esc(T(v.title)) + esc(T("（{w} で開く）").replace("{w}", where)) + '">' +
             '<img src="' + esc(thumb) + '" alt="" width="640" height="360" loading="lazy" decoding="async" referrerpolicy="no-referrer">' +
