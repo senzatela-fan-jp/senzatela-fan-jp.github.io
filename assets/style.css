@@ -1035,3 +1035,6 @@ h3.gear-when { margin: 0 0 12px; font-family: var(--font-body); font-weight: 400
 /* 指で押すものは44px以上 */
 button, summary { min-height: 44px; }
 summary { padding-top: 10px; padding-bottom: 10px; }
+
+/* トップの成績表は2列目から数字 */
+#season-table th:nth-child(n+2), #season-table td:nth-child(n+2) { text-align: right; }
