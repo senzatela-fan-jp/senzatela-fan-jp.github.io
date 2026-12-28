@@ -143,7 +143,7 @@ def load_tr(lang):
                 if cur:
                     d[cur] = "\n".join(buf).strip("\n")
                 cur, buf = m.group(1), []
-            elif cur is not None:
+            elif cur is not None and not line.startswith("# "):  # 「# 見出し」の行は訳文に入れない
                 buf.append(line)
         if cur:
             d[cur] = "\n".join(buf).strip("\n")

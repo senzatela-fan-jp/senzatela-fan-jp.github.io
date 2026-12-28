@@ -3,7 +3,7 @@
 ミルウォーキー・ブルワーズのアントニオ・センザテーラ投手を応援する、日本語の**非公式**ファンサイトです。
 **球団・MLB・選手本人とは一切関係ありません。** MLB・球団のロゴやワードマークは使っていません。ヘッダーとフッターに「非公式ファンサイト」と明記しています。
 
-デザインは紙面風（生成りの地に濃紺のアクセント）。見出しは Google Fonts の **Shippori Mincho B1**、数字は **Barlow Condensed**、本文はOSの日本語ゴシックです。
+デザインは球場の横断幕がもとです。黄・紺・白の面で見せ、赤は負けと注意だけに使います。名前とページの題は Google Fonts の **Dela Gothic One**、見出しは **Zen Kaku Gothic New**、本文と数字はOSのゴシックです。色と書体は `assets/style.css` の先頭にまとめてあります。
 写真は Wikimedia Commons の自由ライセンス画像を `assets/img/` に保存して配信しています。各写真の下に撮影者・ライセンス・Commons へのリンクを表示しています。
 
 公開URL（GitHub Pages）: https://senzatela-fan-jp.github.io/
@@ -12,11 +12,10 @@
 
 | ファイル | 内容 | 作り方 |
 | --- | --- | --- |
-| `index.html` | トップ（今季成績・年度別の推移グラフ・プロフィール） | `data/stats.js` `data/career.js` から表示 |
+| `index.html` | トップ（名前と写真・今季成績・直球の速さ・読みもの・プロフィール） | `data/stats.js` `data/career.js` から表示 |
 | `biography.html` | 経歴（年表） | HTMLを直接編集 |
 | `personality.html` | 人柄と素顔 | `tools/build_character_places.py` で生成 |
 | `places.html` | 故郷とゆかりの地 | `tools/build_character_places.py` で生成 |
-| `album.html` | 写真で見る歩み（アルバム） | `tools/build_extras.py` で生成 |
 | `music.html` | 歴代の登場曲 | `tools/build_extras.py` で生成 |
 | `gear.html` | 使ってきた道具 | `tools/build_extras.py` で生成 |
 | `pitching.html` | 投球スタイル | HTMLを直接編集 |
@@ -106,7 +105,7 @@ Baseball Savant の Pitcher Arm Angles リーダーボード（CSV）の年ご�
 | `build_seasons.py` | 年度別ページ（`season-*.html`）を経歴・成績ページから作り直す |
 | `build_science.py` | 投球の科学ページを作り直す。入力は `tools/source/`（Statcastの1球ごとのCSVを必要な列だけにしたもの、回転軸、映像リスト）。手で作った360度モーションの部分は `tools/source/science_motion_section.html` から差し込みます |
 | `build_character_places.py` | 人柄・ゆかりの地ページを作り直す（経歴ページの出典を参照） |
-| `build_extras.py` | アルバム・登場曲・道具ページを作り直す（写真は `tools/source/commons_photos.json`） |
+| `build_extras.py` | 登場曲・道具ページを作り直す（写真は `tools/source/commons_photos.json`） |
 | `build_i18n.py` | 英語版（`en/`）・スペイン語版（`es/`）と、JSで表示する部分の辞書（`data/i18n.en.js` `data/i18n.es.js`）を作り直す |
 | `build_career.py` | `data/career.js` を作り直す。MLB Stats API（年度別成績・先発/救援別）と Baseball Savant（球種の割合と球速）から取得。取れなかった球種データは前回の値を残す。自動更新でも毎回実行 |
 | `build_sitemap.py` | `sitemap.xml` を全ページ分（英語版・スペイン語版を含む）作り直す |

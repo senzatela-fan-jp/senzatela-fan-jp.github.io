@@ -1571,3 +1571,43 @@ Como abridor ({a}–{b})
 
 === a2fd1bab6d
 Como relevista ({a}–{b})
+
+# 2026-12 全面デザイン変更（横断幕）
+=== 2258acd534
+Dos de las fotos suyas con licencia libre muestran también sus pies.
+
+=== 9078a8521e
+La velocidad de la recta
+
+=== d49e7da05f
+Para leer
+
+=== c1ee4be78a
+{t1}De tercera base flaquito al bullpen de un equipo de 100 victorias{/t1}
+
+=== 744af34cda
+{t1}De abridor que provoca contacto a relevista de 97 mph{/t1}
+
+=== aa420ebea7
+{t1}Su tierra y lugares{/t1}
+
+=== 345ebdf573
+Perfil{t1}Fecha de nacimiento, lugar de origen, contrato, premios y más{/t1}
+
+=== dfad99749b
+Más páginas
+
+=== d20b4915d0
+Senzatela con la pelota en la mano en su época con los Rockies (2017)
+
+=== 9a5295c3cf
+N.º 49
+
+=== 2dc805a191
+Velocidad promedio de la recta de cuatro costuras por año
+
+=== a3ea1a018e
+Su recta de cuatro costuras promedió {va} mph en {a} y {vb} mph en {b}.
+
+=== d78615d2cd
+Ver también el uso de cada lanzamiento

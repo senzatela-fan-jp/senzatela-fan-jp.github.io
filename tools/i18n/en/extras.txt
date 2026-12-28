@@ -1571,3 +1571,43 @@ As a starter ({a}–{b})
 
 === a2fd1bab6d
 In relief ({a}–{b})
+
+# 2026-12 全面デザイン変更（横断幕）
+=== 2258acd534
+Two of the freely licensed photos of him show his feet.
+
+=== 9078a8521e
+Fastball velocity
+
+=== d49e7da05f
+Features
+
+=== c1ee4be78a
+{t1}From a skinny third baseman to the bullpen of a 100-win club{/t1}
+
+=== 744af34cda
+{t1}From a contact-inducing starter to a 97 mph reliever{/t1}
+
+=== aa420ebea7
+{t1}Hometown and places{/t1}
+
+=== 345ebdf573
+Profile{t1}Birth date, hometown, contract, awards and more{/t1}
+
+=== dfad99749b
+More pages
+
+=== d20b4915d0
+Senzatela holding a ball in his Rockies days (2017)
+
+=== 9a5295c3cf
+No. 49
+
+=== 2dc805a191
+Average four-seam velocity by year
+
+=== a3ea1a018e
+His four-seam fastball averaged {va} mph in {a} and {vb} mph in {b}.
+
+=== d78615d2cd
+See the pitch mix too

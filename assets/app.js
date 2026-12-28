@@ -31,7 +31,6 @@
     { id: "news", href: "news.html", label: "ニュース", desc: "日本語・英語・スペイン語の記事リンク集" },
     { id: "character", href: "personality.html", label: "人柄", desc: "呼び名、母への思い、仲間との絆、日本のファンへの言葉" },
     { id: "places", href: "places.html", label: "ゆかりの地", desc: "バレンシアからミルウォーキーまで、土地ごとの物語" },
-    { id: "album", href: "album.html", label: "アルバム", desc: "生まれ故郷から世界一まで、写真でたどる歩み" },
     { id: "music", href: "music.html", label: "登場曲", desc: "球場で流れた歴代の登場曲と、その原曲" },
     { id: "gear", href: "gear.html", label: "道具", desc: "グラブやスパイクなど、試合で使ってきた道具" },
     { id: "videos", href: "videos.html", label: "動画", desc: "センザテーラ投手を紹介している日本のYouTuberの動画" }
@@ -39,15 +38,14 @@
   // 各ページの末尾に出す「関連ページ」
   var RELATED = {
     bio: ["character", "places", "stats", "pitching"],
-    character: ["bio", "album", "music", "gear"],
-    places: ["bio", "album", "character"],
+    character: ["bio", "music", "gear"],
+    places: ["bio", "character"],
     pitching: ["science", "stats", "games"],
     science: ["pitching", "stats", "games"],
     stats: ["games", "pitching", "bio"],
     games: ["stats", "news", "pitching"],
     news: ["games", "bio", "videos"],
     videos: ["news", "pitching", "character"],
-    album: ["bio", "places", "character"],
     music: ["character", "gear", "videos"],
     gear: ["music", "character", "pitching"]
   };
@@ -210,39 +208,26 @@
     if (!p || !s) return;
 
     var t = s.total;
+    // 黄色い面に名前、右に画面の端まで届く写真
     var ph = p.photo;
     var photo = ph ?
       '<figure class="player-photo">' +
-        '<img src="' + esc(asset(ph.src)) + '" alt="' + esc(T(ph.alt)) + '" width="400" height="500" decoding="async">' +
+        '<div class="pic"><img src="' + esc(asset(ph.src)) + '" alt="' + esc(T(ph.alt)) + '" width="960" height="1815" decoding="async" fetchpriority="high"></div>' +
         "<figcaption>" + esc(T(ph.caption)) +
-          '<span class="credit">Photo: ' + ext(ph.sourceUrl, ph.author) + " / " + ext(ph.licenseUrl, ph.license) +
+          ' <span class="credit">Photo: ' + ext(ph.sourceUrl, ph.author) + " / " + ext(ph.licenseUrl, ph.license) +
           T("（") + ext(ph.sourceUrl, "Wikimedia Commons") + T("）") + "</span>" +
         "</figcaption></figure>"
       : "";
-    // 今季の成績を1行で（数字は data/stats.js の season.total。自動更新で書き換わる）
-    var bar = [
-      [T("登板"), t.G], [T("先発"), t.GS], [T("投球回"), t.IP],
-      [T("防御率"), t.ERA], [T("奪三振"), t.SO], [T("与四球"), t.BB]
-    ];
-
+    var big = LANG === "ja" ? p.nameJa.split(/・/)[1].match(/.{1,3}/g) : p.nameEn.split(" ");
     $("hero").innerHTML =
-      '<div class="wrap player-hero-inner">' +
-        '<div class="player-id">' +
-          '<p class="player-team"><b>#49</b> <span class="nb">' + esc(T(p.team)) + '</span> <span class="nb">' + esc(T(p.position)) + "</span></p>" +
-          '<h1 class="player-name"><span class="en">' + esc(p.nameEn) + "</span>" +
-            (LANG === "ja" ? '<span class="ja">' + esc(p.nameJa) + "</span>" : "") + "</h1>" +
-          (LANG === "ja" && p.nameVariants ? '<p class="player-alias">別表記：' + p.nameVariants.map(esc).join("、") + "</p>" : "") +
-        "</div>" + photo +
-      "</div>" +
-      '<div class="statline wrap">' +
-        '<h2 class="statline-title">' + T("{y}年レギュラーシーズン").replace("{y}", esc(s.year)) + "</h2>" +
-        '<dl class="statline-list">' + bar.map(function (x) {
-          return '<div class="stat"><dt>' + esc(x[0]) + "</dt><dd>" + val(x[1]) + "</dd></div>";
-        }).join("") + "</dl>" +
-        '<p class="statline-text" id="career-sentence"></p>' +
-      "</div>" +
-      (s.highlight ? '<div class="statbar-note"><div class="wrap"><p>' + esc(T(s.highlight)) +
-        ' <a href="games.html#postseason">' + T("ポストシーズンの記録") + "</a></p></div></div>" : "");
+      '<div class="player-hero-inner"><div class="player-id">' +
+        '<h1 class="player-name"><span class="big">' + big.map(function (w) { return "<span>" + esc(w) + "</span>"; }).join("") + "</span>" +
+          (LANG === "ja" ? '<span class="full">' + esc(p.nameJa) + ' <span class="nb" lang="en">' + esc(p.nameEn) + "</span></span>" : "") + "</h1>" +
+        '<p class="player-team"><span class="nb">' + esc(T(p.team)) + '</span> <span class="nb">' + esc(T(p.position)) + '</span> <span class="nb">' + T("背番号49") + "</span></p>" +
+        (LANG === "ja" && p.nameVariants ? '<p class="player-alias">別表記：' + p.nameVariants.map(esc).join("、") + "</p>" : "") +
+      "</div>" + photo + "</div>";
+    // 今季の成績の前に添える一文（最初の文は renderCareer が data/career.js から入れる）
+    $("season-highlight").innerHTML = s.highlight ? esc(T(s.highlight)) + ' <a href="games.html#postseason">' + T("ポストシーズンの記録") + "</a>" : "";
 
     // 選手名鑑風の顔写真（トリミングの位置・拡大率は style.css の .headshot-frame img で調整）
     var hs = p.headshot, headshot = "";
@@ -348,6 +333,32 @@
     return s + "</svg>";
   }
 
+  // 4シームの平均球速（記録のある年だけ）
+  function fourSeam(arsenal) {
+    return Object.keys(arsenal).sort().map(function (yy) {
+      var p = arsenal[yy].filter(function (q) { return q.code === "FF"; })[0];
+      return p && p.velo != null ? { year: yy, v: p.velo } : null;
+    }).filter(Boolean);
+  }
+  function veloSvg(ff, W, H) {
+    var big = W > 600, L = big ? 44 : 30, R = big ? 64 : 40, Tp = 14, B = big ? 34 : 24, lo = 90, hi = 100, n = ff.length;
+    function x(i) { return L + i * (W - L - R) / Math.max(1, n - 1); }
+    function y(v) { return Tp + (1 - (v - lo) / (hi - lo)) * (H - Tp - B); }
+    var s = '<svg class="chart trend-chart' + (big ? " wide-chart" : "") + '" viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="' +
+      esc(T("4シームの平均球速の年度別推移")) + '">';
+    for (var v = lo; v <= hi; v += big ? 5 : 2.5) s += '<line class="grid" x1="' + L + '" x2="' + (W - R) + '" y1="' + y(v).toFixed(1) + '" y2="' + y(v).toFixed(1) + '"/><text class="tick" x="' + (L - 8) + '" y="' + (y(v) + 4).toFixed(1) + '" text-anchor="end">' + v + "</text>";
+    ff.forEach(function (p, i) {
+      if (i === 0 || i === n - 1 || i % 3 === 0) s += '<text class="tick" x="' + x(i).toFixed(1) + '" y="' + (H - 6) + '" text-anchor="middle">' + (big ? p.year : "&#39;" + String(p.year).slice(2)) + "</text>";
+    });
+    s += '<polyline class="line" points="' + ff.map(function (p, i) { return x(i).toFixed(1) + "," + y(p.v).toFixed(1); }).join(" ") + '"/>';
+    ff.forEach(function (p, i) {
+      s += '<g class="pt-hit"><circle class="dot" cx="' + x(i).toFixed(1) + '" cy="' + y(p.v).toFixed(1) + '" r="' + (big ? 6 : 4.5) + '"/><circle class="hit" cx="' + x(i).toFixed(1) + '" cy="' + y(p.v).toFixed(1) + '" r="' + (big ? 24 : 13) + '"><title>' +
+        esc(T("{y}年：4シーム平均 {v}マイル").replace("{y}", p.year).replace("{v}", num(p.v, 1))) + "</title></circle></g>";
+    });
+    if (n) s += '<text class="dlabel" x="' + (x(n - 1) + 11).toFixed(1) + '" y="' + (y(ff[n - 1].v) + 5).toFixed(1) + '">' + num(ff[n - 1].v, 1) + "</text>";
+    return s + "</svg>";
+  }
+
   function renderCareer() {
     var C = D.career;
     if (!C || !C.seasons || !C.seasons.length) return;
@@ -361,6 +372,20 @@
       var first = (last.GS === 0 ? T("{y}年は全{g}試合をリリーフで投げ、9イニングあたりの奪三振は{k}。") : T("{y}年は{g}試合（先発{gs}）に登板し、9イニングあたりの奪三振は{k}。"))
         .replace("{y}", last.year).replace("{g}", last.G).replace("{gs}", last.GS).replace("{k}", num(last.K9, 2));
       sent.textContent = first + (LANG === "ja" ? "" : " ") + (rank === 1 && outsOf(last.IP) >= 60 ? T("投球回20回以上のシーズンでは最も高い数字です。") : "");
+    }
+
+    // トップ：4シームの平均球速
+    var hv = $("home-velo");
+    if (hv && C.arsenal) {
+      var fv = fourSeam(C.arsenal);
+      if (fv.length > 1) {
+        var f0 = fv[0], f1 = fv[fv.length - 1];
+        hv.innerHTML = '<p class="home-text">' + T("4シームの平均球速は、{a}年が{va}マイル、{b}年が{vb}マイルです。")
+            .replace("{a}", f0.year).replace("{va}", num(f0.v, 1)).replace("{b}", f1.year).replace("{vb}", num(f1.v, 1)) + "</p>" +
+          '<div class="wide">' + veloSvg(fv, 1000, 300) + '</div><div class="narrow">' + veloSvg(fv, 320, 190) + "</div>" +
+          '<p class="chart-note">' + T("縦軸は90〜100マイルです。") + ' <a href="stats.html#arsenal">' + T("球種の割合も見る") + "</a></p>" +
+          careerSource(C.sources.arsenal, C.arsenalAsOf || C.asOf);
+      }
     }
 
     var box = $("career-trend");
@@ -425,20 +450,7 @@
       });
       mix += "</svg>";
       // 4シームの平均球速
-      var ff = years.map(function (yy) { var p = C.arsenal[yy].filter(function (q) { return q.code === "FF"; })[0]; return p && p.velo != null ? { year: yy, v: p.velo } : null; }).filter(Boolean);
-      var VW = 320, VH = 190, VL = 30, VR = 40, VT = 12, VB = 24, lo = 90, hi = 100;
-      function vx(i) { return VL + i * (VW - VL - VR) / Math.max(1, ff.length - 1); }
-      function vy(v) { return VT + (1 - (v - lo) / (hi - lo)) * (VH - VT - VB); }
-      var velo = '<svg class="chart trend-chart" viewBox="0 0 ' + VW + " " + VH + '" role="img" aria-label="' + esc(T("4シームの平均球速の年度別推移")) + '">';
-      for (var v = lo; v <= hi; v += 2.5) velo += '<line class="grid" x1="' + VL + '" x2="' + (VW - VR) + '" y1="' + vy(v).toFixed(1) + '" y2="' + vy(v).toFixed(1) + '"/><text class="tick" x="' + (VL - 6) + '" y="' + (vy(v) + 4).toFixed(1) + '" text-anchor="end">' + v + "</text>";
-      ff.forEach(function (p, i) { if (i === 0 || i === ff.length - 1 || i % 3 === 0) velo += '<text class="tick" x="' + vx(i).toFixed(1) + '" y="' + (VH - 6) + '" text-anchor="middle">&#39;' + String(p.year).slice(2) + "</text>"; });
-      velo += '<polyline class="line" style="stroke:' + PITCH_COLORS.FF + '" points="' + ff.map(function (p, i) { return vx(i).toFixed(1) + "," + vy(p.v).toFixed(1); }).join(" ") + '"/>';
-      ff.forEach(function (p, i) {
-        velo += '<g class="pt-hit"><circle class="dot" style="fill:' + PITCH_COLORS.FF + '" cx="' + vx(i).toFixed(1) + '" cy="' + vy(p.v).toFixed(1) + '" r="4.5"/><circle class="hit" cx="' + vx(i).toFixed(1) + '" cy="' + vy(p.v).toFixed(1) + '" r="13"><title>' +
-          esc(T("{y}年：4シーム平均 {v}マイル").replace("{y}", p.year).replace("{v}", num(p.v, 1))) + "</title></circle></g>";
-      });
-      if (ff.length) velo += '<text class="dlabel" x="' + (vx(ff.length - 1) + 9).toFixed(1) + '" y="' + (vy(ff[ff.length - 1].v) + 4).toFixed(1) + '">' + num(ff[ff.length - 1].v, 1) + "</text>";
-      velo += "</svg>";
+      var ff = fourSeam(C.arsenal), velo = veloSvg(ff, 320, 190);
       // 表で見る
       var table = '<details class="chart-table"><summary>' + T("球種別の数字を表で見る") + '</summary><div class="table-scroll"><table class="stats-table"><thead><tr><th scope="col">' + T("年") + "</th>" +
         order.filter(function (c) { return names[c]; }).map(function (c) { return '<th scope="col">' + esc(T(names[c])) + "</th>"; }).join("") + "</tr></thead><tbody>" +
@@ -825,7 +837,7 @@
   renderReels();
   enhanceToc();
   backToTop();
-  if (["bio", "character", "places", "pitching", "science", "stats", "games", "album", "music", "gear"].indexOf(page) >= 0) externalLinksInNewTab();
+  if (["bio", "character", "places", "pitching", "science", "stats", "games", "music", "gear"].indexOf(page) >= 0) externalLinksInNewTab();
   if (page === "home") renderHome();
   if (page === "games") renderGames();
   if (page === "news") renderNews();

@@ -1,9 +1,9 @@
-"""アルバム（album.html）・登場曲（music.html）・道具（gear.html）の3ページを作る。
+"""登場曲（music.html）・道具（gear.html）の2ページを作る。
 
   python3 tools/build_extras.py
 
 - 写真のURL・撮影者・ライセンスは tools/source/commons_photos.json（Wikimedia Commons）から読みます。
-  写真を足すときは、JSON にファイルを追加してから、下の ALBUM に1行足してください。
+  写真を足すときは、JSON にファイルを追加してください。
 - 登場曲は YEARS（年ごとの表）と SONGS（曲の紹介）、道具は GEAR を書き換えてください。出典のURLは REFS にまとめています。
 - 作ったあとは、いつもの手順（build_i18n → build_sitemap → prerender）を実行します。
 """
@@ -69,171 +69,6 @@ def credit(fname):
 
 def src(fname):
     return LOCAL.get(fname, CP[fname]['thumb'])
-
-
-# ======================================================================= アルバム
-# 本人の写真は Wikimedia Commons の3枚（これで全部）。写真が撮られた試合は、Commons の撮影日時と MLB の試合記録で確かめています。
-# インタビュー映像は YouTube の動画です。CC BY の動画はライセンス表記を付けます。それ以外は YouTube の埋め込みプレーヤーで再生するだけです。
-# 名場面は MLB.com の公式映像へのリンクだけを載せます（MLB の映像や画像はサイトに埋め込みません）。
-REFS_ALBUM = {
-    'gl2017': ('https://www.mlb.com/player/antonio-senzatela-622608', 'MLB.com 選手ページ（2017年の試合記録）'),
-    'gl2019': ('https://www.mlb.com/player/antonio-senzatela-622608', 'MLB.com 選手ページ（2019年の試合記録）'),
-    'gl2021': ('https://www.mlb.com/player/antonio-senzatela-622608', 'MLB.com 選手ページ（2021年の試合記録）'),
-    'gl2023': ('https://www.mlb.com/player/antonio-senzatela-622608', 'MLB.com 選手ページ（2023年の試合記録）'),
-    'gl2026ws': ('https://www.mlb.com/player/antonio-senzatela-622608', 'MLB.com 選手ページ（2026年ワールドシリーズの試合記録）'),
-    'c2017': ('https://commons.wikimedia.org/wiki/File:Antonio_Senzatela_Colorado_Rockies_(33945081480).jpg', 'Wikimedia Commons「Antonio Senzatela Colorado Rockies (33945081480).jpg」（撮影日時 2017年4月27日 13:39）'),
-    'c2019': ('https://commons.wikimedia.org/wiki/File:Antonio_Senzatela_(47114817704).jpg', 'Wikimedia Commons「Antonio Senzatela (47114817704).jpg」（撮影日時 2019年5月18日）'),
-    'c2026': ('https://commons.wikimedia.org/wiki/File:Antonio_Senzatela_(VH13Qw8V43U).png', 'Wikimedia Commons「Antonio Senzatela (VH13Qw8V43U).png」（2026年ワールドシリーズ後のロッカールーム）'),
-    'yt2026': ('https://www.youtube.com/watch?v=VH13Qw8V43U', 'YouTube：Latinos En Pelota「Asi reaccionaron los compañeros de William Contreras a su MVP」（2026年10月29日公開、CC BY）'),
-}
-
-# 本人の写真：(ファイル, 撮影日, 場所, 対戦, 試合の結果, 本人の投球, このころ, 出典キー)
-SPREADS = [
-    ('Antonio Senzatela Colorado Rockies (33945081480) (cropped).jpg', '2017年4月27日', 'デンバー、クアーズ・フィールド',
-     'ナショナルズ戦', 'ナショナルズ 16−5 ロッキーズ', '先発 6回 7安打 4自責点 1奪三振（負け投手）',
-     'メジャー1年目、5度目の先発の日です。前の4試合は26回を投げて自責点6。この日は打ち込まれましたが、4月は5試合で3勝1敗、防御率2.81の成績を残し、ナ・リーグの月間最優秀新人に選ばれました。',
-     ('c2017', 'gl2017')),
-    ('Antonio Senzatela (47114817704) (cropped).jpg', '2019年5月18日', 'フィラデルフィア、シチズンズ・バンク・パーク',
-     'フィリーズ戦', 'フィリーズ 2−1 ロッキーズ', '先発 5回 5安打 1自責点 2奪三振（負け投手）',
-     '先発ローテーションに定着した3年目。6日前の母の日には、地元のパドレス戦で7奪三振の勝利を挙げていました。この日は5回を1点に抑えながら、打線の援護がなく負け投手になっています。',
-     ('c2019', 'gl2019')),
-    ('Antonio Senzatela (VH13Qw8V43U).png', '2026年10月28日', 'セントピーターズバーグ、トロピカーナ・フィールドのロッカールーム',
-     'ワールドシリーズ第5戦（レイズ戦）', 'ブルワーズ 4−1 レイズ（4勝1敗で優勝）', 'この試合は登板なし。シリーズでは第3戦で2回無安打無失点、第4戦で2/3回無失点',
-     'ブルワーズが球団初のワールドシリーズ制覇を決めた夜、ロッカールームで取材に答える姿です。8月にロッキーズから移ってきて、3か月後の世界一でした。この写真は、下の動画から切り出されたものです。',
-     ('c2026', 'gl2026ws', 'yt2026')),
-]
-
-# インタビュー映像：(動画ID, 日付, 場所, 対戦と結果, 本人の投球, 動画の題名, チャンネル, チャンネルURL, CC BY か, 説明, 出典キー)
-INTERVIEWS = [
-    ('8v7NmiYmjEc', '2021年5月16日', 'デンバー、クアーズ・フィールド', 'レッズ 7−6 ロッキーズ', '先発 7回 4安打 1自責点 3奪三振 1四球',
-     '[MLB 인터뷰] Colorado Rockies, Postgame interview - Bud Black, Antonio Senzatela 05-16-2021', 'GooddaySports', 'https://www.youtube.com/@GooddaySportsinc', True,
-     '7回を1点に抑えた試合のあと、ブラック監督とセンザテーラ投手が取材に答える映像です。勝ち負けはつきませんでした。', ('gl2021',)),
-    ('GbY2wKy4MNE', '2021年6月13日', 'シンシナティ、グレートアメリカン・ボールパーク', 'レッズ 6−2 ロッキーズ', '先発 6回 8安打 5自責点 4奪三振',
-     '[MLB Interview] Colorado Rockies, postgame/ Manager Bud Black, Antonio Senzatela / 06-13-21', 'GooddaySports', 'https://www.youtube.com/@GooddaySportsinc', True,
-     '敵地での登板のあとのインタビューです。この試合は負け投手になりました。', ('gl2021',)),
-    ('F_5REZdkb3g', '2021年8月23日', 'シカゴ、リグレー・フィールド', 'カブス 6−4 ロッキーズ', '先発 6回 5安打 1自責点 6奪三振 2四球',
-     '[MLB Interview] Colorado Rockies/ 8-23-21/Manager Bud Black, starting pitcher Antonio Senzatela', 'GooddaySports', 'https://www.youtube.com/@GooddaySportsinc', True,
-     '6回1失点、6奪三振。この年のシーズン終盤、ロッキーズと5年の延長契約を結びました。', ('gl2021',)),
-    ('GyFCnPlnfj4', '2023年5月5日', 'ニューヨーク、シティ・フィールド', 'メッツ 1−0 ロッキーズ', '先発 5回 3安打 1自責点 3奪三振',
-     'Antonio Senzatela nos habla de como se sintio en su primera salida del 2023.', 'Latinos En Pelota', 'https://www.youtube.com/@latinosenpelota9355', False,
-     '膝の前十字靱帯の断裂から戻った、2023年の初登板。スペイン語のチャンネルの取材に、どう感じたかを語っています。', ('gl2023',)),
-]
-
-# 名場面：(日付, 場面, MLB.com 動画のスラッグ, 動画の題名)
-MOMENTS = [
-    ('2019年5月12日', '母の日に、自分にとっての母の日の意味を語る', 'senzatela-on-mother-s-day', 'SD@COL: Senzatela on what Mother’s Day means to him'),
-    ('2020年8月18日', 'アストロズ戦、8回無失点・6奪三振', 'antonio-senzatela-ks-six-astros', 'Antonio Senzatela fans six over eight shutout innings'),
-    ('2020年9月15日', 'アスレチックス戦、初めての完投勝利', 'antonio-senzatela-s-complete-game', 'Antonio Senzatela fans three in complete-game win'),
-    ('2021年4月7日', 'ダイヤモンドバックス戦、8回無失点で勝利', 'senzatela-s-8-scoreless-innings', 'Antonio Senzatela tosses 8 scoreless innings, K’s 3'),
-    ('2022年4月23日', 'タイガース戦、カブレラの通算3000本目の安打', 'cabrera-reaches-3-000th-hit', 'Miguel Cabrera notches his 3,000th hit'),
-    ('2022年5月5日', 'ナショナルズ戦の登板', 'antonio-senzatela-s-outing', 'Antonio Senzatela fans one batter over 4 1/3 innings'),
-    ('2024年9月16日', 'ダイヤモンドバックス戦、約16か月ぶりのメジャー登板', 'antonio-senzatela-fans-two-batters', 'Antonio Senzatela fans two over three innings'),
-    ('2024年9月22日', 'ドジャース戦、ミゲル・ロハスから三振', 'miguel-rojas-called-out-on-strikes-8ws53e', 'Antonio Senzatela strikes out Miguel Rojas'),
-    ('2025年4月3日', 'フィリーズ戦、3奪三振', 'antonio-senzatela-strikes-out-three', 'Antonio Senzatela strikes out three'),
-    ('2026年4月7日', 'アストロズ戦、メジャー10年目の初セーブ', 'antonio-senzatela-in-play-out-s-to-christian-walker-x2667', 'Antonio Senzatela seals the Rockies’ 5-1 win'),
-    ('2026年10月26日', 'ワールドシリーズ第3戦、ジョニー・デルーカから三振', 'jonny-deluca-strikes-out-swinging-nrvvma', 'Antonio Senzatela strikes out Jonny DeLuca'),
-]
-
-# ゆかりの場所：(年, Commons のファイル, 説明)
-PLACES = [
-    ('1995年〜', 'CatedraldeValencia.JPG', '生まれ故郷バレンシアの大聖堂'),
-    ('2015年冬', 'Estadio Jose Bernardo Perez 2007.jpg', '地元マガジャネスの本拠地、ホセ・ベルナルド・ペレス球場（2007年）'),
-    ('2014年', 'McCormick Field entrance.JPG', 'A級アッシュビル・ツーリスツの本拠地、マコーミック・フィールド'),
-    ('2015年', 'Modesto Arch.JPG', 'ハイA級モデスト・ナッツの町のシンボル、モデスト・アーチ'),
-    ('2017年4月6日', 'Miller Park in Milwaukee, Wisconsin.jpg', 'メジャーデビューの球場、ミラー・パーク（現アメリカンファミリー・フィールド）'),
-    ('2017〜2026年', 'Coors Field July 2015.jpg', '10年間の本拠地、クアーズ・フィールド'),
-    ('2026年3月', 'LOAN DEPOT PARK.jpg', 'WBCで優勝した決勝の球場、マイアミのローンデポ・パーク'),
-    ('2026年8月〜', 'Cincinnati Reds vs. Milwaukee Brewers September 2025 01 (American Family Field).jpg', '新しい本拠地、アメリカンファミリー・フィールド'),
-    ('2026年秋', 'Milwaukee July 2022 022 (Fiserv Forum).jpg', '優勝後に招かれたNBAバックスの本拠地、ファイサーブ・フォーラム'),
-]
-
-
-def album():
-    r = Refs(REFS_ALBUM)
-    spreads = []
-    for i, (f, when, place, opp, score, line, text, refs) in enumerate(SPREADS):
-        c = CP[f]
-        side = ' spread-flip' if i % 2 else ''
-        extra = ''
-        if f.endswith('(VH13Qw8V43U).png'):
-            vid, vt = 'VH13Qw8V43U', 'Asi reaccionaron los compañeros de William Contreras a su MVP'
-            extra = (f'<div class="video-card spread-video"><div class="video-frame"><a class="video-thumb" href="https://www.youtube.com/watch?v={vid}" target="_blank" rel="noopener noreferrer" aria-label="{vt}（YouTube で開く）">'
-                     f'<img src="https://i.ytimg.com/vi/{vid}/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="icon" aria-hidden="true">▶</span></a></div>'
-                     f'<p class="spread-video-cap">もとの映像：Latinos En Pelota「<span lang="es">{vt}</span>」（ウィリアム・コントレラス選手のMVP受賞に、チームメートがどう反応したかを伝える動画。CC BY）</p>'
-                     f'<div class="links"><a href="https://www.youtube.com/watch?v={vid}">YouTube で見る ↗</a><button type="button" class="video-play" data-id="{vid}" data-title="{vt}">ここで再生</button></div></div>')
-        spreads.append(f'''<article class="spread{side}">
-<figure class="spread-photo"><img src="{src(f)}" alt="センザテーラ投手（{when}、{place}）" width="{c["w"]}" height="{c["h"]}" loading="{"eager" if i == 0 else "lazy"}" decoding="async" referrerpolicy="no-referrer">
-<figcaption class="credit">{credit(f)}</figcaption></figure>
-<div class="spread-text">
-<p class="spread-no">{i + 1} / {len(SPREADS)}</p>
-<h3 class="spread-date">{when}</h3>
-<p class="spread-place">{place}</p>
-<dl class="spread-card">
-<div><dt>試合</dt><dd>{opp}</dd></div>
-<div><dt>結果</dt><dd>{score}</dd></div>
-<div><dt>本人</dt><dd>{line}</dd></div>
-</dl>
-<p class="spread-story">{text}{r(*refs)}</p>
-{extra}
-</div>
-</article>''')
-
-    iv = []
-    for vid, when, place, score, line, vt, ch, chu, cc, text, refs in INTERVIEWS:
-        lic = f'<a href="https://creativecommons.org/licenses/by/3.0/">CC BY</a>' if cc else 'YouTube 標準ライセンス（埋め込みプレーヤーで再生）'
-        iv.append(f'''<article class="video-card reel">
-<div class="video-frame"><a class="video-thumb" href="https://www.youtube.com/watch?v={vid}" target="_blank" rel="noopener noreferrer" aria-label="{when}のインタビュー（YouTube で開く）"><img src="https://i.ytimg.com/vi/{vid}/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async"><span class="icon" aria-hidden="true">▶</span></a></div>
-<p class="reel-date">{when}</p>
-<p class="reel-place">{place}　{score}</p>
-<p class="reel-line">{line}{r(*refs)}</p>
-<p class="reel-text">{text}</p>
-<p class="reel-src">映像：<a href="{chu}">{ch}</a>「<span lang="{"es" if ch.startswith("Latinos") else "en"}">{vt}</span>」／{lic}</p>
-<div class="links"><a href="https://www.youtube.com/watch?v={vid}">YouTube で見る ↗</a><button type="button" class="video-play" data-id="{vid}" data-title="{vt}">ここで再生</button></div>
-</article>''')
-
-    mo = ''.join(f'<li><span class="mo-date">{d}</span><span class="mo-what">{w}</span><a class="mo-link" href="https://www.mlb.com/video/{s}" target="_blank" rel="noopener noreferrer"><span lang="en">{t}</span></a></li>' for d, w, s, t in MOMENTS)
-
-    pc = []
-    for when, f, cap in PLACES:
-        c = CP[f]
-        pc.append(f'<figure class="postcard"><img src="{src(f)}" alt="{cap}" width="{c["w"]}" height="{c["h"]}" loading="lazy" decoding="async" referrerpolicy="no-referrer">'
-                  f'<figcaption><b>{when}</b>{cap}<span class="credit">{credit(f)}</span></figcaption></figure>')
-
-    body = f'''
-<header class="page-head">
-<h1 class="page-title">写真で見る歩み</h1>
-<p class="page-lead">センザテーラ投手の写真と映像を集めたアルバムです。写真が撮られた日の試合や、試合後のインタビューの映像、公式映像に残る名場面、ゆかりの場所を、時代の順に並べました。</p>
-</header>
-
-<nav class="album-index" aria-label="このページの内容"><ol>
-<li><a href="#photos"><b>写真</b>本人の写真3枚と、その日の試合</a></li>
-<li><a href="#interviews"><b>インタビュー</b>試合のあとに語る映像</a></li>
-<li><a href="#moments"><b>名場面</b>MLB.com の公式映像</a></li>
-<li><a href="#places"><b>ゆかりの場所</b>生まれ故郷から優勝の地まで</a></li>
-</ol></nav>
-
-<h2 class="section" id="photos">写真と、その日の試合</h2>
-<p class="note">だれでも使えるライセンスで公開されている本人の写真は、Wikimedia Commons にあるこの{len(SPREADS)}枚がすべてです（2026年12月に確認）。写真の撮影日時と MLB の試合記録を照らし合わせて、どの試合の日に撮られたかを確かめました。</p>
-{chr(10).join(spreads)}
-
-<h2 class="section" id="interviews">試合のあとのインタビュー</h2>
-<p class="note">記者が撮影した試合後のインタビューの映像です。GooddaySports の3本は、出典を示せばだれでも使える CC BY ライセンスで公開されています。動画は「ここで再生」を押したときだけ読み込みます。</p>
-<div class="reels">
-{chr(10).join(iv)}
-</div>
-
-<h2 class="section" id="moments">公式映像に残る名場面</h2>
-<p class="note">MLB.com の公式映像へのリンクです（MLB の映像や画像はこのサイトに載せていません）。リンクは MLB.com のページを開きます。</p>
-<ol class="moments">{mo}</ol>
-
-<h2 class="section" id="places">ゆかりの場所</h2>
-<p class="note">生まれ故郷から、マイナーの町、メジャーの球場、優勝の地まで。くわしくは<a href="places.html">ゆかりの地</a>と<a href="biography.html">経歴</a>のページで紹介しています。</p>
-<div class="postcards">
-{chr(10).join(pc)}
-</div>
-'''
-    h, ver = head('album.html', '写真で見る歩み（アルバム）｜センザテーラ応援サイト（非公式）', 'アントニオ・センザテーラ投手の写真と、写真が撮られた日の試合、試合後のインタビュー映像、MLB.comの公式映像に残る名場面、ゆかりの場所をまとめたアルバム（非公式ファンサイト）。', 'album')
-    open(ROOT + 'album.html', 'w', encoding='utf-8').write(h + body + foot(ver, r))
 
 
 # ======================================================================= 登場曲
@@ -406,7 +241,7 @@ GEAR = [
         ('2019年5月18日', '黒地に黄色の模様のスパイク', 'メーカーのロゴは写真では読み取りにくい。フィリーズ戦'),
         ('2019年5月18日のグラブ', '茶色のグラブ', ''),
      ],
-     [('<a href="album.html#photos">アルバム</a>で紹介している、だれでも使えるライセンスで公開された本人の写真のうち2枚には、足元まで写っています。', ()),
+     [('だれでも使えるライセンスで公開された本人の写真のうち2枚には、足元まで写っています。', ()),
       ('2017年4月27日、クアーズ・フィールドでのナショナルズ戦の日の写真では、紫と灰色のナイキのスパイクをはいています。白いスウッシュが入り、足首にストラップの付いたミッドカットです。紫はロッキーズのチームカラーです。グラブは黒とグレーで、「Wilson」のパッチと「W」のマークがはっきり写っています。', ('c2017',)),
       ('2019年5月18日、フィラデルフィアでのフィリーズ戦で投げる写真では、黒地に黄色の模様が入ったスパイクをはいています。グラブは茶色で、6日前の母の日の映像に写っていたグラブと同じ色です。', ('c2019', 'v2019'))]),
     ('wilson', '2020〜2025年', '試合の映像に写ったウィルソンのグラブ', [
@@ -486,7 +321,6 @@ def gear():
     open(ROOT + 'gear.html', 'w', encoding='utf-8').write(h + body + foot(ver, r))
 
 
-album()
 music()
 gear()
 print('ok')
