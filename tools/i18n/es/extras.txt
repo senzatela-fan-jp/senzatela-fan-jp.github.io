@@ -1643,3 +1643,36 @@ Antonio Senzatela es un derecho de Valencia, Venezuela, que lanza para los Milwa
 
 === 8139f340e7
 Firmó con los Rockies en 2011, a los 16 años, y debutó en las Grandes Ligas en 2017. Ese abril fue el Novato del Mes de la Liga Nacional, y después se asentó como un abridor que buscaba el contacto débil. Tras la rotura del ligamento cruzado anterior de la rodilla en 2022 y la cirugía Tommy John en 2023, pasó al bullpen en agosto de 2025. En marzo de 2026 ganó el Clásico Mundial con Venezuela y, tras su cambio a los Brewers en agosto, ayudó al club a ganar su primera Serie Mundial.
+
+=== 403521f080
+{t1}Conclusión: la mejora de sus resultados en 2026 se explicaría sobre todo por el aumento de swings fallados con la recta de cuatro costuras y por las carreras evitadas con el cutter.{/t1} Cada lanzamiento tuvo un papel distinto: la recta, los swings fallados; el cutter, evitar carreras; y el sinker, los rodados. En cuanto al bajón tras el cambio de equipo, los datos no permiten afirmar que se deba al desplazamiento del punto de soltado. Los fundamentos se exponen a continuación.
+
+=== c8669d524d
+{t1}La recta de cuatro costuras probablemente contribuyó mucho al aumento de ponches.{/t1} Su porcentaje de swings fallados subió del 12,9 % en 2025 al 28,6 % en 2026. Los factores probables son un ángulo de llegada más plano y un mayor uso en la parte alta. Sin embargo, permitió .356 de wOBA y .386 de xwOBA en contacto: cuando la conectan, la golpean fuerte.
+
+=== 28193b38dd
+{t1}El cutter fue el lanzamiento que más carreras evitó.{/t1} Sus +7,4 carreras evitadas son el valor más alto de los cinco lanzamientos de la tabla. Fue cerca de un tercio de sus lanzamientos y permitió .275 de wOBA. Su baja eficiencia de giro y su poco movimiento lo hacen difícil de distinguir de la recta, lo que pudo debilitar el contacto.
+
+=== bf766c7b4b
+{t1}El papel del sinker fue provocar rodados.{/t1} El 78,6 % de las bolas en juego fueron rodados, probablemente porque el efecto de las costuras lo hace caer y meterse mucho. Su xwOBA en contacto, .310, es el más bajo de los cinco lanzamientos de la tabla. Aun así, permitió .356 de wOBA, así que los resultados no reflejaron del todo esa calidad de contacto.
+
+=== ffa97990e9
+{t1}El bajón tras el cambio de equipo coincide con el desplazamiento del punto de soltado, pero no se puede demostrar una relación causal.{/t1} Con Milwaukee su porcentaje de ponches bajó del 21,0 % al 15,2 %, el de boletos subió del 6,8 % al 9,8 % y su xwOBA permitido pasó de .294 a .348. Sin embargo, son solo 92 apariciones al plato y no se pueden descartar otros factores, como las diferencias entre los rivales. En la postemporada no permitió carreras limpias en 4 1/3 entradas en cuatro juegos ({t2}Registro de juegos{/t2}).
+
+=== 1d80d2244d
+{t1}Limitaciones:{/t1} Son interpretaciones de datos públicos agregados, no pruebas de causalidad. Cuando hay pocos lanzamientos o apariciones al plato, la variación al azar también pesa más.
+
+=== 880aacc480
+{t1}Su carrera en videos oficiales de MLB{/t1}{t2}{/t2}
+
+=== 5ade087ea0
+{t1}Momentos históricos de los equipos (oficial de MLB){/t1}
+
+=== 3ef0abf579
+{t1}Canales destacados{/t1}
+
+=== bf4644d817
+{t1}Videos de youtubers japoneses{/t1}
+
+=== ff799e6002
+Buscar por año

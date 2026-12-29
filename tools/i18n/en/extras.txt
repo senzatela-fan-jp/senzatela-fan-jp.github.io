@@ -1643,3 +1643,36 @@ Antonio Senzatela is a right-hander from Valencia, Venezuela, who pitches for th
 
 === 8139f340e7
 He signed with the Rockies in 2011 at age 16 and made his major league debut in 2017. He was named NL Rookie of the Month that April and went on to pitch as a starter who relied on weak contact. After a torn ACL in his knee in 2022 and Tommy John surgery in 2023, he moved to the bullpen in August 2025. In March 2026 he won the WBC with Venezuela, and after an August trade to the Brewers he helped the club win its first World Series.
+
+=== 403521f080
+{t1}Conclusion: his better 2026 results are mainly attributable, in our reading, to more swings and misses on the four-seamer and to the runs saved by the cutter.{/t1} The pitches had distinct roles: the four-seamer for whiffs, the cutter for run prevention and the sinker for ground balls. As for the decline after the trade, the data do not support naming the release-point shift as its cause. The evidence is as follows.
+
+=== c8669d524d
+{t1}The four-seamer likely contributed substantially to the rise in strikeouts.{/t1} Its whiff rate rose from 12.9% in 2025 to 28.6% in 2026. The likely factors are its flatter approach angle and more frequent use up in the zone. However, its wOBA allowed was .356 and its xwOBA on contact .386, so hitters who made contact still hit it hard.
+
+=== 28193b38dd
+{t1}The cutter saved the most runs of any pitch type.{/t1} Its +7.4 runs saved is the highest of the five pitches in the table. It made up about a third of his pitches and allowed a .275 wOBA. Its low spin efficiency and small movement make it hard to tell from the four-seamer, which may have weakened contact.
+
+=== bf766c7b4b
+{t1}The sinker's role was to induce ground balls.{/t1} Of balls in play against it, 78.6% were grounders, probably because seam effects make it sink and run in sharply. Its xwOBA on contact, .310, is the lowest of the five pitches in the table. Its wOBA allowed was .356, however, so the results did not fully reflect that contact quality.
+
+=== ffa97990e9
+{t1}The decline after the trade coincides with the release-point shift, but a causal link cannot be shown.{/t1} With Milwaukee his strikeout rate fell from 21.0% to 15.2%, his walk rate rose from 6.8% to 9.8%, and his xwOBA allowed rose from .294 to .348. However, the sample is only 92 plate appearances, and other factors such as different opposing lineups cannot be ruled out. In the postseason, he allowed no earned runs over 4 1/3 innings in four games ({t2}Game log{/t2}).
+
+=== 1d80d2244d
+{t1}Limitations:{/t1} These are interpretations of aggregated public data, not tests of causation. Where pitch counts or plate appearances are small, chance variation also has a larger effect.
+
+=== 880aacc480
+{t1}His career in official MLB highlights{/t1}{t2}{/t2}
+
+=== 5ade087ea0
+{t1}Historic team moments (official MLB){/t1}
+
+=== 3ef0abf579
+{t1}Featured channels{/t1}
+
+=== bf4644d817
+{t1}Videos by Japanese YouTubers{/t1}
+
+=== ff799e6002
+Browse by year

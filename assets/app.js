@@ -203,33 +203,6 @@
   }
 
   // ---------- トップ ----------
-  // メジャーの全登板を、1試合1本の線で並べる（data/career.js の apps。長さ＝投げた回数、赤＝負け投手）
-  // 登板記録ページに、年ごとに1行で出す
-  function appearanceLog() {
-    var apps = (D.career || {}).apps;
-    if (!apps || !$("all-games")) return;
-    var years = Object.keys(apps).sort(), n = 0, starts = 0, top = 27, most = 0;   // 上端は9回（27アウト）
-    years.forEach(function (y) {
-      most = Math.max(most, apps[y].length);
-      apps[y].forEach(function (g) { n++; if (g[1]) starts++; top = Math.max(top, g[0]); });
-    });
-    function bars(list, lost) {
-      return list.map(function (g, i) {
-        var h = Math.max(g[0], 0.6);
-        return !!g[2] === lost ? "M" + (i + 0.15).toFixed(2) + " " + top + "v-" + h + "h.7v" + h + "z" : "";
-      }).join("");
-    }
-    $("all-games").innerHTML = '<p class="log-note">' +
-      T("メジャーで投げた{n}試合（先発{s}、救援{r}）。1本の線が1試合で、長さは投げた回数、赤は負け投手になった試合。")
-        .replace("{n}", n).replace("{s}", starts).replace("{r}", n - starts) + '</p><ol class="log-rows">' +
-      years.map(function (y) {
-        var label = T("{y}年：{g}試合").replace("{y}", y).replace("{g}", apps[y].length);
-        return '<li><a href="season-' + y + '.html" aria-label="' + esc(label) + '"><b>' + y + "</b>" +
-          '<svg viewBox="0 0 ' + most + " " + top + '" preserveAspectRatio="none" aria-hidden="true">' +
-          '<path class="g" d="' + bars(apps[y], false) + '"/><path class="l" d="' + bars(apps[y], true) + '"/></svg></a></li>';
-      }).join("") + "</ol>";
-  }
-
   function renderHome() {
     var p = D.profile, s = D.season;
     if (!p || !s) return;
@@ -621,13 +594,13 @@
 
   // ---------- 動画 ----------
   function renderVideos() {
-    function officialCard(v) {
+    function officialCard(v, id) {
       var isYt = !!v.youtube;
       var url = isYt ? "https://www.youtube.com/watch?v=" + encodeURIComponent(v.youtube)
                      : "https://www.mlb.com/video/" + encodeURIComponent(v.slug);
       var thumb = isYt ? "https://i.ytimg.com/vi/" + encodeURIComponent(v.youtube) + "/hqdefault.jpg" : v.thumb;
       var where = isYt ? T("YouTube（MLB公式チャンネル）") : "MLB.com";
-      return '<article class="video-card official-card' + (v.lead ? " is-lead" : "") + '">' +
+      return '<article class="video-card official-card' + (v.lead ? " is-lead" : "") + '"' + (id ? ' id="' + id + '"' : "") + ">" +
         '<div class="video-frame">' +
           '<a class="video-thumb" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer" aria-label="' + esc(T(v.title)) + esc(T("（{w} で開く）").replace("{w}", where)) + '">' +
             '<img src="' + esc(thumb) + '" alt="" width="640" height="360" loading="lazy" decoding="async" referrerpolicy="no-referrer">' +
@@ -645,8 +618,17 @@
         "</div></article>";
     }
     if ($("official-verified")) $("official-verified").textContent = formatDate(D.officialVideosVerified);
-    if ($("official-grid")) $("official-grid").innerHTML = (D.officialVideos || []).map(officialCard).join("");
-    if ($("team-grid")) $("team-grid").innerHTML = (D.officialTeamMoments || []).map(officialCard).join("");
+    // 年ごとの最初の動画に id（y2017 など）を付け、目次の年から飛べるようにする
+    var years = [];
+    if ($("official-grid")) $("official-grid").innerHTML = (D.officialVideos || []).map(function (v) {
+      var y = String(v.date).slice(0, 4), first = years.indexOf(y) < 0;
+      if (first) years.push(y);
+      return officialCard(v, first ? "y" + y : "");
+    }).join("");
+    if ($("toc-years")) $("toc-years").innerHTML = years.map(function (y) {
+      return '<li><a href="#y' + y + '">' + (LANG === "ja" ? y + "年" : y) + "</a></li>";
+    }).join("");
+    if ($("team-grid")) $("team-grid").innerHTML = (D.officialTeamMoments || []).map(function (v) { return officialCard(v); }).join("");
     Array.prototype.forEach.call(document.querySelectorAll("#official-grid img, #team-grid img"), function (img) {
       img.addEventListener("error", function () { img.remove(); });
     });
@@ -819,7 +801,7 @@
 
   // 目次：「年代　見出し」を年代チップ＋見出しに分けてカード表示
   function enhanceToc() {
-    Array.prototype.forEach.call(document.querySelectorAll(".toc a"), function (a) {
+    Array.prototype.forEach.call(document.querySelectorAll(".toc > ol > li > a"), function (a) {
       var t = a.textContent, i = t.indexOf("　");
       if (i > 0) a.innerHTML = '<span class="toc-year">' + esc(t.slice(0, i)) + '</span><span class="toc-text">' + esc(t.slice(i + 1)) + "</span>";
       else a.innerHTML = '<span class="toc-text">' + esc(t) + "</span>";
@@ -860,7 +842,7 @@
   backToTop();
   if (["bio", "character", "places", "pitching", "science", "stats", "games", "music", "gear"].indexOf(page) >= 0) externalLinksInNewTab();
   if (page === "home") renderHome();
-  if (page === "games") { renderGames(); appearanceLog(); }
+  if (page === "games") renderGames();
   if (page === "news") renderNews();
   if (page === "videos") renderVideos();
   if (page === "home" || page === "stats") renderCareer();

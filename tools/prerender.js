@@ -29,7 +29,7 @@ const ROOT = path.resolve(__dirname, "..");
 const IDS = ["hero", "profile", "season-table", "season-notes", "latest-news", "news-list",
   "games-count", "games-table", "notable-list", "postseason-list", "postseason-summary", "gamelog-links",
   "games-sources", "video-grid", "channels", "official-grid", "official-verified", "team-grid",
-  "career-sentence", "season-highlight", "home-intro", "career-trend", "career-roles", "career-arsenal", "season-key", "all-games"];
+  "career-sentence", "season-highlight", "home-intro", "career-trend", "career-roles", "career-arsenal", "season-key", "toc-years"];
 const PRE = /<!--pre-->[\s\S]*?<!--\/pre-->\n?/g;
 const TYPES = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".png": "image/png",
   ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".svg": "image/svg+xml", ".webp": "image/webp", ".json": "application/json" };

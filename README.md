@@ -22,7 +22,7 @@
 | `pitching-science.html` | 投球の科学（Statcastのグラフ・360度の投球モーション） | `tools/build_science.py` で生成 |
 | `stats.html` | 年度別成績（推移グラフ・先発と救援・球種と球速・メジャーとマイナーの表） | 表はHTMLを直接編集。グラフは `data/career.js` から表示 |
 | `season-2017.html`〜`season-2026.html` | 年度別のページ | `tools/build_seasons.py` で生成 |
-| `games.html` | 登板記録（直近10試合・メジャーの全登板の図・ポストシーズン） | `data/games.js` と `data/career.js`（全登板の図は `apps`）から表示 |
+| `games.html` | 登板記録（直近10試合・注目の登板・ポストシーズン） | `data/games.js` から表示 |
 | `news.html` | ニュース・記事一覧 | `data/news.js` から表示 |
 | `videos.html` | 動画（MLB公式ハイライト・YouTuber） | `data/videos.js` から表示 |
 | `404.html` | 存在しないURLを開いたときのページ | HTMLを直接編集 |
