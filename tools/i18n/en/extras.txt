@@ -1637,3 +1637,9 @@ All MLB games
 
 === 579a49f355
 Average four-seam velocity by year
+
+=== 0aa29fe8b7
+Antonio Senzatela is a right-hander from Valencia, Venezuela, who pitches for the Milwaukee Brewers. A reliever, he works off a four-seam fastball that averages about 97 mph and mixes in a cutter and a sinker. With the Rockies he was nicknamed the “Little Prince.”
+
+=== 8139f340e7
+He signed with the Rockies in 2011 at age 16 and made his major league debut in 2017. He was named NL Rookie of the Month that April and went on to pitch as a starter who relied on weak contact. After a torn ACL in his knee in 2022 and Tommy John surgery in 2023, he moved to the bullpen in August 2025. In March 2026 he won the WBC with Venezuela, and after an August trade to the Brewers he helped the club win its first World Series.

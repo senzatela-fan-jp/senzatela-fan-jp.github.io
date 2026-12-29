@@ -256,6 +256,8 @@
         '<dl class="player-facts">' + facts + "</dl>" +
         (LANG === "ja" && p.nameVariants ? '<p class="player-alias">別表記：' + p.nameVariants.map(esc).join("、") + "</p>" : "") +
       "</div>" + photo + "</div>";
+    $("home-intro").innerHTML = (p.intro || []).map(function (t) { return '<p class="home-text">' + esc(T(t)) + "</p>"; }).join("") +
+      '<p class="profile-more"><a href="biography.html">' + T("経歴を詳しく読む") + "</a></p>";
     // 今季の成績の前に添える一文（最初の文は renderCareer が data/career.js から入れる）
     $("season-highlight").innerHTML = s.highlight ? esc(T(s.highlight)) + ' <a href="games.html#postseason">' + T("ポストシーズンの記録") + "</a>" : "";
 
@@ -282,9 +284,7 @@
           return "<dt>" + esc(T(d[0])) + "</dt><dd>" + esc(T(d[1])) + (d[2] ? '<span class="dd-note">' + esc(T(d[2])) + "</span>" : "") + "</dd>";
         }).join("") +
       "</dl></div>" +
-      '<div class="profile-intro">' + (p.intro || []).map(function (t) { return "<p>" + esc(T(t)) + "</p>"; }).join("") + "</div>" +
-      '<p class="profile-more"><a href="biography.html">' + T("経歴を詳しく読む") + "</a>" +
-        '<span class="note">' + T("プロフィールの出典は経歴ページの「出典」にまとめています。") + "</span></p>";
+      '<p class="profile-more"><span class="note">' + T("プロフィールの出典は経歴ページの「出典」にまとめています。") + "</span></p>";
 
     $("season-title").textContent = T("{y}年シーズン成績").replace("{y}", s.year);
 
@@ -407,20 +407,6 @@
       var first = (last.GS === 0 ? T("{y}年は全{g}試合をリリーフで投げ、9イニングあたりの奪三振は{k}。") : T("{y}年は{g}試合（先発{gs}）に登板し、9イニングあたりの奪三振は{k}。"))
         .replace("{y}", last.year).replace("{g}", last.G).replace("{gs}", last.GS).replace("{k}", num(last.K9, 2));
       sent.textContent = first + (LANG === "ja" ? "" : " ") + (rank === 1 && outsOf(last.IP) >= 60 ? T("投球回20回以上のシーズンでは最も高い数字です。") : "");
-    }
-
-    // トップ：4シームの平均球速
-    var hv = $("home-velo");
-    if (hv && C.arsenal) {
-      var fv = fourSeam(C.arsenal);
-      if (fv.length > 1) {
-        var f0 = fv[0], f1 = fv[fv.length - 1];
-        hv.innerHTML = '<p class="home-text">' + T("4シームの平均球速は、{a}年が{va}マイル、{b}年が{vb}マイルです。")
-            .replace("{a}", f0.year).replace("{va}", num(f0.v, 1)).replace("{b}", f1.year).replace("{vb}", num(f1.v, 1)) + "</p>" +
-          '<div class="wide">' + veloSvg(fv, 1000, 300) + '</div><div class="narrow">' + veloSvg(fv, 320, 190) + "</div>" +
-          '<p class="chart-note">' + T("縦軸は90〜100マイルです。") + ' <a href="stats.html#arsenal">' + T("球種の割合も見る") + "</a></p>" +
-          careerSource(C.sources.arsenal, C.arsenalAsOf || C.asOf);
-      }
     }
 
     var box = $("career-trend");
