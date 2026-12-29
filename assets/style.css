@@ -2,7 +2,7 @@
  * センザテーラ応援サイト — スタイル
  * ------------------------------------------------------------
  * 方針：研究室のサイトや論文のような、簡素で読みやすい体裁。
- *   ・白地に黒い文字。題と章見出しは明朝体（Noto Serif JP 太字）、本文と数字はゴシック体（BIZ UDPGothic）
+ *   ・白地に黒い文字。書体は Noto Sans JP 1つ、太さは標準と太字の2つだけ
  *   ・章に番号をつけ、見出しの下に線を引く。表は横の罫線だけ
  *   ・青＝押せるもの（リンク・ボタン）とグラフ。赤＝負けだけ
  *   ・文字は注記でも14px以上。薄い灰色の文字は使わない
@@ -20,8 +20,7 @@
   --red: #b8261a;     /* 負け */
   --sub: #44494f;     /* 補足 */
   /* 書体 */
-  --font-body: "BIZ UDPGothic", "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif;
-  --font-head: "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  --font-body: "Noto Sans JP", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
   /* 文字の大きさ */
   --fs-xs: .875rem;   /* 注記・写真の説明 */
   --fs-s: .9375rem;   /* 補足・表 */
@@ -58,7 +57,7 @@ strong { color: var(--ink); }
 .site-header { position: sticky; top: 0; z-index: 40; background: var(--paper); border-bottom: 1px solid var(--ink); }
 .site-title { margin: 0; padding: var(--s2) 0 0; line-height: 1; font-size: var(--fs-m); display: flex; align-items: center; justify-content: space-between; gap: 2px var(--s4); flex-wrap: wrap; }
 .brand { display: flex; align-items: baseline; gap: var(--s3); padding: var(--s1) 0; color: var(--ink); text-decoration: none; }
-.brand-name { font-family: var(--font-head); font-weight: 700; font-size: 1.1875rem; white-space: nowrap; }
+.brand-name { font-weight: 700; font-size: 1.1875rem; white-space: nowrap; }
 .brand-tag { font-size: var(--fs-xs); color: var(--sub); white-space: nowrap; }
 .nav { display: flex; flex-wrap: wrap; margin: 0 -10px; padding: 0; list-style: none; }
 .nav li { display: flex; }
@@ -94,14 +93,14 @@ strong { color: var(--ink); }
 main.wrap { padding-bottom: var(--s8); }
 .page-head { padding: var(--s7) 0 0; }
 .crumb { margin: 0 0 var(--s2); font-size: var(--fs-s); }
-.page-title { margin: 0; font-family: var(--font-head); font-weight: 700; font-size: var(--fs-title); line-height: 1.35; word-break: auto-phrase; text-wrap: balance; }
+.page-title { margin: 0; font-weight: 700; font-size: var(--fs-title); line-height: 1.35; word-break: auto-phrase; text-wrap: balance; }
 .page-lead { margin: var(--s4) 0 0; max-width: var(--measure); }
 .page-lead + .page-lead { margin-top: var(--s3); }
 
 /* 章見出し */
 h2.section {
   margin: var(--s8) 0 var(--s4); padding-bottom: var(--s2); border-bottom: 1px solid var(--ink);
-  font-family: var(--font-head); font-weight: 700; font-size: var(--fs-xxl); line-height: 1.4; word-break: auto-phrase; color: var(--ink);
+  font-weight: 700; font-size: var(--fs-xxl); line-height: 1.4; word-break: auto-phrase; color: var(--ink);
 }
 /* 章の番号（トップ・一覧だけのページ・章が1つのページにはつけない） */
 main { counter-reset: sec; }
@@ -133,7 +132,7 @@ h3 { color: var(--ink); }
 .player-photo img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; }
 .player-photo figcaption { padding-top: var(--s2); font-size: var(--fs-xs); line-height: 1.5; color: var(--sub); }
 .player-photo figcaption a { color: inherit; }
-.player-name { margin: 0; font-family: var(--font-head); font-weight: 700; font-size: var(--fs-name); line-height: 1.3; }
+.player-name { margin: 0; font-weight: 700; font-size: var(--fs-name); line-height: 1.3; }
 .player-en { margin: var(--s1) 0 0; font-size: var(--fs-l); line-height: 1.5; color: var(--sub); }
 .player-facts { margin: var(--s5) 0 0; border-top: 1px solid var(--ink); }
 .player-facts div { display: grid; grid-template-columns: 7em minmax(0, 1fr); gap: var(--s3); padding: var(--s2) 0; border-bottom: 1px solid var(--grid); line-height: 1.6; }
@@ -183,7 +182,7 @@ h3 { color: var(--ink); }
 .read p { margin: 0; }
 
 .home-more { margin-top: var(--s8); }
-.home-more summary { min-height: 44px; padding: var(--s2) 0; cursor: pointer; font-family: var(--font-head); font-weight: 700; font-size: var(--fs-xxl); border-bottom: 1px solid var(--ink); }
+.home-more summary { min-height: 44px; padding: var(--s2) 0; cursor: pointer; font-weight: 700; font-size: var(--fs-xxl); border-bottom: 1px solid var(--ink); }
 .home-more summary small { margin-left: var(--s3); font-weight: 400; font-size: var(--fs-s); color: var(--sub); }
 .home-more > :not(summary) { margin-top: var(--s4); }
 
@@ -308,7 +307,7 @@ tbody tr.is-hl td, tbody tr.is-hl th { background: var(--row); }
 
 /* ページ末の出典 */
 .sources { margin-top: var(--s8); padding-top: var(--s3); font-size: var(--fs-s); color: var(--sub); }
-.sources h2 { margin: 0 0 var(--s3); padding-bottom: var(--s2); border-bottom: 1px solid var(--ink); font-family: var(--font-head); font-weight: 700; font-size: var(--fs-xxl); color: var(--ink); }
+.sources h2 { margin: 0 0 var(--s3); padding-bottom: var(--s2); border-bottom: 1px solid var(--ink); font-weight: 700; font-size: var(--fs-xxl); color: var(--ink); }
 .sources h3 { margin: var(--s4) 0 var(--s1); font-size: var(--fs-s); color: var(--ink); }
 .sources ul { margin: 0; padding-left: 1.2em; columns: 2 22em; column-gap: var(--s6); }
 .sources li { break-inside: avoid; margin-bottom: var(--s1); }
@@ -813,9 +812,6 @@ main:focus { outline: none; }
    ============================================================= */
 .site-title { display: flex; align-items: center; justify-content: space-between; gap: 2px var(--s3); flex-wrap: wrap; }
 @media (min-width: 961px) { html[lang="en"] .nav a { padding: 0 5px; } }
-html:not([lang="ja"]) {
-  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-}
 /* 立体の人形（WebGL）：SVGの地面の上に canvas、その上に補助線・ボールのSVGを重ねる */
 .motion-stage.is-3d { position: relative; }
 .motion-stage.is-3d .motion-canvas, .motion-stage.is-3d .motion-svg-top { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
