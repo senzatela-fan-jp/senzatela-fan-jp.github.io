@@ -1634,3 +1634,6 @@ Career highlight videos of Senzatela published by MLB (the official MLB YouTube 
 
 === ae9ff3ffbd
 All MLB games
+
+=== 579a49f355
+Average four-seam velocity by year

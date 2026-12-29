@@ -1634,3 +1634,6 @@ Videos con lo mejor de la carrera de Senzatela publicados por MLB (el canal ofic
 
 === ae9ff3ffbd
 Todos sus juegos en MLB
+
+=== 579a49f355
+Velocidad promedio de la recta de cuatro costuras por año

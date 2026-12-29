@@ -12,7 +12,7 @@
 
 | ファイル | 内容 | 作り方 |
 | --- | --- | --- |
-| `index.html` | トップ（名前と写真・今季成績・直球の速さ・読みもの・プロフィール） | `data/stats.js` `data/career.js` から表示 |
+| `index.html` | トップ（名前と写真・今季成績・4シームの平均球速の推移・読みもの・プロフィール） | `data/stats.js` `data/career.js` から表示 |
 | `biography.html` | 経歴（年表） | HTMLを直接編集 |
 | `personality.html` | 人柄と素顔 | `tools/build_character_places.py` で生成 |
 | `places.html` | 故郷とゆかりの地 | `tools/build_character_places.py` で生成 |
