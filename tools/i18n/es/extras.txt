@@ -1621,3 +1621,13 @@ Sus {n} juegos en Grandes Ligas ({s} aperturas, {r} relevos). Cada línea es un 
 
 === 5ebfdd342b
 {i} IP
+
+# 2026-12 リード文の整理
+=== e922ca8494
+Guantes, spikes, medias y las letras en la espalda de su camiseta. Esta página se basa en medios especializados en equipo y en artículos y videos de MLB.com.
+
+=== b1897522c0
+A partir de los registros de unos 15,000 lanzamientos, esta página explica su mecánica y el movimiento de sus lanzamientos. Los videos enlazan a clips oficiales de MLB.
+
+=== 2563e4a82c
+Videos con lo mejor de la carrera de Senzatela publicados por MLB (el canal oficial de MLB en YouTube y MLB.com), y videos sobre él de youtubers japoneses. Al hacer clic en una miniatura se abre la página del video en YouTube o MLB.com. “Reproducir aquí” carga en esta página el reproductor oficial de YouTube. Los derechos de cada video pertenecen a su autor.

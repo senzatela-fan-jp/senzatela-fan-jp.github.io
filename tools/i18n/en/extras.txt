@@ -1621,3 +1621,13 @@ All {n} of his MLB games ({s} starts, {r} in relief). Each line is one game; its
 
 === 5ebfdd342b
 {i} IP
+
+# 2026-12 リード文の整理
+=== e922ca8494
+Gloves, cleats, socks and the lettering on the back of his jersey. This page draws on gear media and on MLB.com’s articles and videos.
+
+=== b1897522c0
+Drawing on records of about 15,000 pitches, this page explains his delivery and how his pitches move. Pitch videos link to official MLB clips.
+
+=== 2563e4a82c
+Career highlight videos of Senzatela published by MLB (the official MLB YouTube channel and MLB.com), plus videos about him by Japanese YouTubers. Clicking a thumbnail opens the video page on YouTube or MLB.com. “Play here” loads YouTube’s official embedded player on this page. Rights to each video belong to its creator.

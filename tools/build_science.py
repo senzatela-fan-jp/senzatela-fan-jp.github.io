@@ -275,7 +275,7 @@ for pt in ('FF', 'FC', 'SI', 'CU', 'CH'):
 body = f'''
 <header class="page-head">
 <h1 class="page-title">投球の科学</h1>
-<p class="page-lead">MLBの投球追跡システム（Statcast）が記録した1球ごとのデータ、約15,000球をこのサイトで計算し直して、フォームと球の変化を物理の目で読み解きます。投球映像はMLB公式のクリップにリンクしています。</p>
+<p class="page-lead">約15,000球の記録から、フォームと球の変化を説明します。投球映像はMLB公式のクリップにリンクしています。</p>
 </header>
 
 <nav class="toc card" aria-label="目次">
