@@ -3,7 +3,7 @@
 ミルウォーキー・ブルワーズのアントニオ・センザテーラ投手を応援する、日本語の**非公式**ファンサイトです。
 **球団・MLB・選手本人とは一切関係ありません。** MLB・球団のロゴやワードマークは使っていません。ヘッダーとフッターに「非公式ファンサイト」と明記しています。
 
-デザインはスコアブックがもとです。緑の罫線に鉛筆で書き込んだ記録用紙の見た目で、赤は負けだけに使います。目立たせるのはトップの「全登板の線」（`data/career.js` の `apps`、1試合1本）だけです。題と記録の数字は Google Fonts の **Klee One**、章見出しは **Zen Kaku Gothic New**、本文は **BIZ UDPGothic** です。色・書体・文字の大きさ・余白は `assets/style.css` の先頭の変数にまとめてあります。
+デザインは研究サイトや論文のような、簡素な体裁です。白地に黒い文字で、題と章見出しは Google Fonts の **Noto Serif JP**（太字）、本文と数字は **BIZ UDPGothic** です。章には CSS で番号をつけます。青は押せるものとグラフ、赤は負けだけに使います。色・書体・文字の大きさ・余白は `assets/style.css` の先頭の変数にまとめてあります。
 写真は Wikimedia Commons の自由ライセンス画像を `assets/img/` に保存して配信しています。各写真の下に撮影者・ライセンス・Commons へのリンクを表示しています。
 
 公開URL（GitHub Pages）: https://senzatela-fan-jp.github.io/
@@ -22,7 +22,7 @@
 | `pitching-science.html` | 投球の科学（Statcastのグラフ・360度の投球モーション） | `tools/build_science.py` で生成 |
 | `stats.html` | 年度別成績（推移グラフ・先発と救援・球種と球速・メジャーとマイナーの表） | 表はHTMLを直接編集。グラフは `data/career.js` から表示 |
 | `season-2017.html`〜`season-2026.html` | 年度別のページ | `tools/build_seasons.py` で生成 |
-| `games.html` | 登板記録（直近10試合・ポストシーズン） | `data/games.js` から表示 |
+| `games.html` | 登板記録（直近10試合・メジャーの全登板の図・ポストシーズン） | `data/games.js` と `data/career.js`（全登板の図は `apps`）から表示 |
 | `news.html` | ニュース・記事一覧 | `data/news.js` から表示 |
 | `videos.html` | 動画（MLB公式ハイライト・YouTuber） | `data/videos.js` から表示 |
 | `404.html` | 存在しないURLを開いたときのページ | HTMLを直接編集 |

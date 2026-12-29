@@ -1631,3 +1631,6 @@ Drawing on records of about 15,000 pitches, this page explains his delivery and 
 
 === 2563e4a82c
 Career highlight videos of Senzatela published by MLB (the official MLB YouTube channel and MLB.com), plus videos about him by Japanese YouTubers. Clicking a thumbnail opens the video page on YouTube or MLB.com. “Play here” loads YouTube’s official embedded player on this page. Rights to each video belong to its creator.
+
+=== ae9ff3ffbd
+All MLB games

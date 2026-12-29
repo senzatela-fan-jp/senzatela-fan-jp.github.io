@@ -204,42 +204,30 @@
 
   // ---------- トップ ----------
   // メジャーの全登板を、1試合1本の線で並べる（data/career.js の apps。長さ＝投げた回数、赤＝負け投手）
-  // 広い画面は1列、スマホは年ごとの行。最後の先発のあと（短い線が続く所）の上に写真を置く
+  // 登板記録ページに、年ごとに1行で出す
   function appearanceLog() {
-    var apps = (D.career || {}).apps, none = { html: "", tail: 0, tailH: 0, over: false };
-    if (!apps) return none;
-    var years = Object.keys(apps).sort(), all = [];
-    years.forEach(function (y) { apps[y].forEach(function (g) { all.push(g); }); });
-    if (!all.length) return none;
-    var n = all.length, top = 27, last = -1, starts = 0;          // 上端は9回（27アウト）
-    all.forEach(function (g, i) { top = Math.max(top, g[0]); if (g[1]) { last = i; starts++; } });
-    var tailMax = Math.max.apply(null, all.slice(last + 1).map(function (g) { return g[0]; }).concat([0]));
-    function bars(list, from, lost) {
+    var apps = (D.career || {}).apps;
+    if (!apps || !$("all-games")) return;
+    var years = Object.keys(apps).sort(), n = 0, starts = 0, top = 27, most = 0;   // 上端は9回（27アウト）
+    years.forEach(function (y) {
+      most = Math.max(most, apps[y].length);
+      apps[y].forEach(function (g) { n++; if (g[1]) starts++; top = Math.max(top, g[0]); });
+    });
+    function bars(list, lost) {
       return list.map(function (g, i) {
-        return !!g[2] === lost ? "M" + (from + i + 0.2).toFixed(1) + " " + top + "v-" + Math.max(g[0], 0.4) + "h.6v" + Math.max(g[0], 0.4) + "z" : "";
+        var h = Math.max(g[0], 0.6);
+        return !!g[2] === lost ? "M" + (i + 0.15).toFixed(2) + " " + top + "v-" + h + "h.7v" + h + "z" : "";
       }).join("");
     }
-    function svg(list, w, label) {
-      return '<svg viewBox="0 0 ' + w + " " + top + '" preserveAspectRatio="none"' + (label ? ' role="img" aria-label="' + esc(label) + '"' : ' aria-hidden="true"') + ">" +
-        '<path class="g" d="' + bars(list, 0, false) + '"/><path class="l" d="' + bars(list, 0, true) + '"/></svg>';
-    }
-    var text = T("メジャーで投げた{n}試合（先発{s}、救援{r}）。1本の線が1試合で、長さは投げた回数、赤は負け投手になった試合。")
-      .replace("{n}", n).replace("{s}", starts).replace("{r}", n - starts);
-    var pos = 0, wide = "", rows = "", most = Math.max.apply(null, years.map(function (y) { return apps[y].length; }));
-    years.forEach(function (y) {
-      var k = apps[y].length, few = k / n < 0.03, label = T("{y}年：{g}試合").replace("{y}", y).replace("{g}", k);
-      wide += '<a href="season-' + y + '.html" class="log-year' + (few ? " is-few" : "") + '" style="left:' + (100 * pos / n).toFixed(3) + "%;width:" + (100 * k / n).toFixed(3) + '%" aria-label="' + esc(label) + '"><span>' + (few ? y.slice(2) : y) + "</span></a>";
-      rows += '<li><a href="season-' + y + '.html" aria-label="' + esc(label) + '"><b>' + y + "</b>" + svg(apps[y], most) + "</a></li>";
-      pos += k;
-    });
-    return {
-      tail: ((n - last - 1) / n).toFixed(4), tailH: (tailMax / top).toFixed(4),
-      over: (n - last - 1) / n >= 0.2 && tailMax / top <= 0.6,
-      html: '<div class="log"><div class="log-wide"><div class="log-field">' + svg(all, n, text) +
-          [3, 6, 9].map(function (i) { return '<i style="bottom:' + (100 * i * 3 / top).toFixed(2) + '%"><span>' + T("{i}回").replace("{i}", i) + "</span></i>"; }).join("") +
-        "</div>" + wide + "</div>" + '<ol class="log-rows">' + rows + "</ol>" +
-        '<p class="log-note">' + text + "</p></div>"
-    };
+    $("all-games").innerHTML = '<p class="log-note">' +
+      T("メジャーで投げた{n}試合（先発{s}、救援{r}）。1本の線が1試合で、長さは投げた回数、赤は負け投手になった試合。")
+        .replace("{n}", n).replace("{s}", starts).replace("{r}", n - starts) + '</p><ol class="log-rows">' +
+      years.map(function (y) {
+        var label = T("{y}年：{g}試合").replace("{y}", y).replace("{g}", apps[y].length);
+        return '<li><a href="season-' + y + '.html" aria-label="' + esc(label) + '"><b>' + y + "</b>" +
+          '<svg viewBox="0 0 ' + most + " " + top + '" preserveAspectRatio="none" aria-hidden="true">' +
+          '<path class="g" d="' + bars(apps[y], false) + '"/><path class="l" d="' + bars(apps[y], true) + '"/></svg></a></li>';
+      }).join("") + "</ol>";
   }
 
   function renderHome() {
@@ -247,7 +235,6 @@
     if (!p || !s) return;
 
     var t = s.total;
-    var log = appearanceLog();
     var ph = p.photo;
     var photo = ph ?
       '<figure class="player-photo">' +
@@ -257,14 +244,18 @@
           T("（") + ext(ph.sourceUrl, "Wikimedia Commons") + T("）") + "</span>" +
         "</figcaption></figure>"
       : "";
-    var big = LANG === "ja" ? [p.nameJa.split(/・/)[1]] : p.nameEn.split(" ");
+    // 写真の横に、名前と基本情報（data/stats.js の details から選んだ項目）
+    var facts = ["所属", "ポジション", "背番号", "投打", "生年月日", "出身"].map(function (k) {
+      var d = (p.details || []).filter(function (x) { return x[0] === k; })[0];
+      return d ? "<div><dt>" + esc(T(d[0])) + "</dt><dd>" + esc(T(d[1])) + "</dd></div>" : "";
+    }).join("");
     $("hero").innerHTML =
-      '<div class="wrap player-hero-inner' + (log.over ? " photo-over" : "") + '" style="--tail:' + log.tail + ";--tail-h:" + log.tailH + '"><div class="player-id">' +
-        '<h1 class="player-name"><span class="big">' + big.map(function (w) { return "<span>" + esc(w) + "</span>"; }).join(" ") + "</span>" +
-          (LANG === "ja" ? '<span class="full">' + esc(p.nameJa) + ' <span class="nb" lang="en">' + esc(p.nameEn) + "</span></span>" : "") + "</h1>" +
-        '<p class="player-team"><span class="nb">' + esc(T(p.team)) + '</span> <span class="nb">' + esc(T(p.position)) + '</span> <span class="nb">' + T("背番号49") + "</span></p>" +
+      '<div class="wrap player-hero-inner"><div class="player-id">' +
+        '<h1 class="player-name">' + esc(LANG === "ja" ? p.nameJa : p.nameEn) + "</h1>" +
+        (LANG === "ja" ? '<p class="player-en" lang="en">' + esc(p.nameEn) + "</p>" : "") +
+        '<dl class="player-facts">' + facts + "</dl>" +
         (LANG === "ja" && p.nameVariants ? '<p class="player-alias">別表記：' + p.nameVariants.map(esc).join("、") + "</p>" : "") +
-      "</div>" + photo + log.html + "</div>";
+      "</div>" + photo + "</div>";
     // 今季の成績の前に添える一文（最初の文は renderCareer が data/career.js から入れる）
     $("season-highlight").innerHTML = s.highlight ? esc(T(s.highlight)) + ' <a href="games.html#postseason">' + T("ポストシーズンの記録") + "</a>" : "";
 
@@ -320,6 +311,11 @@
       return "<tr" + (cls ? ' class="' + cls + '"' : "") + "><td>" + esc(T(r.label)) + "</td>" +
         cols.map(function (c) { return "<td>" + val(r[c]) + "</td>"; }).join("") + "</tr>";
     }
+    // 主な4つの数字は表の上に大きく出す（スマホの表は横に隠れるため）
+    $("season-key").innerHTML = '<dl class="totals">' +
+      [["登板", t.G], ["勝敗", t.W + "-" + t.L], ["防御率", t.ERA], ["奪三振", t.SO]].map(function (x) {
+        return '<div class="key"><dt>' + T(x[0]) + "</dt><dd>" + val(x[1]) + "</dd></div>";
+      }).join("") + "</dl>";
     $("season-table").innerHTML =
       '<table class="stats-table"><thead><tr>' + head.map(function (h) { return '<th scope="col">' + h + "</th>"; }).join("") + "</tr></thead><tbody>" +
       s.splits.map(function (r) { return row(r); }).join("") + row(t, "total") +
@@ -878,7 +874,7 @@
   backToTop();
   if (["bio", "character", "places", "pitching", "science", "stats", "games", "music", "gear"].indexOf(page) >= 0) externalLinksInNewTab();
   if (page === "home") renderHome();
-  if (page === "games") renderGames();
+  if (page === "games") { renderGames(); appearanceLog(); }
   if (page === "news") renderNews();
   if (page === "videos") renderVideos();
   if (page === "home" || page === "stats") renderCareer();

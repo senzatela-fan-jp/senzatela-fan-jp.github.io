@@ -1631,3 +1631,6 @@ A partir de los registros de unos 15,000 lanzamientos, esta página explica su m
 
 === 2563e4a82c
 Videos con lo mejor de la carrera de Senzatela publicados por MLB (el canal oficial de MLB en YouTube y MLB.com), y videos sobre él de youtubers japoneses. Al hacer clic en una miniatura se abre la página del video en YouTube o MLB.com. “Reproducir aquí” carga en esta página el reproductor oficial de YouTube. Los derechos de cada video pertenecen a su autor.
+
+=== ae9ff3ffbd
+Todos sus juegos en MLB
