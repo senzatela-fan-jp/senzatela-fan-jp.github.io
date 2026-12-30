@@ -1676,3 +1676,6 @@ Firmó con los Rockies en 2011, a los 16 años, y debutó en las Grandes Ligas e
 
 === ff799e6002
 Buscar por año
+
+=== 7eb85e4d8f
+COL son los Rockies y MIL, los Brewers. Al elegir un año se abre la página con todas sus salidas de esa temporada.

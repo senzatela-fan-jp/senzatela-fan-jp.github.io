@@ -204,10 +204,9 @@
 
   // ---------- トップ ----------
   function renderHome() {
-    var p = D.profile, s = D.season;
-    if (!p || !s) return;
+    var p = D.profile;
+    if (!p) return;
 
-    var t = s.total;
     var ph = p.photo;
     var photo = ph ?
       '<figure class="player-photo">' +
@@ -231,77 +230,6 @@
       "</div>" + photo + "</div>";
     $("home-intro").innerHTML = (p.intro || []).map(function (t) { return '<p class="home-text">' + esc(T(t)) + "</p>"; }).join("") +
       '<p class="profile-more"><a href="biography.html">' + T("経歴を詳しく読む") + "</a></p>";
-    // 今季の成績の前に添える一文（最初の文は renderCareer が data/career.js から入れる）
-    $("season-highlight").innerHTML = s.highlight ? esc(T(s.highlight)) + ' <a href="games.html#postseason">' + T("ポストシーズンの記録") + "</a>" : "";
-
-    // 選手名鑑風の顔写真（トリミングの位置・拡大率は style.css の .headshot-frame img で調整）
-    var hs = p.headshot, headshot = "";
-    if (hs) {
-      headshot =
-        '<figure class="headshot">' +
-          '<div class="headshot-frame"><img src="' + esc(asset(hs.src)) + '" alt="' + esc(T(hs.alt)) + '" decoding="async"></div>' +
-          '<figcaption><span class="credit">Photo: ' + ext(hs.sourceUrl, hs.author) + " / " + ext(hs.licenseUrl, hs.license) +
-            T("（トリミングして使用）") + T("（") + ext(hs.sourceUrl, "Wikimedia Commons") + T("）") + "</span></figcaption>" +
-        "</figure>";
-    }
-
-    var latest = $("latest-news");
-    if (latest && D.news) {
-      latest.innerHTML = '<ul class="news-list">' + D.news.slice().sort(byDateDesc).slice(0, 3).map(newsCard).join("") + "</ul>";
-    }
-
-    $("profile").innerHTML =
-      '<div class="profile-top">' + headshot +
-      '<dl class="profile-list">' +
-        (p.details || []).map(function (d) {
-          return "<dt>" + esc(T(d[0])) + "</dt><dd>" + esc(T(d[1])) + (d[2] ? '<span class="dd-note">' + esc(T(d[2])) + "</span>" : "") + "</dd>";
-        }).join("") +
-      "</dl></div>" +
-      '<p class="profile-more"><span class="note">' + T("プロフィールの出典は経歴ページの「出典」にまとめています。") + "</span></p>";
-
-    $("season-title").textContent = T("{y}年シーズン成績").replace("{y}", s.year);
-
-    // ポストシーズン（data/games.js の postseason を合計）
-    var post = null, ps = (D.postseason || []).filter(function (g) { return String(g.date).slice(0, 4) === String(s.year); });
-    if (ps.length) {
-      var outs = 0, er = 0, so = 0, bb = 0, hr = 0, h = 0;
-      ps.forEach(function (g) {
-        var ip = String(g.IP).split(".");
-        outs += Number(ip[0]) * 3 + Number(ip[1] || 0);
-        er += g.ER || 0; so += g.SO || 0; bb += g.BB || 0; hr += g.HR || 0; h += g.H || 0;
-      });
-      var cnt = function (re) { return ps.filter(function (g) { return re.test(g.decision || ""); }).length; };
-      post = {
-        label: T("ポストシーズン"), G: ps.length, GS: 0, W: cnt(/^勝/), L: cnt(/^敗/), SV: cnt(/^セーブ\(/),
-        IP: Math.floor(outs / 3) + "." + (outs % 3), SO: so, BB: bb, HR: hr,
-        ERA: outs ? (er * 27 / outs).toFixed(2) : null, WHIP: outs ? ((h + bb) * 3 / outs).toFixed(3) : null
-      };
-    }
-
-    var cols = ["G", "GS", "W", "L", "SV", "IP", "SO", "BB", "HR", "ERA", "WHIP"];
-    var head = ["", "登板", "先発", "勝", "敗", "S", "投球回", "奪三振", "四球", "被本", "防御率", "WHIP"].map(T);
-    function row(r, cls) {
-      return "<tr" + (cls ? ' class="' + cls + '"' : "") + "><td>" + esc(T(r.label)) + "</td>" +
-        cols.map(function (c) { return "<td>" + val(r[c]) + "</td>"; }).join("") + "</tr>";
-    }
-    // 主な4つの数字は表の上に大きく出す（スマホの表は横に隠れるため）
-    $("season-key").innerHTML = '<dl class="totals">' +
-      [["登板", t.G], ["勝敗", t.W + "-" + t.L], ["防御率", t.ERA], ["奪三振", t.SO]].map(function (x) {
-        return '<div class="key"><dt>' + T(x[0]) + "</dt><dd>" + val(x[1]) + "</dd></div>";
-      }).join("") + "</dl>";
-    $("season-table").innerHTML =
-      '<table class="stats-table"><thead><tr>' + head.map(function (h) { return '<th scope="col">' + h + "</th>"; }).join("") + "</tr></thead><tbody>" +
-      s.splits.map(function (r) { return row(r); }).join("") + row(t, "total") +
-      (post ? row(post, "post") : "") +
-      (s.career ? row(s.career, "total career") : "") +
-      "</tbody></table>";
-
-    var notes = s.splits.filter(function (r) { return r.note; })
-      .map(function (r) { return "<li>" + esc(T(r.label)) + T("：") + esc(T(r.note)) + "</li>"; }).join("");
-    $("season-notes").innerHTML =
-      '<p class="note">' + esc(T(s.note)) + T("（{d} 確認）「—」は出典で確認できなかった項目です。").replace("{d}", formatDate(s.asOf)) + "</p>" +
-      (notes ? '<ul class="note">' + notes + "</ul>" : "") +
-      sourceList(s.sources);
   }
 
   // ---------- 年度別の推移・先発と救援・球種（data/career.js。トップと年度別成績ページ） ----------
@@ -372,14 +300,30 @@
     if (!C || !C.seasons || !C.seasons.length) return;
     var rows = C.seasons, last = rows[rows.length - 1];
 
-    // トップの一文（今季の奪三振率が、投球回20回以上のシーズンで何番目か）
-    var sent = $("career-sentence");
-    if (sent) {
-      var full = rows.filter(function (r) { return outsOf(r.IP) >= 60; });
-      var rank = full.slice().sort(function (a, b) { return b.K9 - a.K9; }).indexOf(last) + 1;
-      var first = (last.GS === 0 ? T("{y}年は全{g}試合をリリーフで投げ、9イニングあたりの奪三振は{k}。") : T("{y}年は{g}試合（先発{gs}）に登板し、9イニングあたりの奪三振は{k}。"))
-        .replace("{y}", last.year).replace("{g}", last.G).replace("{gs}", last.GS).replace("{k}", num(last.K9, 2));
-      sent.textContent = first + (LANG === "ja" ? "" : " ") + (rank === 1 && outsOf(last.IP) >= 60 ? T("投球回20回以上のシーズンでは最も高い数字です。") : "");
+    // トップの年度別成績（data/career.js の seasons。通算はここで足し合わせる）
+    var ys = $("season-table");
+    if (ys) {
+      var cols = [["勝", "W"], ["敗", "L"], ["防御率", "ERA"], ["登板", "G"], ["先発", "GS"], ["S", "SV"], ["投球回", "IP"],
+        ["奪三振", "SO"], ["四球", "BB"], ["被本", "HR"], ["WHIP", "WHIP"]];
+      var whip = function (r) { return ((r.H + r.BB) * 3 / outsOf(r.IP)).toFixed(3); };
+      var sum = { outs: 0 };
+      rows.forEach(function (r) {
+        sum.outs += outsOf(r.IP);
+        ["W", "L", "G", "GS", "SV", "SO", "BB", "HR", "ER", "H"].forEach(function (k) { sum[k] = (sum[k] || 0) + r[k]; });
+      });
+      sum.IP = Math.floor(sum.outs / 3) + "." + (sum.outs % 3);
+      sum.ERA = (sum.ER * 27 / sum.outs).toFixed(2);
+      var line = function (first, team, r, cls) {
+        return "<tr" + (cls ? ' class="' + cls + '"' : "") + '><th scope="row">' + first + "</th><td>" + team + "</td>" +
+          cols.map(function (c) { return "<td>" + val(c[1] === "WHIP" ? whip(r) : r[c[1]]) + "</td>"; }).join("") + "</tr>";
+      };
+      ys.innerHTML = '<table class="stats-table sticky1"><thead><tr>' + [["年"], ["球団"]].concat(cols).map(function (c) { return '<th scope="col">' + T(c[0]) + "</th>"; }).join("") +
+        "</tr></thead><tbody>" + rows.map(function (r) {
+          // 年度別ページ（tools/build_seasons.py で作る）は2026年まで
+          var y = r.year <= 2026 ? '<a href="season-' + r.year + '.html">' + r.year + "</a>" : r.year;
+          return line(y, esc(r.team.replace("+", "/")), r);
+        }).join("") + line(T("通算"), "", sum, "total") + "</tbody></table>";
+      $("season-notes").innerHTML = '<p class="note">' + T("COLはロッキーズ、MILはブルワーズ。年を押すと、その年の全登板のページが開きます。") + "</p>" + careerSource(C.sources.stats, C.asOf);
     }
 
     var box = $("career-trend");

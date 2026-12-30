@@ -26,10 +26,10 @@ const { chromium } = require("playwright");
 
 const ROOT = path.resolve(__dirname, "..");
 // JavaScript で中身を表示している箱（id）
-const IDS = ["hero", "profile", "season-table", "season-notes", "latest-news", "news-list",
+const IDS = ["hero", "season-table", "season-notes", "news-list",
   "games-count", "games-table", "notable-list", "postseason-list", "postseason-summary", "gamelog-links",
   "games-sources", "video-grid", "channels", "official-grid", "official-verified", "team-grid",
-  "career-sentence", "season-highlight", "home-intro", "career-trend", "career-roles", "career-arsenal", "season-key", "toc-years"];
+  "home-intro", "career-trend", "career-roles", "career-arsenal", "toc-years"];
 const PRE = /<!--pre-->[\s\S]*?<!--\/pre-->\n?/g;
 const TYPES = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".png": "image/png",
   ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".svg": "image/svg+xml", ".webp": "image/webp", ".json": "application/json" };

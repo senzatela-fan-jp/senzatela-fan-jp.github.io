@@ -63,7 +63,8 @@ def seasons():
         st = e["total"] or e["teams"][0][1]
         rows.append({
             "year": y, "team": "+".join(t for t, _ in e["teams"]) or "",
-            "G": st["gamesPlayed"], "GS": st["gamesStarted"], "IP": st["inningsPitched"],
+            "G": st["gamesPlayed"], "GS": st["gamesStarted"],
+            "W": st["wins"], "L": st["losses"], "SV": st["saves"], "IP": st["inningsPitched"],
             "ER": st["earnedRuns"], "SO": st["strikeOuts"], "BB": st["baseOnBalls"], "BF": st["battersFaced"],
             "HR": st["homeRuns"], "H": st["hits"],
             "ERA": st["era"], "K9": st["strikeoutsPer9Inn"], "BB9": st["walksPer9Inn"]})

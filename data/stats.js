@@ -52,16 +52,6 @@ window.SITE_DATA.profile = {
     licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/",
     sourceUrl: "https://commons.wikimedia.org/wiki/File:Antonio_Senzatela_(47114817704)_(cropped).jpg"
   },
-  // プロフィール欄の顔写真（選手名鑑風に顔の周りをトリミングして表示）。
-  // トリミングの位置・拡大率は assets/style.css の「.headshot-frame img」で調整します。
-  headshot: {
-    src: "assets/img/antonio-senzatela-colorado-rockies-33945081480-cropped.jpg",
-    alt: "アントニオ・センザテーラ投手の顔写真（2017年、ロッキーズ時代）",
-    author: "Jeff Warrington",
-    license: "CC BY 2.0",
-    licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
-    sourceUrl: "https://commons.wikimedia.org/wiki/File:Antonio_Senzatela_Colorado_Rockies_(33945081480)_(cropped).jpg"
-  }
 };
 
 window.SITE_DATA.season = {

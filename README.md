@@ -12,7 +12,7 @@
 
 | ファイル | 内容 | 作り方 |
 | --- | --- | --- |
-| `index.html` | トップ（名前と写真・選手紹介・今季成績・プロフィール・ほかのページ） | `data/stats.js` `data/career.js` から表示 |
+| `index.html` | トップ（名前と写真・選手紹介・年度別成績・ほかのページ） | `data/stats.js` `data/career.js` から表示 |
 | `biography.html` | 経歴（年表） | HTMLを直接編集 |
 | `personality.html` | 人柄と素顔 | `tools/build_character_places.py` で生成 |
 | `places.html` | 故郷とゆかりの地 | `tools/build_character_places.py` で生成 |
@@ -38,9 +38,9 @@ GitHub 上でファイルを開き、鉛筆アイコン（Edit）から直接編
 
 | 更新したいもの | 編集するファイル |
 | --- | --- |
-| プロフィール（写真を含む）、今季成績、トップのひとこと（`highlight`） | `data/stats.js` |
+| トップの写真・基本情報・選手紹介（`profile`） | `data/stats.js` |
 | 登板記録・ポストシーズン | `data/games.js` |
-| 年度別の推移グラフ・先発と救援の比較・球種と球速（トップと年度別成績ページ） | `data/career.js`（`tools/build_career.py` が作るので手で直さない） |
+| トップの年度別成績の表、推移グラフ・先発と救援の比較・球種と球速（年度別成績ページ） | `data/career.js`（`tools/build_career.py` が作るので手で直さない） |
 | ニュース | `data/news.js` |
 | 動画 | `data/videos.js` |
 | 360度の投球モーションの数値 | `data/motion.js` |
